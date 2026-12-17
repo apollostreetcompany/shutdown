@@ -1,80 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "CA",
   "name": "California",
   "slug": "california",
-  "agency": "California Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.ca.gov",
-  "onlinePortal": "https://bizfileonline.sos.ca.gov",
-  "phone": "(916) 657-5448",
-  "address": "1500 11th Street, 3rd Floor, Sacramento, CA 95814",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Cancellation",
-      "formNumber": "LLC-4/7",
-      "formUrl": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-7.pdf",
-      "fee": 0,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://bizfileonline.sos.ca.gov",
-      "steps": [
-        "Vote to dissolve per operating agreement or unanimous vote of members",
-        "If not unanimous, file Certificate of Dissolution (Form LLC-3) first",
-        "Wind up business affairs and settle debts",
-        "File final tax return (Form 568) with Franchise Tax Board",
-        "Obtain Certificate of Tax Clearance from Franchise Tax Board if needed",
-        "File Certificate of Cancellation (Form LLC-4/7) with Secretary of State within 12 months of filing final tax return",
-        "No filing fee required"
-      ],
-      "notes": "No filing fee for dissolution/cancellation. If all members vote to dissolve, only Form LLC-4/7 is needed. If not unanimous, file Form LLC-3 (Certificate of Dissolution) first, then Form LLC-4/7. In-person filing at Sacramento office incurs a $15 special handling fee."
-    },
-    "corporation": {
-      "formName": "Certificate of Dissolution",
-      "formNumber": "DISS STK",
-      "formUrl": "https://bpd.cdn.sos.ca.gov/corp/pdf/dissolutions/corp_stkdiss.pdf",
-      "fee": 0,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://bizfileonline.sos.ca.gov",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File final tax returns with Franchise Tax Board",
-        "Obtain Certificate of Tax Clearance from Franchise Tax Board",
-        "File Certificate of Dissolution (Form DISS STK) with Secretary of State within 12 months of filing final tax return",
-        "No filing fee required"
-      ],
-      "notes": "No filing fee for dissolution. Certificate of Tax Clearance from FTB is required. In-person filing at Sacramento office incurs a $15 special handling fee. Short form dissolution available for corporations that have not issued shares."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "California Franchise Tax Board",
-    "taxAgencyUrl": "https://www.ftb.ca.gov",
-    "taxAgencyPhone": "(800) 852-5711",
-    "notes": "Certificate of Tax Clearance from FTB is required before or concurrent with dissolution filing. File all delinquent tax returns and pay all balances including penalties, fees, and interest. LLCs must pay the $800 annual tax until cancellation is filed with SoS. Dissolution forms must be filed with SoS within 12 months of filing the final tax return."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "Same day (in-person at Sacramento office)",
-    "expeditedFee": 15,
-    "waitingPeriods": "Must file dissolution within 12 months of final tax return"
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "California WARN Act requires 60 days notice for 75+ employees",
-    "creditorNotification": "Must notify known creditors in writing; unknown creditors may be notified by publication",
-    "registeredAgentNotes": "Agent for service of process must be maintained until dissolution is complete",
-    "windingUpPeriod": "Reasonable time to wind up affairs; dissolution must be filed within 12 months of final tax return",
-    "boardOrMemberApproval": "Majority vote of members (LLC) or shareholders (Corp) required; unanimous consent allows simplified LLC cancellation"
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -88,42 +16,621 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución conforme al acuerdo operativo o por consentimiento unánime de los miembros",
-      "Si no es unánime, presentar primero el certificado de disolución (Formulario LLC-3)",
-      "Liquidar los asuntos del negocio y saldar las deudas",
-      "Presentar la declaración de impuestos final (Formulario 568) ante Franchise Tax Board",
-      "Obtener el certificado de liquidación fiscal de Franchise Tax Board si es necesario",
-      "Presentar el certificado de cancelación (Formulario LLC-4/7) ante la Secretaría de Estado dentro de los 12 meses siguientes a la presentación de la declaración de impuestos final",
-      "No se requiere tarifa de presentación"
-    ],
-    "llc_notes": "Sin tarifa de presentación para la disolución/cancelación. Si todos los miembros votan la disolución, solo se necesita el formulario LLC-4/7. Si no es unánime, presentar primero el formulario LLC-3 (Certificado de disolución) y luego el formulario LLC-4/7. La presentación en persona en la oficina de Sacramento genera una tarifa de manejo especial de $15.",
-    "corp_steps": [
-      "La junta directiva adopta una resolución recomendando la disolución",
-      "Los accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar las deudas",
-      "Presentar las declaraciones de impuestos finales ante Franchise Tax Board",
-      "Obtener el certificado de liquidación fiscal de Franchise Tax Board",
-      "Presentar el certificado de disolución (Formulario DISS STK) ante la Secretaría de Estado dentro de los 12 meses siguientes a la presentación de la declaración de impuestos final",
-      "No se requiere tarifa de presentación"
-    ],
-    "corp_notes": "Sin tarifa de presentación para la disolución. Se requiere Certificado de liquidación fiscal de FTB. La presentación en persona en la oficina de Sacramento genera una tarifa de manejo especial de $15. Disolución simplificada disponible para corporaciones que no hayan emitido acciones.",
-    "tax_notes": "Se requiere el certificado de liquidación fiscal de FTB antes o de forma simultánea con la presentación de la disolución. Presentar todas las declaraciones de impuestos pendientes y pagar todos los saldos, incluidas penalidades, tarifas e intereses. Las LLC deben pagar el impuesto anual de $800 hasta que se presente la cancelación ante la Secretaría de Estado. Los formularios de disolución deben presentarse ante la Secretaría de Estado dentro de los 12 meses siguientes a la presentación de la declaración de impuestos final.",
-    "timeline_waitingPeriods": "Se debe presentar la disolución dentro de los 12 meses siguientes a la declaración de impuestos final",
-    "employeeNotification": "La Ley WARN de California requiere 60 días de aviso para 75 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; los acreedores desconocidos pueden ser notificados mediante publicación",
-    "registeredAgentNotes": "El agente para recepción de notificaciones legales debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "Tiempo razonable para liquidar los asuntos del negocio; la disolución debe presentarse dentro de los 12 meses siguientes a la declaración de impuestos final",
-    "boardOrMemberApproval": "Se requiere voto mayoritario de los miembros (LLC) o accionistas (corporación); el consentimiento unánime permite la cancelación simplificada de LLC",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "phone",
+      "agency": "California Franchise Tax Board",
+      "title": "Secretary of State forms number",
+      "url": "https://www.ftb.ca.gov/forms/misc/1038.html",
+      "retrievedAt": "2026-12-17T05:40:18+00:00",
+      "quote": "SOS forms or call 916-657-5448",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "review_CA_ftb.html",
+      "sha256": "191cce96c3b3fed39f7bd36eddbb97f32a80671110768877639dbfd6415d9ba1",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms",
+      "agency": "California Secretary of State",
+      "title": "Forms, samples and fees",
+      "url": "https://www.sos.ca.gov/business-programs/business-entities/forms",
+      "retrievedAt": "2026-12-17T05:40:19+00:00",
+      "quote": "The business entity filings can be submitted directly",
+      "coversFields": [
+        "website"
+      ],
+      "snapshot": "review_CA_forms.html",
+      "sha256": "40a86182aedd10bdd90e4bb67db50001326fdc1342679335adc31745a848f26c",
+      "httpStatus": 200
+    },
+    {
+      "id": "final",
+      "agency": "California Franchise Tax Board",
+      "title": "FTB 1038, final return",
+      "url": "https://www.ftb.ca.gov/forms/misc/1038.html",
+      "retrievedAt": "2026-12-17T05:40:18+00:00",
+      "quote": "File the appropriate documents with the SOS within 12 months of the filing date of your final tax return",
+      "coversFields": [
+        "tax.notes",
+        "stateTraps.1.deadline",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "review_CA_ftb.html",
+      "sha256": "191cce96c3b3fed39f7bd36eddbb97f32a80671110768877639dbfd6415d9ba1",
+      "httpStatus": 200
+    },
+    {
+      "id": "annual",
+      "agency": "California Franchise Tax Board",
+      "title": "Annual LLC tax",
+      "url": "https://www.ftb.ca.gov/file/business/types/limited-liability-company/",
+      "retrievedAt": "2026-12-17T05:40:18+00:00",
+      "quote": "Every LLC that is doing business or organized in California must pay an annual tax of $800",
+      "coversFields": [
+        "stateTraps.1.amount",
+        "stateTraps.1.title"
+      ],
+      "snapshot": "review_CA_tax.html",
+      "sha256": "4532236a46c6ff510c05a5c307d9d93367c4795f9246a78bae8b703c04940646",
+      "httpStatus": 200
+    },
+    {
+      "id": "handling",
+      "agency": "California Secretary of State",
+      "title": "Submission cover sheet",
+      "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-7.pdf",
+      "retrievedAt": "2026-12-17T04:55:20Z",
+      "quote": "$15 special handling fee",
+      "coversFields": [
+        "entities.llc.notes",
+        "entities.llc.handlingFee.amount"
+      ],
+      "snapshot": "ca_llc_4_7.pdf",
+      "sha256": "8890455e3113443a2a2d85b313c3bca84881962d0880eea8ca53eb6008d5defc",
+      "httpStatus": 200
+    },
+    {
+      "id": "branch",
+      "agency": "California Secretary of State",
+      "title": "LLC-4/7 item 3",
+      "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-7.pdf",
+      "retrievedAt": "2026-12-17T04:55:20Z",
+      "quote": "Certificate of Dissolution (Form LLC-3) must be filed prior to or together with this",
+      "coversFields": [
+        "entities.llc.conditionalForm",
+        "entities.llc.steps"
+      ],
+      "snapshot": "ca_llc_4_7.pdf",
+      "sha256": "8890455e3113443a2a2d85b313c3bca84881962d0880eea8ca53eb6008d5defc",
+      "httpStatus": 200
+    },
+    {
+      "id": "statement",
+      "agency": "California Secretary of State",
+      "title": "LLC-4/7 item 4",
+      "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-7.pdf",
+      "retrievedAt": "2026-12-17T04:55:20Z",
+      "quote": "All final returns required under the California Revenue and Taxation Code have been or will be filed",
+      "coversFields": [
+        "entities.llc.taxGate.form"
+      ],
+      "snapshot": "ca_llc_4_7.pdf",
+      "sha256": "8890455e3113443a2a2d85b313c3bca84881962d0880eea8ca53eb6008d5defc",
+      "httpStatus": 200
+    },
+    {
+      "id": "window",
+      "agency": "California Secretary of State",
+      "title": "LLC-4/8 item 3",
+      "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-8.pdf",
+      "retrievedAt": "2026-12-17T04:55:20Z",
+      "quote": "within twelve (12) months from the date the Articles of",
+      "coversFields": [
+        "stateTraps.0.deadline"
+      ],
+      "snapshot": "ca_llc_4_8.pdf",
+      "sha256": "d28d1b66b13477c658e811a8db233dd28f0296d40609290063b17d492551e5c1",
+      "httpStatus": 200
+    },
+    {
+      "id": "inactive",
+      "agency": "California Secretary of State",
+      "title": "LLC-4/8 eligibility",
+      "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-8.pdf",
+      "retrievedAt": "2026-12-17T04:55:20Z",
+      "quote": "The LLC has not conducted any business",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "ca_llc_4_8.pdf",
+      "sha256": "d28d1b66b13477c658e811a8db233dd28f0296d40609290063b17d492551e5c1",
+      "httpStatus": 200
+    },
+    {
+      "id": "edd",
+      "agency": "California Employment Development Department",
+      "title": "2026 Employer’s Guide, Close Your Business",
+      "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+      "retrievedAt": "2026-12-17T05:41:10+00:00",
+      "quote": "final DE 88, DE 9, and DE 9C within 10 days of closing a business",
+      "coversFields": [
+        "requirements.employeeNotification",
+        "taxAccounts.payrollWithholding",
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "review_CA_guide.pdf",
+      "sha256": "1513c603f5e400d9baf661f554132bc62103fe8331ad225af1efef05af94bd92",
+      "httpStatus": 200
+    },
+    {
+      "id": "cdtfa",
+      "agency": "California Department of Tax and Fee Administration",
+      "title": "Publication 74",
+      "url": "https://cdtfa.ca.gov/formspubs/pub74/",
+      "retrievedAt": "2026-12-17T05:40:20+00:00",
+      "quote": "via Online Services or by completing CDTFA-65",
+      "coversFields": [
+        "taxAccounts.salesTax",
+        "requirements.windingUpPeriod"
+      ],
+      "snapshot": "review_CA_cdtfa.html",
+      "sha256": "11fa7d2b17d6595c53ae1501749a850b3496f8743e2dca319da371b39b49b68f",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "California Secretary of State",
+      "title": "LLC-4/7",
+      "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-7.pdf",
+      "retrievedAt": "2026-12-17T04:55:20Z",
+      "quote": "There is No Fee for filing a Certificate of Cancellation",
+      "coversFields": [
+        "entities.llc.fee.amount"
+      ],
+      "snapshot": "ca_llc_4_7.pdf",
+      "sha256": "8890455e3113443a2a2d85b313c3bca84881962d0880eea8ca53eb6008d5defc",
+      "httpStatus": 200
+    },
+    {
+      "id": "short",
+      "agency": "California Secretary of State",
+      "title": "LLC-4/8",
+      "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-8.pdf",
+      "retrievedAt": "2026-12-17T04:55:20Z",
+      "quote": "There is No Fee for filing a Short Form Cancellation Certificate",
+      "coversFields": [
+        "entities.llc.shortFormFee.amount",
+        "stateTraps.0.amount"
+      ],
+      "snapshot": "ca_llc_4_8.pdf",
+      "sha256": "d28d1b66b13477c658e811a8db233dd28f0296d40609290063b17d492551e5c1",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporation",
+      "agency": "California Secretary of State",
+      "title": "DISS STK",
+      "url": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_stkdiss.pdf",
+      "retrievedAt": "2026-12-17T05:42:59+00:00",
+      "quote": "There is No Fee for filing a Certificate of Dissolution - Stock",
+      "coversFields": [
+        "entities.corporation.fee.amount"
+      ],
+      "snapshot": "review_CA_stk.pdf",
+      "sha256": "e6b4ba3aef7e048879f9ac698900faa8f2c8b22f3d9512064971f754539ff056",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofit",
+      "agency": "California Secretary of State",
+      "title": "DISS NP",
+      "url": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_npdiss.pdf",
+      "retrievedAt": "2026-12-17T05:42:59+00:00",
+      "quote": "There is No Fee for filing a Nonprofit Certificate of Dissolution",
+      "coversFields": [
+        "entities.nonprofit.fee.amount"
+      ],
+      "snapshot": "review_CA_npdiss.pdf",
+      "sha256": "18af84426b2d0c33c8b75405a47ab6d44255ccb7cfd230a47b4cb2197d2658e0",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntity",
+      "agency": "California Secretary of State",
+      "title": "CORP-SURC",
+      "url": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_surc.pdf",
+      "retrievedAt": "2026-12-17T05:43:09+00:00",
+      "quote": "There is No Fee for filing a Certificate of Surrender",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount"
+      ],
+      "snapshot": "review_CA_surc.pdf",
+      "sha256": "8948d4fd614f17f62583941f3969176ae916488ad3de1679d9c6851e8a7113b5",
+      "httpStatus": 200
+    },
+    {
+      "id": "authority",
+      "agency": "California Secretary of State",
+      "title": "DISS NP attachment",
+      "url": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_npdiss.pdf",
+      "retrievedAt": "2026-12-17T05:42:59+00:00",
+      "quote": "All nonprofit public benefit and religious\nnonprofit corporations are required to get a letter",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "review_CA_npdiss.pdf",
+      "sha256": "18af84426b2d0c33c8b75405a47ab6d44255ccb7cfd230a47b4cb2197d2658e0",
+      "httpStatus": 200
+    },
+    {
+      "id": "election",
+      "agency": "California Secretary of State",
+      "title": "ELEC STK exception",
+      "url": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_stkdiss.pdf",
+      "retrievedAt": "2026-12-17T05:42:59+00:00",
+      "quote": "This Form ELEC STK is not required when the vote to dissolve\nwas made by all of the shareholders",
+      "coversFields": [
+        "entities.corporation.steps"
+      ],
+      "snapshot": "review_CA_stk.pdf",
+      "sha256": "e6b4ba3aef7e048879f9ac698900faa8f2c8b22f3d9512064971f754539ff056",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed",
+      "agency": "California Secretary of State",
+      "title": "Class C filing response",
+      "url": "https://www.sos.ca.gov/business-programs/business-entities/service-options",
+      "retrievedAt": "2026-12-17T05:42:58+00:00",
+      "quote": "$350.00</strong>:&nbsp;<i><i><b><b><i></i></b></b></i>Online or Drop-Off in Sacramento.&nbsp;</i>Filing response guaranteed within 24 hours",
+      "coversFields": [
+        "timeline.expeditedFee",
+        "expedite.0.fee",
+        "expedite.0.turnaround"
+      ],
+      "snapshot": "review_CA_speed.html",
+      "sha256": "11b2ec0c10fc3f7c96e6d4a2804f1a46bbbc16686007c06c7ea5b7bd0ab54612",
+      "httpStatus": 200
+    },
+    {
+      "id": "same",
+      "agency": "California Secretary of State",
+      "title": "Class B filing response",
+      "url": "https://www.sos.ca.gov/business-programs/business-entities/service-options",
+      "retrievedAt": "2026-12-17T05:42:58+00:00",
+      "quote": "$750.00</strong>: Online or Drop-Off in Sacramento. Filing response guaranteed by 4:00 p.m. the same day",
+      "coversFields": [
+        "expedite.1.fee"
+      ],
+      "snapshot": "review_CA_speed.html",
+      "sha256": "11b2ec0c10fc3f7c96e6d4a2804f1a46bbbc16686007c06c7ea5b7bd0ab54612",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "California Secretary of State",
+  "agencyAbbr": "CA SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.sos.ca.gov/business-programs/business-entities/forms",
+  "phone": "(916) 657-5448",
+  "onlinePortal": "https://bizfileonline.sos.ca.gov/",
+  "officialHosts": [
+    "bizfileonline.sos.ca.gov",
+    "bpd.cdn.sos.ca.gov",
+    "cdtfa.ca.gov",
+    "edd.ca.gov",
+    "www.cdtfa.ca.gov",
+    "www.ftb.ca.gov",
+    "www.sos.ca.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Certificate of Cancellation",
+      "formNumber": "LLC-4/7",
+      "formUrl": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-7.pdf",
+      "conditionalForm": "LLC-3 unless the unanimous vote is recorded",
+      "shortForm": "Short Form Cancellation Certificate (LLC-4/8)",
+      "fee": {
+        "amount": 0,
+        "basis": "Base filing, excluding optional services and taxes",
+        "sourceId": "llc"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "California Franchise Tax Board",
+        "form": "Tax Liability Statement on LLC-4/7",
+        "typicalWait": null
+      },
+      "steps": [
+        "File the final FTB return and settle outstanding balances.",
+        "Unless all members voted to dissolve and you check the box, submit LLC-3 before or with LLC-4/7.",
+        "Sign the Tax Liability Statement on LLC-4/7."
+      ],
+      "onlineFilingUrl": null,
+      "onlineFiling": true,
+      "notes": "Online or mail filing is free. In person, add $15 for handling.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llc",
+        "final",
+        "forms",
+        "branch",
+        "statement",
+        "short",
+        "handling",
+        "window",
+        "inactive"
+      ],
+      "handlingFee": {
+        "amount": 15,
+        "basis": "In-person submission only",
+        "sourceId": "handling"
+      },
+      "shortFormUrl": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-8.pdf",
+      "shortFormFee": {
+        "amount": 0,
+        "basis": "Eligible domestic LLCs only",
+        "sourceId": "short"
+      }
+    },
+    "corporation": {
+      "formName": "Certificate of Dissolution - Stock",
+      "formNumber": "DISS STK",
+      "formUrl": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_stkdiss.pdf",
+      "fee": {
+        "amount": 0,
+        "basis": "Base filing, excluding optional services and taxes",
+        "sourceId": "corporation"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "California Franchise Tax Board",
+        "form": "Final return statement on DISS STK",
+        "typicalWait": null
+      },
+      "steps": [
+        "File the final FTB return and settle outstanding balances.",
+        "File ELEC STK unless all shareholders voted to dissolve and you record this on DISS STK.",
+        "Complete winding up and file DISS STK with the Secretary of State."
+      ],
+      "onlineFilingUrl": null,
+      "onlineFiling": true,
+      "notes": "The short form DSF STK has separate conditions.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corporation",
+        "final",
+        "forms"
+      ]
+    },
+    "nonprofit": {
+      "formName": "Nonprofit Certificate of Dissolution",
+      "formNumber": "DISS NP",
+      "formUrl": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_npdiss.pdf",
+      "fee": {
+        "amount": 0,
+        "basis": "Base filing, excluding optional services and taxes",
+        "sourceId": "nonprofit"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "California Franchise Tax Board",
+        "form": "Final return statement on DISS NP",
+        "typicalWait": null
+      },
+      "steps": [
+        "File the final FTB return and settle outstanding balances.",
+        "Check Attorney General letter requirements before filing DISS NP."
+      ],
+      "onlineFilingUrl": null,
+      "onlineFiling": true,
+      "notes": "Obtain the required letter for public benefit and religious corporations. Check waiver rules for charitable assets.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "nonprofit",
+        "final",
+        "forms"
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Certificate of Surrender",
+      "formNumber": "CORP-SURC",
+      "formUrl": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_surc.pdf",
+      "fee": {
+        "amount": 0,
+        "basis": "Base filing, excluding optional services and taxes",
+        "sourceId": "foreignEntity"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "California Franchise Tax Board",
+        "form": "Final return statement on CORP-SURC",
+        "typicalWait": null
+      },
+      "steps": [
+        "File the final FTB return and settle outstanding balances.",
+        "File CORP-SURC for a qualified foreign corporation."
+      ],
+      "onlineFilingUrl": null,
+      "onlineFiling": true,
+      "notes": "Foreign LLCs use LLC-4/7 instead.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "foreignEntity",
+        "final",
+        "forms"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "California Franchise Tax Board (FTB)",
+    "taxAgencyUrl": "https://www.ftb.ca.gov/forms/misc/1038.html",
+    "taxAgencyPhone": null,
+    "notes": "File a timely final return, stop California business after that tax year and file with the Secretary of State within 12 months of the final return.",
+    "clearanceRequired": false,
+    "finalReturnRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Varies by filing date",
+    "expeditedAvailable": true,
+    "expeditedProcessingDays": null,
+    "expeditedFee": 350
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": "Employers file final DE 88, DE 9 and DE 9C within 10 days of closing and close the EDD payroll account.",
+    "creditorNotification": "Review unsettled claims and applicable notice procedures.",
+    "registeredAgentNotes": "Review service of process before terminating the California registration.",
+    "windingUpPeriod": "Notify CDTFA online or with CDTFA-65 to close a seller’s permit.",
+    "boardOrMemberApproval": "Obtain California corporate board/shareholder or LLC member consent.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "FTB final return",
+    "salesTax": "Close the seller’s permit online or with CDTFA-65",
+    "payrollWithholding": "Close the EDD payroll account",
+    "unemploymentSUTA": "Include unemployment in the final EDD reports",
+    "sourceIds": [
+      "final",
+      "cdtfa",
+      "edd"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "short_form",
+      "amount": 0,
+      "sourceIds": [
+        "short",
+        "window",
+        "inactive"
+      ],
+      "title": "Short form LLC-4/8",
+      "description": "A domestic LLC must meet every condition, including no business activity, the debt and asset tests, final returns, approval and return of investor payments.",
+      "deadline": "Within 12 months of filing the articles of organization",
+      "inputs": [],
+      "formula": null
+    },
+    {
+      "id": "annual_tax",
+      "amount": 800,
+      "sourceIds": [
+        "annual",
+        "final"
+      ],
+      "title": "LLC annual tax of $800",
+      "description": "Inactivity alone does not end the annual tax. To avoid another year, file the preceding year’s final return on time, cease business after that year and meet the cancellation deadline.",
+      "deadline": "File with the Secretary of State within 12 months after the final return",
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Class C",
+      "turnaround": "24 hours excluding weekends and holidays",
+      "fee": 350,
+      "sourceId": "speed"
+    },
+    {
+      "tier": "Class B",
+      "turnaround": "Same-day response if received by 9:30 a.m.",
+      "fee": 750,
+      "sourceId": "same"
+    }
+  ],
+  "es": {
+    "agency": "Secretaría de Estado de California",
+    "standardProcessingDays": "Variable según la fecha de presentación",
+    "tax_notes": "Presenta a tiempo la declaración final, cesa la actividad en California al terminar ese ejercicio y presenta los documentos estatales dentro de los 12 meses siguientes a la declaración.",
+    "llc_steps": [
+      "Presenta la declaración final ante la FTB y paga los saldos pendientes.",
+      "Salvo que todos los miembros votaran por la disolución y marques la casilla, presenta LLC-3 antes o junto con LLC-4/7.",
+      "Firma la declaración de responsabilidad fiscal en LLC-4/7."
+    ],
+    "llc_notes": "La presentación en línea o por correo es gratuita. En persona, suma $15 por gestión.",
+    "corp_steps": [
+      "Presenta la declaración final ante la FTB y paga los saldos pendientes.",
+      "Presenta ELEC STK salvo que todos los accionistas votaran por la disolución y lo indiques en DISS STK.",
+      "Completa la liquidación y presenta DISS STK ante la Secretaría de Estado."
+    ],
+    "corp_notes": "El formulario corto DSF STK tiene condiciones propias.",
+    "publicationDetails": null,
+    "employeeNotification": "Los empleadores presentan DE 88, DE 9 y DE 9C finales dentro de los 10 días tras el cierre y cierran la cuenta de nómina de EDD.",
+    "creditorNotification": "Revisa las reclamaciones pendientes y los procedimientos de aviso aplicables.",
+    "registeredAgentNotes": "Revisa las notificaciones judiciales antes de cancelar el registro en California.",
+    "windingUpPeriod": "Notifica a CDTFA en línea o con CDTFA-65 para cerrar el permiso de vendedor.",
+    "boardOrMemberApproval": "Se requiere aprobación de la junta/accionistas o miembros.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null,
+    "stateTraps": [
+      {
+        "id": "short_form",
+        "amount": 0,
+        "sourceIds": [
+          "short",
+          "window",
+          "inactive"
+        ],
+        "title": "Formulario corto LLC-4/8",
+        "description": "La LLC local debe cumplir todas las condiciones, incluidas inactividad, deudas y activos, declaraciones finales, aprobación y devolución de las aportaciones.",
+        "deadline": "Dentro de los 12 meses desde la presentación de los documentos constitutivos",
+        "inputs": [],
+        "formula": null
+      },
+      {
+        "id": "annual_tax",
+        "amount": 800,
+        "sourceIds": [
+          "annual",
+          "final"
+        ],
+        "title": "Impuesto anual de $800 de la LLC",
+        "description": "La inactividad por sí sola no elimina el impuesto. Para evitar otro año, presenta a tiempo la declaración final del ejercicio previo, cesa la actividad al terminar ese año y cumple el plazo de cancelación.",
+        "deadline": "Presenta la cancelación dentro de los 12 meses posteriores a la declaración final",
+        "inputs": [],
+        "formula": null
+      }
+    ],
+    "taxAccounts": {
+      "incomeFranchise": "Declaración final ante FTB",
+      "salesTax": "Cierra el permiso de vendedor en línea o con CDTFA-65",
+      "payrollWithholding": "Cierra la cuenta de nómina de EDD",
+      "unemploymentSUTA": "Incluye desempleo en los informes finales de EDD",
+      "sourceIds": [
+        "final",
+        "cdtfa",
+        "edd"
+      ]
+    },
+    "expedite": [
+      {
+        "tier": "Clase C",
+        "turnaround": "24 horas sin contar fines de semana ni festivos",
+        "fee": 350,
+        "sourceId": "speed"
+      },
+      {
+        "tier": "Clase B",
+        "turnaround": "Respuesta el mismo día si se recibe antes de las 9:30 a. m.",
+        "fee": 750,
+        "sourceId": "same"
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "waveId": "wave1",
+    "verificationMethod": "Official snapshots, independent review of filing instructions and fee columns"
   }
 }

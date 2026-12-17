@@ -1,4 +1,5 @@
 ---
+import FilingDetails from '../../components/FilingDetails.astro';
 import { money } from '../../lib/data/money';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { stateView, stateData } from '../../lib/data/state-view';
@@ -58,12 +59,14 @@ const s = stateView(code, 'en');
       <div class="mb-8 rounded-xl border border-blue-200 bg-blue-50 p-6">
         <p class="mb-1 text-xs font-medium uppercase tracking-wider text-blue-600">Quick Answer</p>
         <p class="text-sm text-slate-700">
-          To dissolve a business in {s.name}, file {s.entities?.llc?.formName || 'dissolution paperwork'} with the {s.agency}.
+          To dissolve an LLC in {s.name}, file {s.entities?.llc?.formName || 'dissolution paperwork'} with the {s.agency}.
           The LLC filing fee is {money(s.entities?.llc?.fee)} and corporation fee is {money(s.entities?.corporation?.fee)}.
-          {s.tax?.clearanceRequired ? `${s.name} requires tax clearance from the ${s.tax.taxAgency} before dissolution.` : `${s.name} does not require tax clearance before filing.`}
-          Standard processing takes {s.timeline?.standardProcessingDays || 'varies'}.
+          {s.tax?.clearanceRequired === null ? s.tax.notes : s.tax?.clearanceRequired ? `${s.name} requires tax clearance from the ${s.tax.taxAgency} before dissolution.` : `${s.name} does not require tax clearance before filing.`}
+          Processing time: {s.timeline?.standardProcessingDays || 'varies'}.
         </p>
       </div>
+
+      {s.filings && <FilingDetails state={s} />}
 
       <!-- Quick Facts Table -->
       <div class="mb-10 overflow-hidden rounded-xl border border-slate-200 bg-white">
@@ -78,7 +81,7 @@ const s = stateView(code, 'en');
             </tr>
             <tr class="border-b border-slate-100">
               <td class="px-6 py-3 font-medium text-slate-600">Website</td>
-              <td class="px-6 py-3"><a href={s.website} class="text-red-600 hover:underline" target="_blank" rel="noopener">{s.website}</a></td>
+              <td class="px-6 py-3"><a href={s.website} class="break-all text-red-600 hover:underline" target="_blank" rel="noopener">{s.website}</a></td>
             </tr>
             <tr class="border-b border-slate-100">
               <td class="px-6 py-3 font-medium text-slate-600">LLC Dissolution Fee</td>
@@ -90,7 +93,7 @@ const s = stateView(code, 'en');
             </tr>
             <tr class="border-b border-slate-100">
               <td class="px-6 py-3 font-medium text-slate-600">Tax Clearance Required</td>
-              <td class="px-6 py-3 text-slate-900">{s.tax?.clearanceRequired ? 'Yes' : 'No'}</td>
+              <td class="px-6 py-3 text-slate-900">{s.clearanceLabel}</td>
             </tr>
             <tr class="border-b border-slate-100">
               <td class="px-6 py-3 font-medium text-slate-600">Processing Time</td>
@@ -147,6 +150,7 @@ const s = stateView(code, 'en');
                 </li>
               ))}
             </ol>
+            {s.filings && <p class="mt-4 rounded-lg bg-slate-50 p-3 text-xs text-slate-600">{s.entities.llc.notes}</p>}
           </div>
         </section>
       )}
@@ -190,6 +194,7 @@ const s = stateView(code, 'en');
                 </li>
               ))}
             </ol>
+            {s.filings && <p class="mt-4 rounded-lg bg-slate-50 p-3 text-xs text-slate-600">{s.entities.corporation.notes}</p>}
           </div>
         </section>
       )}
@@ -203,7 +208,7 @@ const s = stateView(code, 'en');
               <div class="rounded-lg bg-slate-50 p-3">
                 <div class="text-xs text-slate-500">Tax Clearance Required</div>
                 <div class="text-sm font-bold" class:list={[s.tax.clearanceRequired ? 'text-amber-600' : 'text-green-600']}>
-                  {s.tax.clearanceRequired ? 'Yes' : 'No'}
+                  {s.clearanceLabel}
                 </div>
               </div>
               <div class="rounded-lg bg-slate-50 p-3">
@@ -213,7 +218,7 @@ const s = stateView(code, 'en');
             </div>
             <div class="space-y-2 text-sm text-slate-600">
               <p><span class="font-medium text-slate-800">Tax Agency:</span> {s.tax.taxAgency}</p>
-              {s.tax.taxAgencyUrl && <p><a href={s.tax.taxAgencyUrl} class="text-red-600 hover:underline" target="_blank" rel="noopener">{s.tax.taxAgencyUrl}</a></p>}
+              {s.tax.taxAgencyUrl && <p><a href={s.tax.taxAgencyUrl} class="break-all text-red-600 hover:underline" target="_blank" rel="noopener">{s.tax.taxAgencyUrl}</a></p>}
               {s.tax.taxAgencyPhone && <p><span class="font-medium text-slate-800">Phone:</span> {s.tax.taxAgencyPhone}</p>}
               {s.tax.notes && <p class="rounded-lg bg-amber-50 p-3 text-amber-800">{s.tax.notes}</p>}
             </div>
@@ -229,7 +234,7 @@ const s = stateView(code, 'en');
             <div class="space-y-4 text-sm">
               <div>
                 <span class="font-medium text-slate-800">Publication Required:</span>
-                <span class="text-slate-600"> {s.requirements.publicationRequired ? 'Yes' : 'No'}</span>
+                <span class="text-slate-600"> {s.requirements.publicationRequired == null ? 'Not verified' : s.requirements.publicationRequired ? 'Yes' : 'No'}</span>
                 {s.requirements.publicationDetails && <p class="mt-1 text-slate-500">{s.requirements.publicationDetails}</p>}
               </div>
               <div>
@@ -268,8 +273,8 @@ const s = stateView(code, 'en');
             {s.address && <p><span class="font-medium text-slate-800">Address:</span> {s.address}</p>}
             {s.phone && <p><span class="font-medium text-slate-800">Phone:</span> {s.phone}</p>}
             {s.email && <p><span class="font-medium text-slate-800">Email:</span> {s.email}</p>}
-            {s.website && <p><span class="font-medium text-slate-800">Website:</span> <a href={s.website} class="text-red-600 hover:underline" target="_blank" rel="noopener">{s.website}</a></p>}
-            {s.onlinePortal && <p><span class="font-medium text-slate-800">Online Portal:</span> <a href={s.onlinePortal} class="text-red-600 hover:underline" target="_blank" rel="noopener">{s.onlinePortal}</a></p>}
+            {s.website && <p><span class="font-medium text-slate-800">Website:</span> <a href={s.website} class="break-all text-red-600 hover:underline" target="_blank" rel="noopener">{s.website}</a></p>}
+            {s.onlinePortal && <p><span class="font-medium text-slate-800">Online Portal:</span> <a href={s.onlinePortal} class="break-all text-red-600 hover:underline" target="_blank" rel="noopener">{s.onlinePortal}</a></p>}
           </div>
         </div>
       </section>

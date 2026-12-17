@@ -9,7 +9,8 @@ assert.equal(new URL(origin).hostname, 'localhost');
 const rows = JSON.parse(readFileSync('data/states/index.json'));
 const codes = ['CA', 'DE', 'TX', 'NY', 'FL', 'IL', 'NJ', 'WA', 'GA', 'WY', 'MO'];
 const routes = ['', 'states/', 'pricing/', 'shutdown-agent/',
-  ...codes.flatMap(code => ['states/', 'guides/'].map(dir => dir + rows[code].slug + '/'))];
+  ...codes.flatMap(code => ['states/', 'guides/'].map(dir => dir + rows[code].slug + '/')),
+  ...Object.values(rows).filter(row => row.schemaVersion === 2).map(row => 'print/' + row.slug + '/')];
 const browser = await chromium.launch({ channel: 'chrome', headless: true });
 const errors = [];
 let checks = 0;
@@ -45,7 +46,10 @@ try {
         if (route.startsWith('guides/')) await page.waitForSelector('astro-island:not([ssr])');
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
         if (overflow) errors.push(`${width} ${path} overflow ${overflow}px`);
-        if (process.env.SCREENSHOTS && ['states/california/', 'guides/missouri/', 'pricing/'].includes(route)) {
+        if (process.env.SCREENSHOTS && width === 1280 && route.startsWith('print/')) {
+          await page.pdf({ path: process.env.SCREENSHOTS + path.replaceAll('/', '-') + '.pdf', preferCSSPageSize: true });
+        }
+        if (process.env.SCREENSHOTS && ['states/california/', 'states/washington/', 'states/delaware/', 'guides/missouri/', 'pricing/'].includes(route)) {
           await page.screenshot({ path: process.env.SCREENSHOTS + '/' + width + path.replaceAll('/', '-') + '.png' });
         }
         checks++;

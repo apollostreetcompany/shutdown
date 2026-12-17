@@ -91,7 +91,7 @@ const QuickFactsTable = ({ s, tx }: { s: GuideView['state']; tx: GuideTranslatio
           <td className="px-5 py-3 font-black text-black/60">{tx.taxClearance}</td>
           <td className="px-5 py-3">
             <span className={`font-black text-xs tracking-widest px-2 py-1 border-2 border-black ${s.tax?.clearanceRequired ? 'bg-[#E91E8C] text-white' : 'bg-[#2D8E3B] text-white'}`}>
-              {s.tax?.clearanceRequired ? tx.required : tx.notRequired}
+              {s.tax.clearanceRequired === null ? s.clearanceLabel : s.tax.clearanceRequired ? tx.required : tx.notRequired}
             </span>
           </td>
         </tr>

@@ -1,79 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "DE",
   "name": "Delaware",
   "slug": "delaware",
-  "agency": "Delaware Division of Corporations",
-  "agencyAbbr": "DoC",
-  "website": "https://corp.delaware.gov",
-  "onlinePortal": "https://icis.corp.delaware.gov",
-  "phone": "(302) 739-3073",
-  "address": "401 Federal Street, Suite 4, Dover, DE 19901",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Cancellation",
-      "formNumber": null,
-      "formUrl": "https://corpfiles.delaware.gov/webllc-can09.pdf",
-      "fee": 200,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://icis.corp.delaware.gov",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority of members",
-        "Wind up business affairs and settle debts",
-        "Pay all outstanding franchise taxes and fees",
-        "File Certificate of Cancellation with Division of Corporations",
-        "Pay $200 filing fee",
-        "File final state tax returns with Delaware Division of Revenue"
-      ],
-      "notes": "In Delaware, LLCs are 'cancelled' rather than 'dissolved.' All past due franchise taxes, penalties, and interest must be paid before filing."
-    },
-    "corporation": {
-      "formName": "Certificate of Dissolution",
-      "formNumber": null,
-      "formUrl": "https://corpfiles.delaware.gov/web275_09.pdf",
-      "fee": 204,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://icis.corp.delaware.gov",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File all outstanding franchise tax reports and pay all franchise taxes due",
-        "File Certificate of Dissolution with Division of Corporations",
-        "Pay $204 filing fee",
-        "File final state tax returns with Delaware Division of Revenue"
-      ],
-      "notes": "Short form dissolution ($10 fee) is available for corporations that never issued shares or began business. Standard dissolution filing fee is $204. All franchise taxes must be current."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Delaware Division of Revenue",
-    "taxAgencyUrl": "https://revenue.delaware.gov",
-    "taxAgencyPhone": "(302) 577-8779",
-    "notes": "All franchise tax reports must be filed and all franchise taxes, penalties, and interest must be paid before dissolution can be processed. File final Delaware corporate income tax return."
-  },
-  "timeline": {
-    "standardProcessingDays": "3-5 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "Same day or 24-hour service",
-    "expeditedFee": 200,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing; publish notice for unknown creditors",
-    "registeredAgentNotes": "Delaware registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "3 years after dissolution to wind up affairs and settle claims",
-    "boardOrMemberApproval": "Majority vote of members (LLC) or shareholders (Corp) required"
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -87,40 +16,576 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver conforme al acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio y saldar las deudas",
-      "Pagar todos los impuestos de franquicia y tarifas pendientes",
-      "Presentar el certificado de cancelación ante Delaware Division of Corporations",
-      "Pagar la tarifa de presentación de $200",
-      "Presentar las declaraciones de impuestos estatales finales ante Delaware Division of Revenue"
-    ],
-    "llc_notes": "En Delaware, las LLC se 'cancelan' en lugar de 'disolverse'. Todos los impuestos de franquicia vencidos, penalidades e intereses deben pagarse antes de la presentación.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar las deudas",
-      "Presentar todos los informes de impuesto de franquicia pendientes y pagar todos los impuestos de franquicia adeudados",
-      "Presentar el certificado de disolución ante Delaware Division of Corporations",
-      "Pagar la tarifa de presentación de $204",
-      "Presentar las declaraciones de impuestos estatales finales ante Delaware Division of Revenue"
-    ],
-    "corp_notes": "La disolución simplificada (tarifa de $10) está disponible para Corporaciones que nunca emitieron acciones ni iniciaron operaciones. La tarifa estándar de presentación de disolución es de $204. Todos los impuestos de franquicia deben estar al día.",
-    "tax_notes": "Todos los informes de impuesto de franquicia deben estar presentados y todos los impuestos de franquicia, penalidades e intereses deben pagarse antes de que se pueda procesar la disolución. Presentar la declaración final de impuesto sobre la renta corporativa de Delaware.",
-    "employeeNotification": "Cumplir con la Ley WARN federal si se tienen 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; publicar un aviso para los acreedores desconocidos",
-    "registeredAgentNotes": "El Agente Registrado de Delaware debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "3 años después de la disolución para liquidar los asuntos del negocio y resolver reclamaciones",
-    "boardOrMemberApproval": "Se requiere voto mayoritario de los miembros (LLC) o Accionistas (Corporación)",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "forms",
+      "agency": "Delaware Division of Corporations",
+      "title": "Dissolutions and cancellations",
+      "url": "https://corp.delaware.gov/disso09/",
+      "retrievedAt": "2026-12-17T05:40:18+00:00",
+      "quote": "Filing Cover Memo",
+      "coversFields": [
+        "website"
+      ],
+      "snapshot": "review_DE_forms.html",
+      "sha256": "28f5b7e6ed82b3d48ee85b61d1bb59b5b757ebf33f65290dee2394dcef23061b",
+      "httpStatus": 200
+    },
+    {
+      "id": "upload",
+      "agency": "Delaware Division of Corporations",
+      "title": "Document upload service",
+      "url": "https://corp.delaware.gov/document-upload-service-information/",
+      "retrievedAt": "2026-12-17T05:42:37+00:00",
+      "quote": "This service does not provide for direct online filing",
+      "coversFields": [
+        "onlinePortal",
+        "filingChannel"
+      ],
+      "snapshot": "review_DE_upload.html",
+      "sha256": "52249affc768cb046e2ee6addf4be72c0b226bc1774a370db180645a82eab18d",
+      "httpStatus": 200
+    },
+    {
+      "id": "rates",
+      "agency": "Delaware Division of Corporations",
+      "title": "August 2026 schedule, p. 1, Dissolution",
+      "url": "https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf",
+      "retrievedAt": "2026-12-17T04:54:37Z",
+      "quote": "275 - Stock (plus taxes to dissolve)                                      $224.00             $50.00           $200.00             $100.00",
+      "coversFields": [
+        "expedite.0.fee",
+        "expedite.1.fee",
+        "timeline.expeditedFee"
+      ],
+      "snapshot": "de_fee_schedule_2026.pdf",
+      "sha256": "129f34df2adcf5f88136a54dad1a3a053f415d2d1a0d416f0df1c9eec7a0aacc",
+      "httpStatus": 200
+    },
+    {
+      "id": "series",
+      "agency": "Delaware Division of Corporations",
+      "title": "August 2026 schedule, p. 5, LLC footnote",
+      "url": "https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf",
+      "retrievedAt": "2026-12-17T04:54:37Z",
+      "quote": "**ADDITIONAL FEE OF $50 IS DUE FOR EACH REGISTERED SERIES NAMED IN THE CERTIFICATE OF CANCELLATION",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "de_fee_schedule_2026.pdf",
+      "sha256": "129f34df2adcf5f88136a54dad1a3a053f415d2d1a0d416f0df1c9eec7a0aacc",
+      "httpStatus": 200
+    },
+    {
+      "id": "reconcile",
+      "agency": "Delaware Division of Revenue",
+      "title": "Close a withholding account",
+      "url": "https://revenue.delaware.gov/frequently-asked-questions/withholding-tax-faqs/",
+      "retrievedAt": "2026-12-17T05:40:16+00:00",
+      "quote": "first file a final year-end Withholding Tax",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "review_DE_rev.html",
+      "sha256": "8caaf92557cddfcd59918a35b10bcad4a6896fe054529076425ba3f95defb0c1",
+      "httpStatus": 200
+    },
+    {
+      "id": "change",
+      "agency": "Delaware Division of Revenue",
+      "title": "Withholding account change",
+      "url": "https://revenue.delaware.gov/frequently-asked-questions/withholding-tax-faqs/",
+      "retrievedAt": "2026-12-17T05:40:16+00:00",
+      "quote": "Request for Change</a> form indicating your account as closed",
+      "coversFields": [
+        "taxAccounts.payrollWithholding",
+        "tax.notes"
+      ],
+      "snapshot": "review_DE_rev.html",
+      "sha256": "8caaf92557cddfcd59918a35b10bcad4a6896fe054529076425ba3f95defb0c1",
+      "httpStatus": 200
+    },
+    {
+      "id": "gross",
+      "agency": "Delaware Division of Revenue",
+      "title": "Gross receipts tax",
+      "url": "https://revenue.delaware.gov/frequently-asked-questions/gross-receipts-tax-faqs/",
+      "retrievedAt": "2026-12-17T05:41:43+00:00",
+      "quote": "Gross Receipts Tax is a tax on the total gross revenues",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "review_DE_gross.html",
+      "sha256": "ace77e7ec1b3a5ce8ae4c21d92b626939ae7e245aba63d084fc5c5ccecdc322e",
+      "httpStatus": 200
+    },
+    {
+      "id": "labor",
+      "agency": "Delaware Department of Labor",
+      "title": "Unemployment insurance",
+      "url": "https://labor.delaware.gov/divisions/unemployment-insurance/",
+      "retrievedAt": "2026-12-17T05:42:35+00:00",
+      "quote": "Division of Unemployment Insurance",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "review_DE_labor.html",
+      "sha256": "850f20dea006bdd1e47bea43a8a6769b8731ee32a9c7c2b675ea866035c59cb8",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_dom",
+      "agency": "Delaware Division of Corporations",
+      "title": "Domestic LLC cancellation",
+      "url": "https://corpfiles.delaware.gov/LLC_Forms/Cancellation%20-%20LLC%20-%20domestic.pdf",
+      "retrievedAt": "2026-12-17T05:40:17+00:00",
+      "quote": "The fee to file the Certificate is $220.00",
+      "coversFields": [
+        "entities.llc.fee.amount"
+      ],
+      "snapshot": "review_DE_dom.pdf",
+      "sha256": "7129dc69a744f1e32b1d987acbdd154e861167ecc92275a282332dd8c663ad3a",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_275",
+      "agency": "Delaware Division of Corporations",
+      "title": "Stock corporation dissolution, section 275",
+      "url": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20275.pdf",
+      "retrievedAt": "2026-12-17T05:40:17+00:00",
+      "quote": "The fee to file the Certificate is $224.00",
+      "coversFields": [
+        "entities.corporation.fee.amount"
+      ],
+      "snapshot": "review_DE_275.pdf",
+      "sha256": "898bb0f8394c27064101214fd094339d28c8b1d91d7949ec5c41c9e748087fec",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_276",
+      "agency": "Delaware Division of Corporations",
+      "title": "Nonstock corporation dissolution, section 276(a)",
+      "url": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20276a.pdf",
+      "retrievedAt": "2026-12-17T05:40:17+00:00",
+      "quote": "The fee to file the Certificate is $224.00",
+      "coversFields": [
+        "entities.nonprofit.fee.amount"
+      ],
+      "snapshot": "review_DE_276.pdf",
+      "sha256": "7731d0c20a6a12580cf96bed1a5f24096fc50599883cf24332c23a6bc242047c",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_foreign",
+      "agency": "Delaware Division of Corporations",
+      "title": "Foreign LLC cancellation",
+      "url": "https://corpfiles.delaware.gov/webforllc-can09.pdf",
+      "retrievedAt": "2026-12-17T05:40:16+00:00",
+      "quote": "The fee to file the Certificate is $200.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount"
+      ],
+      "snapshot": "review_DE_foreign.pdf",
+      "sha256": "d22d9eedf0dae3290f7f5f15d8285e56e7fbff6e4de6f3df167a1b0fddf5d7fb",
+      "httpStatus": 200
+    },
+    {
+      "id": "short",
+      "agency": "Delaware Division of Corporations",
+      "title": "Stock dissolution short form, sections 275 and 391",
+      "url": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20275%20Short%20Form.pdf",
+      "retrievedAt": "2026-12-17T05:40:18+00:00",
+      "quote": "The fee to file the Certificate is $50.00",
+      "coversFields": [
+        "entities.corporation.shortFormFee.amount"
+      ],
+      "snapshot": "review_DE_275short.pdf",
+      "sha256": "267574cc8394fb0f896784b483b93ecfd189ae8efc4ea64e327406ba55170178",
+      "httpStatus": 200
+    },
+    {
+      "id": "eligible",
+      "agency": "Delaware Division of Corporations",
+      "title": "Stock short form, statements 5–7",
+      "url": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20275%20Short%20Form.pdf",
+      "retrievedAt": "2026-12-17T05:40:18+00:00",
+      "quote": "The corporation has no assets and has ceased transacting business.",
+      "coversFields": [
+        "entities.corporation.fieldTraps"
+      ],
+      "snapshot": "review_DE_275short.pdf",
+      "sha256": "267574cc8394fb0f896784b483b93ecfd189ae8efc4ea64e327406ba55170178",
+      "httpStatus": 200
+    },
+    {
+      "id": "columns",
+      "agency": "Delaware Division of Corporations",
+      "title": "August 2026 fee schedule columns",
+      "url": "https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf",
+      "retrievedAt": "2026-12-17T04:54:37Z",
+      "quote": "Same Day Fee          24-Hour Fee",
+      "coversFields": [
+        "expedite.0.turnaround"
+      ],
+      "snapshot": "de_fee_schedule_2026.pdf",
+      "sha256": "129f34df2adcf5f88136a54dad1a3a053f415d2d1a0d416f0df1c9eec7a0aacc",
+      "httpStatus": 200
+    },
+    {
+      "id": "shares",
+      "agency": "Delaware Division of Corporations",
+      "title": "Authorized shares method",
+      "url": "https://corp.delaware.gov/frtaxcalc/",
+      "retrievedAt": "2026-12-17T04:53:50Z",
+      "quote": "5,000 shares or less (minimum tax) $175.00.</li>\n<li>5,001 &#8211; 10,000 shares &#8211; $250.00,</li>\n<li>each additional 10,000 shares or portion thereof add $85.00</li>\n<li>maximum annual tax is $200,000.00",
+      "coversFields": [
+        "stateTraps.0.description",
+        "stateTraps.0.amount"
+      ],
+      "snapshot": "de_frtaxcalc.html",
+      "sha256": "7ae14b7fed8a0b499915f7b74478e883620ef06d17cc37aa8067ee77ccab4115",
+      "httpStatus": 200
+    },
+    {
+      "id": "wind",
+      "agency": "Delaware General Assembly",
+      "title": "8 Del. C. § 278",
+      "url": "https://delcode.delaware.gov/title8/c001/sc10/index.html",
+      "retrievedAt": "2026-12-17T04:53:50Z",
+      "quote": "for the term of 3 years from such expiration or dissolution or for such longer period as the Court of Chancery",
+      "coversFields": [
+        "requirements.windingUpPeriod",
+        "stateTraps.1.deadline"
+      ],
+      "snapshot": "de_title8_sc10.html",
+      "sha256": "9d7fa12ac05909926eca6da11f90e2ae48e28760faca6d168e3576c6c08db8cb",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Delaware Division of Corporations",
+  "agencyAbbr": "DE DOS",
+  "address": "401 Federal Street, Suite 4, Dover, DE 19901",
+  "email": null,
+  "website": "https://corp.delaware.gov/disso09/",
+  "phone": "(302) 739-3073",
+  "onlinePortal": "https://corp.delaware.gov/document-upload-service-information/",
+  "officialHosts": [
+    "corp.delaware.gov",
+    "corpfiles.delaware.gov",
+    "delcode.delaware.gov",
+    "labor.delaware.gov",
+    "revenue.delaware.gov"
+  ],
+  "filingChannel": "upload_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Certificate of Cancellation",
+      "formNumber": null,
+      "formUrl": "https://corpfiles.delaware.gov/LLC_Forms/Cancellation%20-%20LLC%20-%20domestic.pdf",
+      "fee": {
+        "amount": 220,
+        "basis": "Domestic LLC, before taxes and registered series charges",
+        "sourceId": "filing_dom"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Delaware Division of Corporations",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm annual taxes through cancellation with the Franchise Tax Section.",
+        "Submit the signed cancellation certificate with a cover memo."
+      ],
+      "onlineFilingUrl": null,
+      "onlineFiling": false,
+      "notes": "Add $50 per registered series named in the cancellation certificate.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "filing_dom",
+        "forms",
+        "upload",
+        "series"
+      ]
+    },
+    "corporation": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": null,
+      "formUrl": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20275.pdf",
+      "fee": {
+        "amount": 224,
+        "basis": "Standard one-page stock dissolution, section 275",
+        "sourceId": "filing_275"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Delaware Division of Corporations",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm authority to dissolve under the applicable stockholder approval procedure.",
+        "File outstanding annual reports and pay franchise tax through dissolution.",
+        "Submit the signed dissolution certificate and cover memo."
+      ],
+      "onlineFilingUrl": null,
+      "onlineFiling": false,
+      "notes": "The standard stock filing covers one page. Check eligibility before using the short form.",
+      "fieldTraps": [
+        "Confirm no assets, ceased business, minimum franchise tax only since incorporation, and payment through the filing year."
+      ],
+      "sourceIds": [
+        "filing_275",
+        "forms",
+        "upload",
+        "short",
+        "eligible"
+      ],
+      "shortFormFee": {
+        "amount": 50,
+        "sourceId": "short",
+        "basis": "Qualifying stock dissolution under section 391"
+      },
+      "shortFormUrl": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20275%20Short%20Form.pdf"
+    },
+    "nonprofit": {
+      "formName": "Certificate of Dissolution (nonstock)",
+      "formNumber": null,
+      "formUrl": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20276a.pdf",
+      "fee": {
+        "amount": 224,
+        "basis": "Standard nonstock filing only. Confirm exempt rates separately.",
+        "sourceId": "filing_276"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Delaware Division of Corporations",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm required annual reports with the Franchise Tax Section.",
+        "Use the applicable nonstock dissolution form."
+      ],
+      "onlineFilingUrl": null,
+      "onlineFiling": false,
+      "notes": "Ask the Division for exempt corporation fees before filing.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "filing_276",
+        "forms",
+        "upload"
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Certificate of Cancellation (foreign LLC)",
+      "formNumber": null,
+      "formUrl": "https://corpfiles.delaware.gov/webforllc-can09.pdf",
+      "fee": {
+        "amount": 200,
+        "basis": "Foreign LLC cancellation only",
+        "sourceId": "filing_foreign"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Delaware Division of Corporations",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm annual taxes through cancellation with the Franchise Tax Section.",
+        "Submit the signed cancellation certificate with a cover memo."
+      ],
+      "onlineFilingUrl": null,
+      "onlineFiling": false,
+      "notes": "Send the foreign LLC filing fee and taxes due with the certificate.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "filing_foreign",
+        "forms",
+        "upload"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Delaware Division of Revenue",
+    "taxAgencyUrl": "https://revenue.delaware.gov/frequently-asked-questions/withholding-tax-faqs/",
+    "taxAgencyPhone": null,
+    "notes": "Settle franchise or annual taxes with the Division of Corporations. To close withholding, file the final year-end reconciliation, then send a Request for Change to the Division of Revenue.",
+    "clearanceRequired": false,
+    "finalReturnRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Varies by filing date",
+    "expeditedAvailable": true,
+    "expeditedProcessingDays": null,
+    "expeditedFee": 100
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": "Provide final paychecks and federal/state separation notices as applicable.",
+    "creditorNotification": "Review unsettled claims and applicable notice procedures.",
+    "registeredAgentNotes": "Confirm who receives Delaware legal papers during winding up.",
+    "windingUpPeriod": "Corporations normally have 3 years to wind up. Pending proceedings can continue.",
+    "boardOrMemberApproval": "Check the LLC agreement or the applicable stockholder consent procedure.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Franchise tax and final corporate income return",
+    "salesTax": "Review gross receipts tax",
+    "payrollWithholding": "Final withholding reconciliation, then Request for Change",
+    "unemploymentSUTA": "Delaware Department of Labor unemployment insurance",
+    "sourceIds": [
+      "reconcile",
+      "change",
+      "gross",
+      "labor",
+      "filing_275"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "authorized_shares",
+      "amount": 85165,
+      "sourceIds": [
+        "shares"
+      ],
+      "title": "Authorized shares method",
+      "description": "For a domestic stock corporation with 10,000,000 authorized shares, this method gives $85,165 before comparing the assumed par value method. Each partial block rounds up.",
+      "deadline": null,
+      "inputs": [
+        "authorized_shares"
+      ],
+      "formula": "min(200000, 250 + ceil((authorized_shares - 10000) / 10000) * 85) if authorized_shares > 10000 else (250 if authorized_shares > 5000 else 175)",
+      "derived": {
+        "inputs": {
+          "authorized_shares": 10000000
+        },
+        "formula": "min(200000, 250 + ceil((authorized_shares - 10000) / 10000) * 85) if authorized_shares > 10000 else (250 if authorized_shares > 5000 else 175)"
+      }
+    },
+    {
+      "id": "corporate_windup",
+      "amount": null,
+      "sourceIds": [
+        "wind"
+      ],
+      "title": "Corporate wind-up",
+      "description": "The corporation continues for winding up and litigation, without resuming ordinary business. Chancery can extend the period. Timely suits can continue longer.",
+      "deadline": "3 years after corporate dissolution",
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Next-day service",
+      "turnaround": "Next business day",
+      "fee": 100,
+      "sourceId": "rates"
+    },
+    {
+      "tier": "Same-day service",
+      "turnaround": "Same business day",
+      "fee": 200,
+      "sourceId": "rates"
+    }
+  ],
+  "es": {
+    "agency": "División de Corporaciones de Delaware",
+    "standardProcessingDays": "Variable según la fecha de presentación",
+    "tax_notes": "Liquida el impuesto de franquicia o anual con la Division of Corporations. Para cerrar retenciones, presenta la conciliación anual final y envía una solicitud de cambio a la Division of Revenue.",
+    "llc_steps": [
+      "Confirma los impuestos anuales hasta la cancelación con la sección de impuestos de franquicia.",
+      "Envía el certificado de cancelación firmado con la hoja de presentación."
+    ],
+    "llc_notes": "Suma $50 por cada serie registrada que figure en el certificado de cancelación.",
+    "corp_steps": [
+      "Confirma la autorización para disolver conforme al procedimiento de aprobación de los accionistas.",
+      "Presenta los informes anuales pendientes y paga el impuesto de franquicia hasta la disolución.",
+      "Envía el certificado de disolución firmado y la hoja de presentación."
+    ],
+    "corp_notes": "La presentación ordinaria cubre una página. Comprueba los requisitos antes de usar el formulario corto.",
+    "publicationDetails": null,
+    "employeeNotification": "Entregue cheques finales y avisos de separación.",
+    "creditorNotification": "Revisa las reclamaciones pendientes y los procedimientos de aviso aplicables.",
+    "registeredAgentNotes": "Confirma quién recibe las notificaciones judiciales en Delaware durante la liquidación.",
+    "windingUpPeriod": "Las sociedades normalmente tienen 3 años para liquidarse. Los procesos pendientes pueden continuar.",
+    "boardOrMemberApproval": "Revisa el acuerdo de la LLC o el procedimiento de consentimiento de accionistas.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null,
+    "stateTraps": [
+      {
+        "id": "authorized_shares",
+        "amount": 85165,
+        "sourceIds": [
+          "shares"
+        ],
+        "title": "Método de acciones autorizadas",
+        "description": "Para una sociedad local con 10,000,000 de acciones autorizadas, este método da $85,165 antes de comparar el valor nominal supuesto. Cada bloque parcial se redondea hacia arriba.",
+        "deadline": null,
+        "inputs": [
+          "authorized_shares"
+        ],
+        "formula": "min(200000, 250 + ceil((authorized_shares - 10000) / 10000) * 85) if authorized_shares > 10000 else (250 if authorized_shares > 5000 else 175)",
+        "derived": {
+          "inputs": {
+            "authorized_shares": 10000000
+          },
+          "formula": "min(200000, 250 + ceil((authorized_shares - 10000) / 10000) * 85) if authorized_shares > 10000 else (250 if authorized_shares > 5000 else 175)"
+        }
+      },
+      {
+        "id": "corporate_windup",
+        "amount": null,
+        "sourceIds": [
+          "wind"
+        ],
+        "title": "Liquidación de sociedades",
+        "description": "La sociedad continúa para liquidar y atender litigios, sin reanudar operaciones. El tribunal puede ampliar el plazo. Los litigios iniciados a tiempo pueden continuar.",
+        "deadline": "3 años tras la disolución de la sociedad",
+        "inputs": [],
+        "formula": null
+      }
+    ],
+    "taxAccounts": {
+      "incomeFranchise": "Impuesto de franquicia y declaración final de sociedades",
+      "salesTax": "Revisa el impuesto sobre ingresos brutos",
+      "payrollWithholding": "Conciliación final de retenciones y solicitud de cambio",
+      "unemploymentSUTA": "Seguro de desempleo del Delaware Department of Labor",
+      "sourceIds": [
+        "reconcile",
+        "change",
+        "gross",
+        "labor",
+        "filing_275"
+      ]
+    },
+    "expedite": [
+      {
+        "tier": "Servicio al día siguiente",
+        "turnaround": "Siguiente día hábil",
+        "fee": 100,
+        "sourceId": "rates"
+      },
+      {
+        "tier": "Servicio en el día",
+        "turnaround": "Mismo día hábil",
+        "fee": 200,
+        "sourceId": "rates"
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "waveId": "wave1",
+    "verificationMethod": "Official snapshots, independent review of filing instructions and fee columns"
   }
 }

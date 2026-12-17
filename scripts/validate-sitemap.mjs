@@ -14,6 +14,8 @@ assert.ok(locations.length);
 const paths = new Set(locations.map(url => new URL(url).pathname));
 const analytics = [...paths].filter(path => path !== '/wizard/').sort();
 const pages = new Set();
+const printPaths = new Set();
+const linkedPrintPaths = new Set();
 const links = new Map();
 let alternateCount = 0;
 const errorPage = await readFile(join(output, '404.html'), 'utf8');
@@ -26,7 +28,10 @@ for (const filename of await readdir(output, { recursive: true })) {
   const path = '/' + filename.replaceAll('\\', '/').replace(/index\.html$/, '');
   assert.doesNotMatch(path, /^\/(es\/)?growth(?:\/|\.html|$)/);
   const excluded = /<meta\b[^>]*name="robots"[^>]*content="[^"]*noindex/i.test(html);
-  if (path.includes('/print/')) assert.ok(excluded, path);
+  if (path.includes('/print/')) {
+    assert.ok(excluded, path);
+    printPaths.add(path);
+  }
   if (excluded) {
     assert.ok(!paths.has(path), path);
     continue;
@@ -50,11 +55,16 @@ for (const filename of await readdir(output, { recursive: true })) {
   for (const [, href] of html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)) {
     const url = new URL(href, origin + path);
     if (url.origin !== origin) continue;
+    if (url.pathname.includes('/print/')) {
+      linkedPrintPaths.add(url.pathname);
+      continue;
+    }
     assert.ok(paths.has(url.pathname), path + ' links to ' + href);
     targets.add(url.pathname);
   }
   links.set(path, targets);
 }
+assert.deepEqual(linkedPrintPaths, printPaths, 'Print checklist links must resolve to noindex pages');
 assert.deepEqual([...pages].sort(), locations.sort(), 'Sitemap must match all indexable pages');
 const reachable = new Set(['/']);
 for (const path of reachable) for (const target of links.get(path)) reachable.add(target);

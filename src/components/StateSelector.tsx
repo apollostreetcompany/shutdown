@@ -10,7 +10,7 @@ interface StateInfo {
     llc?: { fee: number | null; onlineFiling: boolean };
     corporation?: { fee: number | null };
   };
-  tax?: { clearanceRequired: boolean };
+  tax?: { clearanceRequired: boolean | null };
   timeline?: { standardProcessingDays: string };
 }
 
@@ -40,7 +40,7 @@ export default function StateSelector({ states }: Props) {
         result = result.filter(s => s.entities?.llc?.onlineFiling);
         break;
       case 'no-tax-clearance':
-        result = result.filter(s => !s.tax?.clearanceRequired);
+        result = result.filter(s => s.tax?.clearanceRequired === false);
         break;
       case 'free':
         result = result.filter(s => s.entities?.llc?.fee === 0);

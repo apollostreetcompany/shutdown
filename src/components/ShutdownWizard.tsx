@@ -12,18 +12,20 @@ interface StateData {
     llc?: {
       formName: string;
       fee: number | null;
+      taxGate?: { type: string };
       onlineFiling: boolean;
       steps: string[];
     };
     corporation?: {
       formName: string;
       fee: number | null;
+      taxGate?: { type: string };
       onlineFiling: boolean;
       steps: string[];
     };
   };
   tax: {
-    clearanceRequired: boolean;
+    clearanceRequired: boolean | null;
     taxAgency: string;
     taxAgencyUrl: string;
     notes: string;
@@ -33,7 +35,7 @@ interface StateData {
     expeditedAvailable: boolean;
   };
   requirements: {
-    publicationRequired: boolean;
+    publicationRequired: boolean | null;
     creditorNotification: string;
     employeeNotification: string;
   };
@@ -56,6 +58,9 @@ export default function ShutdownWizard({ states }: Props) {
   const stateList = Object.values(states).sort((a, b) => a.name.localeCompare(b.name));
   const stateData = selectedState ? states[selectedState] : null;
   const entityData = stateData?.entities?.[entityType];
+  const clearanceRequired = entityData?.taxGate
+    ? ['certificate_before_filing', 'consent_with_filing'].includes(entityData.taxGate.type)
+    : stateData?.tax.clearanceRequired;
 
   return (
     <div className="mx-auto max-w-2xl">
@@ -179,8 +184,8 @@ export default function ShutdownWizard({ states }: Props) {
               </div>
               <div>
                 <div className="text-slate-500">Tax Clearance</div>
-                <div className={`font-bold ${stateData.tax.clearanceRequired ? 'text-amber-600' : 'text-green-600'}`}>
-                  {stateData.tax.clearanceRequired ? 'Required' : 'Not Required'}
+                <div className={`font-bold ${clearanceRequired ? 'text-amber-600' : 'text-green-600'}`}>
+                  {clearanceRequired ? 'Required' : 'Not Required'}
                 </div>
               </div>
               <div>
@@ -207,7 +212,7 @@ export default function ShutdownWizard({ states }: Props) {
                 <span className="text-sm text-slate-700">{s}</span>
               </div>
             ))}
-            {stateData.tax.clearanceRequired && (
+            {clearanceRequired && (
               <div className="flex gap-3 rounded-lg border border-amber-200 bg-amber-50 p-3">
                 <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-amber-200 text-xs font-bold text-amber-700">!</span>
                 <span className="text-sm text-amber-800">Tax clearance required from {stateData.tax.taxAgency}. {stateData.tax.notes}</span>

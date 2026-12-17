@@ -4,11 +4,12 @@ import offers from '../../../data/offers.json';
 import { buildDifficultyScale, buildCostCategories, buildGuideContents, deriveStateTraits, getRelatedStates } from '../guide-helpers';
 
 export type Locale = 'en' | 'es';
-export type FilingChannel = 'online_only' | 'mail_only' | 'online_or_mail' | 'in_person' | 'mail_or_in_person';
+export type FilingChannel = 'upload_or_mail' | 'online_only' | 'mail_only' | 'online_or_mail' | 'in_person' | 'mail_or_in_person';
 export interface TaxGate {
   type: 'certificate_before_filing' | 'consent_with_filing' | 'taxes_current_no_certificate' | 'none';
   agency: string | null;
   form: string | null;
+  formUrl?: string;
   typicalWait: string | null;
 }
 export interface Fee { amount: number | null; basis: string; sourceId: string }
@@ -26,6 +27,9 @@ interface Entity {
 export interface Filing extends Entity {
   fee: Fee;
   shortFormFee?: Fee;
+  shortFormUrl?: string;
+  handlingFee?: Fee;
+  conditionalForm?: string;
   taxGate: TaxGate;
   sourceIds: string[];
   fieldTraps: string[];
@@ -53,7 +57,7 @@ interface DirectoryEntry {
   email: string | null;
   address: string | null;
   tax: {
-    clearanceRequired: boolean; finalReturnRequired: boolean; taxAgency: string;
+    clearanceRequired: boolean | null; finalReturnRequired: boolean; taxAgency: string;
     taxAgencyUrl: string | null; taxAgencyPhone: string | null; notes: string | null;
   };
   timeline: {
@@ -61,7 +65,7 @@ interface DirectoryEntry {
     expeditedProcessingDays: string | null; expeditedFee: number | null;
   };
   requirements: {
-    publicationRequired: boolean; publicationDetails: string | null;
+    publicationRequired: boolean | null; publicationDetails: string | null;
     creditorNotification: string; employeeNotification: string; windingUpPeriod: string | null;
     boardOrMemberApproval: string; registeredAgentNotes: string;
   };
@@ -76,7 +80,7 @@ interface Spanish {
 export interface WaveState extends DirectoryEntry {
   schemaVersion: 2;
   requirements: DirectoryEntry['requirements'] & {
-    creditorNoticePeriod: string | null; warnAct: string; registeredAgentCutoff: string; localPermitsAndDBA: string;
+    creditorNoticePeriod: string | null; warnAct: string | null; registeredAgentCutoff: string | null; localPermitsAndDBA: string | null;
   };
   officialHosts: string[];
   filingChannel: FilingChannel;
@@ -100,6 +104,12 @@ type Input = Legacy | WaveState;
 
 function normalize(row: Input) {
   const { llc, corporation } = row.entities;
+  const needsCertificate = (entity: Filing) =>
+    ['certificate_before_filing', 'consent_with_filing'].includes(entity.taxGate.type);
+  const gates = 'schemaVersion' in row ? {
+    llc: needsCertificate(row.entities.llc),
+    corporation: needsCertificate(row.entities.corporation),
+  } : null;
   const amount = (fee: Fee | number | null) => typeof fee === 'number' || fee == null ? fee : fee.amount;
   return {
     code: row.code, name: row.name, slug: row.slug, website: row.website,
@@ -109,7 +119,7 @@ function normalize(row: Input) {
       llc: { ...llc, fee: amount(llc.fee) },
       corporation: { ...corporation, fee: amount(corporation.fee) },
     },
-    tax: row.tax, timeline: row.timeline, requirements: row.requirements, es: row.es,
+    tax: { ...row.tax, gates }, timeline: row.timeline, requirements: row.requirements, es: row.es,
   };
 }
 
@@ -122,7 +132,8 @@ export const formLinkCount = states.reduce((n, s) =>
 
 const fees = states.flatMap(s => Object.values(s.entities).map(e => e.fee)).filter((n): n is number => n !== null);
 export const feeRange = fees.length ? [Math.min(...fees), Math.max(...fees)] : [];
-export const clearanceCount = states.filter(s => s.tax.clearanceRequired).length;
+export const clearanceCount = states.filter(s => s.tax.gates
+  ? s.tax.gates.llc || s.tax.gates.corporation : s.tax.clearanceRequired).length;
 
 export function stateView(code: string, locale: Locale = 'en') {
   const row = rows[code];
@@ -132,8 +143,14 @@ export function stateView(code: string, locale: Locale = 'en') {
   const spanish = locale === 'es';
   const localized = spanish && v2 ? v2.es : v2;
   const state = stateData[code];
+  const { gates } = state.tax;
+  const yesNo = (value: boolean | null) => value == null ? (spanish ? 'Sin verificar' : 'Not verified')
+    : value ? (spanish ? 'Sí' : 'Yes') : 'No';
   return {
     ...state, locale,
+    clearanceLabel: gates && gates.llc !== gates.corporation
+      ? `LLC ${yesNo(gates.llc)} · ${spanish ? 'Sociedades anónimas' : 'Corporation'} ${yesNo(gates.corporation)}`
+      : yesNo(gates?.llc ?? state.tax.clearanceRequired),
     timeline: { ...state.timeline, standardProcessingDays: spanish && v2
       ? v2.es.standardProcessingDays : state.timeline.standardProcessingDays },
     verifiedAt: oldest,
@@ -158,6 +175,7 @@ export function guideView(s: StateView) {
     state: {
       code, slug, name, agency, agencyAbbr, website, onlinePortal, freshness,
       timeline: { standardProcessingDays: timeline.standardProcessingDays },
+      clearanceLabel: s.clearanceLabel,
       tax: { clearanceRequired: s.tax.clearanceRequired },
       entities: { llc: form(s.entities.llc), corporation: form(s.entities.corporation) },
     },

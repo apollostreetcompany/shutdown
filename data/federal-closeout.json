@@ -1,0 +1,300 @@
+{
+  "code": "FEDERAL",
+  "schemaVersion": 2,
+  "agency": "Internal Revenue Service",
+  "officialHosts": [
+    "www.irs.gov"
+  ],
+  "fee": {
+    "amount": null,
+    "basis": "No explicit blanket closeout fee in the reviewed IRS instructions. Taxes owed remain payable."
+  },
+  "finalReturns": {
+    "soleProprietor": {
+      "form": "Schedule C",
+      "sourceIds": [
+        "final",
+        "soleProprietor"
+      ]
+    },
+    "partnership": {
+      "form": "Form 1065",
+      "sourceIds": [
+        "final",
+        "partnership"
+      ]
+    },
+    "cCorporation": {
+      "form": "Form 1120",
+      "sourceIds": [
+        "final",
+        "cCorporation"
+      ]
+    },
+    "sCorporation": {
+      "form": "Form 1120-S",
+      "sourceIds": [
+        "final",
+        "sCorporation"
+      ]
+    }
+  },
+  "llc": "Choose the final return by federal tax classification. A disregarded LLC reports through its owner.",
+  "form966": {
+    "formUrl": "https://www.irs.gov/pub/irs-pdf/f966.pdf",
+    "appliesTo": "Corporations and farmers’ cooperatives adopting a plan or resolution to dissolve or liquidate stock.",
+    "deadlineDays": 30,
+    "trigger": "Adoption of the resolution or plan. File again within 30 days of adopting a later amendment or supplement.",
+    "attachment": "Include a certified copy of the resolution or plan and any amendments not already filed.",
+    "exceptions": [
+      "Exempt organizations",
+      "Qualified subchapter S subsidiaries"
+    ],
+    "sourceIds": [
+      "resolution",
+      "deadline",
+      "except"
+    ]
+  },
+  "employerForms": {
+    "forms": [
+      "941 or 944",
+      "940",
+      "W-2"
+    ],
+    "instruction": "Make final payroll deposits. Report final wages, mark applicable employment returns final, and furnish wage statements.",
+    "sourceIds": [
+      "wages",
+      "futa",
+      "w2"
+    ]
+  },
+  "contractorForms": {
+    "form": "1099-NEC",
+    "instruction": "Report qualifying payments to independent contractors.",
+    "sourceIds": [
+      "contractors"
+    ]
+  },
+  "einLetter": {
+    "action": "Request deactivation of the EIN and closure of the IRS business account. The EIN remains assigned to the business.",
+    "contents": [
+      "Legal name",
+      "EIN",
+      "Business address",
+      "Reason for closing",
+      "Copy of assignment notice if available"
+    ],
+    "prerequisites": "File outstanding returns and pay all taxes due.",
+    "mailingAddress": null,
+    "instructionsUrl": "https://www.irs.gov/businesses/small-businesses-self-employed/if-you-no-longer-need-your-ein",
+    "sourceIds": [
+      "letter",
+      "tax"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+      "httpStatus": 200,
+      "sha256": "dd4ea4ee3cb3918ad2b878644b3eec29a63b1249a55747a2c7d9739cbfe5fc0b",
+      "retrievedAt": "2026-12-17T04:58:00Z",
+      "snapshot": "irs_closing_a_business.html",
+      "id": "final",
+      "agency": "Internal Revenue Service",
+      "title": "Closing a business",
+      "quote": "You must file a final return for the year you close your business.",
+      "coversFields": [
+        "finalReturns"
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/forms-pubs/about-form-966",
+      "httpStatus": 200,
+      "sha256": "d6382f68241fe9d5f3caf715f067bc417f9842cebe0581da97cc4e440b3303a1",
+      "retrievedAt": "2026-12-17T04:58:00Z",
+      "snapshot": "irs_about_form_966.html",
+      "id": "resolution",
+      "agency": "Internal Revenue Service",
+      "title": "About Form 966",
+      "quote": "adopts a resolution or plan to dissolve the corporation or liquidate any of its stock",
+      "coversFields": [
+        "form966.appliesTo"
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/pub/irs-pdf/f966.pdf",
+      "httpStatus": 200,
+      "sha256": "4cb153bbfa26d9beebf97440ebf3f981302717fc8a5da5b110df881488bc2720",
+      "retrievedAt": "2026-12-17T05:40:20+00:00",
+      "snapshot": "review_FEDERAL_966.pdf",
+      "id": "deadline",
+      "agency": "Internal Revenue Service",
+      "title": "Form 966 instructions, When To File",
+      "quote": "File Form 966 within 30 days after the resolution or plan is\nadopted",
+      "coversFields": [
+        "form966.deadlineDays"
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/pub/irs-pdf/f966.pdf",
+      "httpStatus": 200,
+      "sha256": "4cb153bbfa26d9beebf97440ebf3f981302717fc8a5da5b110df881488bc2720",
+      "retrievedAt": "2026-12-17T05:40:20+00:00",
+      "snapshot": "review_FEDERAL_966.pdf",
+      "id": "except",
+      "agency": "Internal Revenue Service",
+      "title": "Form 966 instructions, Who Must File",
+      "quote": "Exempt organizations and qualified subchapter S\nsubsidiaries should not file Form 966",
+      "coversFields": [
+        "form966.exceptions"
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/if-you-no-longer-need-your-ein",
+      "httpStatus": 200,
+      "sha256": "031b9104d17853a14a5862ddc8e923cf9589f81b55f5dcba207be8c3d414ec55",
+      "retrievedAt": "2026-12-17T05:41:43+00:00",
+      "snapshot": "review_FEDERAL_ein.html",
+      "id": "letter",
+      "agency": "Internal Revenue Service",
+      "title": "Deactivate your EIN",
+      "quote": "Send us a letter that includes your entity’s EIN, legal name, address, EIN assignment notice, if available, and your reason for deactivating",
+      "coversFields": [
+        "einLetter.contents"
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+      "httpStatus": 200,
+      "sha256": "dd4ea4ee3cb3918ad2b878644b3eec29a63b1249a55747a2c7d9739cbfe5fc0b",
+      "retrievedAt": "2026-12-17T04:58:00Z",
+      "snapshot": "irs_closing_a_business.html",
+      "id": "tax",
+      "agency": "Internal Revenue Service",
+      "title": "Account closure prerequisites",
+      "quote": "We cannot close your business account until you have filed all necessary returns and paid all taxes owed",
+      "coversFields": [
+        "einLetter.prerequisites"
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+      "httpStatus": 200,
+      "sha256": "dd4ea4ee3cb3918ad2b878644b3eec29a63b1249a55747a2c7d9739cbfe5fc0b",
+      "retrievedAt": "2026-12-17T04:58:00Z",
+      "snapshot": "irs_closing_a_business.html",
+      "id": "wages",
+      "agency": "Internal Revenue Service",
+      "title": "Final wage reporting",
+      "quote": "final Form 941 or Form 944",
+      "coversFields": [
+        "employerForms"
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+      "httpStatus": 200,
+      "sha256": "dd4ea4ee3cb3918ad2b878644b3eec29a63b1249a55747a2c7d9739cbfe5fc0b",
+      "retrievedAt": "2026-12-17T04:58:00Z",
+      "snapshot": "irs_closing_a_business.html",
+      "id": "futa",
+      "agency": "Internal Revenue Service",
+      "title": "Federal unemployment tax",
+      "quote": "Form 940, Employer's Annual Federal Unemployment",
+      "coversFields": [
+        "employerForms"
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+      "httpStatus": 200,
+      "sha256": "dd4ea4ee3cb3918ad2b878644b3eec29a63b1249a55747a2c7d9739cbfe5fc0b",
+      "retrievedAt": "2026-12-17T04:58:00Z",
+      "snapshot": "irs_closing_a_business.html",
+      "id": "w2",
+      "agency": "Internal Revenue Service",
+      "title": "Wage statements",
+      "quote": "Form W-2, Wage and Tax Statement",
+      "coversFields": [
+        "employerForms"
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+      "httpStatus": 200,
+      "sha256": "dd4ea4ee3cb3918ad2b878644b3eec29a63b1249a55747a2c7d9739cbfe5fc0b",
+      "retrievedAt": "2026-12-17T04:58:00Z",
+      "snapshot": "irs_closing_a_business.html",
+      "id": "contractors",
+      "agency": "Internal Revenue Service",
+      "title": "Contract worker payments",
+      "quote": "Form 1099-NEC, Nonemployee Compensation",
+      "coversFields": [
+        "contractorForms"
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+      "httpStatus": 200,
+      "sha256": "dd4ea4ee3cb3918ad2b878644b3eec29a63b1249a55747a2c7d9739cbfe5fc0b",
+      "retrievedAt": "2026-12-17T04:58:00Z",
+      "snapshot": "irs_closing_a_business.html",
+      "id": "soleProprietor",
+      "agency": "Internal Revenue Service",
+      "title": "Final income tax returns",
+      "quote": "Schedule C (Form 1040",
+      "coversFields": [
+        "finalReturns.soleProprietor"
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+      "httpStatus": 200,
+      "sha256": "dd4ea4ee3cb3918ad2b878644b3eec29a63b1249a55747a2c7d9739cbfe5fc0b",
+      "retrievedAt": "2026-12-17T04:58:00Z",
+      "snapshot": "irs_closing_a_business.html",
+      "id": "partnership",
+      "agency": "Internal Revenue Service",
+      "title": "Final income tax returns",
+      "quote": "Form 1065, U.S. Return of Partnership Income",
+      "coversFields": [
+        "finalReturns.partnership"
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+      "httpStatus": 200,
+      "sha256": "dd4ea4ee3cb3918ad2b878644b3eec29a63b1249a55747a2c7d9739cbfe5fc0b",
+      "retrievedAt": "2026-12-17T04:58:00Z",
+      "snapshot": "irs_closing_a_business.html",
+      "id": "cCorporation",
+      "agency": "Internal Revenue Service",
+      "title": "Final income tax returns",
+      "quote": "Form 1120, U.S. Corporate Income Tax Return",
+      "coversFields": [
+        "finalReturns.cCorporation"
+      ]
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business",
+      "httpStatus": 200,
+      "sha256": "dd4ea4ee3cb3918ad2b878644b3eec29a63b1249a55747a2c7d9739cbfe5fc0b",
+      "retrievedAt": "2026-12-17T04:58:00Z",
+      "snapshot": "irs_closing_a_business.html",
+      "id": "sCorporation",
+      "agency": "Internal Revenue Service",
+      "title": "Final income tax returns",
+      "quote": "Form 1120-S, U.S. Income Tax Return for an S Corporation",
+      "coversFields": [
+        "finalReturns.sCorporation"
+      ]
+    }
+  ],
+  "provenance": {
+    "waveId": "wave1",
+    "oldestFactDate": "2026-12-17",
+    "lastVerified": "2026-12-17",
+    "verificationMethod": "IRS instructions and official snapshots"
+  }
+}

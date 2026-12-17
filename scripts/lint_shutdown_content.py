@@ -99,6 +99,9 @@ def verify_snapshot(source, raw, label):
     if Path(source["snapshot"]).name != source["snapshot"]:
         check(False, 13, label + " snapshot must be a basename")
         return
+    check(re.fullmatch(r"[0-9a-f]{64}", source["sha256"]) and source["quote"].strip(), 15, label + " invalid public evidence")
+    if args.public:
+        return
     path = (raw / source["snapshot"]).resolve()
     check(path.parent == raw.resolve() and path.is_file(), 15, label + " missing or unsafe snapshot")
     if path.parent != raw.resolve() or not path.is_file():
@@ -135,6 +138,15 @@ def derived_amount(item):
             return float(inputs[node.id])
         if isinstance(node, ast.Constant) and type(node.value) in (int, float):
             return float(node.value)
+        if isinstance(node, ast.IfExp):
+            test = node.test
+            if isinstance(test, ast.Compare) and len(test.ops) == 1 and isinstance(test.ops[0], ast.Gt):
+                return calculate(node.body if calculate(test.left) > calculate(test.comparators[0]) else node.orelse)
+        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and not node.keywords:
+            if node.func.id == "ceil" and len(node.args) == 1:
+                return math.ceil(calculate(node.args[0]))
+            if node.func.id == "min" and len(node.args) == 2:
+                return min(map(calculate, node.args))
         if isinstance(node, ast.BinOp) and type(node.op) in ops:
             return ops[type(node.op)](calculate(node.left), calculate(node.right))
         raise ValueError("unsupported expression in derived amount")
@@ -144,14 +156,13 @@ def derived_amount(item):
     return result
 
 
-def validate_v2(row, wave):
+def verify_sources(row, wave):
     code = row["code"]
     hosts = row["officialHosts"]
     sources = {}
     dates = []
     urls = set()
     check(isinstance(hosts, list) and hosts, 10, code + " officialHosts")
-    check(row["filingChannel"] in ("online_only", "mail_only", "online_or_mail", "in_person", "mail_or_in_person"), 10, code + " filing channel")
     serialized = json.dumps(row, ensure_ascii=False)
     check(not PRIVATE.search(serialized) and not re.search(r'"/(?:home|private|tmp|var)/|"(?:rawPath|textPath|paidContent|kit|snapshotPath)"\s*:', serialized), 13, code + " private data")
     for path in (wave / "disputes.json", wave / code / "disputes.json"):
@@ -175,9 +186,38 @@ def validate_v2(row, wave):
         check(0 <= (TODAY - day).days <= 120, 10, label + " stale or future source")
     check(bool(sources), 15, code + " no snapshots")
     if not sources:
-        return
+        return sources, urls
     provenance = row.get("provenance", {})
     check(provenance.get("oldestFactDate") == min(dates).isoformat() and provenance.get("waveId") and provenance.get("verificationMethod") and provenance.get("lastVerified"), 9, code + " provenance")
+
+    return sources, urls
+
+
+def federal_checks(wave):
+    record = json.loads(Path("data/federal-closeout.json").read_text())
+    sources, urls = verify_sources(record, wave)
+    check(record["code"] == "FEDERAL" and record["schemaVersion"] == 2 and
+          record["officialHosts"] == ["www.irs.gov"], 10, "IRS identity")
+    check(record["fee"]["amount"] is None, 2, "IRS fee needs explicit evidence before publication")
+    form = record["form966"]
+    check(form["deadlineDays"] == 30 and form["formUrl"] in urls and any(
+        s["url"] == form["formUrl"] and "within 30 days" in s["quote"]
+        for s in sources.values()), 2, "Form 966 deadline")
+    for section in [form, *record["finalReturns"].values(), record["employerForms"],
+                    record["contractorForms"], record["einLetter"]]:
+        check(section["sourceIds"] and all(x in sources for x in section["sourceIds"]), 2, "IRS source IDs")
+    for row in record["finalReturns"].values():
+        check(any(row["form"] in sources[x]["quote"] for x in row["sourceIds"]), 2, "IRS return " + row["form"])
+    check(record["einLetter"]["instructionsUrl"] in urls and record["einLetter"]["mailingAddress"] is None,
+          2, "use current IRS letter instructions")
+
+
+def validate_v2(row, wave):
+    code = row["code"]
+    check(row["filingChannel"] in ("online_only", "upload_or_mail", "mail_only", "online_or_mail", "in_person", "mail_or_in_person"), 10, code + " filing channel")
+    sources, urls = verify_sources(row, wave)
+    if not sources:
+        return
 
     def trace(obj, path="", inherited=(), computed=None):
         if isinstance(obj, dict):
@@ -203,7 +243,7 @@ def validate_v2(row, wave):
                        if (not inherited or i in inherited) and path in s.get("coversFields", [])]
             quote = unescape(" ".join(matched))
             supported = numbers(quote)
-            if re.search(r"\bno fee\b|\bfree of charge\b", quote, re.I):
+            if re.search(r"\b(?:no|not a) (?:filing )?fee\b|\bfree of charge\b", quote, re.I):
                 supported.add(0)
             check(matched and values <= supported, 2, f"{code} {path} untraced value")
     trace(row)
@@ -225,7 +265,7 @@ def validate_v2(row, wave):
               and isinstance(entity.get("sourceIds"), list), 10, label + " filing instructions")
         check(entity.get("formName") and "formNumber" in entity and entity.get("steps") and entity.get("sourceIds")
               and isinstance(entity.get("fieldTraps"), list) and isinstance(entity.get("onlineFiling"), bool), 10, label + " incomplete entity")
-        for key in ("fee", "shortFormFee"):
+        for key in ("fee", "shortFormFee", "handlingFee"):
             if key in entity or key == "fee":
                 fee = entity[key]
                 check(valid_amount(fee["amount"]) and fee["basis"] and fee["sourceId"] in sources, 2, label + " fee")
@@ -235,8 +275,15 @@ def validate_v2(row, wave):
                 for s in sources.values()), 10, label + " portal instruction")
         else:
             check(entity["formUrl"] in urls, 10, label + " form URL not harvested")
+        for link in (entity.get("shortFormUrl"), gate.get("formUrl")):
+            if link:
+                check(link in urls, 10, label + " alternate form URL not harvested")
         if entity.get("onlineFilingUrl"):
             check(entity["onlineFilingUrl"] in urls, 10, label + " online URL not harvested")
+    gates = {row["entities"][kind]["taxGate"]["type"] in ("certificate_before_filing", "consent_with_filing")
+             for kind in ("llc", "corporation")}
+    check(row["tax"]["clearanceRequired"] is (next(iter(gates)) if len(gates) == 1 else None),
+          10, code + " summary must be null for different entity clearance rules")
     accounts = row["taxAccounts"] if isinstance(row.get("taxAccounts"), dict) else {}
     check(all(accounts.get(key) for key in ("incomeFranchise", "salesTax", "payrollWithholding", "unemploymentSUTA", "sourceIds")), 10, code + " incomplete tax accounts")
     for tier in row["expedite"]:
@@ -395,6 +442,8 @@ def built_checks(rows):
     for key, price in zip(IDS, (49, 99, 1000)):
         check(OFFERS[key]["price"] == price and OFFERS[key]["id"] == IDS[key], 4, key + " offer inventory")
     rendered = {}
+    print_css = []
+    printed = set()
     for path in files:
         label = str(path)
         html = path.read_text()
@@ -434,7 +483,7 @@ def built_checks(rows):
             check(not re.search(r'"allStates":\[0,\{|"sourceSnapshotId"|"(?:[A-Z]{2})":\[0,\{"code"', unescape(html)), 4, label + " registry leak")
         for obj in page.schemas:
             schema(obj, page, links, label)
-        if row:
+        if row and 'print' not in path.parts:
             rendered[(row["code"], guide, language)] = page
             for entity in ("llc", "corporation"):
                 fee = row["entities"][entity]["fee"]
@@ -451,15 +500,21 @@ def built_checks(rows):
             prose_checks(page.text, label, strict)
         if "print" in path.parts:
             print_pages += 1
+            printed.add((name, language))
+            print_css.extend(re.findall(r"<style[^>]*>(.*?)</style>", html, re.S))
             check("noindex" in html, 14, label)
     for row in rows.values():
         if row.get("schemaVersion") != 2:
             continue
+        for lang in ("en", "es"):
+            check((row["slug"], lang) in printed, 14, row["code"] + " missing " + lang + " print checklist")
         for guide in (False, True):
             en, es = (rendered[row["code"], guide, lang] for lang in ("en", "es"))
             def facts(page):
-                urls = [re.sub(r"-(en|es)$", "", link) for link in page.anchors if link.startswith("https://")]
-                return parity(page.text), Counter(urls)
+                urls = [re.sub(r"-(en|es)$", "", link).replace("https://shutdownassistant.com/es/", "https://shutdownassistant.com/")
+                        for link in page.anchors if link.startswith("https://")]
+                # Preserve DOM text boundaries. Chapter numbers next to uppercase labels are not form identifiers.
+                return parity("\n".join(page.words)), Counter(urls)
             check(facts(en) == facts(es), 11, row["code"] + " rendered parity")
     for path in (DIST / "_astro").glob("*.js"):
         js = path.read_text()
@@ -467,7 +522,7 @@ def built_checks(rows):
             checkout(url, str(path))
         check(not re.search(r"order confirmed|offerEnds|testimonialsTitle|urgencyItems|aggregateRating", js, re.I), 4, str(path))
     check(inventory == set(IDS.values()) and guides == 2 * len(rows), 4, "checkout coverage")
-    css = "\n".join(p.read_text() for p in DIST.rglob("*.css"))
+    css = "\n".join(print_css) + "\n".join(p.read_text() for p in DIST.rglob("*.css"))
     if print_pages or any(row.get("schemaVersion") == 2 for row in rows.values()):
         check(print_pages and "@page" in css and re.search(r"@media\s+print", css), 14, "missing print route or stylesheet")
     else:
@@ -480,12 +535,18 @@ def built_checks(rows):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--candidates", action="store_true", help="validate proposed registry on stdin before import")
+    parser.add_argument("--public", action="store_true", help="validate published evidence without access to private snapshots")
     parser.add_argument("--wave", type=Path, default=WAVE)
     args = parser.parse_args()
+    if args.public and args.candidates:
+        parser.error("imports require private snapshots")
+    if args.public:
+        print("SA-15 public metadata only. Raw bytes and quotes must be verified at import.")
     rows = json.load(sys.stdin) if args.candidates else json.loads(Path("data/states/index.json").read_text())
     state_checks(rows, args.wave)
     if not args.candidates:
         public_diff()
+        federal_checks(args.wave)
         individual = {p.stem: json.loads(p.read_text()) for p in Path("data/states").glob("??.json")}
         check(rows == individual, 10, "index and state files differ")
         built_checks(rows)
