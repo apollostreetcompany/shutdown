@@ -1,4 +1,5 @@
 ---
+import FilingDetails from '../../../components/FilingDetails.astro';
 import { money } from '../../../lib/data/money';
 import BaseLayoutES from '../../../layouts/BaseLayoutES.astro';
 import { stateView, stateData } from '../../../lib/data/state-view';
@@ -71,14 +72,16 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
       <div class="mb-8 rounded-xl border border-blue-200 bg-blue-50 p-6">
         <p class="mb-1 text-xs font-medium uppercase tracking-wider text-blue-600">Respuesta Rápida</p>
         <p class="text-sm text-slate-700">
-          Para disolver un negocio en {s.name}, presenta {s.entities?.llc?.formName || 'documentos de disolución'} con la {s.agency}.
+          Para disolver una LLC en {s.name}, presenta {s.entities?.llc?.formName || 'documentos de disolución'} con la {s.agency}.
           La tarifa de presentación de LLC es {money(s.entities?.llc?.fee, 'es')} y la de corporación es {money(s.entities?.corporation?.fee, 'es')}.
-          {s.tax?.clearanceRequired
+          {s.tax?.clearanceRequired === null ? taxNotes : s.tax?.clearanceRequired
             ? `${s.name} requiere liquidación fiscal de la ${s.tax.taxAgency} antes de la disolución.`
             : `${s.name} no requiere liquidación fiscal antes de presentar.`}
-          El procesamiento estándar toma {s.timeline?.standardProcessingDays || 'variable'}.
+          Plazo de tramitación: {s.timeline?.standardProcessingDays || 'variable'}.
         </p>
       </div>
+
+      {s.filings && <FilingDetails state={s} />}
 
       <!-- Quick Facts Table -->
       <div class="mb-10 overflow-hidden rounded-xl border border-slate-200 bg-white">
@@ -93,7 +96,7 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
             </tr>
             <tr class="border-b border-slate-100">
               <td class="px-6 py-3 font-medium text-slate-600">Sitio Oficial</td>
-              <td class="px-6 py-3"><a href={s.website} class="text-red-600 hover:underline" target="_blank" rel="noopener">{s.website}</a></td>
+              <td class="px-6 py-3"><a href={s.website} class="break-all text-red-600 hover:underline" target="_blank" rel="noopener">{s.website}</a></td>
             </tr>
             <tr class="border-b border-slate-100">
               <td class="px-6 py-3 font-medium text-slate-600">Tarifa de Disolución LLC</td>
@@ -105,7 +108,7 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
             </tr>
             <tr class="border-b border-slate-100">
               <td class="px-6 py-3 font-medium text-slate-600">Liquidación Fiscal Requerida</td>
-              <td class="px-6 py-3 text-slate-900">{s.tax?.clearanceRequired ? 'Sí' : 'No'}</td>
+              <td class="px-6 py-3 text-slate-900">{s.clearanceLabel}</td>
             </tr>
             <tr class="border-b border-slate-100">
               <td class="px-6 py-3 font-medium text-slate-600">Tiempo de Procesamiento</td>
@@ -226,7 +229,7 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
               <div class="rounded-lg bg-slate-50 p-3">
                 <div class="text-xs text-slate-500">Liquidación Fiscal Requerida</div>
                 <div class:list={['text-sm font-bold', s.tax.clearanceRequired ? 'text-amber-600' : 'text-green-600']}>
-                  {s.tax.clearanceRequired ? 'Sí' : 'No'}
+                  {s.clearanceLabel}
                 </div>
               </div>
               <div class="rounded-lg bg-slate-50 p-3">
@@ -236,7 +239,7 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
             </div>
             <div class="space-y-2 text-sm text-slate-600">
               <p><span class="font-medium text-slate-800">Agencia Fiscal:</span> {s.tax.taxAgency}</p>
-              {s.tax.taxAgencyUrl && <p><a href={s.tax.taxAgencyUrl} class="text-red-600 hover:underline" target="_blank" rel="noopener">{s.tax.taxAgencyUrl}</a></p>}
+              {s.tax.taxAgencyUrl && <p><a href={s.tax.taxAgencyUrl} class="break-all text-red-600 hover:underline" target="_blank" rel="noopener">{s.tax.taxAgencyUrl}</a></p>}
               {s.tax.taxAgencyPhone && <p><span class="font-medium text-slate-800">Teléfono:</span> {s.tax.taxAgencyPhone}</p>}
               {taxNotes && <p class="rounded-lg bg-amber-50 p-3 text-amber-800">{taxNotes}</p>}
             </div>
@@ -252,7 +255,7 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
             <div class="space-y-4 text-sm">
               <div>
                 <span class="font-medium text-slate-800">Publicación Requerida:</span>
-                <span class="text-slate-600"> {s.requirements.publicationRequired ? 'Sí' : 'No'}</span>
+                <span class="text-slate-600"> {s.requirements.publicationRequired == null ? 'Sin verificar' : s.requirements.publicationRequired ? 'Sí' : 'No'}</span>
                 {publicationDetails && <p class="mt-1 text-slate-500">{publicationDetails}</p>}
               </div>
               {creditorNotification && (
@@ -299,8 +302,8 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
             {s.address && <p><span class="font-medium text-slate-800">Dirección:</span> {s.address}</p>}
             {s.phone && <p><span class="font-medium text-slate-800">Teléfono:</span> {s.phone}</p>}
             {s.email && <p><span class="font-medium text-slate-800">Correo:</span> {s.email}</p>}
-            {s.website && <p><span class="font-medium text-slate-800">Sitio Web:</span> <a href={s.website} class="text-red-600 hover:underline" target="_blank" rel="noopener">{s.website}</a></p>}
-            {s.onlinePortal && <p><span class="font-medium text-slate-800">Portal en Línea:</span> <a href={s.onlinePortal} class="text-red-600 hover:underline" target="_blank" rel="noopener">{s.onlinePortal}</a></p>}
+            {s.website && <p><span class="font-medium text-slate-800">Sitio Web:</span> <a href={s.website} class="break-all text-red-600 hover:underline" target="_blank" rel="noopener">{s.website}</a></p>}
+            {s.onlinePortal && <p><span class="font-medium text-slate-800">Portal en Línea:</span> <a href={s.onlinePortal} class="break-all text-red-600 hover:underline" target="_blank" rel="noopener">{s.onlinePortal}</a></p>}
           </div>
         </div>
       </section>

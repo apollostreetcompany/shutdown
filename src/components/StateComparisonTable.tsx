@@ -9,9 +9,9 @@ interface StateData {
     llc?: { fee: number | null; onlineFiling: boolean; formName: string };
     corporation?: { fee: number | null; onlineFiling: boolean; formName: string };
   };
-  tax?: { clearanceRequired: boolean; taxAgency: string };
+  tax?: { clearanceRequired: boolean | null; gates?: { llc: boolean; corporation: boolean } | null; taxAgency: string };
   timeline?: { standardProcessingDays: string; expeditedAvailable: boolean };
-  requirements?: { publicationRequired: boolean };
+  requirements?: { publicationRequired: boolean | null };
 }
 
 interface Props {
@@ -109,7 +109,8 @@ export default function StateComparisonTable({ states }: Props) {
                 <td className="px-4 py-3 font-medium text-slate-600">Tax Clearance Required</td>
                 {comparedStates.map(s => (
                   <td key={s.code} className="px-4 py-3 text-center">
-                    {s.tax?.clearanceRequired ? (
+                    {s.tax?.gates && s.tax.gates.llc !== s.tax.gates.corporation
+                      ? `LLC ${s.tax.gates.llc ? 'Yes' : 'No'} · Corporation ${s.tax.gates.corporation ? 'Yes' : 'No'}` : s.tax?.clearanceRequired ? (
                       <span className="text-amber-600">Yes</span>
                     ) : (
                       <span className="text-green-600">No</span>
@@ -139,7 +140,7 @@ export default function StateComparisonTable({ states }: Props) {
                 <td className="px-4 py-3 font-medium text-slate-600">Publication Required</td>
                 {comparedStates.map(s => (
                   <td key={s.code} className="px-4 py-3 text-center">
-                    {s.requirements?.publicationRequired ? (
+                    {s.requirements?.publicationRequired == null ? 'Not verified' : s.requirements.publicationRequired ? (
                       <span className="text-amber-600">Yes</span>
                     ) : (
                       <span className="text-green-600">No</span>

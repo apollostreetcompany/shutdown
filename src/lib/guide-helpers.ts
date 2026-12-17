@@ -93,12 +93,15 @@ export function buildDifficultyScale(currentState: any, allStates: Record<string
   const taxClearanceLabel = locale === 'es' ? 'Liquidaci\u00F3n Fiscal' : 'Tax Clearance';
   const standardLabel = locale === 'es' ? 'Est\u00E1ndar' : 'Standard';
 
+  const clearance = (required: boolean | null) => required === null
+    ? (locale === 'es' ? 'Según la entidad' : 'By entity')
+    : required ? taxClearanceLabel : standardLabel;
   const currentScore = computeDifficulty(currentState);
   const currentEntry: DifficultyEntry = {
     state: currentState.name,
     slug: currentState.slug,
     difficulty: difficultyLabel(currentScore, locale),
-    label: `${currentState.agencyAbbr || currentState.agency.split(' ').pop()} + ${currentState.tax?.clearanceRequired ? taxClearanceLabel : standardLabel}`,
+    label: `${currentState.agencyAbbr || currentState.agency.split(' ').pop()} + ${clearance(currentState.tax?.clearanceRequired)}`,
     bar: currentScore,
   };
 
@@ -111,7 +114,7 @@ export function buildDifficultyScale(currentState: any, allStates: Record<string
       state: st.name,
       slug: st.slug,
       difficulty: difficultyLabel(sc, locale),
-      label: `${st.agencyAbbr || ''} + ${st.tax?.clearanceRequired ? taxClearanceLabel : standardLabel}`,
+      label: `${st.agencyAbbr || ''} + ${clearance(st.tax?.clearanceRequired)}`,
       bar: sc,
     };
   }).filter(Boolean) as DifficultyEntry[];
@@ -130,7 +133,9 @@ export function deriveStateTraits(s: any, locale: 'en' | 'es' = 'en'): { pros: s
   const isEs = locale === 'es';
 
   // Tax
-  if (!s.tax?.clearanceRequired) {
+  if (s.tax?.clearanceRequired === null) {
+    cons.push(isEs ? s.es.tax_notes : s.tax.notes);
+  } else if (!s.tax?.clearanceRequired) {
     pros.push(isEs
       ? 'No se requiere certificado de liquidaci\u00F3n fiscal para la disoluci\u00F3n'
       : 'No tax clearance certificate required for dissolution');
@@ -141,7 +146,9 @@ export function deriveStateTraits(s: any, locale: 'en' | 'es' = 'en'): { pros: s
   }
 
   // Online filing
-  if (s.entities?.llc?.onlineFiling) {
+  if (s.filingChannel === 'upload_or_mail') {
+    pros.push(isEs ? 'Se pueden enviar documentos electrónicamente para su revisión' : 'Electronic document submission available for review');
+  } else if (s.entities?.llc?.onlineFiling) {
     pros.push(isEs
       ? 'Presentaci\u00F3n en l\u00EDnea disponible \u2014 sin necesidad de enviar por correo'
       : 'Online filing available \u2014 no need to mail forms');
@@ -194,11 +201,11 @@ export function deriveStateTraits(s: any, locale: 'en' | 'es' = 'en'): { pros: s
   }
 
   // Publication
-  if (!s.requirements?.publicationRequired) {
+  if (s.requirements?.publicationRequired === false) {
     pros.push(isEs
       ? 'Sin requisito de publicaci\u00F3n'
       : 'No publication requirement');
-  } else {
+  } else if (s.requirements?.publicationRequired) {
     cons.push(isEs
       ? `Publicaci\u00F3n requerida: ${s.requirements.publicationDetails || 'Debe publicar aviso de disoluci\u00F3n'}`
       : `Publication required: ${s.requirements.publicationDetails || 'Must publish notice of dissolution'}`);
@@ -206,9 +213,10 @@ export function deriveStateTraits(s: any, locale: 'en' | 'es' = 'en'): { pros: s
 
   // Winding up
   if (s.requirements?.windingUpPeriod) {
+    const period = isEs ? s.es?.windingUpPeriod || s.requirements.windingUpPeriod : s.requirements.windingUpPeriod;
     cons.push(isEs
-      ? `Per\u00EDodo de liquidaci\u00F3n: ${s.requirements.windingUpPeriod}`
-      : `Winding up period: ${s.requirements.windingUpPeriod}`);
+      ? `Per\u00EDodo de liquidaci\u00F3n: ${period}`
+      : `Winding up period: ${period}`);
   }
 
   return { pros: pros.slice(0, 5), cons: cons.slice(0, 5) };
@@ -234,7 +242,7 @@ export function buildCostCategories(s: any, locale: 'en' | 'es' = 'en') {
     {
       name: isEs ? 'Obligaciones Fiscales' : 'Tax Obligations',
       items: [
-        s.tax?.clearanceRequired
+        s.tax?.clearanceRequired === null ? s.clearanceLabel : s.tax?.clearanceRequired
           ? (isEs ? `Liquidaci\u00F3n fiscal de la ${s.tax.taxAgency}` : `Tax clearance from ${s.tax.taxAgency}`)
           : (isEs ? 'No se requiere liquidaci\u00F3n fiscal' : 'No tax clearance required'),
         s.tax?.finalReturnRequired

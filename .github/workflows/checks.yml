@@ -24,6 +24,6 @@ jobs:
       - run: node scripts/validate-sitemap.mjs
       - run: python3 tests/wave-import.py
       - run: node tests/worker-invariants.mjs
-      - run: python3 scripts/lint_shutdown_content.py
+      - run: python3 scripts/lint_shutdown_content.py --public
         env:
           SA_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}

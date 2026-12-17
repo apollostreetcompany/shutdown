@@ -1,0 +1,59 @@
+---
+import { states, stateView } from '../../../lib/data/state-view';
+import { money } from '../../../lib/data/money';
+
+export function getStaticPaths() {
+  return states.filter(s => stateView(s.code).verifiedAt).flatMap(({ code, slug }) =>
+    [undefined, 'es'].map(prefix => ({ params: { prefix, slug }, props: { code } }))
+  );
+}
+const es = Astro.params.prefix === 'es';
+const s = stateView(Astro.props.code, es ? 'es' : 'en');
+const title = es ? 'Lista de cierre' : 'Business closing checklist';
+const forms = [
+  { label: 'LLC', filing: s.filings!.llc, steps: es ? s.es.llc_steps : s.entities.llc.steps },
+  { label: es ? 'Sociedad anónima' : 'Corporation', filing: s.filings!.corporation, steps: es ? s.es.corp_steps : s.entities.corporation.steps },
+];
+---
+<!doctype html>
+<html lang={s.locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{s.name} · {title}</title>
+  </head>
+  <body>
+    <main>
+      <h1>{s.name} · {title}</h1>
+      <p>{s.freshness} · {s.agency}</p>
+      <p>{es ? 'Elige la sección de tu entidad.' : 'Use the section for your entity.'}</p>
+      {forms.map(({ label, filing, steps }) => (
+        <section>
+          <h2>{label} · {filing.formName} {filing.formNumber} · {money(filing.fee.amount, s.locale)}</h2>
+          <ul>{steps?.map(step => <li>{step}</li>)}</ul>
+          <a href={filing.formUrl!}>{filing.formUrl}</a>
+          <p>{es ? 'Fecha' : 'Date'} ________________ &nbsp; {es ? 'Confirmación' : 'Confirmation'} ____________________</p>
+        </section>
+      ))}
+      <p>{es ? s.es.tax_notes : s.tax.notes}</p>
+      <a href={s.website}>{s.website}</a>
+    </main>
+  </body>
+</html>
+
+<style>
+  main { max-width: 46rem; margin: 2rem auto; padding: 1rem; line-height: 1.45; }
+  h1 { font-size: 1.5em; font-weight: bold; }
+  h2 { border-top: 1px solid; padding-top: .75em; font-size: 1.1em; font-weight: bold; }
+  section, p { margin-block: 1em; }
+  li { display: flex; gap: .6em; margin-block: .5em; break-inside: avoid; }
+  li::before { content: ''; flex: 0 0 14pt; height: 14pt; border: 1px solid; }
+  a { text-decoration: underline; overflow-wrap: anywhere; font-size: .9em; }
+  @page { size: Letter; margin: .6in .65in; }
+  @media print {
+    main { margin: 0; padding: 0; font: 11pt/1.3 sans-serif; color: black; }
+    a { font-size: 9pt; }
+    section { break-inside: avoid; }
+  }
+</style>

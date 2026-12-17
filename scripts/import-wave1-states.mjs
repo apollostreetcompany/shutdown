@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Dry run by default. Only promote a complete batch after independent verification.
 import { readFileSync, writeFileSync, realpathSync, renameSync, unlinkSync, existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { basename, join, resolve, dirname } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { isDeepStrictEqual } from 'node:util';
@@ -24,7 +25,17 @@ for (const code of codes) {
   try {
     assert.ok(allowed.includes(code), 'Not a Wave 1 state');
     const dir = join(wave, code);
-    const packet = load(join(dir, 'packet.json'));
+    const original = readFileSync(join(dir, 'packet.json'));
+    let packet = JSON.parse(original);
+    const reviewed = join(dir, 'packet.reviewed.json');
+    if (existsSync(reviewed)) {
+      const review = load(reviewed);
+      assert.equal(review.originalSha256, createHash('sha256').update(original).digest('hex'),
+        'Harvest changed since review. Reconcile the reviewed packet first.');
+      packet = review.packet;
+      console.log(code, 'using reviewed packet');
+    }
+    if (write && registry[code]?.schemaVersion === 2) assert.ok(existsSync(reviewed), 'Missing reviewed packet');
     const old = registry[code];
     const file = 'data/states/' + code + '.json';
     assert.ok(isDeepStrictEqual(old, load(file)), 'Registry out of sync');

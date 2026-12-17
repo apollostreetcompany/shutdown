@@ -50,6 +50,15 @@ for (const s of states) {
   if (!s.agency) error(`${s.code}: missing agency`);
   if (!s.website) error(`${s.code}: missing website`);
 
+  for (const key of ['llc', 'corporation']) {
+    const filing = s.entities?.[key];
+    if (!filing) continue;
+    const fee = s.schemaVersion === 2 ? filing.fee?.amount : filing.fee;
+    if (fee === null && s.schemaVersion === 2) continue;
+    if (!Number.isFinite(fee) || fee < 0) error(`${s.code}: invalid ${key} fee`);
+    else if (fee > 500) warn(`${s.code}: ${key} fee seems high: $${fee}`);
+  }
+
   // Entity dissolution data
   if (!s.entities?.llc) {
     error(`${s.code}: missing LLC dissolution data`);
@@ -94,10 +103,6 @@ for (const s of states) {
   if (s.slug && !/^[a-z-]+$/.test(s.slug)) {
     error(`${s.code}: invalid slug format: "${s.slug}"`);
   }
-
-  // Fee sanity checks
-  if (s.entities?.llc?.fee > 500) warn(`${s.code}: LLC fee seems high: $${s.entities.llc.fee}`);
-  if (s.entities?.corporation?.fee > 500) warn(`${s.code}: Corp fee seems high: $${s.entities.corporation.fee}`);
 
   // URL format checks
   if (s.website && !s.website.startsWith('http')) warn(`${s.code}: website URL missing protocol: ${s.website}`);

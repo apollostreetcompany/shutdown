@@ -43,6 +43,9 @@ import { states, feeRange, clearanceCount, formLinkCount } from '../../../lib/da
             <div class="mb-2 flex items-center justify-between">
               <span class="text-xl font-bold text-slate-800 group-hover:text-red-600">{s.code}</span>
               <div class="flex gap-1">
+                {s.tax?.gates && s.tax.gates.llc !== s.tax.gates.corporation && (
+                  <span class="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-medium text-amber-700">SEGÚN ENTIDAD</span>
+                )}
                 {s.tax?.clearanceRequired && (
                   <span class="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-medium text-amber-700">LIQ. FISC.</span>
                 )}

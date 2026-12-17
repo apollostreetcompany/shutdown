@@ -1,0 +1,39 @@
+---
+import type { StateView } from '../lib/data/state-view';
+import { money } from '../lib/data/money';
+
+interface Props { state: StateView }
+const { state } = Astro.props;
+const es = state.locale === 'es';
+const { llc, corporation } = state.filings!;
+const forms = [llc, corporation].filter(form => form.shortFormUrl && form.shortFormFee);
+const clearance = corporation.taxGate.formUrl;
+---
+
+<section class="mb-8 space-y-4 rounded-xl border border-slate-200 bg-white p-6 text-sm text-slate-700">
+  <h2 class="text-xl font-bold text-slate-900">{es ? 'Antes de presentar' : 'Before you file'}</h2>
+  {state.stateTraps.map(item => (
+    <div>
+      <h3 class="font-semibold">{item.title}</h3>
+      <p>{item.description} {item.deadline && <strong>{item.deadline}.</strong>}</p>
+    </div>
+  ))}
+  <ul class="list-disc space-y-1 pl-5">
+    {state.expedite.map(tier => <li>{tier.tier} · +{money(tier.fee, state.locale)} · {tier.turnaround}</li>)}
+  </ul>
+  {forms.map(form => (
+    <p>
+      <a class="text-red-700 underline" href={form.shortFormUrl}>
+        {form === llc ? 'LLC' : es ? 'Sociedad anónima' : 'Corporation'}
+        {es ? ' · Formulario corto' : ' · Short form'} ({money(form.shortFormFee!.amount, state.locale)})
+      </a>
+      {form === corporation && (es
+        ? ' Solo si cesó la actividad, no quedan activos, siempre correspondió el impuesto mínimo y se han pagado los impuestos y cargos hasta fin de año.'
+        : ' Only for a corporation with no assets or ongoing business that always qualified for minimum franchise tax and has paid taxes and fees through year-end.')}
+    </p>
+  ))}
+  {clearance && <a class="block text-red-700 underline" href={clearance}>{corporation.taxGate.form}</a>}
+  <a class="block font-semibold text-red-700 underline" href={`${es ? '/es' : ''}/print/${state.slug}/`}>
+    {es ? 'Lista para imprimir' : 'Printable checklist'}
+  </a>
+</section>

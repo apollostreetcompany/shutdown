@@ -494,82 +494,10 @@
     }
   },
   "CA": {
+    "schemaVersion": 2,
     "code": "CA",
     "name": "California",
     "slug": "california",
-    "agency": "California Secretary of State",
-    "agencyAbbr": "SoS",
-    "website": "https://www.sos.ca.gov",
-    "onlinePortal": "https://bizfileonline.sos.ca.gov",
-    "phone": "(916) 657-5448",
-    "address": "1500 11th Street, 3rd Floor, Sacramento, CA 95814",
-    "email": null,
-    "entities": {
-      "llc": {
-        "formName": "Certificate of Cancellation",
-        "formNumber": "LLC-4/7",
-        "formUrl": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-7.pdf",
-        "fee": 0,
-        "onlineFiling": true,
-        "onlineFilingUrl": "https://bizfileonline.sos.ca.gov",
-        "steps": [
-          "Vote to dissolve per operating agreement or unanimous vote of members",
-          "If not unanimous, file Certificate of Dissolution (Form LLC-3) first",
-          "Wind up business affairs and settle debts",
-          "File final tax return (Form 568) with Franchise Tax Board",
-          "Obtain Certificate of Tax Clearance from Franchise Tax Board if needed",
-          "File Certificate of Cancellation (Form LLC-4/7) with Secretary of State within 12 months of filing final tax return",
-          "No filing fee required"
-        ],
-        "notes": "No filing fee for dissolution/cancellation. If all members vote to dissolve, only Form LLC-4/7 is needed. If not unanimous, file Form LLC-3 (Certificate of Dissolution) first, then Form LLC-4/7. In-person filing at Sacramento office incurs a $15 special handling fee."
-      },
-      "corporation": {
-        "formName": "Certificate of Dissolution",
-        "formNumber": "DISS STK",
-        "formUrl": "https://bpd.cdn.sos.ca.gov/corp/pdf/dissolutions/corp_stkdiss.pdf",
-        "fee": 0,
-        "onlineFiling": true,
-        "onlineFilingUrl": "https://bizfileonline.sos.ca.gov",
-        "steps": [
-          "Board of directors adopts resolution recommending dissolution",
-          "Shareholders approve dissolution by majority vote",
-          "Wind up business affairs, notify creditors, and settle debts",
-          "File final tax returns with Franchise Tax Board",
-          "Obtain Certificate of Tax Clearance from Franchise Tax Board",
-          "File Certificate of Dissolution (Form DISS STK) with Secretary of State within 12 months of filing final tax return",
-          "No filing fee required"
-        ],
-        "notes": "No filing fee for dissolution. Certificate of Tax Clearance from FTB is required. In-person filing at Sacramento office incurs a $15 special handling fee. Short form dissolution available for corporations that have not issued shares."
-      },
-      "lp": null,
-      "llp": null,
-      "nonprofit": null,
-      "foreignEntity": null
-    },
-    "tax": {
-      "clearanceRequired": true,
-      "finalReturnRequired": true,
-      "taxAgency": "California Franchise Tax Board",
-      "taxAgencyUrl": "https://www.ftb.ca.gov",
-      "taxAgencyPhone": "(800) 852-5711",
-      "notes": "Certificate of Tax Clearance from FTB is required before or concurrent with dissolution filing. File all delinquent tax returns and pay all balances including penalties, fees, and interest. LLCs must pay the $800 annual tax until cancellation is filed with SoS. Dissolution forms must be filed with SoS within 12 months of filing the final tax return."
-    },
-    "timeline": {
-      "standardProcessingDays": "5-10 business days",
-      "expeditedAvailable": true,
-      "expeditedProcessingDays": "Same day (in-person at Sacramento office)",
-      "expeditedFee": 15,
-      "waitingPeriods": "Must file dissolution within 12 months of final tax return"
-    },
-    "requirements": {
-      "publicationRequired": false,
-      "publicationDetails": null,
-      "employeeNotification": "California WARN Act requires 60 days notice for 75+ employees",
-      "creditorNotification": "Must notify known creditors in writing; unknown creditors may be notified by publication",
-      "registeredAgentNotes": "Agent for service of process must be maintained until dissolution is complete",
-      "windingUpPeriod": "Reasonable time to wind up affairs; dissolution must be filed within 12 months of final tax return",
-      "boardOrMemberApproval": "Majority vote of members (LLC) or shareholders (Corp) required; unanimous consent allows simplified LLC cancellation"
-    },
     "guide": {
       "price": 4900,
       "tier": "standard",
@@ -583,43 +511,622 @@
         "Post-dissolution compliance checklist"
       ]
     },
-    "es": {
-      "llc_steps": [
-        "Votar la disolución conforme al acuerdo operativo o por consentimiento unánime de los miembros",
-        "Si no es unánime, presentar primero el certificado de disolución (Formulario LLC-3)",
-        "Liquidar los asuntos del negocio y saldar las deudas",
-        "Presentar la declaración de impuestos final (Formulario 568) ante Franchise Tax Board",
-        "Obtener el certificado de liquidación fiscal de Franchise Tax Board si es necesario",
-        "Presentar el certificado de cancelación (Formulario LLC-4/7) ante la Secretaría de Estado dentro de los 12 meses siguientes a la presentación de la declaración de impuestos final",
-        "No se requiere tarifa de presentación"
-      ],
-      "llc_notes": "Sin tarifa de presentación para la disolución/cancelación. Si todos los miembros votan la disolución, solo se necesita el formulario LLC-4/7. Si no es unánime, presentar primero el formulario LLC-3 (Certificado de disolución) y luego el formulario LLC-4/7. La presentación en persona en la oficina de Sacramento genera una tarifa de manejo especial de $15.",
-      "corp_steps": [
-        "La junta directiva adopta una resolución recomendando la disolución",
-        "Los accionistas aprueban la disolución por voto mayoritario",
-        "Liquidar los asuntos del negocio, notificar a los acreedores y saldar las deudas",
-        "Presentar las declaraciones de impuestos finales ante Franchise Tax Board",
-        "Obtener el certificado de liquidación fiscal de Franchise Tax Board",
-        "Presentar el certificado de disolución (Formulario DISS STK) ante la Secretaría de Estado dentro de los 12 meses siguientes a la presentación de la declaración de impuestos final",
-        "No se requiere tarifa de presentación"
-      ],
-      "corp_notes": "Sin tarifa de presentación para la disolución. Se requiere Certificado de liquidación fiscal de FTB. La presentación en persona en la oficina de Sacramento genera una tarifa de manejo especial de $15. Disolución simplificada disponible para corporaciones que no hayan emitido acciones.",
-      "tax_notes": "Se requiere el certificado de liquidación fiscal de FTB antes o de forma simultánea con la presentación de la disolución. Presentar todas las declaraciones de impuestos pendientes y pagar todos los saldos, incluidas penalidades, tarifas e intereses. Las LLC deben pagar el impuesto anual de $800 hasta que se presente la cancelación ante la Secretaría de Estado. Los formularios de disolución deben presentarse ante la Secretaría de Estado dentro de los 12 meses siguientes a la presentación de la declaración de impuestos final.",
-      "timeline_waitingPeriods": "Se debe presentar la disolución dentro de los 12 meses siguientes a la declaración de impuestos final",
-      "employeeNotification": "La Ley WARN de California requiere 60 días de aviso para 75 o más empleados",
-      "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; los acreedores desconocidos pueden ser notificados mediante publicación",
-      "registeredAgentNotes": "El agente para recepción de notificaciones legales debe mantenerse hasta que la disolución esté completa",
-      "windingUpPeriod": "Tiempo razonable para liquidar los asuntos del negocio; la disolución debe presentarse dentro de los 12 meses siguientes a la declaración de impuestos final",
-      "boardOrMemberApproval": "Se requiere voto mayoritario de los miembros (LLC) o accionistas (corporación); el consentimiento unánime permite la cancelación simplificada de LLC",
-      "guide_includes": [
-        "Lista de verificación de disolución paso a paso",
-        "Todos los formularios requeridos con enlaces de descarga directa",
-        "Tabla de tarifas completa",
-        "Requisitos y proceso de liquidación fiscal",
-        "Cronograma con opciones de procesamiento acelerado",
-        "Plantillas de notificación para acreedores y empleados",
-        "Lista de verificación de cumplimiento post-disolución"
+    "sources": [
+      {
+        "id": "phone",
+        "agency": "California Franchise Tax Board",
+        "title": "Secretary of State forms number",
+        "url": "https://www.ftb.ca.gov/forms/misc/1038.html",
+        "retrievedAt": "2026-12-17T05:40:18+00:00",
+        "quote": "SOS forms or call 916-657-5448",
+        "coversFields": [
+          "phone"
+        ],
+        "snapshot": "review_CA_ftb.html",
+        "sha256": "191cce96c3b3fed39f7bd36eddbb97f32a80671110768877639dbfd6415d9ba1",
+        "httpStatus": 200
+      },
+      {
+        "id": "forms",
+        "agency": "California Secretary of State",
+        "title": "Forms, samples and fees",
+        "url": "https://www.sos.ca.gov/business-programs/business-entities/forms",
+        "retrievedAt": "2026-12-17T05:40:19+00:00",
+        "quote": "The business entity filings can be submitted directly",
+        "coversFields": [
+          "website"
+        ],
+        "snapshot": "review_CA_forms.html",
+        "sha256": "40a86182aedd10bdd90e4bb67db50001326fdc1342679335adc31745a848f26c",
+        "httpStatus": 200
+      },
+      {
+        "id": "final",
+        "agency": "California Franchise Tax Board",
+        "title": "FTB 1038, final return",
+        "url": "https://www.ftb.ca.gov/forms/misc/1038.html",
+        "retrievedAt": "2026-12-17T05:40:18+00:00",
+        "quote": "File the appropriate documents with the SOS within 12 months of the filing date of your final tax return",
+        "coversFields": [
+          "tax.notes",
+          "stateTraps.1.deadline",
+          "taxAccounts.incomeFranchise"
+        ],
+        "snapshot": "review_CA_ftb.html",
+        "sha256": "191cce96c3b3fed39f7bd36eddbb97f32a80671110768877639dbfd6415d9ba1",
+        "httpStatus": 200
+      },
+      {
+        "id": "annual",
+        "agency": "California Franchise Tax Board",
+        "title": "Annual LLC tax",
+        "url": "https://www.ftb.ca.gov/file/business/types/limited-liability-company/",
+        "retrievedAt": "2026-12-17T05:40:18+00:00",
+        "quote": "Every LLC that is doing business or organized in California must pay an annual tax of $800",
+        "coversFields": [
+          "stateTraps.1.amount",
+          "stateTraps.1.title"
+        ],
+        "snapshot": "review_CA_tax.html",
+        "sha256": "4532236a46c6ff510c05a5c307d9d93367c4795f9246a78bae8b703c04940646",
+        "httpStatus": 200
+      },
+      {
+        "id": "handling",
+        "agency": "California Secretary of State",
+        "title": "Submission cover sheet",
+        "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-7.pdf",
+        "retrievedAt": "2026-12-17T04:55:20Z",
+        "quote": "$15 special handling fee",
+        "coversFields": [
+          "entities.llc.notes",
+          "entities.llc.handlingFee.amount"
+        ],
+        "snapshot": "ca_llc_4_7.pdf",
+        "sha256": "8890455e3113443a2a2d85b313c3bca84881962d0880eea8ca53eb6008d5defc",
+        "httpStatus": 200
+      },
+      {
+        "id": "branch",
+        "agency": "California Secretary of State",
+        "title": "LLC-4/7 item 3",
+        "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-7.pdf",
+        "retrievedAt": "2026-12-17T04:55:20Z",
+        "quote": "Certificate of Dissolution (Form LLC-3) must be filed prior to or together with this",
+        "coversFields": [
+          "entities.llc.conditionalForm",
+          "entities.llc.steps"
+        ],
+        "snapshot": "ca_llc_4_7.pdf",
+        "sha256": "8890455e3113443a2a2d85b313c3bca84881962d0880eea8ca53eb6008d5defc",
+        "httpStatus": 200
+      },
+      {
+        "id": "statement",
+        "agency": "California Secretary of State",
+        "title": "LLC-4/7 item 4",
+        "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-7.pdf",
+        "retrievedAt": "2026-12-17T04:55:20Z",
+        "quote": "All final returns required under the California Revenue and Taxation Code have been or will be filed",
+        "coversFields": [
+          "entities.llc.taxGate.form"
+        ],
+        "snapshot": "ca_llc_4_7.pdf",
+        "sha256": "8890455e3113443a2a2d85b313c3bca84881962d0880eea8ca53eb6008d5defc",
+        "httpStatus": 200
+      },
+      {
+        "id": "window",
+        "agency": "California Secretary of State",
+        "title": "LLC-4/8 item 3",
+        "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-8.pdf",
+        "retrievedAt": "2026-12-17T04:55:20Z",
+        "quote": "within twelve (12) months from the date the Articles of",
+        "coversFields": [
+          "stateTraps.0.deadline"
+        ],
+        "snapshot": "ca_llc_4_8.pdf",
+        "sha256": "d28d1b66b13477c658e811a8db233dd28f0296d40609290063b17d492551e5c1",
+        "httpStatus": 200
+      },
+      {
+        "id": "inactive",
+        "agency": "California Secretary of State",
+        "title": "LLC-4/8 eligibility",
+        "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-8.pdf",
+        "retrievedAt": "2026-12-17T04:55:20Z",
+        "quote": "The LLC has not conducted any business",
+        "coversFields": [
+          "stateTraps.0.description"
+        ],
+        "snapshot": "ca_llc_4_8.pdf",
+        "sha256": "d28d1b66b13477c658e811a8db233dd28f0296d40609290063b17d492551e5c1",
+        "httpStatus": 200
+      },
+      {
+        "id": "edd",
+        "agency": "California Employment Development Department",
+        "title": "2026 Employer’s Guide, Close Your Business",
+        "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+        "retrievedAt": "2026-12-17T05:41:10+00:00",
+        "quote": "final DE 88, DE 9, and DE 9C within 10 days of closing a business",
+        "coversFields": [
+          "requirements.employeeNotification",
+          "taxAccounts.payrollWithholding",
+          "taxAccounts.unemploymentSUTA"
+        ],
+        "snapshot": "review_CA_guide.pdf",
+        "sha256": "1513c603f5e400d9baf661f554132bc62103fe8331ad225af1efef05af94bd92",
+        "httpStatus": 200
+      },
+      {
+        "id": "cdtfa",
+        "agency": "California Department of Tax and Fee Administration",
+        "title": "Publication 74",
+        "url": "https://cdtfa.ca.gov/formspubs/pub74/",
+        "retrievedAt": "2026-12-17T05:40:20+00:00",
+        "quote": "via Online Services or by completing CDTFA-65",
+        "coversFields": [
+          "taxAccounts.salesTax",
+          "requirements.windingUpPeriod"
+        ],
+        "snapshot": "review_CA_cdtfa.html",
+        "sha256": "11fa7d2b17d6595c53ae1501749a850b3496f8743e2dca319da371b39b49b68f",
+        "httpStatus": 200
+      },
+      {
+        "id": "llc",
+        "agency": "California Secretary of State",
+        "title": "LLC-4/7",
+        "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-7.pdf",
+        "retrievedAt": "2026-12-17T04:55:20Z",
+        "quote": "There is No Fee for filing a Certificate of Cancellation",
+        "coversFields": [
+          "entities.llc.fee.amount"
+        ],
+        "snapshot": "ca_llc_4_7.pdf",
+        "sha256": "8890455e3113443a2a2d85b313c3bca84881962d0880eea8ca53eb6008d5defc",
+        "httpStatus": 200
+      },
+      {
+        "id": "short",
+        "agency": "California Secretary of State",
+        "title": "LLC-4/8",
+        "url": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-8.pdf",
+        "retrievedAt": "2026-12-17T04:55:20Z",
+        "quote": "There is No Fee for filing a Short Form Cancellation Certificate",
+        "coversFields": [
+          "entities.llc.shortFormFee.amount",
+          "stateTraps.0.amount"
+        ],
+        "snapshot": "ca_llc_4_8.pdf",
+        "sha256": "d28d1b66b13477c658e811a8db233dd28f0296d40609290063b17d492551e5c1",
+        "httpStatus": 200
+      },
+      {
+        "id": "corporation",
+        "agency": "California Secretary of State",
+        "title": "DISS STK",
+        "url": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_stkdiss.pdf",
+        "retrievedAt": "2026-12-17T05:42:59+00:00",
+        "quote": "There is No Fee for filing a Certificate of Dissolution - Stock",
+        "coversFields": [
+          "entities.corporation.fee.amount"
+        ],
+        "snapshot": "review_CA_stk.pdf",
+        "sha256": "e6b4ba3aef7e048879f9ac698900faa8f2c8b22f3d9512064971f754539ff056",
+        "httpStatus": 200
+      },
+      {
+        "id": "nonprofit",
+        "agency": "California Secretary of State",
+        "title": "DISS NP",
+        "url": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_npdiss.pdf",
+        "retrievedAt": "2026-12-17T05:42:59+00:00",
+        "quote": "There is No Fee for filing a Nonprofit Certificate of Dissolution",
+        "coversFields": [
+          "entities.nonprofit.fee.amount"
+        ],
+        "snapshot": "review_CA_npdiss.pdf",
+        "sha256": "18af84426b2d0c33c8b75405a47ab6d44255ccb7cfd230a47b4cb2197d2658e0",
+        "httpStatus": 200
+      },
+      {
+        "id": "foreignEntity",
+        "agency": "California Secretary of State",
+        "title": "CORP-SURC",
+        "url": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_surc.pdf",
+        "retrievedAt": "2026-12-17T05:43:09+00:00",
+        "quote": "There is No Fee for filing a Certificate of Surrender",
+        "coversFields": [
+          "entities.foreignEntity.fee.amount"
+        ],
+        "snapshot": "review_CA_surc.pdf",
+        "sha256": "8948d4fd614f17f62583941f3969176ae916488ad3de1679d9c6851e8a7113b5",
+        "httpStatus": 200
+      },
+      {
+        "id": "authority",
+        "agency": "California Secretary of State",
+        "title": "DISS NP attachment",
+        "url": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_npdiss.pdf",
+        "retrievedAt": "2026-12-17T05:42:59+00:00",
+        "quote": "All nonprofit public benefit and religious\nnonprofit corporations are required to get a letter",
+        "coversFields": [
+          "entities.nonprofit.notes"
+        ],
+        "snapshot": "review_CA_npdiss.pdf",
+        "sha256": "18af84426b2d0c33c8b75405a47ab6d44255ccb7cfd230a47b4cb2197d2658e0",
+        "httpStatus": 200
+      },
+      {
+        "id": "election",
+        "agency": "California Secretary of State",
+        "title": "ELEC STK exception",
+        "url": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_stkdiss.pdf",
+        "retrievedAt": "2026-12-17T05:42:59+00:00",
+        "quote": "This Form ELEC STK is not required when the vote to dissolve\nwas made by all of the shareholders",
+        "coversFields": [
+          "entities.corporation.steps"
+        ],
+        "snapshot": "review_CA_stk.pdf",
+        "sha256": "e6b4ba3aef7e048879f9ac698900faa8f2c8b22f3d9512064971f754539ff056",
+        "httpStatus": 200
+      },
+      {
+        "id": "speed",
+        "agency": "California Secretary of State",
+        "title": "Class C filing response",
+        "url": "https://www.sos.ca.gov/business-programs/business-entities/service-options",
+        "retrievedAt": "2026-12-17T05:42:58+00:00",
+        "quote": "$350.00</strong>:&nbsp;<i><i><b><b><i></i></b></b></i>Online or Drop-Off in Sacramento.&nbsp;</i>Filing response guaranteed within 24 hours",
+        "coversFields": [
+          "timeline.expeditedFee",
+          "expedite.0.fee",
+          "expedite.0.turnaround"
+        ],
+        "snapshot": "review_CA_speed.html",
+        "sha256": "11b2ec0c10fc3f7c96e6d4a2804f1a46bbbc16686007c06c7ea5b7bd0ab54612",
+        "httpStatus": 200
+      },
+      {
+        "id": "same",
+        "agency": "California Secretary of State",
+        "title": "Class B filing response",
+        "url": "https://www.sos.ca.gov/business-programs/business-entities/service-options",
+        "retrievedAt": "2026-12-17T05:42:58+00:00",
+        "quote": "$750.00</strong>: Online or Drop-Off in Sacramento. Filing response guaranteed by 4:00 p.m. the same day",
+        "coversFields": [
+          "expedite.1.fee"
+        ],
+        "snapshot": "review_CA_speed.html",
+        "sha256": "11b2ec0c10fc3f7c96e6d4a2804f1a46bbbc16686007c06c7ea5b7bd0ab54612",
+        "httpStatus": 200
+      }
+    ],
+    "agency": "California Secretary of State",
+    "agencyAbbr": "CA SOS",
+    "address": null,
+    "email": null,
+    "website": "https://www.sos.ca.gov/business-programs/business-entities/forms",
+    "phone": "(916) 657-5448",
+    "onlinePortal": "https://bizfileonline.sos.ca.gov/",
+    "officialHosts": [
+      "bizfileonline.sos.ca.gov",
+      "bpd.cdn.sos.ca.gov",
+      "cdtfa.ca.gov",
+      "edd.ca.gov",
+      "www.cdtfa.ca.gov",
+      "www.ftb.ca.gov",
+      "www.sos.ca.gov"
+    ],
+    "filingChannel": "online_or_mail",
+    "entities": {
+      "llc": {
+        "formName": "Certificate of Cancellation",
+        "formNumber": "LLC-4/7",
+        "formUrl": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-7.pdf",
+        "conditionalForm": "LLC-3 unless the unanimous vote is recorded",
+        "shortForm": "Short Form Cancellation Certificate (LLC-4/8)",
+        "fee": {
+          "amount": 0,
+          "basis": "Base filing, excluding optional services and taxes",
+          "sourceId": "llc"
+        },
+        "taxGate": {
+          "type": "taxes_current_no_certificate",
+          "agency": "California Franchise Tax Board",
+          "form": "Tax Liability Statement on LLC-4/7",
+          "typicalWait": null
+        },
+        "steps": [
+          "File the final FTB return and settle outstanding balances.",
+          "Unless all members voted to dissolve and you check the box, submit LLC-3 before or with LLC-4/7.",
+          "Sign the Tax Liability Statement on LLC-4/7."
+        ],
+        "onlineFilingUrl": null,
+        "onlineFiling": true,
+        "notes": "Online or mail filing is free. In person, add $15 for handling.",
+        "fieldTraps": [],
+        "sourceIds": [
+          "llc",
+          "final",
+          "forms",
+          "branch",
+          "statement",
+          "short",
+          "handling",
+          "window",
+          "inactive"
+        ],
+        "handlingFee": {
+          "amount": 15,
+          "basis": "In-person submission only",
+          "sourceId": "handling"
+        },
+        "shortFormUrl": "https://bpd.cdn.sos.ca.gov/llc/forms/llc-4-8.pdf",
+        "shortFormFee": {
+          "amount": 0,
+          "basis": "Eligible domestic LLCs only",
+          "sourceId": "short"
+        }
+      },
+      "corporation": {
+        "formName": "Certificate of Dissolution - Stock",
+        "formNumber": "DISS STK",
+        "formUrl": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_stkdiss.pdf",
+        "fee": {
+          "amount": 0,
+          "basis": "Base filing, excluding optional services and taxes",
+          "sourceId": "corporation"
+        },
+        "taxGate": {
+          "type": "taxes_current_no_certificate",
+          "agency": "California Franchise Tax Board",
+          "form": "Final return statement on DISS STK",
+          "typicalWait": null
+        },
+        "steps": [
+          "File the final FTB return and settle outstanding balances.",
+          "File ELEC STK unless all shareholders voted to dissolve and you record this on DISS STK.",
+          "Complete winding up and file DISS STK with the Secretary of State."
+        ],
+        "onlineFilingUrl": null,
+        "onlineFiling": true,
+        "notes": "The short form DSF STK has separate conditions.",
+        "fieldTraps": [],
+        "sourceIds": [
+          "corporation",
+          "final",
+          "forms"
+        ]
+      },
+      "nonprofit": {
+        "formName": "Nonprofit Certificate of Dissolution",
+        "formNumber": "DISS NP",
+        "formUrl": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_npdiss.pdf",
+        "fee": {
+          "amount": 0,
+          "basis": "Base filing, excluding optional services and taxes",
+          "sourceId": "nonprofit"
+        },
+        "taxGate": {
+          "type": "taxes_current_no_certificate",
+          "agency": "California Franchise Tax Board",
+          "form": "Final return statement on DISS NP",
+          "typicalWait": null
+        },
+        "steps": [
+          "File the final FTB return and settle outstanding balances.",
+          "Check Attorney General letter requirements before filing DISS NP."
+        ],
+        "onlineFilingUrl": null,
+        "onlineFiling": true,
+        "notes": "Obtain the required letter for public benefit and religious corporations. Check waiver rules for charitable assets.",
+        "fieldTraps": [],
+        "sourceIds": [
+          "nonprofit",
+          "final",
+          "forms"
+        ]
+      },
+      "foreignEntity": {
+        "formName": "Certificate of Surrender",
+        "formNumber": "CORP-SURC",
+        "formUrl": "https://bpd.cdn.sos.ca.gov/corp/pdf/corp_surc.pdf",
+        "fee": {
+          "amount": 0,
+          "basis": "Base filing, excluding optional services and taxes",
+          "sourceId": "foreignEntity"
+        },
+        "taxGate": {
+          "type": "taxes_current_no_certificate",
+          "agency": "California Franchise Tax Board",
+          "form": "Final return statement on CORP-SURC",
+          "typicalWait": null
+        },
+        "steps": [
+          "File the final FTB return and settle outstanding balances.",
+          "File CORP-SURC for a qualified foreign corporation."
+        ],
+        "onlineFilingUrl": null,
+        "onlineFiling": true,
+        "notes": "Foreign LLCs use LLC-4/7 instead.",
+        "fieldTraps": [],
+        "sourceIds": [
+          "foreignEntity",
+          "final",
+          "forms"
+        ]
+      }
+    },
+    "tax": {
+      "taxAgency": "California Franchise Tax Board (FTB)",
+      "taxAgencyUrl": "https://www.ftb.ca.gov/forms/misc/1038.html",
+      "taxAgencyPhone": null,
+      "notes": "File a timely final return, stop California business after that tax year and file with the Secretary of State within 12 months of the final return.",
+      "clearanceRequired": false,
+      "finalReturnRequired": true
+    },
+    "timeline": {
+      "standardProcessingDays": "Varies by filing date",
+      "expeditedAvailable": true,
+      "expeditedProcessingDays": null,
+      "expeditedFee": 350
+    },
+    "requirements": {
+      "publicationRequired": null,
+      "publicationDetails": null,
+      "employeeNotification": "Employers file final DE 88, DE 9 and DE 9C within 10 days of closing and close the EDD payroll account.",
+      "creditorNotification": "Review unsettled claims and applicable notice procedures.",
+      "registeredAgentNotes": "Review service of process before terminating the California registration.",
+      "windingUpPeriod": "Notify CDTFA online or with CDTFA-65 to close a seller’s permit.",
+      "boardOrMemberApproval": "Obtain California corporate board/shareholder or LLC member consent.",
+      "creditorNoticePeriod": null,
+      "warnAct": null,
+      "registeredAgentCutoff": null,
+      "localPermitsAndDBA": null
+    },
+    "taxAccounts": {
+      "incomeFranchise": "FTB final return",
+      "salesTax": "Close the seller’s permit online or with CDTFA-65",
+      "payrollWithholding": "Close the EDD payroll account",
+      "unemploymentSUTA": "Include unemployment in the final EDD reports",
+      "sourceIds": [
+        "final",
+        "cdtfa",
+        "edd"
       ]
+    },
+    "stateTraps": [
+      {
+        "id": "short_form",
+        "amount": 0,
+        "sourceIds": [
+          "short",
+          "window",
+          "inactive"
+        ],
+        "title": "Short form LLC-4/8",
+        "description": "A domestic LLC must meet every condition, including no business activity, the debt and asset tests, final returns, approval and return of investor payments.",
+        "deadline": "Within 12 months of filing the articles of organization",
+        "inputs": [],
+        "formula": null
+      },
+      {
+        "id": "annual_tax",
+        "amount": 800,
+        "sourceIds": [
+          "annual",
+          "final"
+        ],
+        "title": "LLC annual tax of $800",
+        "description": "Inactivity alone does not end the annual tax. To avoid another year, file the preceding year’s final return on time, cease business after that year and meet the cancellation deadline.",
+        "deadline": "File with the Secretary of State within 12 months after the final return",
+        "inputs": [],
+        "formula": null
+      }
+    ],
+    "expedite": [
+      {
+        "tier": "Class C",
+        "turnaround": "24 hours excluding weekends and holidays",
+        "fee": 350,
+        "sourceId": "speed"
+      },
+      {
+        "tier": "Class B",
+        "turnaround": "Same-day response if received by 9:30 a.m.",
+        "fee": 750,
+        "sourceId": "same"
+      }
+    ],
+    "es": {
+      "agency": "Secretaría de Estado de California",
+      "standardProcessingDays": "Variable según la fecha de presentación",
+      "tax_notes": "Presenta a tiempo la declaración final, cesa la actividad en California al terminar ese ejercicio y presenta los documentos estatales dentro de los 12 meses siguientes a la declaración.",
+      "llc_steps": [
+        "Presenta la declaración final ante la FTB y paga los saldos pendientes.",
+        "Salvo que todos los miembros votaran por la disolución y marques la casilla, presenta LLC-3 antes o junto con LLC-4/7.",
+        "Firma la declaración de responsabilidad fiscal en LLC-4/7."
+      ],
+      "llc_notes": "La presentación en línea o por correo es gratuita. En persona, suma $15 por gestión.",
+      "corp_steps": [
+        "Presenta la declaración final ante la FTB y paga los saldos pendientes.",
+        "Presenta ELEC STK salvo que todos los accionistas votaran por la disolución y lo indiques en DISS STK.",
+        "Completa la liquidación y presenta DISS STK ante la Secretaría de Estado."
+      ],
+      "corp_notes": "El formulario corto DSF STK tiene condiciones propias.",
+      "publicationDetails": null,
+      "employeeNotification": "Los empleadores presentan DE 88, DE 9 y DE 9C finales dentro de los 10 días tras el cierre y cierran la cuenta de nómina de EDD.",
+      "creditorNotification": "Revisa las reclamaciones pendientes y los procedimientos de aviso aplicables.",
+      "registeredAgentNotes": "Revisa las notificaciones judiciales antes de cancelar el registro en California.",
+      "windingUpPeriod": "Notifica a CDTFA en línea o con CDTFA-65 para cerrar el permiso de vendedor.",
+      "boardOrMemberApproval": "Se requiere aprobación de la junta/accionistas o miembros.",
+      "creditorNoticePeriod": null,
+      "warnAct": null,
+      "registeredAgentCutoff": null,
+      "localPermitsAndDBA": null,
+      "stateTraps": [
+        {
+          "id": "short_form",
+          "amount": 0,
+          "sourceIds": [
+            "short",
+            "window",
+            "inactive"
+          ],
+          "title": "Formulario corto LLC-4/8",
+          "description": "La LLC local debe cumplir todas las condiciones, incluidas inactividad, deudas y activos, declaraciones finales, aprobación y devolución de las aportaciones.",
+          "deadline": "Dentro de los 12 meses desde la presentación de los documentos constitutivos",
+          "inputs": [],
+          "formula": null
+        },
+        {
+          "id": "annual_tax",
+          "amount": 800,
+          "sourceIds": [
+            "annual",
+            "final"
+          ],
+          "title": "Impuesto anual de $800 de la LLC",
+          "description": "La inactividad por sí sola no elimina el impuesto. Para evitar otro año, presenta a tiempo la declaración final del ejercicio previo, cesa la actividad al terminar ese año y cumple el plazo de cancelación.",
+          "deadline": "Presenta la cancelación dentro de los 12 meses posteriores a la declaración final",
+          "inputs": [],
+          "formula": null
+        }
+      ],
+      "taxAccounts": {
+        "incomeFranchise": "Declaración final ante FTB",
+        "salesTax": "Cierra el permiso de vendedor en línea o con CDTFA-65",
+        "payrollWithholding": "Cierra la cuenta de nómina de EDD",
+        "unemploymentSUTA": "Incluye desempleo en los informes finales de EDD",
+        "sourceIds": [
+          "final",
+          "cdtfa",
+          "edd"
+        ]
+      },
+      "expedite": [
+        {
+          "tier": "Clase C",
+          "turnaround": "24 horas sin contar fines de semana ni festivos",
+          "fee": 350,
+          "sourceId": "speed"
+        },
+        {
+          "tier": "Clase B",
+          "turnaround": "Respuesta el mismo día si se recibe antes de las 9:30 a. m.",
+          "fee": 750,
+          "sourceId": "same"
+        }
+      ]
+    },
+    "provenance": {
+      "oldestFactDate": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "waveId": "wave1",
+      "verificationMethod": "Official snapshots, independent review of filing instructions and fee columns"
     }
   },
   "CO": {
@@ -867,81 +1374,10 @@
     }
   },
   "DE": {
+    "schemaVersion": 2,
     "code": "DE",
     "name": "Delaware",
     "slug": "delaware",
-    "agency": "Delaware Division of Corporations",
-    "agencyAbbr": "DoC",
-    "website": "https://corp.delaware.gov",
-    "onlinePortal": "https://icis.corp.delaware.gov",
-    "phone": "(302) 739-3073",
-    "address": "401 Federal Street, Suite 4, Dover, DE 19901",
-    "email": null,
-    "entities": {
-      "llc": {
-        "formName": "Certificate of Cancellation",
-        "formNumber": null,
-        "formUrl": "https://corpfiles.delaware.gov/webllc-can09.pdf",
-        "fee": 200,
-        "onlineFiling": true,
-        "onlineFilingUrl": "https://icis.corp.delaware.gov",
-        "steps": [
-          "Vote to dissolve per operating agreement or majority of members",
-          "Wind up business affairs and settle debts",
-          "Pay all outstanding franchise taxes and fees",
-          "File Certificate of Cancellation with Division of Corporations",
-          "Pay $200 filing fee",
-          "File final state tax returns with Delaware Division of Revenue"
-        ],
-        "notes": "In Delaware, LLCs are 'cancelled' rather than 'dissolved.' All past due franchise taxes, penalties, and interest must be paid before filing."
-      },
-      "corporation": {
-        "formName": "Certificate of Dissolution",
-        "formNumber": null,
-        "formUrl": "https://corpfiles.delaware.gov/web275_09.pdf",
-        "fee": 204,
-        "onlineFiling": true,
-        "onlineFilingUrl": "https://icis.corp.delaware.gov",
-        "steps": [
-          "Board of directors adopts resolution recommending dissolution",
-          "Shareholders approve dissolution by majority vote",
-          "Wind up business affairs, notify creditors, and settle debts",
-          "File all outstanding franchise tax reports and pay all franchise taxes due",
-          "File Certificate of Dissolution with Division of Corporations",
-          "Pay $204 filing fee",
-          "File final state tax returns with Delaware Division of Revenue"
-        ],
-        "notes": "Short form dissolution ($10 fee) is available for corporations that never issued shares or began business. Standard dissolution filing fee is $204. All franchise taxes must be current."
-      },
-      "lp": null,
-      "llp": null,
-      "nonprofit": null,
-      "foreignEntity": null
-    },
-    "tax": {
-      "clearanceRequired": true,
-      "finalReturnRequired": true,
-      "taxAgency": "Delaware Division of Revenue",
-      "taxAgencyUrl": "https://revenue.delaware.gov",
-      "taxAgencyPhone": "(302) 577-8779",
-      "notes": "All franchise tax reports must be filed and all franchise taxes, penalties, and interest must be paid before dissolution can be processed. File final Delaware corporate income tax return."
-    },
-    "timeline": {
-      "standardProcessingDays": "3-5 business days",
-      "expeditedAvailable": true,
-      "expeditedProcessingDays": "Same day or 24-hour service",
-      "expeditedFee": 200,
-      "waitingPeriods": null
-    },
-    "requirements": {
-      "publicationRequired": false,
-      "publicationDetails": null,
-      "employeeNotification": "Follow federal WARN Act if 100+ employees",
-      "creditorNotification": "Must notify known creditors in writing; publish notice for unknown creditors",
-      "registeredAgentNotes": "Delaware registered agent must be maintained until dissolution is complete",
-      "windingUpPeriod": "3 years after dissolution to wind up affairs and settle claims",
-      "boardOrMemberApproval": "Majority vote of members (LLC) or shareholders (Corp) required"
-    },
     "guide": {
       "price": 4900,
       "tier": "standard",
@@ -955,41 +1391,577 @@
         "Post-dissolution compliance checklist"
       ]
     },
-    "es": {
-      "llc_steps": [
-        "Votar para disolver conforme al acuerdo operativo o por voto mayoritario de los miembros",
-        "Liquidar los asuntos del negocio y saldar las deudas",
-        "Pagar todos los impuestos de franquicia y tarifas pendientes",
-        "Presentar el certificado de cancelación ante Delaware Division of Corporations",
-        "Pagar la tarifa de presentación de $200",
-        "Presentar las declaraciones de impuestos estatales finales ante Delaware Division of Revenue"
-      ],
-      "llc_notes": "En Delaware, las LLC se 'cancelan' en lugar de 'disolverse'. Todos los impuestos de franquicia vencidos, penalidades e intereses deben pagarse antes de la presentación.",
-      "corp_steps": [
-        "La Junta Directiva adopta una resolución recomendando la disolución",
-        "Los Accionistas aprueban la disolución por voto mayoritario",
-        "Liquidar los asuntos del negocio, notificar a los acreedores y saldar las deudas",
-        "Presentar todos los informes de impuesto de franquicia pendientes y pagar todos los impuestos de franquicia adeudados",
-        "Presentar el certificado de disolución ante Delaware Division of Corporations",
-        "Pagar la tarifa de presentación de $204",
-        "Presentar las declaraciones de impuestos estatales finales ante Delaware Division of Revenue"
-      ],
-      "corp_notes": "La disolución simplificada (tarifa de $10) está disponible para Corporaciones que nunca emitieron acciones ni iniciaron operaciones. La tarifa estándar de presentación de disolución es de $204. Todos los impuestos de franquicia deben estar al día.",
-      "tax_notes": "Todos los informes de impuesto de franquicia deben estar presentados y todos los impuestos de franquicia, penalidades e intereses deben pagarse antes de que se pueda procesar la disolución. Presentar la declaración final de impuesto sobre la renta corporativa de Delaware.",
-      "employeeNotification": "Cumplir con la Ley WARN federal si se tienen 100 o más empleados",
-      "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; publicar un aviso para los acreedores desconocidos",
-      "registeredAgentNotes": "El Agente Registrado de Delaware debe mantenerse hasta que la disolución esté completa",
-      "windingUpPeriod": "3 años después de la disolución para liquidar los asuntos del negocio y resolver reclamaciones",
-      "boardOrMemberApproval": "Se requiere voto mayoritario de los miembros (LLC) o Accionistas (Corporación)",
-      "guide_includes": [
-        "Lista de verificación de disolución paso a paso",
-        "Todos los formularios requeridos con enlaces de descarga directa",
-        "Tabla de tarifas completa",
-        "Requisitos y proceso de liquidación fiscal",
-        "Cronograma con opciones de procesamiento acelerado",
-        "Plantillas de notificación para acreedores y empleados",
-        "Lista de verificación de cumplimiento post-disolución"
+    "sources": [
+      {
+        "id": "forms",
+        "agency": "Delaware Division of Corporations",
+        "title": "Dissolutions and cancellations",
+        "url": "https://corp.delaware.gov/disso09/",
+        "retrievedAt": "2026-12-17T05:40:18+00:00",
+        "quote": "Filing Cover Memo",
+        "coversFields": [
+          "website"
+        ],
+        "snapshot": "review_DE_forms.html",
+        "sha256": "28f5b7e6ed82b3d48ee85b61d1bb59b5b757ebf33f65290dee2394dcef23061b",
+        "httpStatus": 200
+      },
+      {
+        "id": "upload",
+        "agency": "Delaware Division of Corporations",
+        "title": "Document upload service",
+        "url": "https://corp.delaware.gov/document-upload-service-information/",
+        "retrievedAt": "2026-12-17T05:42:37+00:00",
+        "quote": "This service does not provide for direct online filing",
+        "coversFields": [
+          "onlinePortal",
+          "filingChannel"
+        ],
+        "snapshot": "review_DE_upload.html",
+        "sha256": "52249affc768cb046e2ee6addf4be72c0b226bc1774a370db180645a82eab18d",
+        "httpStatus": 200
+      },
+      {
+        "id": "rates",
+        "agency": "Delaware Division of Corporations",
+        "title": "August 2026 schedule, p. 1, Dissolution",
+        "url": "https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf",
+        "retrievedAt": "2026-12-17T04:54:37Z",
+        "quote": "275 - Stock (plus taxes to dissolve)                                      $224.00             $50.00           $200.00             $100.00",
+        "coversFields": [
+          "expedite.0.fee",
+          "expedite.1.fee",
+          "timeline.expeditedFee"
+        ],
+        "snapshot": "de_fee_schedule_2026.pdf",
+        "sha256": "129f34df2adcf5f88136a54dad1a3a053f415d2d1a0d416f0df1c9eec7a0aacc",
+        "httpStatus": 200
+      },
+      {
+        "id": "series",
+        "agency": "Delaware Division of Corporations",
+        "title": "August 2026 schedule, p. 5, LLC footnote",
+        "url": "https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf",
+        "retrievedAt": "2026-12-17T04:54:37Z",
+        "quote": "**ADDITIONAL FEE OF $50 IS DUE FOR EACH REGISTERED SERIES NAMED IN THE CERTIFICATE OF CANCELLATION",
+        "coversFields": [
+          "entities.llc.notes"
+        ],
+        "snapshot": "de_fee_schedule_2026.pdf",
+        "sha256": "129f34df2adcf5f88136a54dad1a3a053f415d2d1a0d416f0df1c9eec7a0aacc",
+        "httpStatus": 200
+      },
+      {
+        "id": "reconcile",
+        "agency": "Delaware Division of Revenue",
+        "title": "Close a withholding account",
+        "url": "https://revenue.delaware.gov/frequently-asked-questions/withholding-tax-faqs/",
+        "retrievedAt": "2026-12-17T05:40:16+00:00",
+        "quote": "first file a final year-end Withholding Tax",
+        "coversFields": [
+          "taxAccounts.payrollWithholding"
+        ],
+        "snapshot": "review_DE_rev.html",
+        "sha256": "8caaf92557cddfcd59918a35b10bcad4a6896fe054529076425ba3f95defb0c1",
+        "httpStatus": 200
+      },
+      {
+        "id": "change",
+        "agency": "Delaware Division of Revenue",
+        "title": "Withholding account change",
+        "url": "https://revenue.delaware.gov/frequently-asked-questions/withholding-tax-faqs/",
+        "retrievedAt": "2026-12-17T05:40:16+00:00",
+        "quote": "Request for Change</a> form indicating your account as closed",
+        "coversFields": [
+          "taxAccounts.payrollWithholding",
+          "tax.notes"
+        ],
+        "snapshot": "review_DE_rev.html",
+        "sha256": "8caaf92557cddfcd59918a35b10bcad4a6896fe054529076425ba3f95defb0c1",
+        "httpStatus": 200
+      },
+      {
+        "id": "gross",
+        "agency": "Delaware Division of Revenue",
+        "title": "Gross receipts tax",
+        "url": "https://revenue.delaware.gov/frequently-asked-questions/gross-receipts-tax-faqs/",
+        "retrievedAt": "2026-12-17T05:41:43+00:00",
+        "quote": "Gross Receipts Tax is a tax on the total gross revenues",
+        "coversFields": [
+          "taxAccounts.salesTax"
+        ],
+        "snapshot": "review_DE_gross.html",
+        "sha256": "ace77e7ec1b3a5ce8ae4c21d92b626939ae7e245aba63d084fc5c5ccecdc322e",
+        "httpStatus": 200
+      },
+      {
+        "id": "labor",
+        "agency": "Delaware Department of Labor",
+        "title": "Unemployment insurance",
+        "url": "https://labor.delaware.gov/divisions/unemployment-insurance/",
+        "retrievedAt": "2026-12-17T05:42:35+00:00",
+        "quote": "Division of Unemployment Insurance",
+        "coversFields": [
+          "taxAccounts.unemploymentSUTA"
+        ],
+        "snapshot": "review_DE_labor.html",
+        "sha256": "850f20dea006bdd1e47bea43a8a6769b8731ee32a9c7c2b675ea866035c59cb8",
+        "httpStatus": 200
+      },
+      {
+        "id": "filing_dom",
+        "agency": "Delaware Division of Corporations",
+        "title": "Domestic LLC cancellation",
+        "url": "https://corpfiles.delaware.gov/LLC_Forms/Cancellation%20-%20LLC%20-%20domestic.pdf",
+        "retrievedAt": "2026-12-17T05:40:17+00:00",
+        "quote": "The fee to file the Certificate is $220.00",
+        "coversFields": [
+          "entities.llc.fee.amount"
+        ],
+        "snapshot": "review_DE_dom.pdf",
+        "sha256": "7129dc69a744f1e32b1d987acbdd154e861167ecc92275a282332dd8c663ad3a",
+        "httpStatus": 200
+      },
+      {
+        "id": "filing_275",
+        "agency": "Delaware Division of Corporations",
+        "title": "Stock corporation dissolution, section 275",
+        "url": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20275.pdf",
+        "retrievedAt": "2026-12-17T05:40:17+00:00",
+        "quote": "The fee to file the Certificate is $224.00",
+        "coversFields": [
+          "entities.corporation.fee.amount"
+        ],
+        "snapshot": "review_DE_275.pdf",
+        "sha256": "898bb0f8394c27064101214fd094339d28c8b1d91d7949ec5c41c9e748087fec",
+        "httpStatus": 200
+      },
+      {
+        "id": "filing_276",
+        "agency": "Delaware Division of Corporations",
+        "title": "Nonstock corporation dissolution, section 276(a)",
+        "url": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20276a.pdf",
+        "retrievedAt": "2026-12-17T05:40:17+00:00",
+        "quote": "The fee to file the Certificate is $224.00",
+        "coversFields": [
+          "entities.nonprofit.fee.amount"
+        ],
+        "snapshot": "review_DE_276.pdf",
+        "sha256": "7731d0c20a6a12580cf96bed1a5f24096fc50599883cf24332c23a6bc242047c",
+        "httpStatus": 200
+      },
+      {
+        "id": "filing_foreign",
+        "agency": "Delaware Division of Corporations",
+        "title": "Foreign LLC cancellation",
+        "url": "https://corpfiles.delaware.gov/webforllc-can09.pdf",
+        "retrievedAt": "2026-12-17T05:40:16+00:00",
+        "quote": "The fee to file the Certificate is $200.00",
+        "coversFields": [
+          "entities.foreignEntity.fee.amount"
+        ],
+        "snapshot": "review_DE_foreign.pdf",
+        "sha256": "d22d9eedf0dae3290f7f5f15d8285e56e7fbff6e4de6f3df167a1b0fddf5d7fb",
+        "httpStatus": 200
+      },
+      {
+        "id": "short",
+        "agency": "Delaware Division of Corporations",
+        "title": "Stock dissolution short form, sections 275 and 391",
+        "url": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20275%20Short%20Form.pdf",
+        "retrievedAt": "2026-12-17T05:40:18+00:00",
+        "quote": "The fee to file the Certificate is $50.00",
+        "coversFields": [
+          "entities.corporation.shortFormFee.amount"
+        ],
+        "snapshot": "review_DE_275short.pdf",
+        "sha256": "267574cc8394fb0f896784b483b93ecfd189ae8efc4ea64e327406ba55170178",
+        "httpStatus": 200
+      },
+      {
+        "id": "eligible",
+        "agency": "Delaware Division of Corporations",
+        "title": "Stock short form, statements 5–7",
+        "url": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20275%20Short%20Form.pdf",
+        "retrievedAt": "2026-12-17T05:40:18+00:00",
+        "quote": "The corporation has no assets and has ceased transacting business.",
+        "coversFields": [
+          "entities.corporation.fieldTraps"
+        ],
+        "snapshot": "review_DE_275short.pdf",
+        "sha256": "267574cc8394fb0f896784b483b93ecfd189ae8efc4ea64e327406ba55170178",
+        "httpStatus": 200
+      },
+      {
+        "id": "columns",
+        "agency": "Delaware Division of Corporations",
+        "title": "August 2026 fee schedule columns",
+        "url": "https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf",
+        "retrievedAt": "2026-12-17T04:54:37Z",
+        "quote": "Same Day Fee          24-Hour Fee",
+        "coversFields": [
+          "expedite.0.turnaround"
+        ],
+        "snapshot": "de_fee_schedule_2026.pdf",
+        "sha256": "129f34df2adcf5f88136a54dad1a3a053f415d2d1a0d416f0df1c9eec7a0aacc",
+        "httpStatus": 200
+      },
+      {
+        "id": "shares",
+        "agency": "Delaware Division of Corporations",
+        "title": "Authorized shares method",
+        "url": "https://corp.delaware.gov/frtaxcalc/",
+        "retrievedAt": "2026-12-17T04:53:50Z",
+        "quote": "5,000 shares or less (minimum tax) $175.00.</li>\n<li>5,001 &#8211; 10,000 shares &#8211; $250.00,</li>\n<li>each additional 10,000 shares or portion thereof add $85.00</li>\n<li>maximum annual tax is $200,000.00",
+        "coversFields": [
+          "stateTraps.0.description",
+          "stateTraps.0.amount"
+        ],
+        "snapshot": "de_frtaxcalc.html",
+        "sha256": "7ae14b7fed8a0b499915f7b74478e883620ef06d17cc37aa8067ee77ccab4115",
+        "httpStatus": 200
+      },
+      {
+        "id": "wind",
+        "agency": "Delaware General Assembly",
+        "title": "8 Del. C. § 278",
+        "url": "https://delcode.delaware.gov/title8/c001/sc10/index.html",
+        "retrievedAt": "2026-12-17T04:53:50Z",
+        "quote": "for the term of 3 years from such expiration or dissolution or for such longer period as the Court of Chancery",
+        "coversFields": [
+          "requirements.windingUpPeriod",
+          "stateTraps.1.deadline"
+        ],
+        "snapshot": "de_title8_sc10.html",
+        "sha256": "9d7fa12ac05909926eca6da11f90e2ae48e28760faca6d168e3576c6c08db8cb",
+        "httpStatus": 200
+      }
+    ],
+    "agency": "Delaware Division of Corporations",
+    "agencyAbbr": "DE DOS",
+    "address": "401 Federal Street, Suite 4, Dover, DE 19901",
+    "email": null,
+    "website": "https://corp.delaware.gov/disso09/",
+    "phone": "(302) 739-3073",
+    "onlinePortal": "https://corp.delaware.gov/document-upload-service-information/",
+    "officialHosts": [
+      "corp.delaware.gov",
+      "corpfiles.delaware.gov",
+      "delcode.delaware.gov",
+      "labor.delaware.gov",
+      "revenue.delaware.gov"
+    ],
+    "filingChannel": "upload_or_mail",
+    "entities": {
+      "llc": {
+        "formName": "Certificate of Cancellation",
+        "formNumber": null,
+        "formUrl": "https://corpfiles.delaware.gov/LLC_Forms/Cancellation%20-%20LLC%20-%20domestic.pdf",
+        "fee": {
+          "amount": 220,
+          "basis": "Domestic LLC, before taxes and registered series charges",
+          "sourceId": "filing_dom"
+        },
+        "taxGate": {
+          "type": "taxes_current_no_certificate",
+          "agency": "Delaware Division of Corporations",
+          "form": null,
+          "typicalWait": null
+        },
+        "steps": [
+          "Confirm annual taxes through cancellation with the Franchise Tax Section.",
+          "Submit the signed cancellation certificate with a cover memo."
+        ],
+        "onlineFilingUrl": null,
+        "onlineFiling": false,
+        "notes": "Add $50 per registered series named in the cancellation certificate.",
+        "fieldTraps": [],
+        "sourceIds": [
+          "filing_dom",
+          "forms",
+          "upload",
+          "series"
+        ]
+      },
+      "corporation": {
+        "formName": "Certificate of Dissolution",
+        "formNumber": null,
+        "formUrl": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20275.pdf",
+        "fee": {
+          "amount": 224,
+          "basis": "Standard one-page stock dissolution, section 275",
+          "sourceId": "filing_275"
+        },
+        "taxGate": {
+          "type": "taxes_current_no_certificate",
+          "agency": "Delaware Division of Corporations",
+          "form": null,
+          "typicalWait": null
+        },
+        "steps": [
+          "Confirm authority to dissolve under the applicable stockholder approval procedure.",
+          "File outstanding annual reports and pay franchise tax through dissolution.",
+          "Submit the signed dissolution certificate and cover memo."
+        ],
+        "onlineFilingUrl": null,
+        "onlineFiling": false,
+        "notes": "The standard stock filing covers one page. Check eligibility before using the short form.",
+        "fieldTraps": [
+          "Confirm no assets, ceased business, minimum franchise tax only since incorporation, and payment through the filing year."
+        ],
+        "sourceIds": [
+          "filing_275",
+          "forms",
+          "upload",
+          "short",
+          "eligible"
+        ],
+        "shortFormFee": {
+          "amount": 50,
+          "sourceId": "short",
+          "basis": "Qualifying stock dissolution under section 391"
+        },
+        "shortFormUrl": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20275%20Short%20Form.pdf"
+      },
+      "nonprofit": {
+        "formName": "Certificate of Dissolution (nonstock)",
+        "formNumber": null,
+        "formUrl": "https://corpfiles.delaware.gov/Corp_Forms/Dissolution%20-%20276a.pdf",
+        "fee": {
+          "amount": 224,
+          "basis": "Standard nonstock filing only. Confirm exempt rates separately.",
+          "sourceId": "filing_276"
+        },
+        "taxGate": {
+          "type": "taxes_current_no_certificate",
+          "agency": "Delaware Division of Corporations",
+          "form": null,
+          "typicalWait": null
+        },
+        "steps": [
+          "Confirm required annual reports with the Franchise Tax Section.",
+          "Use the applicable nonstock dissolution form."
+        ],
+        "onlineFilingUrl": null,
+        "onlineFiling": false,
+        "notes": "Ask the Division for exempt corporation fees before filing.",
+        "fieldTraps": [],
+        "sourceIds": [
+          "filing_276",
+          "forms",
+          "upload"
+        ]
+      },
+      "foreignEntity": {
+        "formName": "Certificate of Cancellation (foreign LLC)",
+        "formNumber": null,
+        "formUrl": "https://corpfiles.delaware.gov/webforllc-can09.pdf",
+        "fee": {
+          "amount": 200,
+          "basis": "Foreign LLC cancellation only",
+          "sourceId": "filing_foreign"
+        },
+        "taxGate": {
+          "type": "taxes_current_no_certificate",
+          "agency": "Delaware Division of Corporations",
+          "form": null,
+          "typicalWait": null
+        },
+        "steps": [
+          "Confirm annual taxes through cancellation with the Franchise Tax Section.",
+          "Submit the signed cancellation certificate with a cover memo."
+        ],
+        "onlineFilingUrl": null,
+        "onlineFiling": false,
+        "notes": "Send the foreign LLC filing fee and taxes due with the certificate.",
+        "fieldTraps": [],
+        "sourceIds": [
+          "filing_foreign",
+          "forms",
+          "upload"
+        ]
+      }
+    },
+    "tax": {
+      "taxAgency": "Delaware Division of Revenue",
+      "taxAgencyUrl": "https://revenue.delaware.gov/frequently-asked-questions/withholding-tax-faqs/",
+      "taxAgencyPhone": null,
+      "notes": "Settle franchise or annual taxes with the Division of Corporations. To close withholding, file the final year-end reconciliation, then send a Request for Change to the Division of Revenue.",
+      "clearanceRequired": false,
+      "finalReturnRequired": true
+    },
+    "timeline": {
+      "standardProcessingDays": "Varies by filing date",
+      "expeditedAvailable": true,
+      "expeditedProcessingDays": null,
+      "expeditedFee": 100
+    },
+    "requirements": {
+      "publicationRequired": null,
+      "publicationDetails": null,
+      "employeeNotification": "Provide final paychecks and federal/state separation notices as applicable.",
+      "creditorNotification": "Review unsettled claims and applicable notice procedures.",
+      "registeredAgentNotes": "Confirm who receives Delaware legal papers during winding up.",
+      "windingUpPeriod": "Corporations normally have 3 years to wind up. Pending proceedings can continue.",
+      "boardOrMemberApproval": "Check the LLC agreement or the applicable stockholder consent procedure.",
+      "creditorNoticePeriod": null,
+      "warnAct": null,
+      "registeredAgentCutoff": null,
+      "localPermitsAndDBA": null
+    },
+    "taxAccounts": {
+      "incomeFranchise": "Franchise tax and final corporate income return",
+      "salesTax": "Review gross receipts tax",
+      "payrollWithholding": "Final withholding reconciliation, then Request for Change",
+      "unemploymentSUTA": "Delaware Department of Labor unemployment insurance",
+      "sourceIds": [
+        "reconcile",
+        "change",
+        "gross",
+        "labor",
+        "filing_275"
       ]
+    },
+    "stateTraps": [
+      {
+        "id": "authorized_shares",
+        "amount": 85165,
+        "sourceIds": [
+          "shares"
+        ],
+        "title": "Authorized shares method",
+        "description": "For a domestic stock corporation with 10,000,000 authorized shares, this method gives $85,165 before comparing the assumed par value method. Each partial block rounds up.",
+        "deadline": null,
+        "inputs": [
+          "authorized_shares"
+        ],
+        "formula": "min(200000, 250 + ceil((authorized_shares - 10000) / 10000) * 85) if authorized_shares > 10000 else (250 if authorized_shares > 5000 else 175)",
+        "derived": {
+          "inputs": {
+            "authorized_shares": 10000000
+          },
+          "formula": "min(200000, 250 + ceil((authorized_shares - 10000) / 10000) * 85) if authorized_shares > 10000 else (250 if authorized_shares > 5000 else 175)"
+        }
+      },
+      {
+        "id": "corporate_windup",
+        "amount": null,
+        "sourceIds": [
+          "wind"
+        ],
+        "title": "Corporate wind-up",
+        "description": "The corporation continues for winding up and litigation, without resuming ordinary business. Chancery can extend the period. Timely suits can continue longer.",
+        "deadline": "3 years after corporate dissolution",
+        "inputs": [],
+        "formula": null
+      }
+    ],
+    "expedite": [
+      {
+        "tier": "Next-day service",
+        "turnaround": "Next business day",
+        "fee": 100,
+        "sourceId": "rates"
+      },
+      {
+        "tier": "Same-day service",
+        "turnaround": "Same business day",
+        "fee": 200,
+        "sourceId": "rates"
+      }
+    ],
+    "es": {
+      "agency": "División de Corporaciones de Delaware",
+      "standardProcessingDays": "Variable según la fecha de presentación",
+      "tax_notes": "Liquida el impuesto de franquicia o anual con la Division of Corporations. Para cerrar retenciones, presenta la conciliación anual final y envía una solicitud de cambio a la Division of Revenue.",
+      "llc_steps": [
+        "Confirma los impuestos anuales hasta la cancelación con la sección de impuestos de franquicia.",
+        "Envía el certificado de cancelación firmado con la hoja de presentación."
+      ],
+      "llc_notes": "Suma $50 por cada serie registrada que figure en el certificado de cancelación.",
+      "corp_steps": [
+        "Confirma la autorización para disolver conforme al procedimiento de aprobación de los accionistas.",
+        "Presenta los informes anuales pendientes y paga el impuesto de franquicia hasta la disolución.",
+        "Envía el certificado de disolución firmado y la hoja de presentación."
+      ],
+      "corp_notes": "La presentación ordinaria cubre una página. Comprueba los requisitos antes de usar el formulario corto.",
+      "publicationDetails": null,
+      "employeeNotification": "Entregue cheques finales y avisos de separación.",
+      "creditorNotification": "Revisa las reclamaciones pendientes y los procedimientos de aviso aplicables.",
+      "registeredAgentNotes": "Confirma quién recibe las notificaciones judiciales en Delaware durante la liquidación.",
+      "windingUpPeriod": "Las sociedades normalmente tienen 3 años para liquidarse. Los procesos pendientes pueden continuar.",
+      "boardOrMemberApproval": "Revisa el acuerdo de la LLC o el procedimiento de consentimiento de accionistas.",
+      "creditorNoticePeriod": null,
+      "warnAct": null,
+      "registeredAgentCutoff": null,
+      "localPermitsAndDBA": null,
+      "stateTraps": [
+        {
+          "id": "authorized_shares",
+          "amount": 85165,
+          "sourceIds": [
+            "shares"
+          ],
+          "title": "Método de acciones autorizadas",
+          "description": "Para una sociedad local con 10,000,000 de acciones autorizadas, este método da $85,165 antes de comparar el valor nominal supuesto. Cada bloque parcial se redondea hacia arriba.",
+          "deadline": null,
+          "inputs": [
+            "authorized_shares"
+          ],
+          "formula": "min(200000, 250 + ceil((authorized_shares - 10000) / 10000) * 85) if authorized_shares > 10000 else (250 if authorized_shares > 5000 else 175)",
+          "derived": {
+            "inputs": {
+              "authorized_shares": 10000000
+            },
+            "formula": "min(200000, 250 + ceil((authorized_shares - 10000) / 10000) * 85) if authorized_shares > 10000 else (250 if authorized_shares > 5000 else 175)"
+          }
+        },
+        {
+          "id": "corporate_windup",
+          "amount": null,
+          "sourceIds": [
+            "wind"
+          ],
+          "title": "Liquidación de sociedades",
+          "description": "La sociedad continúa para liquidar y atender litigios, sin reanudar operaciones. El tribunal puede ampliar el plazo. Los litigios iniciados a tiempo pueden continuar.",
+          "deadline": "3 años tras la disolución de la sociedad",
+          "inputs": [],
+          "formula": null
+        }
+      ],
+      "taxAccounts": {
+        "incomeFranchise": "Impuesto de franquicia y declaración final de sociedades",
+        "salesTax": "Revisa el impuesto sobre ingresos brutos",
+        "payrollWithholding": "Conciliación final de retenciones y solicitud de cambio",
+        "unemploymentSUTA": "Seguro de desempleo del Delaware Department of Labor",
+        "sourceIds": [
+          "reconcile",
+          "change",
+          "gross",
+          "labor",
+          "filing_275"
+        ]
+      },
+      "expedite": [
+        {
+          "tier": "Servicio al día siguiente",
+          "turnaround": "Siguiente día hábil",
+          "fee": 100,
+          "sourceId": "rates"
+        },
+        {
+          "tier": "Servicio en el día",
+          "turnaround": "Mismo día hábil",
+          "fee": 200,
+          "sourceId": "rates"
+        }
+      ]
+    },
+    "provenance": {
+      "oldestFactDate": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "waveId": "wave1",
+      "verificationMethod": "Official snapshots, independent review of filing instructions and fee columns"
     }
   },
   "FL": {
@@ -5922,87 +6894,10 @@
     }
   },
   "WA": {
+    "schemaVersion": 2,
     "code": "WA",
     "name": "Washington",
     "slug": "washington",
-    "agency": "Washington Secretary of State",
-    "agencyAbbr": "SoS",
-    "website": "https://www.sos.wa.gov/corporations-charities/business-entities/",
-    "onlinePortal": "https://ccfs.sos.wa.gov/",
-    "phone": "(360) 725-0377",
-    "address": "801 Capitol Way S, Olympia, WA 98504-0224",
-    "email": null,
-    "entities": {
-      "llc": {
-        "formName": "Certificate of Dissolution — LLC",
-        "formNumber": null,
-        "formUrl": "https://www.sos.wa.gov/sites/default/files/2023-10/LLC_&_PLLC_Dissolution.pdf",
-        "fee": 0,
-        "onlineFiling": true,
-        "onlineFilingUrl": "https://ccfs.sos.wa.gov/",
-        "steps": [
-          "Vote to dissolve the LLC according to the operating agreement or by member consent",
-          "Wind up business affairs, settle debts, and distribute remaining assets",
-          "Apply for a Revenue Clearance Certificate from the Washington Department of Revenue",
-          "Receive the Revenue Clearance Certificate (DOR sends it directly to the Secretary of State)",
-          "File Certificate of Dissolution with the Secretary of State (no filing fee)",
-          "Submit the Revenue Clearance Certificate with the dissolution filing",
-          "Cancel any licenses, permits, and registrations",
-          "File final state and federal tax returns",
-          "Close business bank accounts and cancel your EIN with the IRS"
-        ],
-        "notes": "Washington does not charge a filing fee for dissolution. However, you must obtain a Revenue Clearance Certificate from the Department of Revenue before filing. Do not submit the dissolution without the actual Clearance Certificate — submitting only the application is not acceptable. 120 days after filing, the entity is permanently dissolved and ineligible for reinstatement."
-      },
-      "corporation": {
-        "formName": "Articles of Dissolution — Profit Corporation",
-        "formNumber": null,
-        "formUrl": "https://www.sos.wa.gov/sites/default/files/2023-10/Profit_PSC_SPC_Dissolution.pdf",
-        "fee": 0,
-        "onlineFiling": true,
-        "onlineFilingUrl": "https://ccfs.sos.wa.gov/",
-        "steps": [
-          "Hold a board of directors meeting to recommend dissolution",
-          "Obtain shareholder approval for the dissolution",
-          "Wind up business affairs, settle debts, and distribute remaining assets",
-          "Apply for a Revenue Clearance Certificate from the Washington Department of Revenue",
-          "Receive the Revenue Clearance Certificate (DOR sends it directly to the Secretary of State)",
-          "File Articles of Dissolution with the Secretary of State (no filing fee)",
-          "Submit the Revenue Clearance Certificate with the dissolution filing",
-          "Cancel any licenses, permits, and registrations",
-          "File final state and federal tax returns",
-          "Close business bank accounts and cancel your EIN with the IRS"
-        ],
-        "notes": "Washington does not charge a filing fee for dissolution. You must obtain a Revenue Clearance Certificate from the Department of Revenue before filing. Make checks or money orders payable to Secretary of State if any fees apply."
-      },
-      "lp": null,
-      "llp": null,
-      "nonprofit": null,
-      "foreignEntity": null
-    },
-    "tax": {
-      "clearanceRequired": true,
-      "finalReturnRequired": true,
-      "taxAgency": "Washington Department of Revenue",
-      "taxAgencyUrl": "https://dor.wa.gov/",
-      "taxAgencyPhone": "(360) 705-6705",
-      "notes": "A Revenue Clearance Certificate from the Department of Revenue is required before filing dissolution papers. Apply through the Department of Revenue. They will send the certificate directly to the Secretary of State's office. Washington has no state income tax but has Business & Occupation (B&O) tax and sales tax that must be settled."
-    },
-    "timeline": {
-      "standardProcessingDays": "3-5 business days",
-      "expeditedAvailable": true,
-      "expeditedProcessingDays": "1-3 business days",
-      "expeditedFee": 100,
-      "waitingPeriods": "120 days after dissolution filing, entity is permanently dissolved and ineligible for reinstatement"
-    },
-    "requirements": {
-      "publicationRequired": true,
-      "publicationDetails": "Corporations must publish notice of dissolution within 30 days after the effective date of articles of dissolution (RCW 23B.14.030).",
-      "employeeNotification": "Must provide WARN Act notice (60 days) if 100+ employees",
-      "creditorNotification": "Must notify known creditors of the dissolution and provide a reasonable deadline for claims",
-      "registeredAgentNotes": "Registered agent designation terminates upon dissolution",
-      "windingUpPeriod": "120 days after filing, entity is permanently dissolved",
-      "boardOrMemberApproval": "LLC: Member vote as specified in operating agreement. Corporation: Board resolution followed by shareholder approval."
-    },
     "guide": {
       "price": 4900,
       "tier": "standard",
@@ -6016,48 +6911,501 @@
         "Post-dissolution compliance checklist"
       ]
     },
-    "es": {
-      "llc_steps": [
-        "Votar la disolución de la LLC de acuerdo con el acuerdo operativo o por consentimiento de los miembros",
-        "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-        "Solicitar un Certificado de Liquidación de Ingresos al Washington Department of Revenue",
-        "Recibir el certificado de Liquidación de Ingresos (el DOR lo envía directamente a la Secretaría de Estado)",
-        "Presentar el certificado de disolución ante la Secretaría de Estado (sin tarifa de presentación)",
-        "Adjuntar el certificado de Liquidación de Ingresos con la presentación de la disolución",
-        "Cancelar cualquier licencia, permiso y registro",
-        "Presentar las declaraciones de impuestos estatales y federales finales",
-        "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-      ],
-      "llc_notes": "Washington no cobra tarifa de presentación por la disolución. Sin embargo, debe obtener un Certificado de Liquidación de Ingresos del Department of Revenue antes de presentar. No presente la disolución sin el certificado real -- presentar solo la solicitud no es aceptable. 120 días después de la presentación, la entidad queda disuelta permanentemente y no puede ser reinstalada.",
-      "corp_steps": [
-        "Celebrar una reunión de la junta directiva para recomendar la disolución",
-        "Obtener la aprobación de los accionistas para la disolución",
-        "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-        "Solicitar un Certificado de Liquidación de Ingresos al Washington Department of Revenue",
-        "Recibir el certificado de Liquidación de Ingresos (el DOR lo envía directamente a la Secretaría de Estado)",
-        "Presentar los artículos de disolución ante la Secretaría de Estado (sin tarifa de presentación)",
-        "Adjuntar el certificado de Liquidación de Ingresos con la presentación de la disolución",
-        "Cancelar cualquier licencia, permiso y registro",
-        "Presentar las declaraciones de impuestos estatales y federales finales",
-        "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-      ],
-      "corp_notes": "Washington no cobra tarifa de presentación por la disolución. Debe obtener un Certificado de Liquidación de Ingresos del Department of Revenue antes de presentar. Si aplican tarifas, haga los cheques o giros postales a nombre de la Secretaría de Estado.",
-      "tax_notes": "Se requiere un Certificado de Liquidación de Ingresos del Department of Revenue antes de presentar los documentos de disolución. Solicítelo a través del Department of Revenue. Ellos enviarán el certificado directamente a la oficina de la Secretaría de Estado. Washington no tiene impuesto estatal sobre la renta, pero tiene impuesto Business & Occupation (B&O) e impuesto sobre ventas que deben liquidarse.",
-      "timeline_waitingPeriods": "120 días después de presentar la disolución, la entidad queda disuelta permanentemente y no puede ser reinstalada",
-      "employeeNotification": "Debe proporcionar notificación bajo la Ley WARN (60 días) si tiene 100 o más empleados",
-      "creditorNotification": "Debe notificar a los acreedores conocidos sobre la disolución y proporcionar un plazo razonable para presentar reclamaciones",
-      "registeredAgentNotes": "La designación del agente registrado termina al momento de la disolución",
-      "windingUpPeriod": "120 días después de la presentación, la entidad queda disuelta permanentemente",
-      "boardOrMemberApproval": "LLC: Voto de los miembros según lo especificado en el acuerdo operativo. Corporación: Resolución de la junta directiva seguida de la aprobación de los accionistas.",
-      "guide_includes": [
-        "Lista de verificación de disolución paso a paso",
-        "Todos los formularios requeridos con enlaces de descarga directa",
-        "Tabla de tarifas completa",
-        "Requisitos y proceso de liquidación fiscal",
-        "Cronograma con opciones de procesamiento acelerado",
-        "Plantillas de notificación para acreedores y empleados",
-        "Lista de verificación de cumplimiento post-disolución"
+    "sources": [
+      {
+        "id": "forms",
+        "agency": "Washington Secretary of State",
+        "title": "Business entity filings and forms",
+        "url": "https://www.sos.wa.gov/corporations-charities/business-entities/business-entities-filings-forms-information",
+        "retrievedAt": "2026-12-17T05:41:43+00:00",
+        "quote": "Certificate of Dissolution",
+        "coversFields": [
+          "website"
+        ],
+        "snapshot": "review_WA_forms.html",
+        "sha256": "75fa4ab77c5fde7bbf2aa0ab5a9915339bf74835e8c178b0a3c0870d404f6c7b",
+        "httpStatus": 200
+      },
+      {
+        "id": "certificate",
+        "agency": "Washington Department of Revenue",
+        "title": "Revenue Clearance Certificate",
+        "url": "https://dor.wa.gov/manage-business/my-account/application-department-revenue-clearance-certificate",
+        "retrievedAt": "2026-12-17T05:40:19+00:00",
+        "quote": "A Revenue Clearance Certificate is required to dissolve a corporation",
+        "coversFields": [
+          "entities.corporation.taxGate",
+          "tax.notes",
+          "stateTraps.0.description"
+        ],
+        "snapshot": "review_WA_cert.html",
+        "sha256": "5b6ceed369a35178787a0a486ead160fd14d3e7118ea25c7bd5c942015516b0d",
+        "httpStatus": 200
+      },
+      {
+        "id": "nonprofit_gate",
+        "agency": "Washington Department of Revenue",
+        "title": "Nonprofit clearance",
+        "url": "https://dor.wa.gov/manage-business/my-account/application-department-revenue-clearance-certificate",
+        "retrievedAt": "2026-12-17T05:40:19+00:00",
+        "quote": "a nonprofit organization is considered a corporation and must have a Revenue Clearance Certificate",
+        "coversFields": [
+          "entities.nonprofit.taxGate"
+        ],
+        "snapshot": "review_WA_cert.html",
+        "sha256": "5b6ceed369a35178787a0a486ead160fd14d3e7118ea25c7bd5c942015516b0d",
+        "httpStatus": 200
+      },
+      {
+        "id": "exception",
+        "agency": "Washington Department of Revenue",
+        "title": "LLC exception",
+        "url": "https://dor.wa.gov/manage-business/my-account/application-department-revenue-clearance-certificate",
+        "retrievedAt": "2026-12-17T05:40:19+00:00",
+        "quote": "LLC, PLLC, LLP and LPs are not required to have a Revenue Clearance Certificate",
+        "coversFields": [
+          "entities.llc.taxGate",
+          "tax.notes"
+        ],
+        "snapshot": "review_WA_cert.html",
+        "sha256": "5b6ceed369a35178787a0a486ead160fd14d3e7118ea25c7bd5c942015516b0d",
+        "httpStatus": 200
+      },
+      {
+        "id": "application",
+        "agency": "Washington Department of Revenue",
+        "title": "DOR application forms",
+        "url": "https://dor.wa.gov/forms-publications/forms-subject/application-forms",
+        "retrievedAt": "2026-12-17T05:40:19+00:00",
+        "quote": "Form 31 0037",
+        "coversFields": [
+          "entities.corporation.taxGate.form",
+          "entities.nonprofit.taxGate.form"
+        ],
+        "snapshot": "review_WA_form.html",
+        "sha256": "d6d7e9fc3644f82b42aa251676b3ad9abd50c7b300705c19b7a117ea313b29f9",
+        "httpStatus": 200
+      },
+      {
+        "id": "pdf",
+        "agency": "Washington Department of Revenue",
+        "title": "Revenue Clearance Certificate Application",
+        "url": "https://dor.wa.gov/sites/default/files/2026-10/31-0037.pdf",
+        "retrievedAt": "2026-12-17T05:41:06+00:00",
+        "quote": "Withdrawal or Dissolution of a Corporation and Guaranty",
+        "coversFields": [
+          "entities.corporation.taxGate.formUrl",
+          "entities.nonprofit.taxGate.formUrl"
+        ],
+        "snapshot": "review_WA_form31.pdf",
+        "sha256": "ac74ace26ea08f70a69a7b432adf703d0ee959b27271462e0f3a0a27c4cba523",
+        "httpStatus": 200
+      },
+      {
+        "id": "close",
+        "agency": "Washington Department of Revenue",
+        "title": "Close my account",
+        "url": "https://dor.wa.gov/manage-business/close-business/close-my-account",
+        "retrievedAt": "2026-12-17T05:40:19+00:00",
+        "quote": "pay all outstanding taxes by the 25th of the following month",
+        "coversFields": [
+          "taxAccounts.incomeFranchise",
+          "taxAccounts.salesTax"
+        ],
+        "snapshot": "review_WA_dor.html",
+        "sha256": "3c382979ac9f980fa42e2de0c673b9843706caa7213739130a8d33cc9c289a14",
+        "httpStatus": 200
+      },
+      {
+        "id": "esd",
+        "agency": "Washington Department of Revenue",
+        "title": "Close unemployment",
+        "url": "https://dor.wa.gov/manage-business/close-business/close-my-account",
+        "retrievedAt": "2026-12-17T05:40:19+00:00",
+        "quote": "Unemployment Insurance Account (Employment Security)",
+        "coversFields": [
+          "taxAccounts.unemploymentSUTA"
+        ],
+        "snapshot": "review_WA_dor.html",
+        "sha256": "3c382979ac9f980fa42e2de0c673b9843706caa7213739130a8d33cc9c289a14",
+        "httpStatus": 200
+      },
+      {
+        "id": "workers",
+        "agency": "Washington Department of Revenue",
+        "title": "Close workers’ compensation",
+        "url": "https://dor.wa.gov/manage-business/close-business/close-my-account",
+        "retrievedAt": "2026-12-17T05:40:19+00:00",
+        "quote": "Workers Compensation Insurance Account",
+        "coversFields": [
+          "taxAccounts.payrollWithholding"
+        ],
+        "snapshot": "review_WA_dor.html",
+        "sha256": "3c382979ac9f980fa42e2de0c673b9843706caa7213739130a8d33cc9c289a14",
+        "httpStatus": 200
+      },
+      {
+        "id": "speed",
+        "agency": "Washington State Legislature",
+        "title": "WAC 434-112-080",
+        "url": "https://app.leg.wa.gov/wac/default.aspx?cite=434-112-080",
+        "retrievedAt": "2026-12-17T05:41:12+00:00",
+        "quote": "within three working days of submission for an expedited service fee of $100",
+        "coversFields": [
+          "timeline.expeditedFee",
+          "expedite.0.fee"
+        ],
+        "snapshot": "review_WA_exp.html",
+        "sha256": "95f6bbb7efcb6134f431b3a7e61fde91f8c527f4a9721eb2d455649059a6656a",
+        "httpStatus": 200
+      },
+      {
+        "id": "standard",
+        "agency": "Washington State Legislature",
+        "title": "WAC 434-112-080, paper requests",
+        "url": "https://app.leg.wa.gov/wac/default.aspx?cite=434-112-080",
+        "retrievedAt": "2026-12-17T05:41:12+00:00",
+        "quote": "paper records received by mail are processed within 15 business days",
+        "coversFields": [
+          "timeline.standardProcessingDays"
+        ],
+        "snapshot": "review_WA_exp.html",
+        "sha256": "95f6bbb7efcb6134f431b3a7e61fde91f8c527f4a9721eb2d455649059a6656a",
+        "httpStatus": 200
+      },
+      {
+        "id": "llc",
+        "agency": "Washington Secretary of State",
+        "title": "Certificate of Dissolution",
+        "url": "https://www.sos.wa.gov/sites/default/files/2025-12/6.2025%20-%20Certificate%20of%20Dissolution%20-%20LLC%20%26%20PLLC%20%28Fillable%20Form%29.pdf",
+        "retrievedAt": "2026-12-17T05:42:09+00:00",
+        "quote": "Fees: There is no filing fee for the Certificate of Dissolution.",
+        "coversFields": [
+          "entities.llc.fee.amount"
+        ],
+        "snapshot": "review_WA_llcform.pdf",
+        "sha256": "50eb61ff33116a9dee2eb8c69f6d3057a78a1e8943a57b130e20c9535da6df02",
+        "httpStatus": 200
+      },
+      {
+        "id": "corporation",
+        "agency": "Washington Secretary of State",
+        "title": "Articles of Dissolution",
+        "url": "https://www.sos.wa.gov/sites/default/files/2025-12/6.2025%20-%20Articles%20of%20Dissolution%20-%2023B%20Entity%20Types%20%28Fillable%20Form%29.pdf",
+        "retrievedAt": "2026-12-17T05:42:09+00:00",
+        "quote": "Fees: There is no filing fee for the Articles of Dissolution.",
+        "coversFields": [
+          "entities.corporation.fee.amount"
+        ],
+        "snapshot": "review_WA_corpform.pdf",
+        "sha256": "99fc7a4d604a832fbbe888523bcfa7d15b5a444a380fbf8064bf4e9fbeac27ce",
+        "httpStatus": 200
+      },
+      {
+        "id": "nonprofit",
+        "agency": "Washington Secretary of State",
+        "title": "Articles of Dissolution (Nonprofit)",
+        "url": "https://www.sos.wa.gov/sites/default/files/2025-12/6.2025%20-%20Articles%20of%20Dissolution%20-%2024.03A%20Entity%20Types%20%28Fillable%20Form%29.pdf",
+        "retrievedAt": "2026-12-17T05:42:09+00:00",
+        "quote": "Fees: There is not a filing fee for Articles of Dissolution.",
+        "coversFields": [
+          "entities.nonprofit.fee.amount"
+        ],
+        "snapshot": "review_WA_npform.pdf",
+        "sha256": "9197410c7335971b6b12d1268c55a2580009053d31e9d79ccbc04bf61988720d",
+        "httpStatus": 200
+      },
+      {
+        "id": "foreignEntity",
+        "agency": "Washington Secretary of State",
+        "title": "Statement of Withdrawal",
+        "url": "https://www.sos.wa.gov/sites/default/files/2025-12/6.2025%20-%20Statement%20of%20Withdrawal%20of%20Foreign%20Registration%20-%20All%20Entity%20Types%20%28Fillable%20Form%29.pdf",
+        "retrievedAt": "2026-12-17T05:42:09+00:00",
+        "quote": "Fees: There is no filing fee for the Statement of Withdrawal.",
+        "coversFields": [
+          "entities.foreignEntity.fee.amount"
+        ],
+        "snapshot": "review_WA_foreignform.pdf",
+        "sha256": "c4a7addd2bddb5d6effe6451484fcbd229d9bbd2abe79a142a15038c005e9385",
+        "httpStatus": 200
+      }
+    ],
+    "agency": "Washington Secretary of State",
+    "agencyAbbr": "WA SOS",
+    "address": "PO Box 40234, Olympia, WA 98504-0234",
+    "email": "corps@sos.wa.gov",
+    "website": "https://www.sos.wa.gov/corporations-charities/business-entities/business-entities-filings-forms-information",
+    "phone": "(360) 725-0377",
+    "onlinePortal": null,
+    "officialHosts": [
+      "app.leg.wa.gov",
+      "ccfs.sos.wa.gov",
+      "dor.wa.gov",
+      "esd.wa.gov",
+      "www.sos.wa.gov"
+    ],
+    "filingChannel": "online_or_mail",
+    "entities": {
+      "llc": {
+        "formName": "Certificate of Dissolution",
+        "formNumber": null,
+        "formUrl": "https://www.sos.wa.gov/sites/default/files/2025-12/6.2025%20-%20Certificate%20of%20Dissolution%20-%20LLC%20%26%20PLLC%20%28Fillable%20Form%29.pdf",
+        "fee": {
+          "amount": 0,
+          "basis": "Base filing, excluding optional services and taxes",
+          "sourceId": "llc"
+        },
+        "taxGate": {
+          "type": "none",
+          "agency": "Washington Department of Revenue (DOR)",
+          "form": null,
+          "typicalWait": null
+        },
+        "onlineFilingUrl": null,
+        "onlineFiling": true,
+        "notes": "Check the effective date before signing.",
+        "fieldTraps": [],
+        "sourceIds": [
+          "llc",
+          "close",
+          "exception"
+        ],
+        "steps": [
+          "Confirm the LLC has dissolved and match its name and UBI to the state record.",
+          "Submit the Certificate of Dissolution by mail or through CCFS.",
+          "Close the excise account in My DOR and file the final return."
+        ]
+      },
+      "corporation": {
+        "formName": "Articles of Dissolution",
+        "formNumber": null,
+        "formUrl": "https://www.sos.wa.gov/sites/default/files/2025-12/6.2025%20-%20Articles%20of%20Dissolution%20-%2023B%20Entity%20Types%20%28Fillable%20Form%29.pdf",
+        "fee": {
+          "amount": 0,
+          "basis": "Base filing, excluding optional services and taxes",
+          "sourceId": "corporation"
+        },
+        "taxGate": {
+          "type": "certificate_before_filing",
+          "agency": "Washington Department of Revenue (DOR)",
+          "form": "Revenue Clearance Certificate Application (Form 31 0037)",
+          "typicalWait": null,
+          "formUrl": "https://dor.wa.gov/sites/default/files/2026-10/31-0037.pdf"
+        },
+        "onlineFilingUrl": null,
+        "onlineFiling": true,
+        "notes": "Check the effective date before signing.",
+        "fieldTraps": [],
+        "sourceIds": [
+          "corporation",
+          "close",
+          "certificate",
+          "application",
+          "pdf"
+        ],
+        "steps": [
+          "Apply to DOR using Form 31 0037 and wait for the issued certificate.",
+          "Attach the certificate to the articles of dissolution before filing.",
+          "Close the excise account in My DOR and file the final return."
+        ]
+      },
+      "nonprofit": {
+        "formName": "Articles of Dissolution (Nonprofit)",
+        "formNumber": null,
+        "formUrl": "https://www.sos.wa.gov/sites/default/files/2025-12/6.2025%20-%20Articles%20of%20Dissolution%20-%2024.03A%20Entity%20Types%20%28Fillable%20Form%29.pdf",
+        "fee": {
+          "amount": 0,
+          "basis": "Base filing, excluding optional services and taxes",
+          "sourceId": "nonprofit"
+        },
+        "taxGate": {
+          "type": "certificate_before_filing",
+          "agency": "Washington Department of Revenue (DOR)",
+          "form": "Revenue Clearance Certificate Application (Form 31 0037)",
+          "typicalWait": null,
+          "formUrl": "https://dor.wa.gov/sites/default/files/2026-10/31-0037.pdf"
+        },
+        "onlineFilingUrl": null,
+        "onlineFiling": false,
+        "notes": "Check the effective date before signing.",
+        "fieldTraps": [],
+        "sourceIds": [
+          "nonprofit",
+          "close",
+          "certificate",
+          "application",
+          "pdf",
+          "nonprofit_gate"
+        ],
+        "steps": [
+          "Apply to DOR using Form 31 0037 and wait for the issued certificate.",
+          "Attach the certificate to the articles of dissolution before filing.",
+          "Close the excise account in My DOR and file the final return."
+        ]
+      },
+      "foreignEntity": {
+        "formName": "Statement of Withdrawal (foreign corporation)",
+        "formNumber": null,
+        "formUrl": "https://www.sos.wa.gov/sites/default/files/2025-12/6.2025%20-%20Statement%20of%20Withdrawal%20of%20Foreign%20Registration%20-%20All%20Entity%20Types%20%28Fillable%20Form%29.pdf",
+        "fee": {
+          "amount": 0,
+          "basis": "Base filing, excluding optional services and taxes",
+          "sourceId": "foreignEntity"
+        },
+        "taxGate": {
+          "type": "certificate_before_filing",
+          "agency": "Washington Department of Revenue (DOR)",
+          "form": "Revenue Clearance Certificate Application (Form 31 0037)",
+          "typicalWait": null,
+          "formUrl": "https://dor.wa.gov/sites/default/files/2026-10/31-0037.pdf"
+        },
+        "onlineFilingUrl": null,
+        "onlineFiling": true,
+        "notes": "Check the effective date before signing.",
+        "fieldTraps": [],
+        "sourceIds": [
+          "foreignEntity",
+          "close",
+          "certificate",
+          "application",
+          "pdf"
+        ],
+        "steps": [
+          "Apply to DOR using Form 31 0037 and wait for the issued certificate.",
+          "Attach the certificate to the statement of withdrawal for a foreign corporation.",
+          "Close the excise account in My DOR and file the final return."
+        ]
+      }
+    },
+    "tax": {
+      "taxAgency": "Washington Department of Revenue (DOR)",
+      "taxAgencyUrl": "https://dor.wa.gov/manage-business/my-account/application-department-revenue-clearance-certificate",
+      "taxAgencyPhone": null,
+      "notes": "Corporations and nonprofits need a Revenue Clearance Certificate. LLCs do not. The application alone is insufficient.",
+      "clearanceRequired": null,
+      "finalReturnRequired": true
+    },
+    "timeline": {
+      "standardProcessingDays": "Up to 15 business days by mail",
+      "expeditedAvailable": true,
+      "expeditedProcessingDays": null,
+      "expeditedFee": 100
+    },
+    "requirements": {
+      "publicationRequired": null,
+      "publicationDetails": null,
+      "employeeNotification": "Check the Employment Security and Labor & Industries accounts separately.",
+      "creditorNotification": "Review unsettled claims and applicable notice procedures.",
+      "registeredAgentNotes": "Check the contact on the Washington record before ending service.",
+      "windingUpPeriod": "Close the Washington excise account in My DOR.",
+      "boardOrMemberApproval": "Obtain Washington corporate board/shareholder or LLC member approval.",
+      "creditorNoticePeriod": null,
+      "warnAct": null,
+      "registeredAgentCutoff": null,
+      "localPermitsAndDBA": null
+    },
+    "taxAccounts": {
+      "incomeFranchise": "Final excise return including applicable B&O tax",
+      "salesTax": "Report retail sales tax where applicable",
+      "payrollWithholding": "Close the L&I workers’ compensation account separately from payroll taxes",
+      "unemploymentSUTA": "Employment Security unemployment account",
+      "sourceIds": [
+        "close",
+        "esd",
+        "workers"
       ]
+    },
+    "stateTraps": [
+      {
+        "id": "clearance",
+        "amount": null,
+        "sourceIds": [
+          "certificate",
+          "exception",
+          "application"
+        ],
+        "title": "Corporation clearance",
+        "description": "Form 31 0037 is the application. Attach the certificate issued by DOR, not a copy of the request. LLCs are exempt from this certificate.",
+        "deadline": "Before voluntary corporate dissolution",
+        "inputs": [],
+        "formula": null
+      }
+    ],
+    "expedite": [
+      {
+        "tier": "Expedited filing",
+        "turnaround": "Within three working days",
+        "fee": 100,
+        "sourceId": "speed"
+      }
+    ],
+    "es": {
+      "agency": "Secretaría de Estado de Washington",
+      "standardProcessingDays": "Hasta 15 días hábiles por correo",
+      "tax_notes": "Las sociedades anónimas y entidades sin fines de lucro necesitan el certificado fiscal. Las LLC no lo necesitan. La solicitud por sí sola no basta.",
+      "llc_steps": [
+        "Confirma la disolución de la LLC y verifica que el nombre y el UBI coincidan con el registro.",
+        "Presenta el certificado de disolución por correo o por CCFS.",
+        "Cierra la cuenta de impuestos en My DOR y presenta la declaración final."
+      ],
+      "llc_notes": "Comprueba la fecha efectiva antes de firmar.",
+      "corp_steps": [
+        "Solicita el certificado al DOR con el formulario 31 0037 y espera su emisión.",
+        "Adjunta el certificado a los artículos de disolución antes de presentarlos.",
+        "Cierra la cuenta de impuestos en My DOR y presenta la declaración final."
+      ],
+      "corp_notes": "Comprueba la fecha efectiva antes de firmar.",
+      "publicationDetails": null,
+      "employeeNotification": "Revisa por separado las cuentas de Employment Security y Labor & Industries.",
+      "creditorNotification": "Revisa las reclamaciones pendientes y los procedimientos de aviso aplicables.",
+      "registeredAgentNotes": "Verifica el contacto en el registro de Washington antes de terminar el servicio.",
+      "windingUpPeriod": "Cierra la cuenta de impuestos estatales en My DOR.",
+      "boardOrMemberApproval": "Se requiere aprobación de la junta/accionistas o miembros.",
+      "creditorNoticePeriod": null,
+      "warnAct": null,
+      "registeredAgentCutoff": null,
+      "localPermitsAndDBA": null,
+      "stateTraps": [
+        {
+          "id": "clearance",
+          "amount": null,
+          "sourceIds": [
+            "certificate",
+            "exception",
+            "application"
+          ],
+          "title": "Certificado para sociedades anónimas",
+          "description": "El formulario 31 0037 es la solicitud. Adjunta el certificado emitido por el DOR. Las LLC están exentas de este certificado.",
+          "deadline": "Antes de la disolución voluntaria de la sociedad anónima",
+          "inputs": [],
+          "formula": null
+        }
+      ],
+      "taxAccounts": {
+        "incomeFranchise": "Declaración final de impuestos especiales, incluido B&O si corresponde",
+        "salesTax": "Declara el impuesto sobre ventas si corresponde",
+        "payrollWithholding": "Cierra la cuenta de compensación laboral de L&I por separado de los impuestos de nómina",
+        "unemploymentSUTA": "Cuenta de desempleo de Employment Security",
+        "sourceIds": [
+          "close",
+          "esd",
+          "workers"
+        ]
+      },
+      "expedite": [
+        {
+          "tier": "Trámite acelerado",
+          "turnaround": "Dentro de tres días hábiles",
+          "fee": 100,
+          "sourceId": "speed"
+        }
+      ]
+    },
+    "provenance": {
+      "oldestFactDate": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "waveId": "wave1",
+      "verificationMethod": "Official snapshots, independent review of filing instructions and fee columns"
     }
   },
   "WI": {

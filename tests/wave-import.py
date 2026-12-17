@@ -94,3 +94,47 @@ with TemporaryDirectory() as directory:
     assert imported == json.loads((data / "index.json").read_text())["CA"]
     assert imported["schemaVersion"] == 2 and "rawPath" not in imported["sources"][0]
     print("Wave importer verified on fixture: dry run, tamper, fee and translation rejection, clean write.")
+
+    review = directory / "packet.reviewed.json"
+    review.write_text(json.dumps({"packet": packet, "originalSha256": sha256(file.read_bytes()).hexdigest()}))
+    run(root, "--write")
+    file.write_text(json.dumps(packet) + "\n")
+    assert "Harvest changed" in run(root, "--write", expected=1)
+    file.write_text(json.dumps(packet))
+    raw.write_text("Tampered")
+    assert "SHA-256 mismatch" in run(root, "--write", expected=1)
+
+# Check the reviewed batch against the cross-entity and fee-column errors found at intake.
+import sys
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(ROOT / "scripts"))
+from lint_shutdown_content import derived_amount
+
+states = json.loads((ROOT / "data/states/index.json").read_text())
+de, ca, wa = (states[code] for code in ("DE", "CA", "WA"))
+for row, expected in ((de, (220, 224, 224, 200)), (ca, (0, 0, 0, 0)), (wa, (0, 0, 0, 0))):
+    sources = {item["id"]: item for item in row["sources"]}
+    forms = set()
+    for kind, amount in zip(("llc", "corporation", "nonprofit", "foreignEntity"), expected):
+        entity = row["entities"][kind]
+        assert entity["fee"]["amount"] == amount, (row["code"], kind)
+        assert sources[entity["fee"]["sourceId"]]["url"] == entity["formUrl"]
+        forms.add(entity["formUrl"])
+    assert len(forms) == 4
+assert de["entities"]["corporation"]["shortFormFee"]["amount"] == 50
+assert [option["fee"] for option in de["expedite"]] == [100, 200]
+shares = next(t for t in de["stateTraps"] if t["id"] == "authorized_shares")
+assert derived_amount(shares) == 85165
+for count, expected in [(5000, 175), (5001, 250), (10000, 250), (10005, 335), (100000, 1015), (100000000, 200000)]:
+    shares["derived"]["inputs"]["authorized_shares"] = count
+    shares["amount"] = expected
+    assert derived_amount(shares) == expected
+assert ca["entities"]["llc"]["handlingFee"]["amount"] == 15
+assert ca["entities"]["llc"]["shortFormFee"]["amount"] == 0
+assert ca["entities"]["corporation"]["formNumber"] == "DISS STK"
+assert wa["tax"]["clearanceRequired"] is None
+assert wa["entities"]["llc"]["taxGate"]["type"] == "none"
+for kind in ("corporation", "nonprofit", "foreignEntity"):
+    gate = wa["entities"][kind]["taxGate"]
+    assert gate["type"] == "certificate_before_filing" and "31 0037" in gate["form"]
+print("Reviewed batch verified: independent filing URLs and rates, share thresholds, clearance by entity.")
