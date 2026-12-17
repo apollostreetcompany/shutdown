@@ -1,29 +1,24 @@
 ---
 import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
-import stateData from '../../../data/states/index.json';
-
-const siteUrl = 'https://shutdownassistant.com';
-const states = Object.values(stateData) as any[];
+import { states, formLinkCount } from '../../lib/data/state-view';
 ---
 
 <BaseLayoutES
   title="Cierra Tu Negocio Sin Perder Ningún Paso"
-  description="El directorio más completo para cerrar negocios en EE.UU. Los 50 estados, cada formulario, cada tarifa, cada paso. Guías gratuitas para todos los estados."
-  canonical={`${siteUrl}/es`}
-  alternateUrl={siteUrl}
+  description="El directorio más completo para cerrar negocios en EE.UU. Guías gratuitas para todos los estados."
 >
   <!-- Hero -->
   <section class="bg-gradient-to-br from-slate-900 via-slate-800 to-red-900 px-4 py-20 text-white">
     <div class="mx-auto max-w-4xl text-center">
       <div class="mb-4 inline-block rounded-full bg-red-600/20 px-4 py-1 text-sm font-medium text-red-300">
-        Los 50 Estados Cubiertos
+        {states.length} guías estatales
       </div>
       <h1 class="mb-6 text-4xl font-bold leading-tight md:text-6xl">
         Cierra Tu Negocio<br />
         <span class="text-red-400">Sin Perder Ningún Paso</span>
       </h1>
       <p class="mx-auto mb-8 max-w-2xl text-lg text-slate-300">
-        Cada formulario. Cada tarifa. Cada plazo. Cada estado. La única guía de cierre que cubre todo el proceso de disolución, desde la primera votación hasta la presentación final.
+        Consulta los formularios, las tarifas y los requisitos fiscales de tu estado. Empieza con una guía gratuita o pide ayuda para cerrar tu negocio.
       </p>
 
       <!-- Quick Answer Block -->
@@ -38,7 +33,7 @@ const states = Object.values(stateData) as any[];
         <a href="#states" class="rounded-lg bg-white px-8 py-3 text-sm font-bold text-slate-900 shadow-lg hover:bg-slate-100">
           Buscar Tu Estado
         </a>
-        <a href="/es/shutdown-agent" class="rounded-lg border border-red-500 bg-red-600/10 px-8 py-3 text-sm font-bold text-white hover:bg-red-600/20">
+        <a href="/es/shutdown-agent/" class="rounded-lg border border-red-500 bg-red-600/10 px-8 py-3 text-sm font-bold text-white hover:bg-red-600/20">
           Contratar Agente de Cierre — $1,000
         </a>
       </div>
@@ -48,10 +43,8 @@ const states = Object.values(stateData) as any[];
   <!-- Trust Bar -->
   <section class="border-b border-slate-200 bg-white px-4 py-6">
     <div class="mx-auto flex max-w-4xl flex-wrap items-center justify-center gap-8 text-center text-sm text-slate-500">
-      <div><span class="font-bold text-slate-900">50</span> Estados Cubiertos</div>
-      <div><span class="font-bold text-slate-900">500+</span> Formularios Catalogados</div>
-      <div><span class="font-bold text-slate-900">100%</span> Fuentes Oficiales</div>
-      <div><span class="font-bold text-slate-900">2026</span> Actualizado</div>
+      <div><span class="font-bold text-slate-900">{states.length}</span> Guías estatales</div>
+      <div><span class="font-bold text-slate-900">{formLinkCount}</span> Enlaces a formularios</div>
     </div>
   </section>
 
@@ -62,9 +55,9 @@ const states = Object.values(stateData) as any[];
       <p class="mb-8 text-slate-500">Selecciona tu estado para el proceso completo de disolución, formularios, tarifas y plazos.</p>
 
       <div class="grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
-        {states.sort((a: any, b: any) => a.name.localeCompare(b.name)).map((s: any) => (
+        {states.map((s: any) => (
           <a
-            href={`/es/states/${s.slug}`}
+            href={`/es/states/${s.slug}/`}
             class="group rounded-xl border border-slate-200 bg-white p-4 text-center transition hover:border-red-300 hover:shadow-md"
           >
             <span class="text-lg font-bold text-slate-800 group-hover:text-red-600">{s.code}</span>
@@ -83,10 +76,10 @@ const states = Object.values(stateData) as any[];
         Desde guías gratuitas por estado hasta un servicio donde nosotros nos encargamos de todo, tenemos la opción que necesitas.
       </p>
       <div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
-        <a href="/es/pricing" class="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-bold text-slate-900 hover:bg-slate-50">
+        <a href="/es/pricing/" class="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-bold text-slate-900 hover:bg-slate-50">
           Ver Precios
         </a>
-        <a href="/es/shutdown-agent" class="rounded-lg bg-red-600 px-6 py-3 text-sm font-bold text-white hover:bg-red-700">
+        <a href="/es/shutdown-agent/" class="rounded-lg bg-red-600 px-6 py-3 text-sm font-bold text-white hover:bg-red-700">
           Servicio Completo de Cierre
         </a>
       </div>

@@ -1,3 +1,5 @@
+import { money } from './data/money';
+
 /**
  * Helper functions that derive sales-page display data from state JSON.
  */
@@ -56,8 +58,8 @@ export function computeDifficulty(s: any): number {
   if (s.tax?.finalReturnRequired) score += 5;
   if (s.requirements?.publicationRequired) score += 15;
   if (!s.entities?.llc?.onlineFiling) score += 10;
-  const llcFee = s.entities?.llc?.fee || 0;
-  const corpFee = s.entities?.corporation?.fee || 0;
+  const llcFee = s.entities?.llc?.fee;
+  const corpFee = s.entities?.corporation?.fee;
   if (llcFee > 100) score += 10;
   else if (llcFee > 50) score += 5;
   if (corpFee > 100) score += 5;
@@ -150,24 +152,24 @@ export function deriveStateTraits(s: any, locale: 'en' | 'es' = 'en'): { pros: s
   }
 
   // Fees
-  const llcFee = s.entities?.llc?.fee || 0;
+  const llcFee = s.entities?.llc?.fee;
   if (llcFee === 0) {
     pros.push(isEs
       ? 'Sin tarifa de presentaci\u00F3n para disoluci\u00F3n de LLC'
       : 'No filing fee for LLC dissolution');
-  } else if (llcFee <= 30) {
+  } else if (llcFee != null && llcFee <= 30) {
     pros.push(isEs
-      ? `Tarifa baja de disoluci\u00F3n de LLC ($${llcFee})`
-      : `Low LLC dissolution fee ($${llcFee})`);
+      ? `Tarifa baja de disoluci\u00F3n de LLC (${money(llcFee, locale)})`
+      : `Low LLC dissolution fee (${money(llcFee, locale)})`);
   } else if (llcFee > 100) {
     cons.push(isEs
-      ? `Tarifa alta de disoluci\u00F3n de LLC ($${llcFee})`
-      : `High LLC dissolution fee ($${llcFee})`);
+      ? `Tarifa alta de disoluci\u00F3n de LLC (${money(llcFee, locale)})`
+      : `High LLC dissolution fee (${money(llcFee, locale)})`);
   }
 
   // Processing time
   const days = s.timeline?.standardProcessingDays || '';
-  if (days.includes('1') || days.includes('2-3')) {
+  if (/^[123](?:\s|$)/.test(days)) {
     pros.push(isEs
       ? `Procesamiento r\u00E1pido: ${days}`
       : `Fast processing: ${days}`);
@@ -183,8 +185,8 @@ export function deriveStateTraits(s: any, locale: 'en' | 'es' = 'en'): { pros: s
   // Expedited
   if (s.timeline?.expeditedAvailable) {
     pros.push(isEs
-      ? `Procesamiento acelerado disponible${s.timeline.expeditedFee ? ` ($${s.timeline.expeditedFee})` : ''}`
-      : `Expedited processing available${s.timeline.expeditedFee ? ` ($${s.timeline.expeditedFee})` : ''}`);
+      ? `Procesamiento acelerado disponible (${money(s.timeline.expeditedFee, locale)})`
+      : `Expedited processing available (${money(s.timeline.expeditedFee, locale)})`);
   } else {
     cons.push(isEs
       ? 'Sin opci\u00F3n de procesamiento acelerado'
@@ -209,10 +211,6 @@ export function deriveStateTraits(s: any, locale: 'en' | 'es' = 'en'): { pros: s
       : `Winding up period: ${s.requirements.windingUpPeriod}`);
   }
 
-  // Ensure at least 3 of each
-  while (pros.length < 3) pros.push(isEs ? 'Proceso de disoluci\u00F3n sencillo' : 'Straightforward dissolution process');
-  while (cons.length < 3) cons.push(isEs ? 'Debe notificar a acreedores y saldar todas las deudas antes de presentar' : 'Must notify creditors and settle all debts before filing');
-
   return { pros: pros.slice(0, 5), cons: cons.slice(0, 5) };
 }
 
@@ -225,10 +223,10 @@ export function buildCostCategories(s: any, locale: 'en' | 'es' = 'en') {
     {
       name: isEs ? 'Tarifas de Presentaci\u00F3n' : 'Filing Fees',
       items: [
-        `${isEs ? 'Disoluci\u00F3n LLC' : 'LLC Dissolution'}: $${s.entities?.llc?.fee || 0}`,
-        `${isEs ? 'Disoluci\u00F3n Corporaci\u00F3n' : 'Corporation Dissolution'}: $${s.entities?.corporation?.fee || 0}`,
+        `${isEs ? 'Disoluci\u00F3n LLC' : 'LLC Dissolution'}: ${money(s.entities?.llc?.fee, locale)}`,
+        `${isEs ? 'Disoluci\u00F3n Corporaci\u00F3n' : 'Corporation Dissolution'}: ${money(s.entities?.corporation?.fee, locale)}`,
         s.timeline?.expeditedAvailable
-          ? `${isEs ? 'Procesamiento Acelerado' : 'Expedited Processing'}: $${s.timeline.expeditedFee || 0}`
+          ? `${isEs ? 'Procesamiento Acelerado' : 'Expedited Processing'}: ${money(s.timeline.expeditedFee, locale)}`
           : (isEs ? 'Sin opci\u00F3n acelerada disponible' : 'No expedited option available'),
       ],
       color: '#E91E8C',

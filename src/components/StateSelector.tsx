@@ -1,3 +1,4 @@
+import { money } from '../lib/data/money';
 import { useState, useMemo } from 'react';
 
 interface StateInfo {
@@ -6,8 +7,8 @@ interface StateInfo {
   slug: string;
   agency: string;
   entities?: {
-    llc?: { fee: number; onlineFiling: boolean };
-    corporation?: { fee: number };
+    llc?: { fee: number | null; onlineFiling: boolean };
+    corporation?: { fee: number | null };
   };
   tax?: { clearanceRequired: boolean };
   timeline?: { standardProcessingDays: string };
@@ -42,7 +43,7 @@ export default function StateSelector({ states }: Props) {
         result = result.filter(s => !s.tax?.clearanceRequired);
         break;
       case 'free':
-        result = result.filter(s => (s.entities?.llc?.fee || 0) === 0);
+        result = result.filter(s => s.entities?.llc?.fee === 0);
         break;
     }
 
@@ -91,7 +92,7 @@ export default function StateSelector({ states }: Props) {
         {filtered.map(s => (
           <a
             key={s.code}
-            href={`/states/${s.slug}`}
+            href={`/states/${s.slug}/`}
             className="group rounded-xl border border-slate-200 bg-white p-4 transition hover:border-red-300 hover:shadow-md"
           >
             <div className="mb-2 flex items-center justify-between">
@@ -113,8 +114,8 @@ export default function StateSelector({ states }: Props) {
             </div>
             <h3 className="mb-1 text-sm font-semibold text-slate-900">{s.name}</h3>
             <div className="flex gap-3 text-xs text-slate-500">
-              <span>LLC: ${s.entities?.llc?.fee ?? '—'}</span>
-              <span>Corp: ${s.entities?.corporation?.fee ?? '—'}</span>
+              <span>LLC: {money(s.entities?.llc?.fee)}</span>
+              <span>Corp: {money(s.entities?.corporation?.fee)}</span>
             </div>
             {s.timeline?.standardProcessingDays && (
               <div className="mt-1 text-xs text-slate-400">

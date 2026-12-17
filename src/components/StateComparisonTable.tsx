@@ -1,3 +1,4 @@
+import { money } from '../lib/data/money';
 import { useState } from 'react';
 
 interface StateData {
@@ -5,8 +6,8 @@ interface StateData {
   name: string;
   slug: string;
   entities?: {
-    llc?: { fee: number; onlineFiling: boolean; formName: string };
-    corporation?: { fee: number; onlineFiling: boolean; formName: string };
+    llc?: { fee: number | null; onlineFiling: boolean; formName: string };
+    corporation?: { fee: number | null; onlineFiling: boolean; formName: string };
   };
   tax?: { clearanceRequired: boolean; taxAgency: string };
   timeline?: { standardProcessingDays: string; expeditedAvailable: boolean };
@@ -74,7 +75,7 @@ export default function StateComparisonTable({ states }: Props) {
                 <th className="px-4 py-3 text-left font-medium text-slate-600">Feature</th>
                 {comparedStates.map(s => (
                   <th key={s.code} className="px-4 py-3 text-center font-bold text-slate-900">
-                    <a href={`/states/${s.slug}`} className="text-red-600 hover:underline">{s.name}</a>
+                    <a href={`/states/${s.slug}/`} className="text-red-600 hover:underline">{s.name}</a>
                   </th>
                 ))}
               </tr>
@@ -83,13 +84,13 @@ export default function StateComparisonTable({ states }: Props) {
               <tr>
                 <td className="px-4 py-3 font-medium text-slate-600">LLC Dissolution Fee</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center">${s.entities?.llc?.fee ?? '—'}</td>
+                  <td key={s.code} className="px-4 py-3 text-center">{money(s.entities?.llc?.fee)}</td>
                 ))}
               </tr>
               <tr>
                 <td className="px-4 py-3 font-medium text-slate-600">Corp Dissolution Fee</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center">${s.entities?.corporation?.fee ?? '—'}</td>
+                  <td key={s.code} className="px-4 py-3 text-center">{money(s.entities?.corporation?.fee)}</td>
                 ))}
               </tr>
               <tr>

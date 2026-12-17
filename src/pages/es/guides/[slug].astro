@@ -1,5 +1,5 @@
 ---
-import stateData from '../../../../data/states/index.json';
+import { stateView, stateData, guideView } from '../../../lib/data/state-view';
 import DataFastAnalytics from '../../../components/DataFastAnalytics.astro';
 import PostHogAnalytics from '../../../components/PostHogAnalytics.astro';
 import OpenPanelAnalytics from '../../../components/OpenPanelAnalytics.astro';
@@ -7,40 +7,24 @@ import { ES } from '../../../lib/guide-translations';
 import { StateGuidePage } from '../../../components/StateGuidePage';
 
 export function getStaticPaths() {
-  return Object.values(stateData).map((s: any) => ({
+  return Object.values(stateData).map((s) => ({
     params: { slug: s.slug },
-    props: { state: s },
+    props: { code: s.code },
   }));
 }
 
-const { state } = Astro.props;
-const s = state as any;
+const { code } = Astro.props;
+const s = stateView(code, 'es');
 const siteUrl = 'https://shutdownassistant.com';
-const canonicalUrl = `${siteUrl}/es/guides/${s.slug}`;
-const alternateEnUrl = `${siteUrl}/guides/${s.slug}`;
+const canonicalUrl = `${siteUrl}/es/guides/${s.slug}/`;
+const alternateEnUrl = `${siteUrl}/guides/${s.slug}/`;
 const seoTitle = ES.seoTitleTemplate.replace('{state}', s.name);
 const seoDesc = ES.seoDescriptionTemplate.replace(/\{state\}/g, s.name).replace(/\{agency\}/g, s.agency);
 
+const priceValidUntil = new Date(Date.now() + 90 * 86400000).toISOString().slice(0, 10);
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "HowTo",
-      "name": `Cómo Cerrar un Negocio en ${s.name}`,
-      "description": seoDesc,
-      "inLanguage": "es",
-      "totalTime": s.timeline?.standardProcessingDays || "P30D",
-      "estimatedCost": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": s.entities?.llc?.fee || 0
-      },
-      "step": (s.entities?.llc?.steps || []).map((step: string, i: number) => ({
-        "@type": "HowToStep",
-        "position": i + 1,
-        "text": step
-      }))
-    },
     {
       "@type": "Product",
       "name": `Guía de Disolución de Negocios en ${s.name}`,
@@ -50,47 +34,16 @@ const jsonLd = {
         "price": "49.00",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
-        "priceValidUntil": "2026-12-31"
+        "priceValidUntil": priceValidUntil
       }
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": siteUrl },
-        { "@type": "ListItem", "position": 2, "name": "Estados", "item": `${siteUrl}/states` },
-        { "@type": "ListItem", "position": 3, "name": s.name, "item": `${siteUrl}/states/${s.slug}` },
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": `${siteUrl}/es/` },
+        { "@type": "ListItem", "position": 2, "name": "Estados", "item": `${siteUrl}/es/states/` },
+        { "@type": "ListItem", "position": 3, "name": s.name, "item": `${siteUrl}/es/states/${s.slug}/` },
         { "@type": "ListItem", "position": 4, "name": "Guía Premium", "item": canonicalUrl }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": `¿Cuánto cuesta disolver una LLC en ${s.name}?`,
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": `La tarifa de presentación para disolver una LLC en ${s.name} es de $${s.entities?.llc?.fee || 0}. ${s.tax?.clearanceRequired ? `También debe obtener liquidación fiscal de la ${s.tax.taxAgency}.` : 'No se requiere liquidación fiscal.'}`
-          }
-        },
-        {
-          "@type": "Question",
-          "name": `¿Cuánto tiempo toma disolver un negocio en ${s.name}?`,
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": `El tiempo de procesamiento estándar para la disolución en ${s.name} es de ${s.timeline?.standardProcessingDays || 'variable'}. ${s.timeline?.expeditedAvailable ? `El procesamiento acelerado está disponible por $${s.timeline.expeditedFee}.` : 'El procesamiento acelerado no está disponible.'}`
-          }
-        },
-        {
-          "@type": "Question",
-          "name": `¿Necesito liquidación fiscal para disolver un negocio en ${s.name}?`,
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": s.tax?.clearanceRequired
-              ? `Sí, ${s.name} requiere liquidación fiscal de la ${s.tax.taxAgency} antes de que pueda presentar la disolución.`
-              : `No, ${s.name} no requiere un certificado de liquidación fiscal para disolver su negocio.`
-          }
-        }
       ]
     }
   ]
@@ -139,17 +92,15 @@ const jsonLd = {
     <OpenPanelAnalytics />
 
     <!-- JSON-LD -->
-    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replaceAll('<', '\\u003c')} />
   </head>
   <body>
     <StateGuidePage
       client:load
-      state={s}
-      allStates={stateData}
+      view={guideView(s)}
       translations={ES}
-      baseUrl={siteUrl}
       guidesBasePath="/es/guides"
-      statesBasePath="/states"
+      statesBasePath="/es/states"
       alternateLangUrl={alternateEnUrl}
     />
   </body>

@@ -1,57 +1,20 @@
+import { money } from '../lib/data/money';
 import { motion } from 'framer-motion';
 import {
-  ArrowRight, CheckCircle, ShieldCheck, Lock,
-  DollarSign, BookOpen, FileText, Award, AlertTriangle,
-  Building2, XCircle, Globe, TrendingDown, ExternalLink, ChevronRight,
+  ArrowRight, CheckCircle, Lock,
+  DollarSign, BookOpen, FileText,
+  Building2, XCircle, Globe, ExternalLink, ChevronRight,
 } from 'lucide-react';
 import type { GuideTranslations } from '../lib/guide-translations';
-import {
-  buildDifficultyScale, buildCostCategories, buildGuideContents,
-  deriveStateTraits, getRelatedStates,
-} from '../lib/guide-helpers';
-
-const CHECKOUT_NAVIGATION_DELAY_MS = 1000;
-
-declare global {
-  interface Window {
-    datafast?: (goalName: string, metadata?: Record<string, string>) => void;
-  }
-}
-
-// ─── TYPES ─────────────────────────────────────────────────────────────────────
+import type { GuideView } from '../lib/data/state-view';
 
 interface StateGuidePageProps {
-  state: any;
-  allStates: Record<string, any>;
+  view: GuideView;
   translations: GuideTranslations;
-  baseUrl: string;
   guidesBasePath: string; // e.g. "/guides" or "/es/guides"
   statesBasePath: string; // e.g. "/states"
   alternateLangUrl?: string; // URL of the page in the other language
 }
-
-// ─── GUARANTEE STAMP ───────────────────────────────────────────────────────────
-
-const GuaranteeStamp = ({ title, locale }: { title: string; locale: 'en' | 'es' }) => (
-  <motion.div
-    initial={{ rotate: -12, scale: 0.8, opacity: 0 }}
-    whileInView={{ rotate: -8, scale: 1, opacity: 1 }}
-    viewport={{ once: true }}
-    transition={{ type: 'spring', stiffness: 200, damping: 15 }}
-    className="inline-block"
-  >
-    <div
-      className="w-36 h-36 flex flex-col items-center justify-center text-center border-4 border-[#E91E8C] bg-white"
-      style={{ borderRadius: '50%', boxShadow: '4px 4px 0px 0px #000, inset 0 0 0 4px #fff, inset 0 0 0 8px #E91E8C' }}
-    >
-      <ShieldCheck size={28} strokeWidth={3} className="text-[#E91E8C] mb-1" />
-      <div className="text-[10px] font-black tracking-[0.15em] leading-tight text-black uppercase">
-        {title.split(' ').slice(0, 2).join(' ')}<br />{title.split(' ').slice(2).join(' ')}
-      </div>
-      <div className="text-[8px] font-black tracking-widest text-[#E91E8C] mt-1">{'\u2605'} {locale === 'es' ? 'VERIFICADO' : 'VERIFIED'} {'\u2605'}</div>
-    </div>
-  </motion.div>
-);
 
 // ─── DOTTED DIVIDER ────────────────────────────────────────────────────────────
 
@@ -73,22 +36,22 @@ const SectionDivider = () => (
 
 // ─── FIXED BOTTOM CHECKOUT BAR ─────────────────────────────────────────────────
 
-const FixedCheckoutBar = ({ onBuy, tx }: { onBuy: () => void; tx: GuideTranslations }) => (
+const FixedCheckoutBar = ({ href, tx }: { href: string; tx: GuideTranslations }) => (
   <div className="fixed bottom-0 left-0 right-0 z-50 md:hidden border-t-4 border-black bg-[#FFED4E] shadow-[0_-4px_0px_0px_rgba(0,0,0,1)]">
     <div className="flex items-center gap-3 px-4 py-3">
       <div className="flex flex-col leading-tight">
         <span className="text-2xl font-black text-black leading-none">$49</span>
         <span className="text-[9px] font-black tracking-wider text-black/60">{tx.mobileOneTime}</span>
       </div>
-      <motion.button
+      <motion.a
         whileTap={{ scale: 0.97 }}
-        onClick={onBuy}
+        href={href}
         className="flex-1 bg-[#E91E8C] text-white font-black text-base py-3 px-4 border-3 border-black flex items-center justify-center gap-2 shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] cursor-pointer"
         style={{ borderWidth: '3px' }}
       >
         <Building2 size={18} strokeWidth={3} />
         <span>{tx.buyNow} {'\u2014'} $49</span>
-      </motion.button>
+      </motion.a>
       <div className="flex flex-col items-center text-[9px] font-black tracking-wider text-black/50 leading-tight">
         <Lock size={14} strokeWidth={3} className="text-black/40 mb-0.5" />
         <span>{tx.mobileSecure}</span>
@@ -100,7 +63,7 @@ const FixedCheckoutBar = ({ onBuy, tx }: { onBuy: () => void; tx: GuideTranslati
 
 // ─── QUICK FACTS TABLE ─────────────────────────────────────────────────────────
 
-const QuickFactsTable = ({ s, tx }: { s: any; tx: GuideTranslations }) => (
+const QuickFactsTable = ({ s, tx }: { s: GuideView['state']; tx: GuideTranslations }) => (
   <div className="border-4 border-black bg-white shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] mb-8">
     <div className="bg-black text-[#FFED4E] px-5 py-3 flex items-center gap-2">
       <FileText size={18} strokeWidth={3} />
@@ -118,11 +81,11 @@ const QuickFactsTable = ({ s, tx }: { s: any; tx: GuideTranslations }) => (
         </tr>
         <tr className="border-b-2 border-black/10">
           <td className="px-5 py-3 font-black text-black/60">{tx.llcFee}</td>
-          <td className="px-5 py-3 font-bold text-black">${s.entities?.llc?.fee || 0}</td>
+          <td className="px-5 py-3 font-bold text-black">{money(s.entities?.llc?.fee, tx.locale)}</td>
         </tr>
         <tr className="border-b-2 border-black/10">
           <td className="px-5 py-3 font-black text-black/60">{tx.corpFee}</td>
-          <td className="px-5 py-3 font-bold text-black">${s.entities?.corporation?.fee || 0}</td>
+          <td className="px-5 py-3 font-bold text-black">{money(s.entities?.corporation?.fee, tx.locale)}</td>
         </tr>
         <tr className="border-b-2 border-black/10">
           <td className="px-5 py-3 font-black text-black/60">{tx.taxClearance}</td>
@@ -152,33 +115,14 @@ const QuickFactsTable = ({ s, tx }: { s: any; tx: GuideTranslations }) => (
 // ─── MAIN COMPONENT ────────────────────────────────────────────────────────────
 
 export const StateGuidePage = ({
-  state: s,
-  allStates,
+  view,
   translations: tx,
-  baseUrl,
   guidesBasePath,
   statesBasePath,
   alternateLangUrl,
 }: StateGuidePageProps) => {
-  const guideContents = buildGuideContents(s, tx.locale);
-  const difficultyScale = buildDifficultyScale(s, allStates, tx.locale);
-  const costCategories = buildCostCategories(s, tx.locale);
-  const { pros, cons } = deriveStateTraits(s, tx.locale);
-  const relatedStates = getRelatedStates(s.code, 6);
-  const guideCheckoutUrl = 'https://buy.stripe.com/14A00jdmt51r6xFfh2co007';
-  const handleBuy = () => {
-    window.datafast?.('guide_checkout_started', {
-      page_path: window.location.pathname,
-      page_type: 'paid_guide_sales',
-      locale: tx.locale,
-      state: s.slug,
-      product: 'state_guide',
-    });
-
-    window.setTimeout(() => {
-      window.location.href = guideCheckoutUrl;
-    }, CHECKOUT_NAVIGATION_DELAY_MS);
-  };
+  const { state: s, guideContents, difficultyScale, costCategories, pros, cons, relatedStates, guideCheckoutUrl } = view;
+  const home = tx.locale === 'es' ? '/es/' : '/';
 
   const rep = (template: string) =>
     template.replace(/\{state\}/g, s.name).replace(/\{agency\}/g, s.agency);
@@ -190,7 +134,7 @@ export const StateGuidePage = ({
       <header className="border-b-4 border-black bg-[#FFED4E] sticky top-0 z-40">
         <div className="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <a href={guidesBasePath} className="bg-black text-[#FFED4E] px-3 py-1 border-2 border-black no-underline">
+            <a href={home} className="bg-black text-[#FFED4E] px-3 py-1 border-2 border-black no-underline">
               <span className="font-black text-xl md:text-2xl tracking-tight" style={{ fontFamily: 'Georgia, serif' }}>
                 {tx.brandName}
               </span>
@@ -200,7 +144,7 @@ export const StateGuidePage = ({
             </span>
           </div>
           <div className="flex items-center gap-2">
-            <a href={`${statesBasePath}/${s.slug}`} className="hidden sm:flex items-center gap-1.5 border-2 border-black bg-white px-3 py-1 text-xs font-black text-black no-underline hover:bg-black/5">
+            <a href={`${statesBasePath}/${s.slug}/`} className="hidden sm:flex items-center gap-1.5 border-2 border-black bg-white px-3 py-1 text-xs font-black text-black no-underline hover:bg-black/5">
               {tx.viewFreeGuide}
             </a>
             <div className="hidden sm:flex items-center gap-1.5 border-2 border-black bg-white px-3 py-1">
@@ -208,20 +152,20 @@ export const StateGuidePage = ({
               <span className="font-black text-sm text-[#E91E8C]">$49</span>
               <span className="text-[10px] font-black text-black/50 tracking-wider">{tx.mobileOneTime}</span>
             </div>
-            <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }} onClick={handleBuy}
+            <motion.a whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.97 }} href={guideCheckoutUrl}
               className="bg-[#E91E8C] text-white font-black text-sm px-4 py-2 border-2 border-black flex items-center gap-1.5 cursor-pointer">
               <span>{tx.buyNow}</span>
               <span className="font-black">$49</span>
-            </motion.button>
+            </motion.a>
           </div>
         </div>
         {/* Breadcrumb */}
         <div className="max-w-4xl mx-auto px-4 pb-2 flex items-center gap-1 text-[10px] font-bold text-black/40">
-          <a href="/" className="hover:text-black no-underline text-black/40">{tx.locale === 'es' ? 'Inicio' : 'Home'}</a>
+          <a href={home} className="hover:text-black no-underline text-black/40">{tx.locale === 'es' ? 'Inicio' : 'Home'}</a>
           <ChevronRight size={10} />
-          <a href={statesBasePath} className="hover:text-black no-underline text-black/40">{tx.allStates.replace(' \u2192', '')}</a>
+          <a href={statesBasePath + "/"} className="hover:text-black no-underline text-black/40">{tx.allStates.replace(' \u2192', '')}</a>
           <ChevronRight size={10} />
-          <a href={`${statesBasePath}/${s.slug}`} className="hover:text-black no-underline text-black/40">{s.name}</a>
+          <a href={`${statesBasePath}/${s.slug}/`} className="hover:text-black no-underline text-black/40">{s.name}</a>
           <ChevronRight size={10} />
           <span className="text-black/60">{tx.heroProductTitle}</span>
         </div>
@@ -236,7 +180,7 @@ export const StateGuidePage = ({
           <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
             {/* Left: Main copy */}
             <div className="flex-1 text-center lg:text-left">
-              <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
+              <motion.div initial={false} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
                 <div className="inline-block bg-black text-[#FFED4E] px-3 py-1 text-xs font-black tracking-[0.25em] mb-5 uppercase">
                   {tx.heroPreBadge} {s.name}
                 </div>
@@ -275,7 +219,7 @@ export const StateGuidePage = ({
             </div>
 
             {/* Right: Product card */}
-            <motion.div initial={{ opacity: 0, rotate: 4, scale: 0.9 }} animate={{ opacity: 1, rotate: 2, scale: 1 }}
+            <motion.div initial={false} animate={{ opacity: 1, rotate: 2, scale: 1 }}
               transition={{ duration: 0.7, delay: 0.2 }} className="flex-shrink-0 w-full max-w-xs">
               <div className="border-4 border-black bg-[#E91E8C] p-1.5 shadow-[10px_10px_0px_0px_rgba(0,0,0,1)]">
                 <div className="border-2 border-black bg-black text-[#FFED4E] p-6 text-center">
@@ -292,13 +236,13 @@ export const StateGuidePage = ({
                     <span className="text-4xl font-black text-[#FFED4E]">$49</span>
                   </div>
                   <div className="text-xs font-black tracking-widest text-[#FFED4E]/60 mb-4">{tx.heroPriceOneTime}</div>
-                  <motion.button whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }} onClick={handleBuy}
+                  <motion.a whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }} href={guideCheckoutUrl}
                     className="w-full bg-[#FFED4E] text-black font-black text-base py-3 px-4 border-3 border-[#FFED4E] flex items-center justify-center gap-2 shadow-[3px_3px_0px_0px_rgba(255,237,78,0.4)] hover:bg-white transition-colors cursor-pointer"
                     style={{ borderWidth: '3px', borderColor: '#FFED4E' }}>
                     <FileText size={18} strokeWidth={3} />
-                    <span>{tx.heroInstantAccess}</span>
+                    <span>{tx.buyNow}</span>
                     <ArrowRight size={16} strokeWidth={3} />
-                  </motion.button>
+                  </motion.a>
                   <div className="flex items-center justify-center gap-1.5 mt-3">
                     <Lock size={12} strokeWidth={3} className="text-[#FFED4E]/50" />
                     <span className="text-[10px] font-black tracking-wider text-[#FFED4E]/50">{tx.heroSecureCheckout}</span>
@@ -314,6 +258,7 @@ export const StateGuidePage = ({
       {/* ── QUICK FACTS ─────────────────────────────────────────────────── */}
       <section className="border-b-4 border-black bg-white" id="facts">
         <div className="max-w-4xl mx-auto px-4 py-12">
+          <p className="mb-4 text-sm">{s.freshness}</p>
           <QuickFactsTable s={s} tx={tx} />
 
           {/* Official form links */}
@@ -365,7 +310,7 @@ export const StateGuidePage = ({
             </div>
             <div className="divide-y-2 divide-black/10">
               {guideContents.map((item, i) => (
-                <motion.div key={item.text} initial={{ opacity: 0, x: -16 }} whileInView={{ opacity: 1, x: 0 }}
+                <motion.div key={item.text} initial={false} whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }} transition={{ delay: i * 0.05 }}
                   className="flex items-start gap-3 px-5 py-4 hover:bg-[#FFED4E]/20 transition-colors">
                   <div className="w-7 h-7 flex-shrink-0 flex items-center justify-center border-2 border-black font-black text-xs text-white mt-0.5"
@@ -407,14 +352,14 @@ export const StateGuidePage = ({
             </div>
             <div className="p-5 space-y-4">
               {difficultyScale.map((row, i) => (
-                <motion.div key={row.state} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }}
+                <motion.div key={row.state} initial={false} whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }} transition={{ delay: i * 0.1 }}>
                   <div className="flex items-center gap-3 mb-1.5">
                     <div className="w-28 flex-shrink-0">
                       {row.slug === s.slug ? (
                         <span className="font-black text-sm text-[#E91E8C]">{'\u25B6'} {row.state}</span>
                       ) : (
-                        <a href={`${guidesBasePath}/${row.slug}`} className="font-black text-sm text-black hover:text-[#E91E8C] no-underline">
+                        <a href={`${guidesBasePath}/${row.slug}/`} className="font-black text-sm text-black hover:text-[#E91E8C] no-underline">
                           {row.state}
                         </a>
                       )}
@@ -458,7 +403,7 @@ export const StateGuidePage = ({
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             {costCategories.map((cat, i) => (
-              <motion.div key={cat.name} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
+              <motion.div key={cat.name} initial={false} whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }} transition={{ delay: i * 0.1 }}>
                 <div className="border-4 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]" style={{ backgroundColor: cat.color }}>
                   <div className="border-b-2 border-black px-4 py-2 flex items-center gap-2">
@@ -497,7 +442,7 @@ export const StateGuidePage = ({
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            <motion.div initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
+            <motion.div initial={false} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
               <div className="border-4 border-black bg-[#2D8E3B] p-1 shadow-[5px_5px_0px_0px_rgba(0,0,0,1)] h-full">
                 <div className="border-2 border-black bg-amber-50 p-5 h-full">
                   <div className="flex items-center gap-2 mb-4">
@@ -515,7 +460,7 @@ export const StateGuidePage = ({
               </div>
             </motion.div>
 
-            <motion.div initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
+            <motion.div initial={false} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
               <div className="border-4 border-black bg-[#E91E8C] p-1 shadow-[5px_5px_0px_0px_rgba(0,0,0,1)] h-full">
                 <div className="border-2 border-black bg-amber-50 p-5 h-full">
                   <div className="flex items-center gap-2 mb-4">
@@ -540,24 +485,6 @@ export const StateGuidePage = ({
         </div>
       </section>
 
-      {/* ── URGENCY ─────────────────────────────────────────────────────── */}
-      <section className="border-b-4 border-black bg-black text-[#FFED4E]">
-        <div className="max-w-4xl mx-auto px-4 py-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            {tx.urgencyItems.map((item, i) => {
-              const Icon = [TrendingDown, Award, AlertTriangle][i] || AlertTriangle;
-              return (
-                <motion.div key={item.label} initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }} transition={{ delay: i * 0.1 }} className="flex items-center gap-3">
-                  <Icon size={24} strokeWidth={2.5} className="text-[#E91E8C] flex-shrink-0" />
-                  <span className="font-bold text-sm text-[#FFED4E]/80 leading-tight">{item.label}</span>
-                </motion.div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
       {/* ── RELATED STATES ──────────────────────────────────────────────── */}
       <section className="border-b-4 border-black bg-white" id="related">
         <div className="max-w-4xl mx-auto px-4 py-12">
@@ -568,7 +495,7 @@ export const StateGuidePage = ({
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3">
             {relatedStates.map(rs => (
-              <a key={rs.code} href={`${guidesBasePath}/${rs.slug}`}
+              <a key={rs.code} href={`${guidesBasePath}/${rs.slug}/`}
                 className="border-4 border-black bg-[#FFED4E] p-3 text-center no-underline hover:bg-[#E91E8C] hover:text-white transition-colors shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] group">
                 <div className="text-2xl font-black text-black group-hover:text-white">{rs.code}</div>
                 <div className="text-xs font-black text-black/60 group-hover:text-white/80 mt-1">{rs.name}</div>
@@ -577,7 +504,7 @@ export const StateGuidePage = ({
             ))}
           </div>
           <div className="text-center mt-6">
-            <a href={statesBasePath} className="inline-flex items-center gap-2 border-2 border-black bg-black text-[#FFED4E] px-6 py-2 font-black text-sm no-underline hover:bg-[#E91E8C] hover:border-[#E91E8C]">
+            <a href={statesBasePath + "/"} className="inline-flex items-center gap-2 border-2 border-black bg-black text-[#FFED4E] px-6 py-2 font-black text-sm no-underline hover:bg-[#E91E8C] hover:border-[#E91E8C]">
               {tx.allStates}
             </a>
           </div>
@@ -587,7 +514,7 @@ export const StateGuidePage = ({
       {/* ── BIG CTA ─────────────────────────────────────────────────────── */}
       <section className="border-b-4 border-black bg-[#FFED4E]" id="buy">
         <div className="max-w-3xl mx-auto px-4 py-16 text-center">
-          <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
+          <motion.div initial={false} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
             <div className="text-xs font-black tracking-[0.3em] text-black/50 mb-3 uppercase">{tx.ctaPreTitle}</div>
             <h2 className="text-4xl md:text-6xl font-black text-black leading-[0.9] mb-5" style={{ fontFamily: 'Arial Black, Arial, sans-serif' }}>
               {tx.ctaTitleLine1}<br />
@@ -599,33 +526,17 @@ export const StateGuidePage = ({
               <div className="mt-2 text-xs font-black tracking-widest text-black/50">{tx.heroPriceOneTime}</div>
             </div>
 
-            <div className="border-4 border-black bg-white p-6 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] mb-6">
-              <div className="flex flex-col sm:flex-row items-center gap-6 justify-center">
-                <GuaranteeStamp title={tx.ctaGuaranteeTitle} locale={tx.locale} />
-                <div className="text-left max-w-xs">
-                  <h3 className="font-black text-lg text-black mb-2">{tx.ctaGuaranteeTitle}</h3>
-                  <p className="text-sm font-bold text-black/60 italic leading-relaxed">{tx.ctaGuaranteeText}</p>
-                </div>
-              </div>
-            </div>
-
-            <motion.button whileHover={{ scale: 1.04, y: -2 }} whileTap={{ scale: 0.97 }} onClick={handleBuy}
+            <motion.a whileHover={{ scale: 1.04, y: -2 }} whileTap={{ scale: 0.97 }} href={guideCheckoutUrl}
               className="w-full max-w-md mx-auto bg-[#E91E8C] text-white font-black text-xl md:text-2xl py-5 px-8 border-4 border-black flex items-center justify-center gap-3 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] transition-shadow cursor-pointer"
               style={{ fontFamily: 'Arial Black, Arial, sans-serif' }}>
               <Building2 size={26} strokeWidth={3} />
               <span>{tx.ctaBuyButton}</span>
               <ArrowRight size={22} strokeWidth={3} />
-            </motion.button>
+            </motion.a>
 
             <div className="flex items-center justify-center gap-6 mt-5">
               <div className="flex items-center gap-1.5 text-xs font-black text-black/50">
                 <Lock size={14} strokeWidth={3} /><span>{tx.ctaSecure}</span>
-              </div>
-              <div className="flex items-center gap-1.5 text-xs font-black text-black/50">
-                <FileText size={14} strokeWidth={3} /><span>{tx.ctaInstant}</span>
-              </div>
-              <div className="flex items-center gap-1.5 text-xs font-black text-black/50">
-                <ShieldCheck size={14} strokeWidth={3} /><span>{tx.ctaGuarantee}</span>
               </div>
             </div>
 
@@ -638,7 +549,7 @@ export const StateGuidePage = ({
       <footer className="bg-black text-[#FFED4E] border-t-4 border-[#FFED4E]">
         <div className="max-w-4xl mx-auto px-4 py-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 mb-6">
-            <a href={guidesBasePath} className="bg-[#FFED4E] text-black inline-block px-3 py-1 border border-[#FFED4E] no-underline">
+            <a href={home} className="bg-[#FFED4E] text-black inline-block px-3 py-1 border border-[#FFED4E] no-underline">
               <span className="font-black text-xl">{tx.brandName}</span>
             </a>
             <div className="text-center">
@@ -646,8 +557,8 @@ export const StateGuidePage = ({
               <div className="text-xs font-bold text-[#FFED4E]/40">{tx.footerRights}</div>
             </div>
             <div className="flex items-center gap-4">
-              {[tx.footerTerms, tx.footerPrivacy, tx.footerRefunds].map((item, linkIndex) => (
-                <a key={item} href={`${guidesBasePath.startsWith('/es/') ? '/es' : ''}/${['terms', 'privacy', 'disclaimer'][linkIndex]}`}
+              {[tx.footerTerms, tx.footerPrivacy, tx.footerDisclaimer].map((item, linkIndex) => (
+                <a key={item} href={`${guidesBasePath.startsWith('/es/') ? '/es' : ''}/${['terms', 'privacy', 'disclaimer'][linkIndex]}/`}
                   className="text-xs font-black text-[#FFED4E]/50 hover:text-[#FFED4E] transition-colors no-underline">
                   {item}
                 </a>
@@ -656,7 +567,7 @@ export const StateGuidePage = ({
           </div>
 
           <div className="mb-6 flex flex-wrap justify-center gap-4 text-xs font-bold">
-            <a href={`${guidesBasePath.startsWith('/es/') ? '/es' : ''}/privacy#posthog-choice`} className="text-[#FFED4E] underline underline-offset-4">
+            <a href={`${guidesBasePath.startsWith('/es/') ? '/es' : ''}/privacy/#posthog-choice`} className="text-[#FFED4E] underline underline-offset-4">
               {guidesBasePath.startsWith('/es/') ? 'Preferencias de analítica' : 'Analytics choices'}
             </a>
             <a href="mailto:apollostreetcompany@gmail.com" className="text-[#FFED4E] underline underline-offset-4">
@@ -671,12 +582,12 @@ export const StateGuidePage = ({
             </div>
             <div className="flex flex-wrap gap-2">
               {relatedStates.map(rs => (
-                <a key={rs.code} href={`${guidesBasePath}/${rs.slug}`}
+                <a key={rs.code} href={`${guidesBasePath}/${rs.slug}/`}
                   className="text-[10px] font-bold text-[#FFED4E]/40 hover:text-[#FFED4E] no-underline">
                   {rs.name}
                 </a>
               ))}
-              <a href={statesBasePath} className="text-[10px] font-bold text-[#E91E8C] hover:text-[#FFED4E] no-underline">
+              <a href={statesBasePath + "/"} className="text-[10px] font-bold text-[#E91E8C] hover:text-[#FFED4E] no-underline">
                 {tx.allStates}
               </a>
             </div>
@@ -707,7 +618,7 @@ export const StateGuidePage = ({
       </footer>
 
       {/* ── FIXED MOBILE BAR ────────────────────────────────────────────── */}
-      <FixedCheckoutBar onBuy={handleBuy} tx={tx} />
+      <FixedCheckoutBar href={guideCheckoutUrl} tx={tx} />
     </div>
   );
 };

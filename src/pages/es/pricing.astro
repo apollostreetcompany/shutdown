@@ -1,13 +1,10 @@
 ---
 import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
-const siteUrl = 'https://shutdownassistant.com';
 ---
 
 <BaseLayoutES
   title="Precios"
   description="Precios transparentes para guías y servicios de cierre de negocios. Guías gratuitas por estado, guías detalladas por $49, o servicio completo de cierre por $1,000."
-  canonical={`${siteUrl}/es/pricing`}
-  alternateUrl={`${siteUrl}/pricing`}
 >
   <section class="px-4 py-16">
     <div class="mx-auto max-w-5xl">
@@ -37,7 +34,7 @@ const siteUrl = 'https://shutdownassistant.com';
             ))}
           </ul>
           <a
-            href="/es/states"
+            href="/es/states/"
             class="block rounded-lg border-2 border-slate-200 px-4 py-3 text-center text-sm font-bold text-slate-700 hover:border-slate-400"
           >
             Ver Guías Gratuitas
@@ -46,9 +43,6 @@ const siteUrl = 'https://shutdownassistant.com';
 
         <!-- Detailed Guide - Highlighted -->
         <div class="relative rounded-2xl border-2 border-red-600 bg-white p-8 shadow-lg">
-          <div class="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-red-600 px-4 py-1 text-xs font-bold text-white">
-            Más Popular
-          </div>
           <h2 class="mb-1 text-xl font-bold text-slate-900">Guía Detallada por Estado</h2>
           <div class="mb-4 text-4xl font-bold text-slate-900">$49</div>
           <p class="mb-6 text-sm text-slate-500">Todo lo que necesitas para cerrar en tu estado.</p>
@@ -104,7 +98,7 @@ const siteUrl = 'https://shutdownassistant.com';
             ))}
           </ul>
           <a
-            href="/es/shutdown-agent"
+            href="/es/shutdown-agent/"
             class="block rounded-lg border-2 border-slate-900 bg-slate-900 px-4 py-3 text-center text-sm font-bold text-white hover:bg-slate-800"
           >
             Iniciar Cierre
@@ -119,7 +113,6 @@ const siteUrl = 'https://shutdownassistant.com';
         <div class="mb-4">
           <span class="text-4xl font-bold text-slate-900">$99</span>
           <span class="text-sm text-slate-500"> pago único</span>
-          <span class="ml-2 text-sm text-slate-400 line-through">$2,450 si se compran por separado</span>
         </div>
         <a href="https://buy.stripe.com/9B67sLdmtbpPg8fgl6co008" class="inline-block rounded-lg bg-slate-900 px-8 py-3 text-sm font-bold text-white hover:bg-slate-800">
           Obtener las 50 Guías Estatales

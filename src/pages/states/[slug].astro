@@ -1,31 +1,30 @@
 ---
+import { money } from '../../lib/data/money';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import stateData from '../../../data/states/index.json';
+import { stateView, stateData } from '../../lib/data/state-view';
 
 export function getStaticPaths() {
-  return Object.values(stateData).map((s: any) => ({
+  return Object.values(stateData).map((s) => ({
     params: { slug: s.slug },
-    props: { state: s },
+    props: { code: s.code },
   }));
 }
 
-const { state } = Astro.props;
-const s = state as any;
-const alternateEsUrl = `/es/states/${s.slug}`;
+const { code } = Astro.props;
+const s = stateView(code, 'en');
 ---
 
 <BaseLayout
   title={`How to Shut Down a Business in ${s.name}`}
   description={`Complete guide to dissolving your LLC, corporation, or other business entity in ${s.name}. Forms, fees, timeline, and step-by-step process from the ${s.agency}.`}
   locale="en"
-  alternateUrl={alternateEsUrl}
 >
   <!-- Breadcrumb -->
   <div class="border-b border-slate-200 bg-white px-4 py-3">
     <div class="mx-auto max-w-4xl text-sm text-slate-500">
       <a href="/" class="hover:text-slate-900">Home</a>
       <span class="mx-2">/</span>
-      <a href="/states" class="hover:text-slate-900">States</a>
+      <a href="/states/" class="hover:text-slate-900">States</a>
       <span class="mx-2">/</span>
       <span class="text-slate-900">{s.name}</span>
     </div>
@@ -52,6 +51,7 @@ const alternateEsUrl = `/es/states/${s.slug}`;
         <p class="text-lg text-slate-500">
           Complete guide to dissolving your business entity with the {s.agency}.
         </p>
+        <p class="mt-2 text-sm text-slate-600">{s.freshness}</p>
       </div>
 
       <!-- AI Answer Block -->
@@ -59,7 +59,7 @@ const alternateEsUrl = `/es/states/${s.slug}`;
         <p class="mb-1 text-xs font-medium uppercase tracking-wider text-blue-600">Quick Answer</p>
         <p class="text-sm text-slate-700">
           To dissolve a business in {s.name}, file {s.entities?.llc?.formName || 'dissolution paperwork'} with the {s.agency}.
-          The LLC filing fee is ${s.entities?.llc?.fee || '—'} and corporation fee is ${s.entities?.corporation?.fee || '—'}.
+          The LLC filing fee is {money(s.entities?.llc?.fee)} and corporation fee is {money(s.entities?.corporation?.fee)}.
           {s.tax?.clearanceRequired ? `${s.name} requires tax clearance from the ${s.tax.taxAgency} before dissolution.` : `${s.name} does not require tax clearance before filing.`}
           Standard processing takes {s.timeline?.standardProcessingDays || 'varies'}.
         </p>
@@ -82,11 +82,11 @@ const alternateEsUrl = `/es/states/${s.slug}`;
             </tr>
             <tr class="border-b border-slate-100">
               <td class="px-6 py-3 font-medium text-slate-600">LLC Dissolution Fee</td>
-              <td class="px-6 py-3 text-slate-900">${s.entities?.llc?.fee || '—'}</td>
+              <td class="px-6 py-3 text-slate-900">{money(s.entities?.llc?.fee)}</td>
             </tr>
             <tr class="border-b border-slate-100">
               <td class="px-6 py-3 font-medium text-slate-600">Corporation Dissolution Fee</td>
-              <td class="px-6 py-3 text-slate-900">${s.entities?.corporation?.fee || '—'}</td>
+              <td class="px-6 py-3 text-slate-900">{money(s.entities?.corporation?.fee)}</td>
             </tr>
             <tr class="border-b border-slate-100">
               <td class="px-6 py-3 font-medium text-slate-600">Tax Clearance Required</td>
@@ -120,7 +120,7 @@ const alternateEsUrl = `/es/states/${s.slug}`;
               </div>
               <div class="rounded-lg bg-slate-50 p-3 text-center">
                 <div class="text-xs text-slate-500">Fee</div>
-                <div class="text-sm font-bold text-slate-900">${s.entities.llc.fee}</div>
+                <div class="text-sm font-bold text-slate-900">{money(s.entities.llc.fee)}</div>
               </div>
               <div class="rounded-lg bg-slate-50 p-3 text-center">
                 <div class="text-xs text-slate-500">Online</div>
@@ -163,7 +163,7 @@ const alternateEsUrl = `/es/states/${s.slug}`;
               </div>
               <div class="rounded-lg bg-slate-50 p-3 text-center">
                 <div class="text-xs text-slate-500">Fee</div>
-                <div class="text-sm font-bold text-slate-900">${s.entities.corporation.fee}</div>
+                <div class="text-sm font-bold text-slate-900">{money(s.entities.corporation.fee)}</div>
               </div>
               <div class="rounded-lg bg-slate-50 p-3 text-center">
                 <div class="text-xs text-slate-500">Online</div>
@@ -279,38 +279,15 @@ const alternateEsUrl = `/es/states/${s.slug}`;
         <h2 class="mb-2 text-2xl font-bold">Need Help Shutting Down in {s.name}?</h2>
         <p class="mb-6 text-red-100">Get the detailed guide with templates and step-by-step form instructions, or let our agent handle everything.</p>
         <div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <a href="/pricing" class="rounded-lg bg-white px-6 py-3 text-sm font-bold text-red-600 hover:bg-red-50">
+          <a href={`/guides/${s.slug}/`} class="rounded-lg bg-white px-6 py-3 text-sm font-bold text-red-600 hover:bg-red-50">
             Detailed Guide — $49
           </a>
-          <a href="/shutdown-agent" class="rounded-lg border-2 border-white px-6 py-3 text-sm font-bold text-white hover:bg-white/10">
+          <a href="/shutdown-agent/" class="rounded-lg border-2 border-white px-6 py-3 text-sm font-bold text-white hover:bg-white/10">
             Shutdown Agent — $1,000
           </a>
         </div>
       </div>
 
-      <!-- Disclaimer -->
-      <p class="mt-8 text-center text-xs text-slate-400">
-        This guide is for informational purposes only and does not constitute legal advice. Information is sourced from official state websites and was last verified in 2026. Always confirm current requirements directly with the {s.agency}. Consult an attorney for advice specific to your situation.
-      </p>
     </div>
   </article>
-
-  <!-- JSON-LD for this state -->
-  <script type="application/ld+json" set:html={JSON.stringify({
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    "name": `How to Shut Down a Business in ${s.name}`,
-    "description": `Step-by-step guide to dissolving an LLC, corporation, or other business entity in ${s.name}.`,
-    "totalTime": s.timeline?.standardProcessingDays || "P30D",
-    "estimatedCost": {
-      "@type": "MonetaryAmount",
-      "currency": "USD",
-      "value": s.entities?.llc?.fee || 0
-    },
-    "step": (s.entities?.llc?.steps || []).map((step: string, i: number) => ({
-      "@type": "HowToStep",
-      "position": i + 1,
-      "text": step
-    }))
-  })} />
 </BaseLayout>
