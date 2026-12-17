@@ -1,0 +1,60 @@
+// SA-14. Run against a local Pages preview with Playwright available on NODE_PATH.
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+import { readFileSync } from 'node:fs';
+
+const { chromium } = createRequire(import.meta.url)('playwright');
+const origin = new URL(process.argv[2] || 'http://localhost:4198').origin;
+assert.equal(new URL(origin).hostname, 'localhost');
+const rows = JSON.parse(readFileSync('data/states/index.json'));
+const codes = ['CA', 'DE', 'TX', 'NY', 'FL', 'IL', 'NJ', 'WA', 'GA', 'WY', 'MO'];
+const routes = ['', 'states/', 'pricing/', 'shutdown-agent/',
+  ...codes.flatMap(code => ['states/', 'guides/'].map(dir => dir + rows[code].slug + '/'))];
+const browser = await chromium.launch({ channel: 'chrome', headless: true });
+const errors = [];
+let checks = 0;
+try {
+  for (const route of ['/growth', '/zzz-not-a-page']) {
+    const result = await fetch(origin + route, { redirect: 'manual' });
+    assert.equal(result.status, 404, route);
+    assert.match(await result.text(), /Page not found/);
+  }
+  for (const prefix of ['/', '/es/']) {
+    const page = await browser.newPage({ javaScriptEnabled: false });
+    await page.route('**/*', route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
+    await page.goto(origin + prefix);
+    await page.locator(`a[href="${prefix}states/california/"]`).first().click();
+    await page.locator(`a[href="${prefix}guides/california/"]`).first().click();
+    const expected = 'https://buy.stripe.com/14A00jdmt51r6xFfh2co007?client_reference_id=CA-' + (prefix === '/' ? 'en' : 'es');
+    const buy = page.locator('header a[href^="https://buy.stripe.com/"]');
+    assert.ok(await buy.isVisible());
+    assert.equal(await buy.getAttribute('href'), expected);
+    await page.close();
+  }
+  console.log('Verified both 404 responses and English/Spanish home → California → guide → Stripe href with JS disabled.');
+  for (const width of [390, 1280]) {
+    const page = await browser.newPage({ viewport: { width, height: 844 } });
+    page.on('pageerror', e => errors.push(e.message));
+    await page.route('**/*', route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
+    for (const prefix of ['/', '/es/']) {
+      for (const route of routes) {
+        const path = prefix + route;
+        const result = await page.goto(origin + path);
+        assert.equal(result.status(), 200, path);
+        assert.equal(page.url(), origin + path);
+        if (route.startsWith('guides/')) await page.waitForSelector('astro-island:not([ssr])');
+        const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+        if (overflow) errors.push(`${width} ${path} overflow ${overflow}px`);
+        if (process.env.SCREENSHOTS && ['states/california/', 'guides/missouri/', 'pricing/'].includes(route)) {
+          await page.screenshot({ path: process.env.SCREENSHOTS + '/' + width + path.replaceAll('/', '-') + '.png' });
+        }
+        checks++;
+      }
+    }
+    await page.close();
+  }
+  console.log(`${checks} viewport checks at 390 and 1280px`);
+  assert.deepEqual(errors, []);
+} finally {
+  await browser.close();
+}

@@ -60,7 +60,7 @@ for (const code of ALL_CODES) {
 if (missing.length > 0) {
   console.log(`\n⚠ Missing states (${missing.length}): ${missing.join(', ')}`);
 } else {
-  console.log('\n✓ All 50 states present');
+  console.log(`\n✓ All states present${registry.DC ? ' plus DC' : ''}.`);
 }
 
 // Check data completeness

@@ -1,0 +1,172 @@
+// Server-only. Import types with "import type" from hydrated components.
+import registry from '../../../data/states/index.json';
+import offers from '../../../data/offers.json';
+import { buildDifficultyScale, buildCostCategories, buildGuideContents, deriveStateTraits, getRelatedStates } from '../guide-helpers';
+
+export type Locale = 'en' | 'es';
+export type FilingChannel = 'online_only' | 'mail_only' | 'online_or_mail' | 'in_person' | 'mail_or_in_person';
+export interface TaxGate {
+  type: 'certificate_before_filing' | 'consent_with_filing' | 'taxes_current_no_certificate' | 'none';
+  agency: string | null;
+  form: string | null;
+  typicalWait: string | null;
+}
+export interface Fee { amount: number | null; basis: string; sourceId: string }
+interface Entity {
+  onlineFiling: boolean;
+  onlineFilingUrl: string | null;
+  notes: string | null;
+  formName: string;
+  formNumber: string | null;
+  formUrl: string | null;
+  portalUrl?: string;
+  portalInstruction?: string;
+  steps: string[];
+}
+export interface Filing extends Entity {
+  fee: Fee;
+  shortFormFee?: Fee;
+  taxGate: TaxGate;
+  sourceIds: string[];
+  fieldTraps: string[];
+}
+export interface Trap {
+  id: string;
+  title: string;
+  description: string;
+  amount: number | null;
+  deadline: string | null;
+  formula: string | null;
+  inputs: string[];
+  derived?: { formula: string; inputs: Record<string, number> };
+  sourceIds: string[];
+}
+interface DirectoryEntry {
+  code: string;
+  name: string;
+  slug: string;
+  website: string;
+  agency: string;
+  agencyAbbr: string | null;
+  onlinePortal: string | null;
+  phone: string | null;
+  email: string | null;
+  address: string | null;
+  tax: {
+    clearanceRequired: boolean; finalReturnRequired: boolean; taxAgency: string;
+    taxAgencyUrl: string | null; taxAgencyPhone: string | null; notes: string | null;
+  };
+  timeline: {
+    standardProcessingDays: string; expeditedAvailable: boolean;
+    expeditedProcessingDays: string | null; expeditedFee: number | null;
+  };
+  requirements: {
+    publicationRequired: boolean; publicationDetails: string | null;
+    creditorNotification: string; employeeNotification: string; windingUpPeriod: string | null;
+    boardOrMemberApproval: string; registeredAgentNotes: string;
+  };
+}
+interface Spanish {
+  llc_steps: string[]; corp_steps: string[]; llc_notes: string | null; corp_notes: string | null;
+  tax_notes: string | null; publicationDetails?: string | null; creditorNotification: string;
+  employeeNotification: string; boardOrMemberApproval: string; windingUpPeriod: string | null;
+  registeredAgentNotes: string;
+}
+
+export interface WaveState extends DirectoryEntry {
+  schemaVersion: 2;
+  requirements: DirectoryEntry['requirements'] & {
+    creditorNoticePeriod: string | null; warnAct: string; registeredAgentCutoff: string; localPermitsAndDBA: string;
+  };
+  officialHosts: string[];
+  filingChannel: FilingChannel;
+  entities: Record<'llc' | 'corporation' | 'foreignEntity' | 'nonprofit', Filing>;
+  taxAccounts: Record<'incomeFranchise' | 'salesTax' | 'payrollWithholding' | 'unemploymentSUTA', string> & { sourceIds: string[] };
+  expedite: { tier: string; fee: number | null; turnaround: string; sourceId: string }[];
+  stateTraps: Trap[];
+  sources: { id: string; agency: string; title: string; url: string; retrievedAt: string; httpStatus: 200; sha256: string; snapshot: string; quote: string; coversFields: string[] }[];
+  provenance: { waveId: string; lastVerified: string; oldestFactDate: string; verificationMethod: string };
+  es: Spanish & {
+    stateTraps: Trap[]; standardProcessingDays: string;
+    taxAccounts: WaveState['taxAccounts']; expedite: WaveState['expedite'];
+  };
+}
+
+interface Legacy extends DirectoryEntry {
+  es: Partial<Spanish>;
+  entities: Record<'llc' | 'corporation', Entity & { fee: number | null }>;
+}
+type Input = Legacy | WaveState;
+
+function normalize(row: Input) {
+  const { llc, corporation } = row.entities;
+  const amount = (fee: Fee | number | null) => typeof fee === 'number' || fee == null ? fee : fee.amount;
+  return {
+    code: row.code, name: row.name, slug: row.slug, website: row.website,
+    agency: row.agency, agencyAbbr: row.agencyAbbr, onlinePortal: row.onlinePortal,
+    phone: row.phone, email: row.email, address: row.address,
+    entities: {
+      llc: { ...llc, fee: amount(llc.fee) },
+      corporation: { ...corporation, fee: amount(corporation.fee) },
+    },
+    tax: row.tax, timeline: row.timeline, requirements: row.requirements, es: row.es,
+  };
+}
+
+// JSON widens string enums to string. The content gate checks them before promotion.
+const rows = registry as Record<string, Input>;
+export const stateData = Object.fromEntries(Object.entries(rows).map(([code, row]) => [code, normalize(row)]));
+export const states = Object.values(stateData).sort((a, b) => a.name.localeCompare(b.name));
+export const formLinkCount = states.reduce((n, s) =>
+  n + Object.values(s.entities).filter(entity => entity.formUrl).length, 0);
+
+const fees = states.flatMap(s => Object.values(s.entities).map(e => e.fee)).filter((n): n is number => n !== null);
+export const feeRange = fees.length ? [Math.min(...fees), Math.max(...fees)] : [];
+export const clearanceCount = states.filter(s => s.tax.clearanceRequired).length;
+
+export function stateView(code: string, locale: Locale = 'en') {
+  const row = rows[code];
+  if (!row) throw new Error('Unknown jurisdiction ' + code);
+  const v2 = 'schemaVersion' in row && row.schemaVersion === 2 ? row : null;
+  const oldest = v2?.provenance.oldestFactDate ?? null;
+  const spanish = locale === 'es';
+  const localized = spanish && v2 ? v2.es : v2;
+  const state = stateData[code];
+  return {
+    ...state, locale,
+    timeline: { ...state.timeline, standardProcessingDays: spanish && v2
+      ? v2.es.standardProcessingDays : state.timeline.standardProcessingDays },
+    verifiedAt: oldest,
+    freshness: oldest
+      ? (spanish ? 'Datos verificados al ' : 'Verified as of ') + oldest
+      : spanish ? 'Datos de abril de 2026. Revisión en curso.' : 'Collected April 2026; re-verification in progress.',
+    filings: v2?.entities ?? null,
+    filingChannel: v2?.filingChannel ?? null,
+    taxAccounts: localized?.taxAccounts ?? null,
+    expedite: localized?.expedite ?? [],
+    stateTraps: localized?.stateTraps ?? [],
+    sources: v2?.sources.map(({ id, url, agency, title, retrievedAt }) => ({ id, url, agency, title, retrievedAt })) ?? [],
+  };
+}
+export type StateView = ReturnType<typeof stateView>;
+
+export function guideView(s: StateView) {
+  const { locale, code, slug, name, agency, agencyAbbr, website, onlinePortal, freshness, timeline } = s;
+  const form = ({ fee, formName, formNumber, formUrl, onlineFiling }: StateView['entities']['llc' | 'corporation']) =>
+    ({ fee, formName, formNumber, formUrl, onlineFiling });
+  return {
+    state: {
+      code, slug, name, agency, agencyAbbr, website, onlinePortal, freshness,
+      timeline: { standardProcessingDays: timeline.standardProcessingDays },
+      tax: { clearanceRequired: s.tax.clearanceRequired },
+      entities: { llc: form(s.entities.llc), corporation: form(s.entities.corporation) },
+    },
+    guideCheckoutUrl: `https://buy.stripe.com/${offers.guide.id}?client_reference_id=${code}-${locale}`,
+    difficultyScale: buildDifficultyScale(s, stateData, locale),
+    guideContents: buildGuideContents(s, locale),
+    costCategories: buildCostCategories(s, locale),
+    relatedStates: getRelatedStates(code),
+    ...deriveStateTraits(s, locale),
+  };
+}
+export type GuideView = ReturnType<typeof guideView>;

@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import StateComparisonTable from '../components/StateComparisonTable';
-import stateData from '../../data/states/index.json';
+import { stateData } from '../lib/data/state-view';
 
 const states = Object.values(stateData).sort((a: any, b: any) => a.name.localeCompare(b.name));
 ---

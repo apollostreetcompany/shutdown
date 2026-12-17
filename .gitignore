@@ -4,3 +4,13 @@ dist/
 .wrangler/
 .DS_Store
 *.log
+
+# Local tools and unpublished research
+.tastelab/
+.mcp.json
+var/
+db/
+*.sqlite
+data/research-runs/
+docs/PRENTICE-TO-SHUTDOWN-SWARM-PLAN.md
+docs/FABLE-PLAN-REVIEW.md

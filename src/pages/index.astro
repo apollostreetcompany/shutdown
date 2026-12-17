@@ -1,54 +1,26 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PricingCard from '../components/PricingCard.astro';
-
-const states = [
-  { code: 'AL', name: 'Alabama', slug: 'alabama' }, { code: 'AK', name: 'Alaska', slug: 'alaska' },
-  { code: 'AZ', name: 'Arizona', slug: 'arizona' }, { code: 'AR', name: 'Arkansas', slug: 'arkansas' },
-  { code: 'CA', name: 'California', slug: 'california' }, { code: 'CO', name: 'Colorado', slug: 'colorado' },
-  { code: 'CT', name: 'Connecticut', slug: 'connecticut' }, { code: 'DE', name: 'Delaware', slug: 'delaware' },
-  { code: 'FL', name: 'Florida', slug: 'florida' }, { code: 'GA', name: 'Georgia', slug: 'georgia' },
-  { code: 'HI', name: 'Hawaii', slug: 'hawaii' }, { code: 'ID', name: 'Idaho', slug: 'idaho' },
-  { code: 'IL', name: 'Illinois', slug: 'illinois' }, { code: 'IN', name: 'Indiana', slug: 'indiana' },
-  { code: 'IA', name: 'Iowa', slug: 'iowa' }, { code: 'KS', name: 'Kansas', slug: 'kansas' },
-  { code: 'KY', name: 'Kentucky', slug: 'kentucky' }, { code: 'LA', name: 'Louisiana', slug: 'louisiana' },
-  { code: 'ME', name: 'Maine', slug: 'maine' }, { code: 'MD', name: 'Maryland', slug: 'maryland' },
-  { code: 'MA', name: 'Massachusetts', slug: 'massachusetts' }, { code: 'MI', name: 'Michigan', slug: 'michigan' },
-  { code: 'MN', name: 'Minnesota', slug: 'minnesota' }, { code: 'MS', name: 'Mississippi', slug: 'mississippi' },
-  { code: 'MO', name: 'Missouri', slug: 'missouri' }, { code: 'MT', name: 'Montana', slug: 'montana' },
-  { code: 'NE', name: 'Nebraska', slug: 'nebraska' }, { code: 'NV', name: 'Nevada', slug: 'nevada' },
-  { code: 'NH', name: 'New Hampshire', slug: 'new-hampshire' }, { code: 'NJ', name: 'New Jersey', slug: 'new-jersey' },
-  { code: 'NM', name: 'New Mexico', slug: 'new-mexico' }, { code: 'NY', name: 'New York', slug: 'new-york' },
-  { code: 'NC', name: 'North Carolina', slug: 'north-carolina' }, { code: 'ND', name: 'North Dakota', slug: 'north-dakota' },
-  { code: 'OH', name: 'Ohio', slug: 'ohio' }, { code: 'OK', name: 'Oklahoma', slug: 'oklahoma' },
-  { code: 'OR', name: 'Oregon', slug: 'oregon' }, { code: 'PA', name: 'Pennsylvania', slug: 'pennsylvania' },
-  { code: 'RI', name: 'Rhode Island', slug: 'rhode-island' }, { code: 'SC', name: 'South Carolina', slug: 'south-carolina' },
-  { code: 'SD', name: 'South Dakota', slug: 'south-dakota' }, { code: 'TN', name: 'Tennessee', slug: 'tennessee' },
-  { code: 'TX', name: 'Texas', slug: 'texas' }, { code: 'UT', name: 'Utah', slug: 'utah' },
-  { code: 'VT', name: 'Vermont', slug: 'vermont' }, { code: 'VA', name: 'Virginia', slug: 'virginia' },
-  { code: 'WA', name: 'Washington', slug: 'washington' }, { code: 'WV', name: 'West Virginia', slug: 'west-virginia' },
-  { code: 'WI', name: 'Wisconsin', slug: 'wisconsin' }, { code: 'WY', name: 'Wyoming', slug: 'wyoming' },
-];
+import { states, formLinkCount } from '../lib/data/state-view';
 ---
 
 <BaseLayout
   title="Close Your Business the Right Way"
-  description="The most comprehensive US business shutdown directory. Every state, every form, every fee, every step. Free guides for all 50 states plus full-service shutdown agent."
+  description="The most comprehensive US business shutdown directory. Every state, every form, every fee, every step. Free guides by state plus full-service shutdown agent."
   locale="en"
-  alternateUrl="/es"
 >
   <!-- Hero -->
   <section class="bg-gradient-to-br from-slate-900 via-slate-800 to-red-900 px-4 py-20 text-white">
     <div class="mx-auto max-w-4xl text-center">
       <div class="mb-4 inline-block rounded-full bg-red-600/20 px-4 py-1 text-sm font-medium text-red-300">
-        All 50 States Covered
+        {states.length} State Guides
       </div>
       <h1 class="mb-6 text-4xl font-bold leading-tight md:text-6xl">
         Shut Down Your Business<br />
         <span class="text-red-400">Without Missing a Single Step</span>
       </h1>
       <p class="mx-auto mb-8 max-w-2xl text-lg text-slate-300">
-        Every form. Every fee. Every deadline. Every state. The only shutdown guide that covers the complete dissolution process from first vote to final filing.
+        Find your state’s filing forms, fees and tax requirements. Start with a free guide or get help closing your business.
       </p>
 
       <!-- AI Answer Block -->
@@ -63,7 +35,7 @@ const states = [
         <a href="#states" class="rounded-lg bg-white px-8 py-3 text-sm font-bold text-slate-900 shadow-lg hover:bg-slate-100">
           Find Your State
         </a>
-        <a href="/shutdown-agent" class="rounded-lg border border-red-500 bg-red-600/10 px-8 py-3 text-sm font-bold text-white hover:bg-red-600/20">
+        <a href="/shutdown-agent/" class="rounded-lg border border-red-500 bg-red-600/10 px-8 py-3 text-sm font-bold text-white hover:bg-red-600/20">
           Hire a Shutdown Agent — $1,000
         </a>
       </div>
@@ -73,10 +45,8 @@ const states = [
   <!-- Trust Bar -->
   <section class="border-b border-slate-200 bg-white px-4 py-6">
     <div class="mx-auto flex max-w-4xl flex-wrap items-center justify-center gap-8 text-center text-sm text-slate-500">
-      <div><span class="font-bold text-slate-900">50</span> States Covered</div>
-      <div><span class="font-bold text-slate-900">500+</span> Forms Cataloged</div>
-      <div><span class="font-bold text-slate-900">100%</span> Official Sources</div>
-      <div><span class="font-bold text-slate-900">2026</span> Updated</div>
+      <div><span class="font-bold text-slate-900">{states.length}</span> State guides</div>
+      <div><span class="font-bold text-slate-900">{formLinkCount}</span> Form links</div>
     </div>
   </section>
 
@@ -113,7 +83,7 @@ const states = [
       <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-10">
         {states.map(s => (
           <a
-            href={`/states/${s.slug}`}
+            href={`/states/${s.slug}/`}
             class="group flex flex-col items-center rounded-lg border border-slate-200 bg-slate-50 p-3 text-center transition hover:border-red-300 hover:bg-red-50 hover:shadow-sm"
           >
             <span class="text-lg font-bold text-slate-700 group-hover:text-red-600">{s.code}</span>
@@ -161,7 +131,6 @@ const states = [
           cta="Get Your State Guide"
           ctaUrl="https://buy.stripe.com/14A00jdmt51r6xFfh2co007"
           highlighted={true}
-          badge="Most Popular"
         />
         <PricingCard
           title="Shutdown Agent"
@@ -177,7 +146,7 @@ const states = [
             '90-day post-shutdown monitoring',
           ]}
           cta="Hire an Agent"
-          ctaUrl="/shutdown-agent"
+          ctaUrl="/shutdown-agent/"
         />
       </div>
     </div>
@@ -221,7 +190,7 @@ const states = [
         <a href="#states" class="rounded-lg bg-white px-8 py-3 text-sm font-bold text-red-600 hover:bg-red-50">
           Free State Guide
         </a>
-        <a href="/shutdown-agent" class="rounded-lg border-2 border-white px-8 py-3 text-sm font-bold text-white hover:bg-white/10">
+        <a href="/shutdown-agent/" class="rounded-lg border-2 border-white px-8 py-3 text-sm font-bold text-white hover:bg-white/10">
           Hire a Shutdown Agent
         </a>
       </div>

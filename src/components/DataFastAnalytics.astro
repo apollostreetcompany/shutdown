@@ -11,7 +11,6 @@
     window.__shutdownAnalyticsInitialized = true;
 
     const MAX_VALUE_LENGTH = 255;
-    const CHECKOUT_NAVIGATION_DELAY_MS = 1000;
     const STRIPE_HOST = "buy.stripe.com";
     const scrollMilestones = [25, 50, 75, 90];
     const completedScrollMilestones = new Set();
@@ -26,7 +25,7 @@
       pathname === "/es" || pathname.startsWith("/es/") ? "es" : "en";
 
     const stripLocale = (pathname) =>
-      pathname === "/es" ? "/" : pathname.replace(/^\/es(?=\/)/, "");
+      pathname.replace(/^\/es(?=\/|$)/, "").replace(/\/$/, "") || "/";
 
     const getStateSlug = (pathname = window.location.pathname) => {
       const normalizedPath = stripLocale(pathname);
@@ -126,20 +125,6 @@
             link_text: linkText,
             link_domain: url.hostname,
           });
-
-          if (
-            event.button === 0 &&
-            !event.metaKey &&
-            !event.ctrlKey &&
-            !event.shiftKey &&
-            !event.altKey &&
-            !anchor.target
-          ) {
-            event.preventDefault();
-            window.setTimeout(() => {
-              window.location.href = url.href;
-            }, CHECKOUT_NAVIGATION_DELAY_MS);
-          }
 
           return;
         }

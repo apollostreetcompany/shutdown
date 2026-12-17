@@ -1,3 +1,4 @@
+import { money } from '../lib/data/money';
 import { useState } from 'react';
 
 interface StateData {
@@ -10,13 +11,13 @@ interface StateData {
   entities: {
     llc?: {
       formName: string;
-      fee: number;
+      fee: number | null;
       onlineFiling: boolean;
       steps: string[];
     };
     corporation?: {
       formName: string;
-      fee: number;
+      fee: number | null;
       onlineFiling: boolean;
       steps: string[];
     };
@@ -55,8 +56,6 @@ export default function ShutdownWizard({ states }: Props) {
   const stateList = Object.values(states).sort((a, b) => a.name.localeCompare(b.name));
   const stateData = selectedState ? states[selectedState] : null;
   const entityData = stateData?.entities?.[entityType];
-
-  const totalFee = entityData ? entityData.fee + otherStates.length * 100 : 0;
 
   return (
     <div className="mx-auto max-w-2xl">
@@ -176,7 +175,7 @@ export default function ShutdownWizard({ states }: Props) {
               </div>
               <div>
                 <div className="text-slate-500">Filing Fee</div>
-                <div className="font-bold text-slate-900">${entityData.fee}</div>
+                <div className="font-bold text-slate-900">{money(entityData.fee)}</div>
               </div>
               <div>
                 <div className="text-slate-500">Tax Clearance</div>
@@ -239,7 +238,7 @@ export default function ShutdownWizard({ states }: Props) {
           <div className="rounded-xl bg-gradient-to-r from-red-600 to-red-700 p-6 text-center text-white">
             <h3 className="mb-2 font-bold">Want us to handle all of this?</h3>
             <p className="mb-4 text-sm text-red-100">Our Shutdown Agent handles every filing, deadline, and notification.</p>
-            <a href="/shutdown-agent" className="inline-block rounded-lg bg-white px-6 py-2 text-sm font-bold text-red-600 hover:bg-red-50">
+            <a href="/shutdown-agent/" className="inline-block rounded-lg bg-white px-6 py-2 text-sm font-bold text-red-600 hover:bg-red-50">
               Shutdown Agent — $1,000
             </a>
           </div>
