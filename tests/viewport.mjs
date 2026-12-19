@@ -43,7 +43,32 @@ try {
         const result = await page.goto(origin + path);
         assert.equal(result.status(), 200, path);
         assert.equal(page.url(), origin + path);
-        if (route.startsWith('guides/')) await page.waitForSelector('astro-island:not([ssr])');
+        if (route.startsWith('guides/') || route === 'compare/' || route === 'wizard/') {
+          await page.waitForSelector('astro-island:not([ssr])');
+        }
+        if (route === 'compare/') {
+          const search = page.getByPlaceholder('Search states...');
+          for (const state of ['Utah', 'Idaho']) {
+            await search.fill(state);
+            await page.getByRole('button', { name: new RegExp(' - ' + state + '$') }).click();
+          }
+          const fees = await page.locator('main table tr').filter({ hasText: 'LLC Dissolution Fee' }).innerText();
+          assert.match(fees, /\$0\s+Domestic LLC, fiscal year 2026 schedule/);
+          assert.match(fees, /Paper forms incur an additional \$20/);
+        }
+        if (route === 'wizard/') {
+          await page.locator('main select').selectOption('UT');
+          const next = page.getByRole('button', { name: 'Continue', exact: true });
+          await next.click();
+          await page.locator('input[value="llc"]').check();
+          await next.click();
+          await page.getByRole('button', { name: 'Generate Plan' }).click();
+          const plan = page.locator('main');
+          await plan.getByText(/File On An Existing Business/).waitFor();
+          assert.match(await plan.innerText(), /fiscal year 2026 schedule/);
+          assert.equal(await plan.getByRole('link', { name: 'Open official filing instructions' }).getAttribute('href'),
+            'https://businessregistration.utah.gov/');
+        }
         if (route.startsWith('states/') && route !== 'states/') {
           await page.locator('main details').evaluateAll(items => items.forEach(item => { item.open = true; }));
         }

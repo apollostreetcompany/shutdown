@@ -36,8 +36,11 @@ const forms = [
           <p>{filing.fee.basis}</p>
           <ul>{filing.steps.map(step => <li>{step}</li>)}</ul>
           {filing.notes && <p>{filing.notes}</p>}
-          {!filing.formUrl && <p>{filing.portalInstruction}</p>}
+          {!filing.formUrl && <p>{es ? 'Busca' : 'Look for'} “{filing.portalInstruction}”</p>}
           <a href={filingUrl(filing)!}>{filingUrl(filing)}</a>
+          {!filing.formUrl && filing.onlineFiling && filing.onlineFilingUrl && filing.onlineFilingUrl !== filing.portalUrl && (
+            <div><a href={filing.onlineFilingUrl}>{filing.onlineFilingUrl}</a></div>
+          )}
           <p>{es ? 'Fecha' : 'Date'} ________________ &nbsp; {es ? 'Confirmación' : 'Confirmation'} ____________________</p>
         </section>
       ))}

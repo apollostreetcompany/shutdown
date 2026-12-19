@@ -309,7 +309,6 @@
       "retrievedAt": "2026-12-19T14:24:29+00:00",
       "quote": "Close a Tax Account",
       "coversFields": [
-        "taxAccounts.salesTax",
         "taxAccounts.payrollWithholding"
       ],
       "snapshot": "state_wh.html",
@@ -343,6 +342,104 @@
       "snapshot": "state_index.html",
       "sha256": "2133092f725eb51d371a26d485a3c7f856bc12c9f484b3605f489d94acba664a",
       "httpStatus": 200
+    },
+    {
+      "id": "salesmenu",
+      "agency": "South Carolina Department of Revenue",
+      "title": "Sales tax · Closing a business tax account",
+      "url": "https://dor.sc.gov/sales-use-tax-index/sales-tax",
+      "retrievedAt": "2026-12-19T18:08:40+00:00",
+      "quote": "select the More tab, and click Close a Tax Account",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_scsales.html",
+      "sha256": "889c75c321d93f5a554548cf92d8f90eea9e7d657801654579d2f8d263b77e6e",
+      "httpStatus": 200
+    },
+    {
+      "id": "salesreturn",
+      "agency": "South Carolina Department of Revenue",
+      "title": "Sales tax · Closing a business tax account",
+      "url": "https://dor.sc.gov/sales-use-tax-index/sales-tax",
+      "retrievedAt": "2026-12-19T18:08:40+00:00",
+      "quote": "\"Has the business been permanently closed?\" and typing in the closed date.",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_scsales.html",
+      "sha256": "889c75c321d93f5a554548cf92d8f90eea9e7d657801654579d2f8d263b77e6e",
+      "httpStatus": 200
+    },
+    {
+      "id": "surrender",
+      "agency": "South Carolina Department of Revenue",
+      "title": "Sales and Use Tax Manual · Chapter 23, question 8",
+      "url": "https://dor.sc.gov/sites/dor/files/Documents/Policy%20Manuals/SC%20Sales%20Tax%20Manual.pdf",
+      "retrievedAt": "2026-12-19T18:08:41+00:00",
+      "quote": "must surrender the retail license to the Department\nimmediately upon closing the business.",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_scclosing.pdf",
+      "sha256": "3bf56fac13e9c60df18860d194a36269847e10cd44c360c4780a95cefc138ee3",
+      "httpStatus": 200
+    },
+    {
+      "id": "salesdate",
+      "agency": "South Carolina Department of Revenue",
+      "title": "ST-3 sales and use tax return",
+      "url": "https://www.dor.sc.gov/sites/dor/files/forms/ST3.pdf",
+      "retrievedAt": "2026-12-19T18:08:42+00:00",
+      "quote": "postmarked after the 20th day following the close of the period.",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_scst3.pdf",
+      "sha256": "b238940b5f63f637a295370a940568c40db43b4abfb29c0bfbac4b5605e6399c",
+      "httpStatus": 200
+    },
+    {
+      "id": "lastpay",
+      "agency": "South Carolina Department of Revenue",
+      "title": "Withholding FAQs · Closing an account",
+      "url": "https://dor.sc.gov/withholding/withholding-faqs-refund-procedures",
+      "retrievedAt": "2026-12-19T18:08:42+00:00",
+      "quote": "provide the date of last payroll",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_scwhclose.html",
+      "sha256": "cba4848b24b6bc3618737cff05865526671038762a49187f627f22f784bfe134",
+      "httpStatus": 200
+    },
+    {
+      "id": "partial",
+      "agency": "South Carolina Department of Revenue",
+      "title": "Withholding FAQs · Closing an account",
+      "url": "https://dor.sc.gov/withholding/withholding-faqs-refund-procedures",
+      "retrievedAt": "2026-12-19T18:08:42+00:00",
+      "quote": "required if a withholding account is open for any portion of the year",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_scwhclose.html",
+      "sha256": "cba4848b24b6bc3618737cff05865526671038762a49187f627f22f784bfe134",
+      "httpStatus": 200
+    },
+    {
+      "id": "annual",
+      "agency": "South Carolina Department of Revenue",
+      "title": "Withholding · Fourth quarter and annual return dates",
+      "url": "https://dor.sc.gov/withholding",
+      "retrievedAt": "2026-12-19T18:08:41+00:00",
+      "quote": "due by January 31",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_scwhdates.html",
+      "sha256": "85d2168e7d9cd5450df7159dc72e4890ffeab5b17838ce191197ca6184f61a15",
+      "httpStatus": 200
     }
   ],
   "agency": "South Carolina Secretary of State",
@@ -355,7 +452,8 @@
   "officialHosts": [
     "businessfilings.sc.gov",
     "dew.sc.gov",
-    "dor.sc.gov"
+    "dor.sc.gov",
+    "www.dor.sc.gov"
   ],
   "filingChannel": "online_or_mail",
   "entities": {
@@ -510,14 +608,21 @@
   },
   "taxAccounts": {
     "incomeFranchise": "Confirm state dissolution or withdrawal before filing the final return.",
-    "salesTax": "In MyDORWAY, review More and Close a Tax Account for the sales account.",
-    "payrollWithholding": "Use MyDORWAY for withholding closure. Paper C-278 is no longer accepted.",
+    "salesTax": "Surrender your retail license to SCDOR immediately when you close. In MyDORWAY, choose More → Close a Tax Account, or check “Has the business been permanently closed?” on the final sales return and enter the date. File by the 20th of the month after the reporting period.",
+    "payrollWithholding": "Close the account in MyDORWAY or select Close Withholding Account on the final return and give your last payroll date. SCDOR no longer accepts paper C-278. If the account was open at any time during the year, file the fourth-quarter and annual reconciliation (WH-1606) by January 31 of the following year.",
     "unemploymentSUTA": "Check quarterly wage reports with DEW.",
     "sourceIds": [
       "sequence",
       "paper",
       "digital",
-      "wages"
+      "wages",
+      "salesmenu",
+      "salesreturn",
+      "surrender",
+      "salesdate",
+      "lastpay",
+      "partial",
+      "annual"
     ]
   },
   "stateTraps": [
@@ -585,20 +690,27 @@
     "tax_notes": "Presenta la declaración societaria final después de la disolución o el retiro ante la Secretaría de Estado.",
     "taxAccounts": {
       "incomeFranchise": "Confirma la disolución o el retiro estatal antes de presentar la declaración final.",
-      "salesTax": "En MyDORWAY, revisa More y Close a Tax Account para la cuenta de ventas.",
-      "payrollWithholding": "Usa MyDORWAY para cerrar retenciones. Ya no se acepta C-278 en papel.",
+      "salesTax": "Devuelve la licencia de venta minorista al SCDOR en cuanto cierres. En MyDORWAY, elige More → Close a Tax Account, o marca “Has the business been permanently closed?” en la declaración final de ventas e indica la fecha. Preséntala a más tardar el día 20 del mes siguiente al período declarado.",
+      "payrollWithholding": "Cierra la cuenta en MyDORWAY o selecciona Close Withholding Account en la declaración final e indica la fecha de la última nómina. El SCDOR ya no acepta el C-278 en papel. Si la cuenta estuvo abierta en algún momento del año, presenta la conciliación del cuarto trimestre y del año (WH-1606) a más tardar el 31 de enero del año siguiente.",
       "unemploymentSUTA": "Revisa los informes trimestrales de salarios ante DEW.",
       "sourceIds": [
         "sequence",
         "paper",
         "digital",
-        "wages"
+        "wages",
+        "salesmenu",
+        "salesreturn",
+        "surrender",
+        "salesdate",
+        "lastpay",
+        "partial",
+        "annual"
       ]
     }
   },
   "provenance": {
     "oldestFactDate": "2026-12-19",
-    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "lastVerified": "2026-12-19T18:14:51+00:00",
     "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review.",
     "waveId": "wave2"
   }

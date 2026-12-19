@@ -435,7 +435,8 @@
       "retrievedAt": "2026-12-19T14:10:03.293138+00:00",
       "quote": "by mail or in-person delivery. Include a cover letter with your email, phone number, and a request for expedited processing.",
       "coversFields": [
-        "expedite.0.tier"
+        "expedite.0.tier",
+        "expedite.0.turnaround"
       ],
       "snapshot": "r3_speed.html",
       "sha256": "0f3614672ea8a265b73916b9f1838ef16f031095340602a40958e2ed4c5943f4",
@@ -453,6 +454,141 @@
       ],
       "snapshot": "state_advisor2.html",
       "sha256": "0b598d16e0082edfac36c13ad872254a1cbfeb6f72dae8b92764c1ec9447e266",
+      "httpStatus": 200
+    },
+    {
+      "id": "paper_request",
+      "agency": "Texas Comptroller of Public Accounts",
+      "title": "Requesting tax certificates and tax clearance letters",
+      "url": "https://comptroller.texas.gov/taxes/franchise/certificate-letter-request.php",
+      "retrievedAt": "2026-12-19T18:08:40+00:00",
+      "quote": "submit the appropriate request by mail",
+      "coversFields": [
+        "entities.llc.steps.2",
+        "entities.corporation.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_eligibletax.html",
+      "sha256": "cae10b697009c51844fcbd43867ac0a9bcd11f7f98be7c6e59e16e1b91644ec6",
+      "httpStatus": 200
+    },
+    {
+      "id": "combined",
+      "agency": "Texas Comptroller of Public Accounts",
+      "title": "Requesting tax certificates and tax clearance letters",
+      "url": "https://comptroller.texas.gov/taxes/franchise/certificate-letter-request.php",
+      "retrievedAt": "2026-12-19T18:08:40+00:00",
+      "quote": "Entities that are part of a combined group.",
+      "coversFields": [
+        "entities.llc.steps.2",
+        "entities.corporation.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_eligibletax.html",
+      "sha256": "cae10b697009c51844fcbd43867ac0a9bcd11f7f98be7c6e59e16e1b91644ec6",
+      "httpStatus": 200
+    },
+    {
+      "id": "new_taxpayer",
+      "agency": "Texas Comptroller of Public Accounts",
+      "title": "Requesting tax certificates and tax clearance letters",
+      "url": "https://comptroller.texas.gov/taxes/franchise/certificate-letter-request.php",
+      "retrievedAt": "2026-12-19T18:08:40+00:00",
+      "quote": "Entities that have been active for franchise tax for less than one year.",
+      "coversFields": [
+        "entities.llc.steps.2",
+        "entities.corporation.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_eligibletax.html",
+      "sha256": "cae10b697009c51844fcbd43867ac0a9bcd11f7f98be7c6e59e16e1b91644ec6",
+      "httpStatus": 200
+    },
+    {
+      "id": "certificate_pdf",
+      "agency": "Texas Comptroller of Public Accounts",
+      "title": "Requesting tax certificates and tax clearance letters",
+      "url": "https://comptroller.texas.gov/taxes/franchise/certificate-letter-request.php",
+      "retrievedAt": "2026-12-19T18:08:40+00:00",
+      "quote": "the system will return a PDF file sufficient for filing with the SOS.",
+      "coversFields": [
+        "entities.llc.steps.3",
+        "entities.corporation.steps.3",
+        "entities.foreignEntity.steps.3"
+      ],
+      "snapshot": "state_eligibletax.html",
+      "sha256": "cae10b697009c51844fcbd43867ac0a9bcd11f7f98be7c6e59e16e1b91644ec6",
+      "httpStatus": 200
+    },
+    {
+      "id": "delivery651",
+      "agency": "Texas Secretary of State",
+      "title": "Form 651 instructions",
+      "url": "https://www.sos.texas.gov/business/form-651-instructions",
+      "retrievedAt": "2026-12-19T14:10:03.156972+00:00",
+      "quote": "Mail or In Person Filing",
+      "coversFields": [
+        "entities.llc.steps.3",
+        "entities.corporation.steps.3"
+      ],
+      "snapshot": "r3_i651.html",
+      "sha256": "021d3420a124864f079bbedda9b1af5dffe8d7ed74c32bd002d80cd8efe5fdd8",
+      "httpStatus": 200
+    },
+    {
+      "id": "delivery652",
+      "agency": "Texas Secretary of State",
+      "title": "Form 652 instructions",
+      "url": "https://www.sos.texas.gov/business/form-652-instructions",
+      "retrievedAt": "2026-12-19T14:10:03.290646+00:00",
+      "quote": "Mail or In Person Filing",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "r3_i652.html",
+      "sha256": "39b9aa092afd11a5ce40498fda5e54b251594107592ea2bb83eb9922ba8b4edd",
+      "httpStatus": 200
+    },
+    {
+      "id": "delivery608",
+      "agency": "Texas Secretary of State",
+      "title": "Form 608 instructions",
+      "url": "https://www.sos.texas.gov/business/form-608-instructions",
+      "retrievedAt": "2026-12-19T14:10:03.293544+00:00",
+      "quote": "Mail or In Person Filing",
+      "coversFields": [
+        "entities.foreignEntity.steps.3"
+      ],
+      "snapshot": "r3_i608.html",
+      "sha256": "fca3421c18128e1bb59bfc49bc7efc3b8ec33b75bd41ee77d99bafe0a24c2a25",
+      "httpStatus": 200
+    },
+    {
+      "id": "end_certificate",
+      "agency": "Texas Secretary of State",
+      "title": "Form 612 instructions for termination of registration",
+      "url": "https://www.sos.texas.gov/business/form-612-instructions",
+      "retrievedAt": "2026-12-19T18:08:39+00:00",
+      "quote": "a certificate from the jurisdiction of the entity’s formation that evidences the cessation",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_endedforeign.html",
+      "sha256": "bc66f584e9ffeb5cbdd8d99f96a3c9dd82bf338c4ae828e305d5ae9ae9b3ba04",
+      "httpStatus": 200
+    },
+    {
+      "id": "certified_copy",
+      "agency": "Texas Secretary of State",
+      "title": "Form 612 instructions for termination of registration",
+      "url": "https://www.sos.texas.gov/business/form-612-instructions",
+      "retrievedAt": "2026-12-19T18:08:39+00:00",
+      "quote": "a certified copy of the document that was filed in the jurisdiction of formation",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_endedforeign.html",
+      "sha256": "bc66f584e9ffeb5cbdd8d99f96a3c9dd82bf338c4ae828e305d5ae9ae9b3ba04",
       "httpStatus": 200
     }
   ],
@@ -499,13 +635,18 @@
         "validity",
         "printout",
         "annual",
-        "other"
+        "other",
+        "paper_request",
+        "combined",
+        "new_taxpayer",
+        "certificate_pdf",
+        "delivery651"
       ],
       "steps": [
         "Record approval for voluntary winding up and complete the winding-up process.",
         "File overdue annual franchise tax and public or ownership information reports, plus any required final franchise tax report.",
-        "Pay taxes, penalties and interest. File, pay and close all other Comptroller tax accounts before requesting clearance through Webfile or Form 05-359.",
-        "Attach issued Form 05-305, valid through the effective filing date, to Form 651 in SOSPortal or by mail. A status printout is insufficient."
+        "Pay taxes, penalties and interest. File, pay and close all other Comptroller accounts. Request the certificate in Webfile if eligible. Mail Form 05-359 if a paper request is required, including for combined groups and businesses active for franchise tax for less than a year.",
+        "Attach the issued Form 05-305, valid through the effective date, to Form 651. The official certificate PDF works. A public status printout is insufficient. File through SOSPortal, by mail or in person."
       ],
       "notes": "Use the certificate issued for termination.",
       "fieldTraps": []
@@ -540,13 +681,18 @@
         "validity",
         "printout",
         "annual",
-        "other"
+        "other",
+        "paper_request",
+        "combined",
+        "new_taxpayer",
+        "certificate_pdf",
+        "delivery651"
       ],
       "steps": [
         "Record approval for voluntary winding up and complete the winding-up process.",
         "File overdue annual franchise tax and public or ownership information reports, plus any required final franchise tax report.",
-        "Pay taxes, penalties and interest. File, pay and close all other Comptroller tax accounts before requesting clearance through Webfile or Form 05-359.",
-        "Attach issued Form 05-305, valid through the effective filing date, to Form 651 in SOSPortal or by mail. A status printout is insufficient."
+        "Pay taxes, penalties and interest. File, pay and close all other Comptroller accounts. Request the certificate in Webfile if eligible. Mail Form 05-359 if a paper request is required, including for combined groups and businesses active for franchise tax for less than a year.",
+        "Attach the issued Form 05-305, valid through the effective date, to Form 651. The official certificate PDF works. A public status printout is insufficient. File through SOSPortal, by mail or in person."
       ],
       "notes": "Use the certificate issued for termination.",
       "fieldTraps": []
@@ -576,12 +722,13 @@
         "approval",
         "plan",
         "property",
-        "suits"
+        "suits",
+        "delivery652"
       ],
       "steps": [
         "Record approval for voluntary winding up and complete the winding-up process.",
         "Confirm lawful property distribution in the termination statement, including a compliant distribution plan for restricted assets where required.",
-        "Confirm no pending suit or adequate provision for any judgment. File Form 652 through SOSPortal or by mail."
+        "Confirm no lawsuit is pending or that you have provided for any judgment. File Form 652 through SOSPortal, by mail or in person."
       ],
       "notes": "The ordinary nonprofit termination does not require this certificate.",
       "fieldTraps": []
@@ -618,15 +765,22 @@
         "annual",
         "other",
         "home",
-        "terminated"
+        "terminated",
+        "paper_request",
+        "combined",
+        "new_taxpayer",
+        "certificate_pdf",
+        "delivery608",
+        "end_certificate",
+        "certified_copy"
       ],
       "steps": [
         "Confirm the foreign LLC still exists in its home jurisdiction and has ceased business in Texas.",
         "File overdue annual franchise tax and public or ownership information reports, plus any required final franchise tax report.",
-        "Pay taxes, penalties and interest. File, pay and close all other Comptroller tax accounts before requesting clearance through Webfile or Form 05-359.",
-        "Attach issued Form 05-305, valid through the effective filing date, to Form 608 in SOSPortal or by mail. A status printout is insufficient."
+        "Pay taxes, penalties and interest. File, pay and close all other Comptroller accounts. Request the certificate in Webfile if eligible. Mail Form 05-359 if a paper request is required, including for combined groups and businesses active for franchise tax for less than a year.",
+        "Attach the issued Form 05-305, valid through the effective date, to Form 608. The official certificate PDF works. A public status printout is insufficient. File through SOSPortal, by mail or in person."
       ],
-      "notes": "Form 608 ends only the Texas registration. If the entity already terminated in its home jurisdiction, use Form 612 instead.",
+      "notes": "Form 608 ends the Texas registration only. If the LLC already ceased to exist at home, use Form 612 with a certificate from that jurisdiction confirming the termination or a certified copy of the filing that ended the LLC.",
       "fieldTraps": []
     }
   },
@@ -686,19 +840,19 @@
   ],
   "expedite": [
     {
-      "tier": "Standard expedited (online, mail or in person)",
-      "turnaround": "Typically within 2-3 business days",
+      "tier": "Standard expedited · SOS review per document (online, mail or in person)",
+      "turnaround": "Typically within 2-3 business days for review. Include a cover letter requesting expedited service with your email and phone number.",
       "fee": 50,
       "sourceId": "rush0"
     },
     {
-      "tier": "Next business day (online or in person)",
+      "tier": "Next business day · SOS review per document (online or in person)",
       "turnaround": "By close of the next business day if received by noon",
       "fee": 500,
       "sourceId": "rush1"
     },
     {
-      "tier": "Same day (online or in person)",
+      "tier": "Same day · SOS review per document (online or in person)",
       "turnaround": "By close of business if received by noon",
       "fee": 750,
       "sourceId": "rush2"
@@ -708,20 +862,20 @@
     "agency": "Secretaría de Estado de Texas",
     "expedite": [
       {
-        "tier": "Trámite acelerado estándar (en línea, por correo o en persona)",
-        "turnaround": "Normalmente en 2-3 días hábiles",
+        "tier": "Trámite acelerado estándar · Revisión de la Secretaría de Estado por documento (en línea, por correo o en persona)",
+        "turnaround": "Normalmente en 2-3 días hábiles para la revisión. Incluye una carta que solicite el trámite acelerado con tu correo electrónico y teléfono.",
         "fee": 50,
         "sourceId": "rush0"
       },
       {
-        "tier": "Día hábil siguiente (en línea o en persona)",
-        "turnaround": "Al cierre del siguiente día hábil si se recibe antes del mediodía",
+        "tier": "Día hábil siguiente · Revisión de la Secretaría de Estado por documento (en línea o en persona)",
+        "turnaround": "Al cierre del siguiente día hábil si se recibe a más tardar al mediodía",
         "fee": 500,
         "sourceId": "rush1"
       },
       {
-        "tier": "Mismo día (en línea o en persona)",
-        "turnaround": "Al cierre del mismo día si se recibe antes del mediodía",
+        "tier": "Mismo día · Revisión de la Secretaría de Estado por documento (en línea o en persona)",
+        "turnaround": "Al cierre del mismo día si se recibe a más tardar al mediodía",
         "fee": 750,
         "sourceId": "rush2"
       }
@@ -729,30 +883,30 @@
     "llc_steps": [
       "Documenta la aprobación del cierre voluntario y termina la liquidación.",
       "Presenta los informes anuales pendientes de impuestos de franquicia y de información pública o de propietarios, y el informe final de franquicia si corresponde.",
-      "Paga impuestos, multas e intereses. Declara, paga y cierra las demás cuentas fiscales de la Contraloría antes de solicitar el certificado por Webfile o con el formulario 05-359.",
-      "Adjunta el formulario 05-305 emitido, vigente hasta la fecha efectiva, al formulario 651 en SOSPortal o por correo. Una impresión del estado de la cuenta no basta."
+      "Paga los impuestos, las sanciones y los intereses. Presenta las declaraciones, paga y cierra las demás cuentas de la Contraloría. Solicita el certificado en Webfile si cumples los requisitos. Envía el formulario 05-359 por correo postal si se exige la solicitud en papel, como en los grupos combinados o las empresas sujetas al impuesto de franquicia desde hace menos de un año.",
+      "Adjunta el formulario 05-305 emitido y vigente hasta la fecha de efecto al formulario 651. Se acepta el certificado oficial en PDF. Una impresión de la consulta pública no basta. Presenta el trámite por SOSPortal, por correo postal o en persona."
     ],
     "llc_notes": "Usa el certificado emitido para la terminación.",
     "corp_steps": [
       "Documenta la aprobación del cierre voluntario y termina la liquidación.",
       "Presenta los informes anuales pendientes de impuestos de franquicia y de información pública o de propietarios, y el informe final de franquicia si corresponde.",
-      "Paga impuestos, multas e intereses. Declara, paga y cierra las demás cuentas fiscales de la Contraloría antes de solicitar el certificado por Webfile o con el formulario 05-359.",
-      "Adjunta el formulario 05-305 emitido, vigente hasta la fecha efectiva, al formulario 651 en SOSPortal o por correo. Una impresión del estado de la cuenta no basta."
+      "Paga los impuestos, las sanciones y los intereses. Presenta las declaraciones, paga y cierra las demás cuentas de la Contraloría. Solicita el certificado en Webfile si cumples los requisitos. Envía el formulario 05-359 por correo postal si se exige la solicitud en papel, como en los grupos combinados o las empresas sujetas al impuesto de franquicia desde hace menos de un año.",
+      "Adjunta el formulario 05-305 emitido y vigente hasta la fecha de efecto al formulario 651. Se acepta el certificado oficial en PDF. Una impresión de la consulta pública no basta. Presenta el trámite por SOSPortal, por correo postal o en persona."
     ],
     "corp_notes": "Usa el certificado emitido para la terminación.",
     "nonprofit_steps": [
       "Documenta la aprobación del cierre voluntario y termina la liquidación.",
       "Confirma en la declaración de terminación la distribución legal de bienes, incluido el plan de distribución exigido para bienes restringidos cuando corresponda.",
-      "Confirma que no hay litigios pendientes o que se han previsto recursos suficientes para cualquier sentencia. Presenta el formulario 652 por SOSPortal o por correo."
+      "Confirma que no haya demandas pendientes o que se haya previsto cómo cumplir cualquier sentencia. Presenta el formulario 652 por SOSPortal, por correo postal o en persona."
     ],
     "nonprofit_notes": "La terminación ordinaria de una entidad sin fines de lucro no exige este certificado.",
     "foreignEntity_steps": [
       "Confirma que la LLC extranjera sigue vigente donde se constituyó y dejó de operar en Texas.",
       "Presenta los informes anuales pendientes de impuestos de franquicia y de información pública o de propietarios, y el informe final de franquicia si corresponde.",
-      "Paga impuestos, multas e intereses. Declara, paga y cierra las demás cuentas fiscales de la Contraloría antes de solicitar el certificado por Webfile o con el formulario 05-359.",
-      "Adjunta el formulario 05-305 emitido, vigente hasta la fecha efectiva, al formulario 608 en SOSPortal o por correo. Una impresión del estado de la cuenta no basta."
+      "Paga los impuestos, las sanciones y los intereses. Presenta las declaraciones, paga y cierra las demás cuentas de la Contraloría. Solicita el certificado en Webfile si cumples los requisitos. Envía el formulario 05-359 por correo postal si se exige la solicitud en papel, como en los grupos combinados o las empresas sujetas al impuesto de franquicia desde hace menos de un año.",
+      "Adjunta el formulario 05-305 emitido y vigente hasta la fecha de efecto al formulario 608. Se acepta el certificado oficial en PDF. Una impresión de la consulta pública no basta. Presenta el trámite por SOSPortal, por correo postal o en persona."
     ],
-    "foreignEntity_notes": "El formulario 608 solo cancela el registro en Texas. Si la entidad ya se extinguió en su jurisdicción de origen, usa el formulario 612.",
+    "foreignEntity_notes": "El formulario 608 termina solo la inscripción en Texas. Si la LLC ya dejó de existir en su jurisdicción de origen, usa el formulario 612 con un certificado de esa jurisdicción que confirme la terminación o una copia certificada del documento que puso fin a la LLC.",
     "boardOrMemberApproval": "Confirma la autorización para liquidar la entidad conforme a sus documentos constitutivos.",
     "tax_notes": "Las LLC sujetas al impuesto y las sociedades con fines de lucro necesitan el certificado de estado de cuenta emitido. Se solicita con el formulario 05-359. Las entidades sin fines de lucro están exentas de adjuntarlo.",
     "standardProcessingDays": "Consulta los plazos ordinarios vigentes con la Secretaría de Estado.",
@@ -794,7 +948,7 @@
   },
   "provenance": {
     "oldestFactDate": "2026-12-19",
-    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "lastVerified": "2026-12-19T18:13:14+00:00",
     "waveId": "wave1",
     "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }

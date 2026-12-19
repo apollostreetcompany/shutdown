@@ -94,6 +94,11 @@ with TemporaryDirectory() as directory:
     raw.write_text("Changed")
     assert "SHA-256 mismatch" in run(root, "--write", expected=1)
     raw.write_text(quote)
+    packet["filingChannel"] = "online"
+    file.write_text(json.dumps(packet))
+    assert "missing verified online route" in run(root, "--write", expected=1)
+    assert (data / "OH.json").read_text() == original
+    packet["filingChannel"] = "mail_only"
     gate = entities["corporation"]["taxGate"]
     gate.update(type=None, agency="Test")
     file.write_text(json.dumps(packet))
@@ -184,6 +189,7 @@ for code, fees in {
     "TX": (40, 40, 5, 15), "NY": (60, 60, 30, 60), "FL": (25, 35, 35, 35),
     "IL": (5, 5, 5, 5), "NJ": (100, 95, 75, 95), "GA": (0, 0, 0, 0),
     "WY": (60, 60, 25, 60), "ID": (0, 0, 0, 20), "MA": (100, 100, 0, 100),
+    "AZ": (35, 25, 25, 10), "CO": (10, 10, 10, 10), "NV": (100, 100, 50, 100),
 }.items():
     for key, fee in zip(("llc", "corporation", "nonprofit", "foreignEntity"), fees):
         assert states[code]["entities"][key]["fee"]["amount"] == fee, (code, key)
@@ -191,11 +197,37 @@ assert states["FL"]["entities"]["llc"]["formNumber"] == "CR2E048"
 assert states["TX"]["entities"]["llc"]["taxGate"]["form"].startswith("Form 05-305")
 assert states["TX"]["entities"]["nonprofit"]["taxGate"]["type"] == "none"
 assert states["NJ"]["entities"]["llc"]["portalInstruction"] == "Close a Business"
+utah = states["UT"]
+assert utah["filingChannel"] == "online"
+for kind, entity in utah["entities"].items():
+    assert entity["onlineFiling"] and entity["formUrl"] is None
+    assert entity["portalUrl"] == "https://businessregistration.utah.gov/"
+    assert entity["onlineFilingUrl"].startswith("https://commerce.utah.gov/corporations/business-entities/")
+    key = "corp" if kind == "corporation" else kind
+    for steps in (entity["steps"], utah["es"][key + "_steps"]):
+        assert any("File On An Existing Business" in step for step in steps)
+    if kind != "foreignEntity":
+        assert "2026" in entity["fee"]["basis"] and "2026" in utah["es"][key + "_feeBasis"]
+assert len({filing["onlineFilingUrl"] for filing in utah["entities"].values()}) == 4
+assert all(e["portalInstruction"] == "Forms" for e in states["NM"]["entities"].values())
+for traps in (states["WY"]["stateTraps"], states["WY"]["es"]["stateTraps"]):
+    expedited = next(t for t in traps if t["id"] == "expedited")
+    assert "expedite@wyo.gov" in expedited["description"] and "PAD" in expedited["description"]
+for kind in ("corporation", "nonprofit"):
+    gate = states["AZ"]["entities"][kind]["taxGate"]
+    assert gate["type"] == "certificate_before_approval"
+    assert gate["agency"] == "Arizona Department of Revenue" and gate["formUrl"].startswith("https://azdor.gov/")
+assert states["AZ"]["entities"]["llc"]["taxGate"]["type"] == "none"
+assert [item["fee"] for item in states["AZ"]["expedite"]] == [35, 100, 200, 400]
+assert states["CO"]["timeline"]["expeditedAvailable"] is False and not states["CO"]["expedite"]
+assert [item["fee"] for item in states["NV"]["expedite"]] == [125, 500, 1000]
+assert all("LLC" in item["tier"] for item in states["NV"]["expedite"])
 assert states["ID"]["entities"]["llc"]["handlingFee"]["amount"] == 20
 assert states["MA"]["entities"]["nonprofit"]["fee"]["sourceId"] == "administrative_fee"
 assert "$315" in states["MA"]["entities"]["nonprofit"]["notes"]
 for code in ("MS", "NM"):
-    assert states[code]["entities"]["corporation"]["taxGate"]["type"] is None
+    for kind in ("corporation", "nonprofit", "foreignEntity"):
+        assert states[code]["entities"][kind]["taxGate"]["type"] is None
     assert states[code]["tax"]["clearanceRequired"] is None
 for code, kind in (("WV", "corporation"), ("LA", "foreignEntity")):
     assert states[code]["entities"][kind]["taxGate"]["type"] == "agency_release_after_application"

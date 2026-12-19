@@ -4,9 +4,10 @@ import offers from '../../../data/offers.json';
 import { buildDifficultyScale, buildCostCategories, buildGuideContents, deriveStateTraits, getRelatedStates } from '../guide-helpers';
 
 export type Locale = 'en' | 'es';
-export type FilingChannel = 'upload_or_mail' | 'online_only' | 'mail_only' | 'online_or_mail' | 'in_person' | 'mail_or_in_person';
+// "online" confirms an online route without claiming that paper is unavailable.
+export type FilingChannel = 'upload_or_mail' | 'online' | 'online_only' | 'mail_only' | 'online_or_mail' | 'in_person' | 'mail_or_in_person';
 export interface TaxGate {
-  type: 'certificate_before_filing' | 'consent_with_filing' | 'agency_release_after_application' | 'taxes_current_no_certificate' | 'none' | null;
+  type: 'certificate_before_filing' | 'certificate_before_approval' | 'consent_with_filing' | 'agency_release_after_application' | 'taxes_current_no_certificate' | 'none' | null;
   unverifiedReason?: string;
   agency: string | null;
   form: string | null;
@@ -115,7 +116,7 @@ type Input = Legacy | WaveState;
 function normalize(row: Input) {
   const { llc, corporation } = row.entities;
   const needsCertificate = (entity: Filing) => entity.taxGate.type === null ? null :
-    ['certificate_before_filing', 'consent_with_filing', 'agency_release_after_application'].includes(entity.taxGate.type);
+    ['certificate_before_filing', 'certificate_before_approval', 'consent_with_filing', 'agency_release_after_application'].includes(entity.taxGate.type);
   const gates = 'schemaVersion' in row ? {
     llc: needsCertificate(row.entities.llc),
     corporation: needsCertificate(row.entities.corporation),
@@ -224,25 +225,29 @@ export type GuideView = ReturnType<typeof guideView>;
 
 // Keep the multi-state tools small. Only the wizard needs step-by-step instructions.
 export function comparisonView() {
-  return states.map(({ code, name, slug, entities, timeline, requirements }) => ({
-    code, name, slug,
-    entities: {
-      llc: { fee: entities.llc.fee, formName: entities.llc.formName, onlineFiling: entities.llc.onlineFiling },
-      corporation: { fee: entities.corporation.fee },
-    },
-    clearanceLabel: stateView(code).clearanceLabel,
-    timeline: { standardProcessingDays: timeline.standardProcessingDays, expeditedAvailable: timeline.expeditedAvailable },
-    requirements: { publicationRequired: requirements.publicationRequired },
-  }));
+  return states.map(({ code, name, slug, entities, timeline, requirements }) => {
+    const { filings, clearanceLabel } = stateView(code);
+    return {
+      code, name, slug, clearanceLabel,
+      entities: {
+        llc: { fee: entities.llc.fee, basis: filings?.llc.fee.basis,
+          formName: entities.llc.formName, onlineFiling: entities.llc.onlineFiling },
+        corporation: { fee: entities.corporation.fee, basis: filings?.corporation.fee.basis },
+      },
+      timeline: { standardProcessingDays: timeline.standardProcessingDays, expeditedAvailable: timeline.expeditedAvailable },
+      requirements: { publicationRequired: requirements.publicationRequired },
+    };
+  });
 }
 export type ComparisonState = ReturnType<typeof comparisonView>[number];
 
 export function wizardView() {
   return Object.fromEntries(states.map(({ code, name, slug, agency, phone, website, entities, tax, timeline, requirements }) => {
+    const { filings } = stateView(code);
     const filing = (key: 'llc' | 'corporation') => {
       const entity = entities[key];
       return {
-        fee: entity.fee, formName: entity.formName, url: filingUrl(entity),
+        fee: entity.fee, basis: filings?.[key].fee.basis, formName: entity.formName, url: filingUrl(entity),
         onlineFiling: entity.onlineFiling, steps: entity.steps, notes: entity.notes,
         clearance: tax.gates ? tax.gates[key] : tax.clearanceRequired,
       };

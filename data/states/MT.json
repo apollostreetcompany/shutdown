@@ -511,6 +511,105 @@
       "snapshot": "state_time.html",
       "sha256": "af65ca8b6f50c91038ea6d48e5894a14c44677cabb86a2fe6e54ad20dcc637e0",
       "httpStatus": 200
+    },
+    {
+      "id": "agent_post",
+      "agency": "Montana Legislature",
+      "title": "Articles of Termination",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0090/section_0060/0350-0080-0090-0060.html",
+      "retrievedAt": "2026-12-19T14:29:35+00:00",
+      "quote": "agent or agents authorized to receive service of process after dissolution",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_llc.html",
+      "sha256": "40f8b6961f033f230eecde508f233b8652518c91ef4b39ba89e64153775fc479",
+      "httpStatus": 200
+    },
+    {
+      "id": "signers",
+      "agency": "Montana Legislature",
+      "title": "Articles of Termination",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0090/section_0060/0350-0080-0090-0060.html",
+      "retrievedAt": "2026-12-19T14:29:35+00:00",
+      "quote": "authorized to wind up the business and authorized to execute documents",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_llc.html",
+      "sha256": "40f8b6961f033f230eecde508f233b8652518c91ef4b39ba89e64153775fc479",
+      "httpStatus": 200
+    },
+    {
+      "id": "date_certain",
+      "agency": "Montana Legislature",
+      "title": "Articles of Termination",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0090/section_0060/0350-0080-0090-0060.html",
+      "retrievedAt": "2026-12-19T14:29:35+00:00",
+      "quote": "the effective date of the articles of termination, which must be a date certain",
+      "coversFields": [
+        "entities.llc.notes",
+        "entities.llc.fieldTraps.0"
+      ],
+      "snapshot": "state_llc.html",
+      "sha256": "40f8b6961f033f230eecde508f233b8652518c91ef4b39ba89e64153775fc479",
+      "httpStatus": 200
+    },
+    {
+      "id": "agent_withdraw",
+      "agency": "Montana Legislature",
+      "title": "Application for Certificate of Withdrawal",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0100/section_0100/0350-0080-0100-0100.html",
+      "retrievedAt": "2026-12-19T14:30:52+00:00",
+      "quote": "appoints the secretary of state as its agent for service of process",
+      "coversFields": [
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_fore.html",
+      "sha256": "5a37746e02ea2a19644d97dcb6c303914c02816e3f93e73a0c121df7c8af4710",
+      "httpStatus": 200
+    },
+    {
+      "id": "update",
+      "agency": "Montana Legislature",
+      "title": "Application for Certificate of Withdrawal",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0100/section_0100/0350-0080-0100-0100.html",
+      "retrievedAt": "2026-12-19T14:30:52+00:00",
+      "quote": "a commitment to notify the secretary of state in the future of any change in its mailing address",
+      "coversFields": [
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_fore.html",
+      "sha256": "5a37746e02ea2a19644d97dcb6c303914c02816e3f93e73a0c121df7c8af4710",
+      "httpStatus": 200
+    },
+    {
+      "id": "meeting_notice",
+      "agency": "Montana Legislature",
+      "title": "Articles of Dissolution authorization",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0140/part_0140/section_0020/0350-0140-0140-0020.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "notify each shareholder, regardless of whether entitled to vote",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corpa.html",
+      "sha256": "fae34ea5be04b86173fe921f8f2b59cff24580085613ff80c6823c7dc0fde68d",
+      "httpStatus": 200
+    },
+    {
+      "id": "approval",
+      "agency": "Montana Legislature",
+      "title": "Articles of Dissolution authorization",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0140/part_0140/section_0020/0350-0140-0140-0020.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "a majority of the votes entitled to be cast on the dissolution",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corpa.html",
+      "sha256": "fae34ea5be04b86173fe921f8f2b59cff24580085613ff80c6823c7dc0fde68d",
+      "httpStatus": 200
     }
   ],
   "agency": "Montana Secretary of State",
@@ -548,16 +647,19 @@
         "llcfee",
         "forms",
         "gate",
-        "portal"
+        "portal",
+        "agent_post",
+        "signers",
+        "date_certain"
       ],
       "steps": [
         "Obtain member consent under the operating agreement. Dissolve and complete winding up.",
-        "Record the dissolution date and reason. Name the people authorized to wind up and accept service.",
+        "Give the LLC name, dissolution date and reason for filing. Name the agents for legal papers after dissolution and identify who can wind up and sign documents for the LLC. Confirm that winding up is complete and legal existence has ended.",
         "Sign in, search for the business and select Articles Of Termination under Filing Actions. Submit online."
       ],
-      "notes": "Finish winding up before filing termination.",
+      "notes": "Termination takes effect when the articles are filed unless you specify a later date.",
       "fieldTraps": [
-        "Finish winding up before filing termination."
+        "For a delayed effective date, give an exact date."
       ],
       "taxGate": {
         "type": "none",
@@ -585,11 +687,13 @@
         "corpfee",
         "forms",
         "gate",
-        "portal"
+        "portal",
+        "meeting_notice",
+        "approval"
       ],
       "steps": [
-        "For a shareholder corporation, obtain board adoption and shareholder approval after proper notice.",
-        "Include the authorization date and shareholder approval statement.",
+        "After the board adopts a proposal to dissolve, submit it to shareholders. For a meeting, notify every shareholder, including nonvoters, that dissolution is on the agenda.",
+        "Unless the articles of incorporation provide otherwise, obtain a majority of all votes entitled to be cast and a majority in each group entitled to vote separately. Include the authorization date and statement of approval.",
         "Sign in, search for the business and select Articles Of Dissolution under Filing Actions. Submit online."
       ],
       "notes": "Use the authorization date in the articles.",
@@ -633,7 +737,7 @@
       "steps": [
         "Approve a dissolution plan. With no members, obtain a majority of directors in office. Otherwise check member voting rules and any additional consents.",
         "Public benefit and religious corporations that qualify as nonprofit health entities must follow Title 50, chapter 4, part 7. Other public benefit and religious corporations must send the Attorney General written notice with the plan or summary by the time they file.",
-        "For those subject to the notice rule, wait 20 days after notice before transferring assets unless the Attorney General gives earlier written consent or written confirmation of no action.",
+        "If the notice rule applies, the 20 days run from written notice to the Montana Attorney General. Keep the assets until that period ends unless the Attorney General gives written consent to dissolution or confirms in writing that no action will be taken on the transfer.",
         "Sign in, search for the business and select Articles Of Dissolution under Filing Actions. Submit online.",
         "Under this notice rule, after transferring all or substantially all assets, the public benefit board reports recipients other than creditors, their addresses and assets received to the Attorney General."
       ],
@@ -670,12 +774,14 @@
         "tax",
         "cert",
         "expiry",
-        "portal"
+        "portal",
+        "agent_withdraw",
+        "update"
       ],
       "steps": [
         "Authorize foreign LLC withdrawal and stop doing business in Montana.",
         "File missing returns and pay outstanding taxes. Request the voluntary withdrawal certificate via Form CR-T in TAP. Wait for issuance.",
-        "Provide a mailing address for process and upload the issued certificate.",
+        "In the application, revoke the registered agent’s authority to receive legal papers and appoint the Secretary of State for claims arising while the LLC was authorized in Montana. Give a forwarding address, agree to report changes and upload the issued tax certificate.",
         "Sign in, search for the business and select Certificate Of Withdrawal under Filing Actions. Submit online."
       ],
       "notes": "The application alone cannot replace the issued certificate. Keep the service address current.",
@@ -793,17 +899,17 @@
     "localPermitsAndDBA": null,
     "llc_steps": [
       "Obtén el consentimiento de los socios según el acuerdo operativo. Disuelve y completa la liquidación.",
-      "Indica la fecha y el motivo de la disolución. Identifica a los responsables de liquidar y recibir notificaciones.",
+      "Indica el nombre de la LLC, la fecha de disolución y el motivo de la presentación. Identifica a los agentes que recibirán notificaciones tras la disolución y a quienes pueden liquidar y firmar por la LLC. Declara que concluyó la liquidación y terminó la existencia jurídica de la LLC.",
       "Inicia sesión, busca la empresa y elige Articles Of Termination en Filing Actions. Presenta la solicitud en línea."
     ],
-    "llc_notes": "Termina la liquidación antes de presentar la terminación.",
+    "llc_notes": "La terminación surte efecto al presentar los artículos, salvo que indiques una fecha posterior.",
     "llc_fieldTraps": [
-      "Termina la liquidación antes de presentar la terminación."
+      "Si aplazas la fecha de efecto, indica la fecha exacta."
     ],
     "llc_feeBasis": "Presentación ordinaria en línea sin servicio prioritario",
     "corp_steps": [
-      "Para una corporación con accionistas, obtén la aprobación de la junta y de los accionistas tras el aviso correspondiente.",
-      "Incluye la fecha de autorización y la declaración de aprobación de los accionistas.",
+      "Una vez que la junta adopte la propuesta de disolución, sométela a los accionistas. Si hay asamblea, avisa a todos los accionistas, incluso a quienes no tienen voto, que se tratará la disolución.",
+      "Salvo que el acta constitutiva disponga otra cosa, obtén la mayoría de todos los votos con derecho a emitirse y la mayoría en cada grupo con voto separado. Incluye la fecha de autorización y la declaración de aprobación.",
       "Inicia sesión, busca la empresa y elige Articles Of Dissolution en Filing Actions. Presenta la solicitud en línea."
     ],
     "corp_notes": "Indica la fecha de autorización en el documento.",
@@ -814,7 +920,7 @@
     "nonprofit_steps": [
       "Aprueba el plan de disolución. Sin miembros, obtén la mayoría de los directores en funciones. En otros casos, comprueba los votos de miembros y demás consentimientos.",
       "Las corporaciones religiosas y de beneficio público que sean entidades sanitarias sin fines de lucro deben seguir el título 50, capítulo 4, parte 7. Las demás corporaciones religiosas y de beneficio público deben avisar por escrito al Attorney General con el plan o resumen a más tardar al presentar el documento.",
-      "Si se aplica esta regla de aviso, espera 20 días tras el aviso para transferir bienes, salvo que el Attorney General consienta antes por escrito o confirme por escrito que no actuará.",
+      "Si corresponde el aviso, los 20 días cuentan desde la notificación escrita al fiscal general de Montana. Conserva los bienes durante ese plazo, salvo que el fiscal general autorice por escrito la disolución o confirme por escrito que no tomará medidas sobre la transferencia.",
       "Inicia sesión, busca la empresa y elige Articles Of Dissolution en Filing Actions. Presenta la solicitud en línea.",
       "Según esta regla de aviso, tras transferir todos o casi todos los bienes, la junta de la corporación de beneficio público informa al Attorney General de los destinatarios que no sean acreedores, sus direcciones y los bienes recibidos."
     ],
@@ -826,7 +932,7 @@
     "foreignEntity_steps": [
       "Autoriza el retiro de la LLC extranjera y cesa las operaciones en Montana.",
       "Presenta las declaraciones pendientes y paga los impuestos. Solicita el certificado para retiro voluntario con Form CR-T en TAP. Espera la emisión.",
-      "Indica una dirección postal para notificaciones y adjunta el certificado emitido.",
+      "En la solicitud, revoca la facultad del agente registrado de recibir notificaciones judiciales y designa a la Secretaría de Estado para las reclamaciones surgidas mientras la LLC tenía autorización en Montana. Indica una dirección postal, comprométete a informar de los cambios y adjunta el certificado fiscal emitido.",
       "Inicia sesión, busca la empresa y elige Certificate Of Withdrawal en Filing Actions. Presenta la solicitud en línea."
     ],
     "foreignEntity_notes": "La solicitud por sí sola no sustituye el certificado emitido. Actualiza la dirección de notificaciones.",
@@ -865,7 +971,7 @@
   },
   "provenance": {
     "oldestFactDate": "2026-12-19",
-    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "lastVerified": "2026-12-19T18:39:38+00:00",
     "waveId": "wave3",
     "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }

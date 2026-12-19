@@ -34,7 +34,7 @@ PRIVATE = re.compile(r"/Users[/]|(?:host|proj|thr)[_]|127[.]0[.]0[.]1:|sk[_]live
 FORBIDDEN = re.compile(r"(^|/)(?:\.tastelab|\.mcp\.json|var|db|\.env(?:\..*)?|[^/]+\.sqlite)(?:/|$)|^data/research-runs/|^docs/(PRENTICE-TO-SHUTDOWN-SWARM-PLAN|FABLE-PLAN-REVIEW)\.md$")
 NUMBER = re.compile(r"\d+(?:,\d{3})*(?:\.\d+)?")
 CLAIM = re.compile(r"\$\s*[\d,.]+|§\s*[\d.-]+|\d+(?:[-–]\d+)?[- ](?:business |calendar )?(?:days?|months?|years?|hours?|días?|mes(?:es)?|años?|horas?)\b", re.I)
-CLEARANCE = ("certificate_before_filing", "consent_with_filing", "agency_release_after_application")
+CLEARANCE = ("certificate_before_filing", "certificate_before_approval", "consent_with_filing", "agency_release_after_application")
 
 
 def check(ok, gate, message):
@@ -103,13 +103,13 @@ def language_pairs(row):
             yield key, row[key], es.get(key)
 
 
-@lru_cache(maxsize=8)
-def pdf_text(body):
-    # A single filing often supports several claims. Cache only within this run
-    # and extract from the exact bytes that passed the hash check.
-    return tuple(subprocess.check_output(["pdftotext", *options, "-", "-"],
-                                         input=body, timeout=30).decode("utf-8", "replace")
-                 for options in ([], ["-layout"]))
+@lru_cache(maxsize=16)
+def pdf_text(body, layout):
+    # Cache the exact verified bytes per extraction mode within this run.
+    # Large statute books can take over 30 seconds on a busy machine.
+    options = ["-layout"] if layout else []
+    return subprocess.check_output(["pdftotext", *options, "-", "-"],
+                                   input=body, timeout=120).decode("utf-8", "replace")
 
 
 def verify_snapshot(source, raw, label):
@@ -128,8 +128,13 @@ def verify_snapshot(source, raw, label):
         check(False, 15, label + " SHA-256 mismatch")
         return
     quote = source["quote"].strip()
-    texts = pdf_text(body) if body.startswith(b"%PDF-") else (body.decode("utf-8", "replace"),)
-    check(quote and any(quote in t for t in texts), 15, label + " quote absent")
+    if body.startswith(b"%PDF-"):
+        # Fee tables sometimes need layout preservation. Try the second mode
+        # only if the excerpt is absent from ordinary text.
+        found = any(quote in pdf_text(body, layout) for layout in (False, True))
+    else:
+        found = quote in body.decode("utf-8", "replace")
+    check(quote and found, 15, label + " quote absent")
 
 
 def valid_amount(amount):
@@ -226,7 +231,7 @@ def federal_checks(wave):
 
 def validate_v2(row, wave):
     code = row["code"]
-    check(row["filingChannel"] in ("online_only", "upload_or_mail", "mail_only", "online_or_mail", "in_person", "mail_or_in_person"), 10, code + " filing channel")
+    check(row["filingChannel"] in ("online", "online_only", "upload_or_mail", "mail_only", "online_or_mail", "in_person", "mail_or_in_person"), 10, code + " filing channel")
     sources, urls = verify_sources(row, wave)
     if not sources:
         return
@@ -282,6 +287,9 @@ def validate_v2(row, wave):
         else:
             check(gate["type"] in (*CLEARANCE, "taxes_current_no_certificate", "none")
                   and all(k in gate for k in ("agency", "form", "typicalWait")), 10, label + " tax gate")
+            if gate["type"] == "certificate_before_approval":
+                check(gate["agency"] and gate["form"] and gate.get("formUrl") in urls,
+                      10, label + " missing certificate issuer or request form")
         check("onlineFilingUrl" in entity and "notes" in entity and isinstance(entity.get("steps"), list)
               and isinstance(entity.get("sourceIds"), list), 10, label + " filing instructions")
         check(entity.get("formName") and "formNumber" in entity and entity.get("steps") and entity.get("sourceIds")
@@ -301,6 +309,9 @@ def validate_v2(row, wave):
                 check(link in urls, 10, label + " alternate form URL not harvested")
         if entity.get("onlineFilingUrl"):
             check(entity["onlineFilingUrl"] in urls, 10, label + " online URL not harvested")
+        if row["filingChannel"] == "online":
+            check(entity["onlineFiling"] and entity["onlineFilingUrl"] in urls and row["onlinePortal"] in urls,
+                  10, label + " missing verified online route")
     gate_types = (row["entities"][kind]["taxGate"]["type"] for kind in ("llc", "corporation"))
     gates = {None if key is None else key in CLEARANCE for key in gate_types}
     check(row["tax"]["clearanceRequired"] is (next(iter(gates)) if len(gates) == 1 else None),
