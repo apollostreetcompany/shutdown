@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ShutdownWizard from '../components/ShutdownWizard';
-import { stateData } from '../lib/data/state-view';
+import { wizardView } from '../lib/data/state-view';
 ---
 
 <BaseLayout
@@ -12,7 +12,7 @@ import { stateData } from '../lib/data/state-view';
     <div class="mx-auto max-w-4xl">
       <h1 class="mb-2 text-center text-3xl font-bold text-slate-900">Shutdown Wizard</h1>
       <p class="mb-8 text-center text-slate-500">Answer a few questions and get your personalized shutdown plan.</p>
-      <ShutdownWizard client:load states={stateData} />
+      <ShutdownWizard client:load states={wizardView()} />
     </div>
   </section>
 </BaseLayout>

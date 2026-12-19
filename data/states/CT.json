@@ -1,77 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "CT",
   "name": "Connecticut",
   "slug": "connecticut",
-  "agency": "Connecticut Secretary of the State",
-  "agencyAbbr": "SoTS",
-  "website": "https://portal.ct.gov/sots",
-  "onlinePortal": "https://business.ct.gov",
-  "phone": "(860) 509-6003",
-  "address": "30 Trinity Street, Hartford, CT 06106",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Dissolution (Domestic LLC)",
-      "formNumber": null,
-      "formUrl": "https://business.ct.gov/-/media/businessonestop/brs-forms/llc-forms/certificate_of_dissolution_llc.pdf",
-      "fee": 50,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://business.ct.gov",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority of members",
-        "Wind up business affairs and settle debts",
-        "File Certificate of Dissolution with Secretary of the State",
-        "Pay $50 filing fee",
-        "File final state tax returns with Connecticut Department of Revenue Services"
-      ],
-      "notes": "Filing can be done online, by mail, by fax, or in person. Processing takes 3-5 business days."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution (Stock Corporation)",
-      "formNumber": null,
-      "formUrl": null,
-      "fee": 50,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://business.ct.gov",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File Articles of Dissolution with Secretary of the State",
-        "Pay $50 filing fee",
-        "File final state tax returns with Connecticut Department of Revenue Services"
-      ],
-      "notes": "Filing can be done online, by mail, by fax, or in person."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Connecticut Department of Revenue Services",
-    "taxAgencyUrl": "https://portal.ct.gov/drs",
-    "taxAgencyPhone": "(860) 297-5962",
-    "notes": "File final Connecticut corporation business tax return. Close all state tax accounts with the Department of Revenue Services."
-  },
-  "timeline": {
-    "standardProcessingDays": "3-5 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "Same day to 24 hours",
-    "expeditedFee": 50,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Reasonable time to wind up affairs",
-    "boardOrMemberApproval": "Majority vote of members (LLC) or shareholders (Corp) required"
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -85,38 +16,467 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver conforme al acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio y saldar las deudas",
-      "Presentar el certificado de disolución ante la Secretaría de Estado",
-      "Pagar la tarifa de presentación de $50",
-      "Presentar las declaraciones de impuestos estatales finales ante Connecticut Department of Revenue Services"
-    ],
-    "llc_notes": "La presentación puede hacerse en línea, por correo, por fax o en persona. El procesamiento tarda de 3 a 5 días hábiles.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar las deudas",
-      "Presentar los artículos de disolución ante la Secretaría de Estado",
-      "Pagar la tarifa de presentación de $50",
-      "Presentar las declaraciones de impuestos estatales finales ante Connecticut Department of Revenue Services"
-    ],
-    "corp_notes": "La presentación puede hacerse en línea, por correo, por fax o en persona.",
-    "tax_notes": "Presentar la declaración final de impuesto empresarial corporativo de Connecticut. Cerrar todas las cuentas fiscales estatales ante Connecticut Department of Revenue Services.",
-    "employeeNotification": "Cumplir con la Ley WARN federal si se tienen 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "Tiempo razonable para liquidar los asuntos del negocio",
-    "boardOrMemberApproval": "Se requiere voto mayoritario de los miembros (LLC) o Accionistas (Corporación)",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "close",
+      "agency": "Connecticut Secretary of the State",
+      "title": "Dissolution (Closing a Business)",
+      "url": "https://portal.ct.gov/sots/business-services/dissolution",
+      "retrievedAt": "2026-12-19T14:22:58+00:00",
+      "quote": "File Dissolution/Withdrawal/Cancellation",
+      "coversFields": [
+        "website",
+        "filingChannel",
+        "onlinePortal"
+      ],
+      "snapshot": "state_ctl.html",
+      "sha256": "16b5a1219a227eac52c8284421d8cce227b1ef08da06a959f44b7a6b1aeae287",
+      "httpStatus": 200
+    },
+    {
+      "id": "date",
+      "agency": "Connecticut Secretary of the State",
+      "title": "Effective date",
+      "url": "https://portal.ct.gov/sots/business-services/dissolution",
+      "retrievedAt": "2026-12-19T14:22:58+00:00",
+      "quote": "leave effective date blank and dissolution will be effective upon filing",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_ctl.html",
+      "sha256": "16b5a1219a227eac52c8284421d8cce227b1ef08da06a959f44b7a6b1aeae287",
+      "httpStatus": 200
+    },
+    {
+      "id": "arrears",
+      "agency": "Connecticut Secretary of the State",
+      "title": "Annual reports after dissolution",
+      "url": "https://portal.ct.gov/sots/business-services/dissolution",
+      "retrievedAt": "2026-12-19T14:22:58+00:00",
+      "quote": "Connecticut law does not require dissolved business entities to file past due annual reports.",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_ctl.html",
+      "sha256": "16b5a1219a227eac52c8284421d8cce227b1ef08da06a959f44b7a6b1aeae287",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Connecticut Department of Revenue Services",
+      "title": "Closing a business in myconneCT",
+      "url": "https://portal.ct.gov/DRS/Businesses/New-Business-Resource-Center/Registering-with-DRS",
+      "retrievedAt": "2026-12-19T14:23:51+00:00",
+      "quote": "Enter the date of closure for the accounts you wish to close.",
+      "coversFields": [
+        "tax.notes",
+        "tax.taxAgencyUrl",
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_cta.html",
+      "sha256": "2bb9299dad3569a57c47e25f72b3d9dc21c50a21c29db0671a6bb48e92916a41",
+      "httpStatus": 200
+    },
+    {
+      "id": "employer",
+      "agency": "Connecticut Department of Labor",
+      "title": "Unemployment account closure",
+      "url": "https://portal.ct.gov/dol/divisions/unemployment-insurance-tax/general-tax-faqs",
+      "retrievedAt": "2026-12-19T14:23:52+00:00",
+      "quote": "Account Maintenance&gt;Request to Close Account",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ctu.html",
+      "sha256": "e2b35fe053b420e712f78b96acf642a065c535eb864b9e5e62238785c63923d3",
+      "httpStatus": 200
+    },
+    {
+      "id": "match",
+      "agency": "Connecticut Secretary of the State",
+      "title": "LLC name",
+      "url": "https://portal.ct.gov/-/media/sots/business-services/bsd-forms/llc-2017/certificate_of_dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:24:20+00:00",
+      "quote": "COMPLETE NAME OF LIMITED LIABILITY COMPANY (REQUIRED): (MUST MATCH OUR CURRENT RECORDS",
+      "coversFields": [
+        "entities.llc.formName",
+        "entities.llc.formUrl",
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_ctll.pdf",
+      "sha256": "8873c4eba93f2ded35fd7aded3907cfd6bb8578b8508b0f7f17f35c28180db9c",
+      "httpStatus": 200
+    },
+    {
+      "id": "withdraw",
+      "agency": "Connecticut Secretary of the State",
+      "title": "Foreign corporation withdrawal",
+      "url": "https://portal.ct.gov/-/media/sots/business-services/bsd-forms/corporations/stock-corporations/foreign/appforcertofwithdrwlforeigncorppdf.pdf",
+      "retrievedAt": "2026-12-19T14:24:21+00:00",
+      "quote": "THE CORPORATION IS NOT TRANSACTING BUSINESS/CONDUCTING AFFAIRS IN CONNECTICUT AND SURRENDERS ITS AUTHORITY",
+      "coversFields": [
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_ctw.pdf",
+      "sha256": "a2221cd0b3a2434c4b19e3220970bc5bbe5b1359a2be3f4158fc332514f7c6de",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcfee",
+      "agency": "Connecticut Secretary of the State",
+      "title": "Certificate of Dissolution — Domestic LLC dissolution",
+      "url": "https://portal.ct.gov/-/media/SOTS/Business-Services/BSD-Forms/Fee-Schedule-Revised-712020.pdf",
+      "retrievedAt": "2026-12-19T14:22:59+00:00",
+      "quote": "L.        Certificate of Dissolution                                                                0",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_ctf.pdf",
+      "sha256": "e727f4e61392d05c6267874e252a5148b6a217ae395c7919b55a4c123d3b75bd",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpfee",
+      "agency": "Connecticut Secretary of the State",
+      "title": "Certificate of Dissolution — Domestic stock corporation",
+      "url": "https://portal.ct.gov/-/media/sots/business-services/bsd-forms/corporations/stock-corporations/bus-019-stockcorpdissolutionpdf-11-30-2020-pw.pdf?hash=44ED7D733B58B97C39C1E03E9789BE1E&rev=caefcb9d262c434bb1dacc59f08328e2",
+      "retrievedAt": "2026-12-19T14:22:59+00:00",
+      "quote": "NO FILING FEE",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.formUrl",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber"
+      ],
+      "snapshot": "state_ctc.pdf",
+      "sha256": "b360683344b6989552af3a28bddf0f9817da96382301e63139d8fe6665a412ab",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitfee",
+      "agency": "Connecticut Secretary of the State",
+      "title": "Certificate of Dissolution — Domestic nonstock corporation",
+      "url": "https://portal.ct.gov/-/media/sots/business-services/bsd-forms/corporations/non-stock-corporation/bus-017-certofdissolutionnonstockcorppdf-pw.pdf?hash=7DC5002B2A83AA8E3E69C71D46511F9D&rev=febb7a633eb147d49fe0d1e14833c60d",
+      "retrievedAt": "2026-12-19T14:23:53+00:00",
+      "quote": "NO FILING FEE",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber"
+      ],
+      "snapshot": "state_ctn.pdf",
+      "sha256": "7648b5310e14e8b2bf5144593308b5ea83f4af63e8504db6ab30a3963695dcb4",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntityfee",
+      "agency": "Connecticut Secretary of the State",
+      "title": "Application for Certificate of Withdrawal — Foreign stock corporation withdrawal",
+      "url": "https://portal.ct.gov/-/media/SOTS/Business-Services/BSD-Forms/Fee-Schedule-Revised-712020.pdf",
+      "retrievedAt": "2026-12-19T14:22:59+00:00",
+      "quote": "H.        Application for Certificate of Withdrawal                                0",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_ctf.pdf",
+      "sha256": "e727f4e61392d05c6267874e252a5148b6a217ae395c7919b55a4c123d3b75bd",
+      "httpStatus": 200
+    },
+    {
+      "id": "expedited",
+      "agency": "Connecticut Secretary of the State",
+      "title": "Fee schedule VII A — expedited service",
+      "url": "https://portal.ct.gov/-/media/SOTS/Business-Services/BSD-Forms/Fee-Schedule-Revised-712020.pdf",
+      "retrievedAt": "2026-12-19T14:22:59+00:00",
+      "quote": "Expedited Services (Per transaction)                                                       $50",
+      "coversFields": [
+        "expedite.0.fee",
+        "timeline.expeditedFee"
+      ],
+      "snapshot": "state_ctf.pdf",
+      "sha256": "e727f4e61392d05c6267874e252a5148b6a217ae395c7919b55a4c123d3b75bd",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Connecticut Secretary of the State",
+      "title": "BUS-019 Certificate of Dissolution",
+      "url": "https://portal.ct.gov/-/media/sots/business-services/bsd-forms/corporations/stock-corporations/bus-019-stockcorpdissolutionpdf-11-30-2020-pw.pdf?hash=44ED7D733B58B97C39C1E03E9789BE1E&rev=caefcb9d262c434bb1dacc59f08328e2",
+      "retrievedAt": "2026-12-19T14:22:59+00:00",
+      "quote": "PHONE: 860-509-6003",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_ctc.pdf",
+      "sha256": "b360683344b6989552af3a28bddf0f9817da96382301e63139d8fe6665a412ab",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Connecticut Secretary of the State",
+  "agencyAbbr": "CT SOTS",
+  "address": null,
+  "email": null,
+  "website": "https://portal.ct.gov/sots/business-services/dissolution",
+  "phone": "860-509-6003",
+  "onlinePortal": "https://portal.ct.gov/sots/business-services/dissolution",
+  "officialHosts": [
+    "portal.ct.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": null,
+      "formUrl": "https://portal.ct.gov/-/media/sots/business-services/bsd-forms/llc-2017/certificate_of_dissolution.pdf",
+      "fee": {
+        "amount": 0,
+        "basis": "Domestic LLC dissolution",
+        "sourceId": "llcfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Connecticut Department of Revenue Services",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Copy the LLC name exactly, including its legal suffix.",
+        "Select File Dissolution/Withdrawal/Cancellation and enter the signer’s name and capacity."
+      ],
+      "notes": "Leave the effective date blank for dissolution upon filing.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llcfee",
+        "close",
+        "date",
+        "match"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://portal.ct.gov/sots/business-services/dissolution"
+    },
+    "corporation": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": "BUS-019",
+      "formUrl": "https://portal.ct.gov/-/media/sots/business-services/bsd-forms/corporations/stock-corporations/bus-019-stockcorpdissolutionpdf-11-30-2020-pw.pdf?hash=44ED7D733B58B97C39C1E03E9789BE1E&rev=caefcb9d262c434bb1dacc59f08328e2",
+      "fee": {
+        "amount": 0,
+        "basis": "Domestic stock corporation",
+        "sourceId": "corpfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Connecticut Department of Revenue Services",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Enter the authorization date.",
+        "For shareholder approval, mark the shareholder option and sign the certificate."
+      ],
+      "notes": "Use the authorization method matching the corporate vote.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corpfee",
+        "close"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://portal.ct.gov/sots/business-services/dissolution"
+    },
+    "nonprofit": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": "BUS-017",
+      "formUrl": "https://portal.ct.gov/-/media/sots/business-services/bsd-forms/corporations/non-stock-corporation/bus-017-certofdissolutionnonstockcorppdf-pw.pdf?hash=7DC5002B2A83AA8E3E69C71D46511F9D&rev=febb7a633eb147d49fe0d1e14833c60d",
+      "fee": {
+        "amount": 0,
+        "basis": "Domestic nonstock corporation",
+        "sourceId": "nonprofitfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Connecticut Department of Revenue Services",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Record the dissolution date authorized by the corporation.",
+        "Select the applicable approval statement and file the signed certificate."
+      ],
+      "notes": "Use the board resolution option only if no members can vote on dissolution.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "nonprofitfee",
+        "close"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://portal.ct.gov/sots/business-services/dissolution"
+    },
+    "foreignEntity": {
+      "formName": "Application for Certificate of Withdrawal",
+      "formNumber": null,
+      "formUrl": "https://portal.ct.gov/-/media/sots/business-services/bsd-forms/corporations/stock-corporations/foreign/appforcertofwithdrwlforeigncorppdf.pdf",
+      "fee": {
+        "amount": 0,
+        "basis": "Foreign stock corporation withdrawal",
+        "sourceId": "foreignEntityfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Connecticut Department of Revenue Services",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Identify the incorporation jurisdiction and any different Connecticut name.",
+        "Provide a forwarding address for legal process and file the withdrawal application."
+      ],
+      "notes": "Use this filing when the corporation has ceased Connecticut operations.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "foreignEntityfee",
+        "close",
+        "withdraw"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://portal.ct.gov/sots/business-services/dissolution"
+    }
+  },
+  "tax": {
+    "taxAgency": "Connecticut Department of Revenue Services",
+    "taxAgencyUrl": "https://portal.ct.gov/DRS/Businesses/New-Business-Resource-Center/Registering-with-DRS",
+    "taxAgencyPhone": null,
+    "finalReturnRequired": null,
+    "notes": "In myconneCT choose More, Taxpayer Updates, then Close Accounts. Review open accounts before submitting.",
+    "clearanceRequired": false
+  },
+  "timeline": {
+    "standardProcessingDays": "Processing time varies by filing",
+    "expeditedAvailable": true,
+    "expeditedFee": 50,
+    "expeditedProcessingDays": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Review corporate tax accounts in myconneCT.",
+    "salesTax": "Enter the sales account closing date.",
+    "payrollWithholding": "Select any withholding accounts to close.",
+    "unemploymentSUTA": "In ReEmployCT select Account Maintenance then Request to Close Account.",
+    "sourceIds": [
+      "tax",
+      "employer"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "reports",
+      "sourceIds": [
+        "arrears"
+      ],
+      "title": "Overdue annual reports",
+      "description": "Connecticut does not require dissolved entities to file overdue annual reports. Check tax accounts separately.",
+      "deadline": null,
+      "amount": null,
+      "formula": null,
+      "inputs": []
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Per eligible expedited transaction",
+      "turnaround": "No guaranteed turnaround listed",
+      "fee": 50,
+      "sourceId": "expedited"
+    }
+  ],
+  "es": {
+    "agency": "Connecticut Secretary of the State",
+    "standardProcessingDays": "El plazo depende del trámite",
+    "expedite": [
+      {
+        "tier": "Por trámite urgente que reúna los requisitos",
+        "turnaround": "Sin plazo garantizado en la tabla",
+        "fee": 50,
+        "sourceId": "expedited"
+      }
+    ],
+    "llc_steps": [
+      "Copia el nombre exacto de la LLC con su sufijo legal.",
+      "Selecciona File Dissolution/Withdrawal/Cancellation e indica el nombre y cargo del firmante."
+    ],
+    "llc_notes": "Deja la fecha de vigencia en blanco para que la disolución surta efecto al presentar el documento.",
+    "llc_feeBasis": "Disolución de una LLC local",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Indica la fecha de autorización.",
+      "Si aprobaron los accionistas, marca esa opción y firma el certificado."
+    ],
+    "corp_notes": "Identifica el método de autorización que corresponda a la votación.",
+    "corp_feeBasis": "Sociedad local por acciones",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Indica la fecha de disolución autorizada por la entidad.",
+      "Selecciona la declaración de aprobación correspondiente y presenta el certificado firmado."
+    ],
+    "nonprofit_notes": "Usa la opción de resolución de la junta solo si ningún miembro puede votar sobre la disolución.",
+    "nonprofit_feeBasis": "Corporación local sin acciones",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Identifica la jurisdicción de constitución y el nombre en Connecticut si es distinto.",
+      "Indica dónde recibir notificaciones judiciales y presenta la solicitud de retiro."
+    ],
+    "foreignEntity_notes": "Usa este trámite cuando la sociedad haya dejado de operar en Connecticut.",
+    "foreignEntity_feeBasis": "Retiro de una sociedad foránea por acciones",
+    "foreignEntity_fieldTraps": [],
+    "taxAccounts": {
+      "incomeFranchise": "Revisa las cuentas fiscales de la sociedad en myconneCT.",
+      "salesTax": "Indica la fecha de cierre de la cuenta de ventas.",
+      "payrollWithholding": "Selecciona las cuentas de retenciones que deseas cerrar.",
+      "unemploymentSUTA": "En ReEmployCT selecciona Account Maintenance y luego Request to Close Account.",
+      "sourceIds": [
+        "tax",
+        "employer"
+      ]
+    },
+    "tax_notes": "En myconneCT selecciona More, Taxpayer Updates y Close Accounts. Revisa las cuentas abiertas antes de enviar.",
+    "stateTraps": [
+      {
+        "id": "reports",
+        "sourceIds": [
+          "arrears"
+        ],
+        "title": "Informes anuales atrasados",
+        "description": "Connecticut no exige que las entidades disueltas presenten los informes anuales atrasados. Revisa las cuentas fiscales por separado.",
+        "deadline": null,
+        "amount": null,
+        "formula": null,
+        "inputs": []
+      }
+    ]
+  },
+  "provenance": {
+    "waveId": "wave2",
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

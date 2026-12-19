@@ -1,0 +1,26 @@
+---
+import { filingUrl, type Filing, type Locale } from '../lib/data/state-view';
+
+interface Props { filing: Filing; locale: Locale }
+const { filing, locale } = Astro.props;
+const es = locale === 'es';
+const url = filingUrl(filing);
+const online = filing.onlineFiling && filing.onlineFilingUrl;
+---
+<div class="space-y-2 text-sm text-slate-600">
+  <p>{filing.fee.basis}</p>
+  {url && (
+    <a class="block text-red-700 underline" href={url}>
+      {filing.formUrl
+        ? (es ? 'Abrir formulario oficial' : 'Open official form')
+        : (es ? 'Abrir portal' : 'Open portal')}
+      {filing.formNumber && <> · {filing.formNumber}</>}
+      {!filing.formUrl && <> · {filing.portalInstruction}</>}
+    </a>
+  )}
+  {online && online !== url && (
+    <a class="block text-red-700 underline" href={online}>
+      {es ? 'Consultar el trámite en línea' : 'See online filing instructions'}
+    </a>
+  )}
+</div>

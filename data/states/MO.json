@@ -1,78 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "MO",
   "name": "Missouri",
   "slug": "missouri",
-  "agency": "Missouri Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.mo.gov",
-  "onlinePortal": "https://www.sos.mo.gov/business/corporations/forms",
-  "phone": "(573) 751-4153",
-  "address": "P.O. Box 778, 600 W. Main St., Room 322, Jefferson City, MO 65102",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Articles of Termination for Limited Liability Company",
-      "formNumber": "LLC-5",
-      "formUrl": "https://www.sos.mo.gov/CMSImages/Business/llc5.pdf?v=2",
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.mo.gov/business/corporations/forms",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority vote of members",
-        "File Notice of Winding Up (Form LLC-13) with Secretary of State ($25 fee)",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File Articles of Termination (Form LLC-5) with Secretary of State ($25 fee)",
-        "File final Missouri state tax returns",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "Missouri LLC dissolution is a two-step process: first file a Notice of Winding Up (Form LLC-13, $25), then after completing winding up, file Articles of Termination (Form LLC-5, $25). Total cost is $50 for both filings."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution by Voluntary Action",
-      "formNumber": "Corp. 46",
-      "formUrl": "https://www.sos.mo.gov/CMSImages/Business/corp46.pdf?v=2",
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.mo.gov/business/corporations/forms",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by two-thirds vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File Articles of Dissolution by Voluntary Action (Form Corp. 46) with Secretary of State ($25 fee)",
-        "File final Missouri state tax returns",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "Corporation dissolution requires a two-thirds vote of shareholders. The filing fee is $25."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Missouri Department of Revenue",
-    "taxAgencyUrl": "https://dor.mo.gov",
-    "taxAgencyPhone": "(573) 751-3505",
-    "notes": "File final Missouri corporate income tax return and mark as final. Close all tax accounts with the Department of Revenue. Notify the DOR of business dissolution."
-  },
-  "timeline": {
-    "standardProcessingDays": "4-7 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "Same day to 1-2 business days (walk-in)",
-    "expeditedFee": null,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing; unknown creditors may be notified by publication",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "LLC must complete winding up between filing Notice of Winding Up and Articles of Termination",
-    "boardOrMemberApproval": "LLCs require majority vote of members. Corporations require board resolution and two-thirds shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -86,39 +16,642 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución según el acuerdo operativo o por voto mayoritario de los miembros",
-      "Presentar el Aviso de Inicio del Proceso de Liquidación (Formulario LLC-13) ante la Secretaría de Estado (tarifa de $25)",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar los artículos de Terminación (Formulario LLC-5) ante la Secretaría de Estado (tarifa de $25)",
-      "Presentar las declaraciones de impuestos finales del estado de Missouri",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "llc_notes": "La disolución de una LLC en Missouri es un proceso de dos pasos: primero presentar un Aviso de Inicio del Proceso de Liquidación (Formulario LLC-13, $25) y luego, una vez completada la liquidación, presentar los artículos de Terminación (Formulario LLC-5, $25). El costo total es de $50 por ambas presentaciones.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto de dos tercios",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar deudas",
-      "Presentar los artículos de disolución por Acción Voluntaria (Formulario Corp. 46) ante la Secretaría de Estado (tarifa de $25)",
-      "Presentar las declaraciones de impuestos finales del estado de Missouri",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "corp_notes": "La disolución de una corporación requiere el voto de dos tercios de los accionistas. La tarifa de presentación es de $25.",
-    "tax_notes": "Presentar la declaración final del impuesto sobre la renta corporativa de Missouri y marcarla como final. Cerrar todas las cuentas tributarias con el Department of Revenue. Notificar al DOR sobre la disolución del negocio.",
-    "employeeNotification": "Seguir la Ley WARN federal si hay 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; los acreedores desconocidos pueden ser notificados mediante publicación",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "La LLC debe completar el proceso de liquidación entre la presentación del Aviso de Inicio del Proceso de Liquidación y los artículos de Terminación",
-    "boardOrMemberApproval": "Las LLC requieren voto mayoritario de los miembros. Las Corporaciones requieren resolución de la junta directiva y aprobación de dos tercios de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "forms",
+      "agency": "Missouri Secretary of State",
+      "title": "Business forms",
+      "url": "https://www.sos.mo.gov/business/corporations/forms",
+      "retrievedAt": "2026-12-19T14:18:32+00:00",
+      "quote": "A notice of winding is required to be of record prior to an article of termination being accepted.",
+      "coversFields": [
+        "website",
+        "entities.llc.steps.1",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "a48e2e79c0bbb54ed329b8909451b5c8ccd419f765df64bc9517e62e902e8faa",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms-c",
+      "agency": "Missouri Secretary of State",
+      "title": "Corporate filings",
+      "url": "https://www.sos.mo.gov/business/corporations/forms",
+      "retrievedAt": "2026-12-19T14:18:32+00:00",
+      "quote": "To terminate an entity articles of dissolution by voluntary action must be of record prior to filing.",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "a48e2e79c0bbb54ed329b8909451b5c8ccd419f765df64bc9517e62e902e8faa",
+      "httpStatus": 200
+    },
+    {
+      "id": "law",
+      "agency": "Missouri Revisor of Statutes",
+      "title": "Section 347.137",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=347.137",
+      "retrievedAt": "2026-12-19T14:19:05+00:00",
+      "quote": "Upon the written consent of all members",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_law.html",
+      "sha256": "d454d70460ce66c57c2f05dea29629b911e87885b7b47a0436887d683fd57bac",
+      "httpStatus": 200
+    },
+    {
+      "id": "close",
+      "agency": "Missouri Department of Revenue",
+      "title": "Business tax account changes",
+      "url": "https://dor.mo.gov/how-do-i/change-business-tax-account.html",
+      "retrievedAt": "2026-12-19T14:18:23+00:00",
+      "quote": "Registration Change Request, Form 126",
+      "coversFields": [
+        "tax.notes",
+        "tax.taxAgencyUrl"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "44f373628ef4a42f7e5e1feaa8a48deac97104eb526273820643d4834acf7777",
+      "httpStatus": 200
+    },
+    {
+      "id": "change",
+      "agency": "Missouri Department of Revenue",
+      "title": "Form 126",
+      "url": "https://dor.mo.gov/forms/126.pdf",
+      "retrievedAt": "2026-12-19T14:19:05+00:00",
+      "quote": "employer withholding, corporate income or franchise tax",
+      "coversFields": [
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_change.pdf",
+      "sha256": "cb268125c25b5c47600d824e039e2319111d764069f3fb6b029a2b0d13a9453c",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Missouri Department of Revenue",
+      "title": "Tax clearance FAQ",
+      "url": "https://dor.mo.gov/faq/taxation/business/tax-clearance.html",
+      "retrievedAt": "2026-12-19T14:18:22+00:00",
+      "quote": "Articles of Voluntary Dissolution, Withdrawal, Termination, or Merger",
+      "coversFields": [
+        "tax.notes"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "402b1a37556bc940f1f71376bd8a575d7845359b00dd32ecff30cb208e8a89ea",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp47-des",
+      "agency": "Missouri Department of Revenue",
+      "title": "Request for Tax Clearance",
+      "url": "https://www.sos.mo.gov/CMSImages/Business/corp47.pdf?v=2",
+      "retrievedAt": "2026-12-19T14:18:41+00:00",
+      "quote": "All tax types and the account with the Division of Employment Security will be reviewed and must be filed and paid in full.",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_corp47.pdf",
+      "sha256": "b734ae7f894e80a0131536bf5a53b6a8a9b22f8000668cd424de30366ac82707",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp45-ag",
+      "agency": "Missouri Secretary of State",
+      "title": "Public benefit notice",
+      "url": "https://www.sos.mo.gov/CMSImages/Business/corp45.pdf?v=2",
+      "retrievedAt": "2026-12-19T14:18:40+00:00",
+      "quote": "If the corporation is a public benefit corporation, notice has been given to the attorney general",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_corp45.pdf",
+      "sha256": "5d391854eb5d141ac07ba204c01da9e7e8c3bc97cc2b2d0624e66975128e0253",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp46-vote",
+      "agency": "Missouri Secretary of State",
+      "title": "Shareholder approval",
+      "url": "https://www.sos.mo.gov/CMSImages/Business/corp46.pdf?v=2",
+      "retrievedAt": "2026-12-19T14:18:42+00:00",
+      "quote": "The dissolution was approved by written consent of all shareholders",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corp46.pdf",
+      "sha256": "e149b66a8c99e1699a2668f25b9b2318a47e872c3b41cb7d192c18e903d6b795",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp48-contact",
+      "agency": "Missouri Secretary of State",
+      "title": "Forwarding address",
+      "url": "https://www.sos.mo.gov/CMSImages/Business/corp48.pdf?v=2025",
+      "retrievedAt": "2026-12-19T14:18:42+00:00",
+      "quote": "The corporation will notify the Secretary of State of Missouri of any future change of mailing address for a period of five years.",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_corp48.pdf",
+      "sha256": "0c55a43e84ecf51d73b1f214d46c850135f86bbca8f033c10c2ba7081be098c9",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc13",
+      "agency": "Missouri Secretary of State",
+      "title": "LLC13 filing instructions",
+      "url": "https://www.sos.mo.gov/CMSImages/Business/llc13.pdf?v=3",
+      "retrievedAt": "2026-12-19T14:18:42+00:00",
+      "quote": "Submit with filing fee of $25.00",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.formUrl",
+        "entities.llc.taxGate.type",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_llc13.pdf",
+      "sha256": "59699400fdbf755c0efc245c64720e94e8b93964f7c6fc6d04e646504330803d",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc5",
+      "agency": "Missouri Secretary of State",
+      "title": "LLC5 filing instructions",
+      "url": "https://www.sos.mo.gov/CMSImages/Business/llc5.pdf?v=2",
+      "retrievedAt": "2026-12-19T14:18:43+00:00",
+      "quote": "Submit with filing fee of $25.00",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.formUrl",
+        "entities.llc.taxGate.type",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_llc5.pdf",
+      "sha256": "a64f321c4bc1b35b0ff8fe20bd1a5f328d06efb3178eef68f762452b48c8c460",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp46",
+      "agency": "Missouri Secretary of State",
+      "title": "CORP46 filing instructions",
+      "url": "https://www.sos.mo.gov/CMSImages/Business/corp46.pdf?v=2",
+      "retrievedAt": "2026-12-19T14:18:42+00:00",
+      "quote": "Submit with filing fee of $25.00",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.formUrl",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_corp46.pdf",
+      "sha256": "e149b66a8c99e1699a2668f25b9b2318a47e872c3b41cb7d192c18e903d6b795",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp47",
+      "agency": "Missouri Secretary of State",
+      "title": "CORP47 filing instructions",
+      "url": "https://www.sos.mo.gov/CMSImages/Business/corp47.pdf?v=2",
+      "retrievedAt": "2026-12-19T14:18:41+00:00",
+      "quote": "Submit with filing fee of $25.00 and Certificate of Tax Clearance issued by the Missouri Department of Revenue",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.formUrl",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_corp47.pdf",
+      "sha256": "b734ae7f894e80a0131536bf5a53b6a8a9b22f8000668cd424de30366ac82707",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp45",
+      "agency": "Missouri Secretary of State",
+      "title": "CORP45 filing instructions",
+      "url": "https://www.sos.mo.gov/CMSImages/Business/corp45.pdf?v=2",
+      "retrievedAt": "2026-12-19T14:18:40+00:00",
+      "quote": "Submit with filing fee of $10.00",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_corp45.pdf",
+      "sha256": "5d391854eb5d141ac07ba204c01da9e7e8c3bc97cc2b2d0624e66975128e0253",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp60a",
+      "agency": "Missouri Secretary of State",
+      "title": "CORP60A filing instructions",
+      "url": "https://www.sos.mo.gov/CMSImages/Business/corp60a.pdf?v=2",
+      "retrievedAt": "2026-12-19T14:18:41+00:00",
+      "quote": "Submit with filing fee of $10.00 and Certificate of Tax Clearance issued by the Missouri Department of Revenue",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_corp60a.pdf",
+      "sha256": "bf2fda29dceb2b5b467c2c2232f81a80299224d5e1f823732c50a56019e4acc3",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp48",
+      "agency": "Missouri Secretary of State",
+      "title": "CORP48 filing instructions",
+      "url": "https://www.sos.mo.gov/CMSImages/Business/corp48.pdf?v=2025",
+      "retrievedAt": "2026-12-19T14:18:42+00:00",
+      "quote": "Submit with filing fee of $25.00 and Certificate of Tax Clearance issued from the Missouri Department of Revenue",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_corp48.pdf",
+      "sha256": "0c55a43e84ecf51d73b1f214d46c850135f86bbca8f033c10c2ba7081be098c9",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice",
+      "agency": "Missouri Revisor of Statutes",
+      "title": "Section 355.676",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=355.676",
+      "retrievedAt": "2026-12-19T14:30:17+00:00",
+      "quote": "written notice that it intends to dissolve at or before the time it delivers articles of dissolution to the secretary of state",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_ag.html",
+      "sha256": "553dface70503f0342b2b271717dfb4489ee49cde044f7177036b9fefe6ad744",
+      "httpStatus": 200
+    },
+    {
+      "id": "claims",
+      "agency": "Missouri Secretary of State",
+      "title": "CORP60A filing instructions",
+      "url": "https://www.sos.mo.gov/CMSImages/Business/corp60a.pdf?v=2",
+      "retrievedAt": "2026-12-19T14:18:41+00:00",
+      "quote": "The corporation has disposed of all claims filed against it pursuant to Chapter 355.",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_corp60a.pdf",
+      "sha256": "bf2fda29dceb2b5b467c2c2232f81a80299224d5e1f823732c50a56019e4acc3",
+      "httpStatus": 200
+    },
+    {
+      "id": "distribution",
+      "agency": "Missouri Secretary of State",
+      "title": "CORP47 filing instructions",
+      "url": "https://www.sos.mo.gov/CMSImages/Business/corp47.pdf?v=2",
+      "retrievedAt": "2026-12-19T14:18:41+00:00",
+      "quote": "All the remaining assets have been distributed among the corporation’s shareholders",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corp47.pdf",
+      "sha256": "b734ae7f894e80a0131536bf5a53b6a8a9b22f8000668cd424de30366ac82707",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag0",
+      "agency": "Missouri Revisor of Statutes",
+      "title": "Section 355.676",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=355.676",
+      "retrievedAt": "2026-12-19T14:30:17+00:00",
+      "quote": "until twenty days after it has given the written notice",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_ag.html",
+      "sha256": "553dface70503f0342b2b271717dfb4489ee49cde044f7177036b9fefe6ad744",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag1",
+      "agency": "Missouri Revisor of Statutes",
+      "title": "Section 355.676",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=355.676",
+      "retrievedAt": "2026-12-19T14:30:17+00:00",
+      "quote": "other than a church or convention or association of churches",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_ag.html",
+      "sha256": "553dface70503f0342b2b271717dfb4489ee49cde044f7177036b9fefe6ad744",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag2",
+      "agency": "Missouri Revisor of Statutes",
+      "title": "Section 355.676",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=355.676",
+      "retrievedAt": "2026-12-19T14:30:17+00:00",
+      "quote": "The list shall indicate the address of each person, other than creditors, who received assets and indicate what assets each received.",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_ag.html",
+      "sha256": "553dface70503f0342b2b271717dfb4489ee49cde044f7177036b9fefe6ad744",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Missouri Secretary of State",
+      "title": "Business Services fees and forms",
+      "url": "https://www.sos.mo.gov/business/corporations/forms",
+      "retrievedAt": "2026-12-19T14:18:32+00:00",
+      "quote": "(866) 223-6535",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "a48e2e79c0bbb54ed329b8909451b5c8ccd419f765df64bc9517e62e902e8faa",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Missouri Secretary of State",
+  "agencyAbbr": "MO SOS",
+  "address": "PO Box 778, Jefferson City, MO 65102",
+  "email": null,
+  "website": "https://www.sos.mo.gov/business/corporations/forms",
+  "phone": "(866) 223-6535",
+  "onlinePortal": null,
+  "officialHosts": [
+    "dor.mo.gov",
+    "revisor.mo.gov",
+    "www.sos.mo.gov"
+  ],
+  "filingChannel": "mail_or_in_person",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Termination for Limited Liability Company",
+      "formNumber": "LLC 5",
+      "formUrl": "https://www.sos.mo.gov/CMSImages/Business/llc5.pdf?v=2",
+      "fee": {
+        "amount": 25,
+        "basis": "Termination only. LLC 13 costs another $25.",
+        "sourceId": "llc5"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Missouri Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "notes": "Neither LLC form lists a clearance attachment.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llc5",
+        "llc13",
+        "forms",
+        "law"
+      ],
+      "steps": [
+        "For voluntary dissolution by consent, collect written consent from all members.",
+        "File LLC 13 first. After winding up, mail LLC 5 with the date of the notice."
+      ]
+    },
+    "corporation": {
+      "formName": "Request for Termination",
+      "formNumber": "Corp. 47",
+      "formUrl": "https://www.sos.mo.gov/CMSImages/Business/corp47.pdf?v=2",
+      "fee": {
+        "amount": 25,
+        "basis": "Termination only. Corp. 46 costs another $25.",
+        "sourceId": "corp47"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "Missouri Department of Revenue",
+        "form": "Certificate of Tax Clearance",
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "notes": "The bundled request alone cannot establish clearance.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corp46",
+        "corp46-vote",
+        "corp47",
+        "forms-c",
+        "tax",
+        "distribution"
+      ],
+      "steps": [
+        "For the unanimous route, document written consent of all shareholders and file Corp. 46.",
+        "After recording dissolution, resolve all claims and distribute remaining assets according to shareholder rights. Mail Corp. 47 with the issued clearance."
+      ]
+    },
+    "nonprofit": {
+      "formName": "Articles of Termination",
+      "formNumber": "Corp. 60A",
+      "formUrl": "https://www.sos.mo.gov/CMSImages/Business/corp60a.pdf?v=2",
+      "fee": {
+        "amount": 10,
+        "basis": "Termination only. Corp. 45 costs another $10.",
+        "sourceId": "corp60a"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "Missouri Department of Revenue",
+        "form": "Certificate of Tax Clearance",
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "notes": "Missouri public benefit corporations must send the attorney general their dissolution plan or a summary with written notice no later than the Corp. 45 filing. Hold the assets for twenty days from notice. Release them sooner only if the attorney general approves the transfer in writing or confirms in writing that no action will be taken on the transfer. Once all or substantially all assets have changed hands, the board must send the attorney general a list of noncreditor recipients with addresses and the property each received. Churches and conventions or associations of churches are exempt from the list.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corp45",
+        "corp45-ag",
+        "corp60a",
+        "forms-c",
+        "tax",
+        "notice",
+        "claims",
+        "ag0",
+        "ag1",
+        "ag2"
+      ],
+      "steps": [
+        "Record board and applicable member or third-party approvals on Corp. 45 and file it.",
+        "After recording dissolution, resolve all claims filed under Chapter 355 and pay or adequately provide for liabilities. Then sign and mail Corp. 60A with the issued clearance."
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Application for Certificate of Withdrawal of Foreign Corporation",
+      "formNumber": "Corp. 48",
+      "formUrl": "https://www.sos.mo.gov/CMSImages/Business/corp48.pdf?v=2025",
+      "fee": {
+        "amount": 25,
+        "basis": "Foreign business corporation withdrawal only.",
+        "sourceId": "corp48"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "Missouri Department of Revenue",
+        "form": "Certificate of Tax Clearance",
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "notes": "Report address changes for five years. Withdrawal leaves home registration separate.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corp48",
+        "corp48-contact",
+        "tax"
+      ],
+      "steps": [
+        "Confirm the corporation has stopped Missouri business and authorize a signer for withdrawal.",
+        "Mail Corp. 48 with the clearance certificate and a forwarding address."
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Missouri Department of Revenue",
+    "taxAgencyUrl": "https://dor.mo.gov/how-do-i/change-business-tax-account.html",
+    "taxAgencyPhone": null,
+    "finalReturnRequired": null,
+    "notes": "Use Form 126 for tax account changes. Revenue lists voluntary corporate dissolution as a clearance event. Confirm timing before dissolution and attach the issued certificate at termination or withdrawal.",
+    "clearanceRequired": null
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current turnaround with the filing office.",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Document the applicable member, shareholder or board decision.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Review corporate income and franchise registration.",
+    "salesTax": "Report the sales and use closing date.",
+    "payrollWithholding": "Review employer withholding on Form 126.",
+    "unemploymentSUTA": "Resolve the Division of Employment Security account for clearance.",
+    "sourceIds": [
+      "change",
+      "close",
+      "corp47-des"
     ]
+  },
+  "stateTraps": [
+    {
+      "title": "Two LLC filings",
+      "description": "The state must record LLC 13 before accepting LLC 5.",
+      "deadline": "Before termination",
+      "id": "filing",
+      "sourceIds": [
+        "forms",
+        "llc13",
+        "llc5"
+      ],
+      "amount": null,
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Missouri Secretary of State",
+    "expedite": [],
+    "standardProcessingDays": "Consulta el plazo actual con la oficina de registro.",
+    "llc_feeBasis": "Solo la terminación. LLC 13 cuesta otros $25.",
+    "llc_notes": "Ninguno de los formularios de LLC indica que debas adjuntar un certificado fiscal.",
+    "llc_steps": [
+      "Para disolver por consentimiento, reúne el consentimiento escrito de todos los socios.",
+      "Presenta LLC 13 primero. Tras la liquidación, envía LLC 5 por correo con la fecha del aviso."
+    ],
+    "llc_fieldTraps": [],
+    "corp_feeBasis": "Solo la terminación. Corp. 46 cuesta otros $25.",
+    "corp_notes": "La solicitud adjunta por sí sola no acredita el cumplimiento fiscal.",
+    "corp_steps": [
+      "Si eliges la vía unánime, documenta el consentimiento escrito de todos los accionistas y presenta Corp. 46.",
+      "Tras inscribir la disolución, resuelve todas las reclamaciones y distribuye los bienes restantes según los derechos de los accionistas. Envía Corp. 47 con el certificado fiscal emitido."
+    ],
+    "corp_fieldTraps": [],
+    "nonprofit_feeBasis": "Solo la terminación. Corp. 45 cuesta otros $10.",
+    "nonprofit_notes": "Las corporaciones de beneficio público de Misuri deben enviar al fiscal general el plan de disolución o un resumen con el aviso escrito a más tardar al presentar Corp. 45. Conserva los bienes durante veinte días a partir del aviso. Para transferirlos antes, el fiscal general debe aprobar la transferencia por escrito o confirmar por escrito que no tomará medidas al respecto. Tras transferir todos o casi todos los bienes, la junta debe enviar al fiscal general la lista de destinatarios que no sean acreedores, con sus direcciones y los bienes recibidos por cada uno. Las iglesias y las convenciones o asociaciones de iglesias están exentas de esa lista.",
+    "nonprofit_steps": [
+      "Registra en Corp. 45 la aprobación de la junta y, si corresponde, de miembros o terceros y presenta el documento.",
+      "Tras inscribir la disolución, resuelve todas las reclamaciones presentadas conforme al capítulo 355 y paga o cubre adecuadamente las obligaciones. Luego firma y envía Corp. 60A con el certificado fiscal emitido."
+    ],
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_feeBasis": "Solo retiro de una corporación mercantil externa.",
+    "foreignEntity_notes": "Informa los cambios de dirección durante cinco años. El registro de origen es independiente.",
+    "foreignEntity_steps": [
+      "Confirma el cese de actividad en Missouri y autoriza a un firmante para el retiro.",
+      "Envía Corp. 48 con el certificado fiscal y una dirección de reenvío."
+    ],
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Usa Form 126 para modificar cuentas. La agencia fiscal incluye la disolución voluntaria corporativa entre los trámites que requieren certificado. Confirma el momento antes de disolver y adjunta el certificado emitido al terminar o retirarte.",
+    "boardOrMemberApproval": "Documenta la decisión de socios, accionistas o junta según corresponda.",
+    "taxAccounts": {
+      "incomeFranchise": "Revisa el registro de renta corporativa y franquicia.",
+      "salesTax": "Comunica la fecha de cierre de ventas y uso.",
+      "payrollWithholding": "Revisa las retenciones patronales en Form 126.",
+      "unemploymentSUTA": "Regulariza la cuenta de Division of Employment Security para obtener el certificado.",
+      "sourceIds": [
+        "change",
+        "close",
+        "corp47-des"
+      ]
+    },
+    "stateTraps": [
+      {
+        "title": "Dos trámites de LLC",
+        "description": "El estado debe registrar LLC 13 antes de aceptar LLC 5.",
+        "deadline": "Antes de la terminación",
+        "id": "filing",
+        "sourceIds": [
+          "forms",
+          "llc13",
+          "llc5"
+        ],
+        "amount": null,
+        "inputs": [],
+        "formula": null
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave2",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

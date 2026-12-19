@@ -132,30 +132,24 @@ export function deriveStateTraits(s: any, locale: 'en' | 'es' = 'en'): { pros: s
   const cons: string[] = [];
   const isEs = locale === 'es';
 
-  // Tax
-  if (s.tax?.clearanceRequired === null) {
-    cons.push(isEs ? s.es.tax_notes : s.tax.notes);
-  } else if (!s.tax?.clearanceRequired) {
-    pros.push(isEs
-      ? 'No se requiere certificado de liquidaci\u00F3n fiscal para la disoluci\u00F3n'
-      : 'No tax clearance certificate required for dissolution');
-  } else {
+  // State summaries apply to the two domestic routes in this guide.
+  if (s.tax?.clearanceRequired == null) {
+    cons.push((isEs ? s.es.tax_notes : s.tax.notes) || s.clearanceLabel);
+  } else if (s.tax.clearanceRequired) {
     cons.push(isEs
-      ? `Liquidaci\u00F3n fiscal requerida de la ${s.tax.taxAgency}`
-      : `Tax clearance required from ${s.tax.taxAgency}`);
+      ? `Confirma los requisitos de autorización fiscal con ${s.tax.taxAgency}`
+      : `Check clearance requirements with ${s.tax.taxAgency}`);
+  } else {
+    pros.push(isEs
+      ? 'Los trámites de LLC y corporación indicados no exigen adjuntar un certificado fiscal'
+      : 'The listed LLC and corporation filings require no tax certificate attachment');
   }
-
-  // Online filing
   if (s.filingChannel === 'upload_or_mail') {
     pros.push(isEs ? 'Se pueden enviar documentos electrónicamente para su revisión' : 'Electronic document submission available for review');
   } else if (s.entities?.llc?.onlineFiling) {
-    pros.push(isEs
-      ? 'Presentaci\u00F3n en l\u00EDnea disponible \u2014 sin necesidad de enviar por correo'
-      : 'Online filing available \u2014 no need to mail forms');
-  } else {
-    cons.push(isEs
-      ? 'Sin presentaci\u00F3n en l\u00EDnea \u2014 debe enviar por correo o en persona'
-      : 'No online filing \u2014 must submit by mail or in person');
+    pros.push(isEs ? 'Hay un trámite en línea para LLC que cumplan los requisitos' : 'Eligible LLCs can file online');
+  } else if (s.filingChannel === 'mail_only' || s.filingChannel === 'mail_or_in_person') {
+    cons.push(isEs ? 'Prepara los documentos para presentarlos en papel' : 'Prepare the documents for paper filing');
   }
 
   // Fees
@@ -174,30 +168,10 @@ export function deriveStateTraits(s: any, locale: 'en' | 'es' = 'en'): { pros: s
       : `High LLC dissolution fee (${money(llcFee, locale)})`);
   }
 
-  // Processing time
-  const days = s.timeline?.standardProcessingDays || '';
-  if (/^[123](?:\s|$)/.test(days)) {
-    pros.push(isEs
-      ? `Procesamiento r\u00E1pido: ${days}`
-      : `Fast processing: ${days}`);
-  } else {
-    const match = days.match(/(\d+)/);
-    if (match && parseInt(match[1]) >= 10) {
-      cons.push(isEs
-        ? `Procesamiento lento: ${days}`
-        : `Slow processing: ${days}`);
-    }
-  }
-
-  // Expedited
-  if (s.timeline?.expeditedAvailable) {
-    pros.push(isEs
-      ? `Procesamiento acelerado disponible (${money(s.timeline.expeditedFee, locale)})`
-      : `Expedited processing available (${money(s.timeline.expeditedFee, locale)})`);
-  } else {
-    cons.push(isEs
-      ? 'Sin opci\u00F3n de procesamiento acelerado'
-      : 'No expedited processing option');
+  if (s.timeline?.expeditedAvailable === true) {
+    pros.push(isEs ? 'Hay opciones de trámite acelerado para solicitudes elegibles' : 'Expedited service is available for eligible filings');
+  } else if (s.timeline?.expeditedAvailable === false) {
+    cons.push(isEs ? 'Sin opción de procesamiento acelerado' : 'No expedited processing option');
   }
 
   // Publication
@@ -207,7 +181,7 @@ export function deriveStateTraits(s: any, locale: 'en' | 'es' = 'en'): { pros: s
       : 'No publication requirement');
   } else if (s.requirements?.publicationRequired) {
     cons.push(isEs
-      ? `Publicaci\u00F3n requerida: ${s.requirements.publicationDetails || 'Debe publicar aviso de disoluci\u00F3n'}`
+      ? `Publicaci\u00F3n requerida: ${s.es?.publicationDetails || 'Consulta los requisitos de publicación'}`
       : `Publication required: ${s.requirements.publicationDetails || 'Must publish notice of dissolution'}`);
   }
 
@@ -227,50 +201,42 @@ export function deriveStateTraits(s: any, locale: 'en' | 'es' = 'en'): { pros: s
  */
 export function buildCostCategories(s: any, locale: 'en' | 'es' = 'en') {
   const isEs = locale === 'es';
-  return [
+  const speed = s.expedite?.length
+    ? s.expedite.map((tier: { tier: string; fee: number | null; turnaround: string }) =>
+      `${tier.tier} · ${money(tier.fee, locale)} · ${tier.turnaround}`)
+    : s.timeline?.expeditedAvailable === true
+      ? [`${isEs ? 'Trámite acelerado' : 'Expedited processing'} · ${money(s.timeline.expeditedFee, locale)}`]
+      : [];
+  const filing = (key: 'llc' | 'corporation', label: string) =>
+    [label, money(s.entities[key].fee, locale), s.filings?.[key].fee.basis].filter(Boolean).join(' · ');
+  const taxNote = isEs ? s.es?.tax_notes : s.tax?.notes;
+  const result = [
     {
-      name: isEs ? 'Tarifas de Presentaci\u00F3n' : 'Filing Fees',
-      items: [
-        `${isEs ? 'Disoluci\u00F3n LLC' : 'LLC Dissolution'}: ${money(s.entities?.llc?.fee, locale)}`,
-        `${isEs ? 'Disoluci\u00F3n Corporaci\u00F3n' : 'Corporation Dissolution'}: ${money(s.entities?.corporation?.fee, locale)}`,
-        s.timeline?.expeditedAvailable
-          ? `${isEs ? 'Procesamiento Acelerado' : 'Expedited Processing'}: ${money(s.timeline.expeditedFee, locale)}`
-          : (isEs ? 'Sin opci\u00F3n acelerada disponible' : 'No expedited option available'),
-      ],
+      name: isEs ? 'Tarifas de presentación' : 'Filing fees',
+      items: [filing('llc', 'LLC'), filing('corporation', isEs ? 'Corporación' : 'Corporation')],
       color: '#E91E8C',
     },
     {
-      name: isEs ? 'Obligaciones Fiscales' : 'Tax Obligations',
+      name: isEs ? 'Obligaciones fiscales' : 'Tax obligations',
       items: [
-        s.tax?.clearanceRequired === null ? s.clearanceLabel : s.tax?.clearanceRequired
-          ? (isEs ? `Liquidaci\u00F3n fiscal de la ${s.tax.taxAgency}` : `Tax clearance from ${s.tax.taxAgency}`)
-          : (isEs ? 'No se requiere liquidaci\u00F3n fiscal' : 'No tax clearance required'),
-        s.tax?.finalReturnRequired
-          ? (isEs ? 'Declaraci\u00F3n fiscal final requerida' : 'Final tax return required')
-          : (isEs ? 'No se requiere declaraci\u00F3n final' : 'No final return required'),
-        (isEs ? (s.es?.tax_notes || s.tax?.notes) : s.tax?.notes)?.split('.')[0] ?? (isEs ? 'Revisar obligaciones fiscales estatales' : 'Review state tax obligations'),
+        `${isEs ? 'Autorización fiscal' : 'Tax clearance'} · ${s.clearanceLabel}`,
+        `${isEs ? 'Declaración final' : 'Final return'} · ${s.finalReturnLabel}`,
+        ...(taxNote ? [taxNote] : []),
       ],
       color: '#FF6B35',
     },
-    {
-      name: isEs ? 'Costos de Cumplimiento' : 'Compliance Costs',
-      items: [
-        (isEs ? (s.es?.registeredAgentNotes || s.requirements?.registeredAgentNotes) : s.requirements?.registeredAgentNotes) || (isEs ? 'Agente registrado hasta la disoluci\u00F3n' : 'Registered agent until dissolution'),
-        (isEs ? (s.es?.creditorNotification || s.requirements?.creditorNotification) : s.requirements?.creditorNotification) || (isEs ? 'Debe notificar a acreedores' : 'Must notify creditors'),
-        (isEs ? (s.es?.employeeNotification || s.requirements?.employeeNotification) : s.requirements?.employeeNotification) || (isEs ? 'Cumplir con la ley federal WARN' : 'Follow federal WARN Act'),
-      ],
-      color: '#7B2D8E',
-    },
-    {
-      name: isEs ? 'Costos Ocultos' : 'Hidden Costs',
-      items: [
-        isEs ? 'Tarifas continuas de informes anuales si se retrasa la disoluci\u00F3n' : 'Ongoing annual report fees if dissolution delayed',
-        isEs ? 'Intereses de penalizaci\u00F3n por declaraciones fiscales no presentadas' : 'Penalty interest on unfiled tax returns',
-        isEs ? 'Responsabilidad personal hasta que se acepten todas las presentaciones' : 'Personal liability until all filings accepted',
-      ],
-      color: '#2D8E3B',
-    },
   ];
+  if (speed.length) result.push({
+    name: isEs ? 'Tramitación acelerada opcional' : 'Optional expedited service',
+    items: speed, color: '#7B2D8E',
+  });
+  if (s.stateTraps?.length) result.push({
+    name: isEs ? 'Antes de presentar' : 'Before you file',
+    items: s.stateTraps.map((t: { description: string; deadline: string | null }) =>
+      [t.description, t.deadline].filter(Boolean).join(' ')),
+    color: '#2D8E3B',
+  });
+  return result;
 }
 
 /**
@@ -288,8 +254,8 @@ export function buildGuideContents(s: any, locale: 'en' | 'es' = 'en'): Array<{ 
   });
   items.push({
     text: isEs
-      ? `Proceso de Disoluci\u00F3n de Corporaci\u00F3n: Resoluci\u00F3n de Junta Hasta Presentaci\u00F3n Final con ${s.agency}`
-      : `Corporation Dissolution Process: Board Resolution Through Final Filing with ${s.agency}`,
+      ? `Proceso de Disoluci\u00F3n de Corporaci\u00F3n: Aprobación y presentación ante ${s.agency}`
+      : `Corporation Dissolution Process: Approvals and Filing with ${s.agency}`,
     hot: false,
   });
   items.push({
@@ -304,8 +270,8 @@ export function buildGuideContents(s: any, locale: 'en' | 'es' = 'en'): Array<{ 
   });
   items.push({
     text: isEs
-      ? `Tarifas, Tiempos de Procesamiento y Opciones Aceleradas en ${s.name} \u2014 Desglose Completo`
-      : `${s.name} Filing Fees, Processing Times & Expedited Options \u2014 Complete Breakdown`,
+      ? `Tarifas y opciones de presentación en ${s.name}`
+      : `${s.name} filing fees and filing options`,
     hot: false,
   });
   items.push({
@@ -322,8 +288,8 @@ export function buildGuideContents(s: any, locale: 'en' | 'es' = 'en'): Array<{ 
   });
   items.push({
     text: isEs
-      ? `Todos los Formularios Requeridos con Enlaces de Descarga \u2014 ${s.entities?.llc?.formNumber || 'LLC'} y ${s.entities?.corporation?.formNumber || 'Corp'}`
-      : `Every Required Form with Direct Download Links \u2014 ${s.entities?.llc?.formNumber || 'LLC'} & ${s.entities?.corporation?.formNumber || 'Corp'}`,
+      ? `Formularios y portales oficiales \u2014 ${s.entities?.llc?.formNumber || 'LLC'} y ${s.entities?.corporation?.formNumber || 'Corp'}`
+      : `Official forms and filing portals \u2014 ${s.entities?.llc?.formNumber || 'LLC'} & ${s.entities?.corporation?.formNumber || 'Corp'}`,
     hot: true,
   });
   items.push({

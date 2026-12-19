@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "IN",
   "name": "Indiana",
   "slug": "indiana",
-  "agency": "Indiana Secretary of State, Business Services Division",
-  "agencyAbbr": "SoS",
-  "website": "https://www.in.gov/sos/business/",
-  "onlinePortal": "https://inbiz.in.gov/",
-  "phone": "(317) 232-6576",
-  "address": "302 West Washington Street, Room E018, Indianapolis, IN 46204",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Articles of Dissolution of a Limited Liability Company",
-      "formNumber": "State Form 49465",
-      "formUrl": "https://forms.in.gov/Download.aspx?id=16990",
-      "fee": 30,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://inbiz.in.gov/",
-      "steps": [
-        "Vote to dissolve the LLC per your operating agreement",
-        "Wind up business affairs and settle all debts and obligations",
-        "File final tax returns with Indiana Department of Revenue",
-        "Complete State Form 49465 (Articles of Dissolution of a LLC)",
-        "File online via INBiz ($30) or by mail ($30 by check payable to Indiana Secretary of State)",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and assumed business names"
-      ],
-      "notes": "Online filing through INBiz portal accepts Visa, MasterCard, and Discover. Walk-in submissions made before noon are processed the same day."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution of a Corporation",
-      "formNumber": "State Form 34471",
-      "formUrl": "https://forms.in.gov/download.aspx?id=4918",
-      "fee": 30,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://inbiz.in.gov/",
-      "steps": [
-        "Obtain board of directors resolution authorizing dissolution",
-        "Obtain shareholder approval of dissolution",
-        "Wind up business affairs and settle all obligations",
-        "File final tax returns with Indiana Department of Revenue",
-        "Complete State Form 34471 (Articles of Dissolution of a Corporation)",
-        "File online via INBiz ($30) or by mail ($30)",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and assumed business names"
-      ],
-      "notes": "For corporations that have not issued shares or commenced business, use the alternate dissolution form. Online filing requires credit card payment."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Indiana Department of Revenue",
-    "taxAgencyUrl": "https://www.in.gov/dor/",
-    "taxAgencyPhone": "(317) 232-2240",
-    "notes": "File final corporate income tax return (IT-20) or partnership return (IT-65). Must file a final sales tax return if applicable. Request closing of tax accounts with Indiana Department of Revenue. All tax obligations must be satisfied before dissolution."
-  },
-  "timeline": {
-    "standardProcessingDays": "3-5 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "Same day (walk-in before noon)",
-    "expeditedFee": 0,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Provide WARN Act notice if applicable (60 days for 100+ employees)",
-    "creditorNotification": "Must notify known creditors in writing with deadline for submitting claims (minimum 120 days)",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Entity continues to exist for purpose of winding up after filing",
-    "boardOrMemberApproval": "LLC: Majority vote of members or per operating agreement. Corporation: Board resolution followed by majority shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,42 +16,494 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución de la LLC según su Acuerdo Operativo",
-      "Liquidar los asuntos comerciales y saldar todas las deudas y obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Indiana Department of Revenue",
-      "Completar el State Form 49465 (Artículos de disolución de una LLC)",
-      "Presentar en línea a través de INBiz ($30) o por correo ($30 con cheque a nombre de Indiana Secretary of State)",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial asumido"
-    ],
-    "llc_notes": "La presentación en línea a través del portal INBiz acepta Visa, MasterCard y Discover. Las presentaciones en persona realizadas antes del mediodía se procesan el mismo día.",
-    "corp_steps": [
-      "Obtener la resolución de la junta directiva que autoriza la disolución",
-      "Obtener la aprobación de los accionistas para la disolución",
-      "Liquidar los asuntos comerciales y saldar todas las obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Indiana Department of Revenue",
-      "Completar el State Form 34471 (Artículos de disolución de una corporación)",
-      "Presentar en línea a través de INBiz ($30) o por correo ($30)",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial asumido"
-    ],
-    "corp_notes": "Para Corporaciones que no han emitido acciones ni han iniciado operaciones, utilice el formulario alternativo de disolución. La presentación en línea requiere pago con tarjeta de crédito.",
-    "tax_notes": "Presente la declaración final de impuestos sobre la renta corporativos (IT-20) o la declaración de sociedad (IT-65). Debe presentar una declaración final de impuestos sobre ventas si corresponde. Solicite el cierre de las cuentas fiscales ante el Indiana Department of Revenue. Todas las obligaciones tributarias deben estar saldadas antes de la disolución.",
-    "employeeNotification": "Proporcionar aviso de la Ley WARN si corresponde (60 días para 100 o más empleados)",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos con fecha límite para presentar reclamaciones (mínimo 120 días)",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "La entidad continúa existiendo con el propósito de llevar a cabo el proceso de liquidación después de la presentación",
-    "boardOrMemberApproval": "LLC: Voto mayoritario de los miembros o según el acuerdo operativo. Corporación: Resolución de la junta directiva seguida de la aprobación mayoritaria de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "forms",
+      "agency": "Indiana Secretary of State",
+      "title": "Business Forms",
+      "url": "https://www.in.gov/sos/business/division-forms/business-forms/",
+      "retrievedAt": "2026-12-19T14:21:57+00:00",
+      "quote": "Articles of Dissolution 49465",
+      "coversFields": [
+        "website",
+        "filingChannel"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "3276c05b3181ea268ba69e9e18f6a2d04a05d9b18a2ea7d7df88f142137af02e",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Indiana Secretary of State",
+      "title": "Indiana llc paper filing",
+      "url": "https://forms.in.gov/Download.aspx?id=16990",
+      "retrievedAt": "2026-12-19T14:23:48+00:00",
+      "quote": "FILING FEE: $30.00",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.formNumber",
+        "entities.llc.formName",
+        "entities.llc.formUrl"
+      ],
+      "snapshot": "state_f16990.pdf",
+      "sha256": "f4433738d235bb05c75fbfaefbc76ea4425f9308798c949c881a7d4b4b0131aa",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporation",
+      "agency": "Indiana Secretary of State",
+      "title": "Indiana corporation paper filing",
+      "url": "https://forms.in.gov/Download.aspx?id=4918",
+      "retrievedAt": "2026-12-19T14:23:48+00:00",
+      "quote": "FILING FEE: $30.00",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.formNumber",
+        "entities.corporation.formName",
+        "entities.corporation.formUrl"
+      ],
+      "snapshot": "state_f4918.pdf",
+      "sha256": "fabfd2687258e75f08a0676373fb82a79d78ada91692cd3f3ffdb0b985153b14",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofit",
+      "agency": "Indiana Secretary of State",
+      "title": "Indiana nonprofit paper filing",
+      "url": "https://forms.in.gov/Download.aspx?id=16987",
+      "retrievedAt": "2026-12-19T14:24:57+00:00",
+      "quote": "FILING FEE: $30.00",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formUrl"
+      ],
+      "snapshot": "state_f16987.pdf",
+      "sha256": "ce4ead8e2a6422e8239f328d21d6ffc075b77a877ec284bfe2d5d7edd6ba7b57",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntity",
+      "agency": "Indiana Secretary of State",
+      "title": "Indiana foreignEntity paper filing",
+      "url": "https://forms.in.gov/Download.aspx?id=17005",
+      "retrievedAt": "2026-12-19T14:23:45+00:00",
+      "quote": "FILING FEE: $30.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formUrl"
+      ],
+      "snapshot": "state_f17005.pdf",
+      "sha256": "a03166e15909675c982f699b5b2656c277be27c5d040e756ef8c68fab03d899d",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice",
+      "agency": "Indiana Secretary of State",
+      "title": "Agency notices",
+      "url": "https://forms.in.gov/Download.aspx?id=16990",
+      "retrievedAt": "2026-12-19T14:23:48+00:00",
+      "quote": "Notice must be filed with the following Indiana State agencies",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA",
+        "tax.notes"
+      ],
+      "snapshot": "state_f16990.pdf",
+      "sha256": "f4433738d235bb05c75fbfaefbc76ea4425f9308798c949c881a7d4b4b0131aa",
+      "httpStatus": 200
+    },
+    {
+      "id": "home",
+      "agency": "Indiana Secretary of State",
+      "title": "Remote business address",
+      "url": "https://forms.in.gov/Download.aspx?id=16990",
+      "retrievedAt": "2026-12-19T14:23:48+00:00",
+      "quote": "leave the following line blank and include State Form 9900382",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_f16990.pdf",
+      "sha256": "f4433738d235bb05c75fbfaefbc76ea4425f9308798c949c881a7d4b4b0131aa",
+      "httpStatus": 200
+    },
+    {
+      "id": "votes",
+      "agency": "Indiana Secretary of State",
+      "title": "Shareholder vote",
+      "url": "https://forms.in.gov/Download.aspx?id=4918",
+      "retrievedAt": "2026-12-19T14:23:48+00:00",
+      "quote": "The total number of votes cast for dissolution was sufficient for approval",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_f4918.pdf",
+      "sha256": "fabfd2687258e75f08a0676373fb82a79d78ada91692cd3f3ffdb0b985153b14",
+      "httpStatus": 200
+    },
+    {
+      "id": "director",
+      "agency": "Indiana Secretary of State",
+      "title": "Board authorization",
+      "url": "https://forms.in.gov/Download.aspx?id=16987",
+      "retrievedAt": "2026-12-19T14:24:57+00:00",
+      "quote": "Dissolution was approved by a sufficient vote of the Board of Directors",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_f16987.pdf",
+      "sha256": "ce4ead8e2a6422e8239f328d21d6ffc075b77a877ec284bfe2d5d7edd6ba7b57",
+      "httpStatus": 200
+    },
+    {
+      "id": "withdraw",
+      "agency": "Indiana Secretary of State",
+      "title": "Foreign entity remaining active",
+      "url": "https://forms.in.gov/Download.aspx?id=17005",
+      "retrievedAt": "2026-12-19T14:23:45+00:00",
+      "quote": "The business will remain active in its jurisdiction of formation",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_f17005.pdf",
+      "sha256": "a03166e15909675c982f699b5b2656c277be27c5d040e756ef8c68fab03d899d",
+      "httpStatus": 200
+    },
+    {
+      "id": "close",
+      "agency": "Indiana Department of Revenue",
+      "title": "Close a Business Account",
+      "url": "https://www.in.gov/dor/i-am-a/business-corp/closing-business/",
+      "retrievedAt": "2026-12-19T14:23:40+00:00",
+      "quote": "Indiana Tax Closure Request",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "taxAccounts.incomeFranchise",
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "39dc487ad03c07c072cb7c0e165276546e2c749b81fdf589c2d8c24f2bc29e82",
+      "httpStatus": 200
+    },
+    {
+      "id": "cmra",
+      "agency": "Indiana Secretary of State",
+      "title": "Indiana foreignEntity paper filing",
+      "url": "https://forms.in.gov/Download.aspx?id=17005",
+      "retrievedAt": "2026-12-19T14:23:45+00:00",
+      "quote": "If you check this box, include State Form 9900382 with your filing",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_f17005.pdf",
+      "sha256": "a03166e15909675c982f699b5b2656c277be27c5d040e756ef8c68fab03d899d",
+      "httpStatus": 200
+    },
+    {
+      "id": "service",
+      "agency": "Indiana Secretary of State",
+      "title": "Indiana foreignEntity paper filing",
+      "url": "https://forms.in.gov/Download.aspx?id=17005",
+      "retrievedAt": "2026-12-19T14:23:45+00:00",
+      "quote": "Provide a mailing address and e-mail address to which service of process may be delivered.",
+      "coversFields": [
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_f17005.pdf",
+      "sha256": "a03166e15909675c982f699b5b2656c277be27c5d040e756ef8c68fab03d899d",
+      "httpStatus": 200
+    },
+    {
+      "id": "series",
+      "agency": "Indiana Secretary of State",
+      "title": "Indiana foreignEntity paper filing",
+      "url": "https://forms.in.gov/Download.aspx?id=17005",
+      "retrievedAt": "2026-12-19T14:23:45+00:00",
+      "quote": "the withdrawal of the Master LLC will cause the withdrawal of every",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_f17005.pdf",
+      "sha256": "a03166e15909675c982f699b5b2656c277be27c5d040e756ef8c68fab03d899d",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Indiana Secretary of State",
+      "title": "State Form 49465 filing instructions",
+      "url": "https://forms.in.gov/Download.aspx?id=16990",
+      "retrievedAt": "2026-12-19T14:23:48+00:00",
+      "quote": "Telephone: (317) 234-9768",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_f16990.pdf",
+      "sha256": "f4433738d235bb05c75fbfaefbc76ea4425f9308798c949c881a7d4b4b0131aa",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Indiana Secretary of State",
+  "agencyAbbr": "Indiana SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.in.gov/sos/business/division-forms/business-forms/",
+  "phone": "(317) 234-9768",
+  "onlinePortal": null,
+  "officialHosts": [
+    "forms.in.gov",
+    "www.in.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Dissolution of a Limited Liability Company",
+      "formNumber": "49465",
+      "fee": {
+        "amount": 30,
+        "basis": "Paper filing with the Indiana Secretary of State",
+        "sourceId": "llc"
+      },
+      "formUrl": "https://forms.in.gov/Download.aspx?id=16990",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "llc",
+        "notice",
+        "home",
+        "forms"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Indiana Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Document the company action authorizing dissolution under its governing documents.",
+        "Enter the organization and dissolution dates. File the signed articles through INBiz or mail the original.",
+        "Notify both Revenue and Workforce Development separately."
+      ],
+      "notes": "Check the special address instructions for remote operations."
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "34471",
+      "fee": {
+        "amount": 30,
+        "basis": "Paper filing with the Indiana Secretary of State",
+        "sourceId": "corporation"
+      },
+      "formUrl": "https://forms.in.gov/Download.aspx?id=4918",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "corporation",
+        "votes",
+        "forms",
+        "notice"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Indiana Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Record shareholder approval and the authorization date.",
+        "Report the vote by class where applicable and submit the signed articles.",
+        "Notify both Revenue and Workforce Development separately."
+      ],
+      "notes": "This is the shareholder route for an Indiana corporation."
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "39080",
+      "fee": {
+        "amount": 30,
+        "basis": "Paper filing with the Indiana Secretary of State",
+        "sourceId": "nonprofit"
+      },
+      "formUrl": "https://forms.in.gov/Download.aspx?id=16987",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "nonprofit",
+        "director",
+        "forms",
+        "notice"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Indiana Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm board approval and any required member or third-party approval.",
+        "Complete the applicable voting section and have an officer file the articles.",
+        "Notify both Revenue and Workforce Development separately."
+      ],
+      "notes": "Report member or delegate votes by class when applicable."
+    },
+    "foreignEntity": {
+      "formName": "Statement of Withdrawal of a Foreign Entity",
+      "formNumber": "56374",
+      "fee": {
+        "amount": 30,
+        "basis": "Foreign LLC withdrawal on paper",
+        "sourceId": "foreignEntity"
+      },
+      "formUrl": "https://forms.in.gov/Download.aspx?id=17005",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "foreignEntity",
+        "withdraw",
+        "forms",
+        "cmra",
+        "service",
+        "series"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Indiana Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Select the reason that preserves home registration if the LLC remains active there.",
+        "If you check the commercial mail receiving agency box, attach State Form 9900382.",
+        "Provide mailing and email addresses for service. Report street address changes to the Secretary of State. Have an authorized representative sign and file."
+      ],
+      "notes": "Withdrawal revokes the Indiana registered agent’s authority to accept service. Withdrawal of a foreign Master LLC also withdraws every associated series."
+    }
+  },
+  "tax": {
+    "taxAgency": "Indiana Department of Revenue",
+    "taxAgencyUrl": "https://www.in.gov/dor/i-am-a/business-corp/closing-business/",
+    "taxAgencyPhone": null,
+    "notes": "Close tax accounts in INTIME. Without an account, send Form BC-100 by mail or fax, using only one method.",
+    "clearanceRequired": false,
+    "finalReturnRequired": null
+  },
+  "timeline": {
+    "standardProcessingDays": "Confirm the current INBiz processing queue",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Record the LLC action or the votes requested on the corporate filing.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Check income account status with Indiana Revenue.",
+    "salesTax": "Request closure of any active sales tax account in INTIME.",
+    "payrollWithholding": "Include withholding in the review of open Indiana accounts.",
+    "unemploymentSUTA": "Notify Indiana Department of Workforce Development of dissolution.",
+    "sourceIds": [
+      "close",
+      "notice"
     ]
+  },
+  "stateTraps": [
+    {
+      "title": "Remote LLC address",
+      "description": "If all business runs remotely from a governing person’s residence and the principal address is a contact address, check the box, leave the next line blank and attach State Form 9900382.",
+      "deadline": "With the LLC filing",
+      "id": "in-filing",
+      "amount": null,
+      "inputs": [],
+      "formula": null,
+      "sourceIds": [
+        "home"
+      ]
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Indiana Secretary of State",
+    "expedite": [],
+    "llc_steps": [
+      "Documenta la decisión que autoriza la disolución conforme a las normas internas.",
+      "Indica las fechas de constitución y disolución. Presenta el documento firmado por INBiz o envía el original por correo.",
+      "Notifica por separado al Departamento de Ingresos y al de Desarrollo Laboral."
+    ],
+    "llc_notes": "Revisa las instrucciones especiales sobre el domicilio de negocios a distancia.",
+    "llc_feeBasis": "Presentación en papel ante el Secretario de Estado de Indiana",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Documenta la aprobación de los accionistas y la fecha de autorización.",
+      "Indica el resultado por clase si corresponde y presenta el documento firmado.",
+      "Notifica por separado al Departamento de Ingresos y al de Desarrollo Laboral."
+    ],
+    "corp_notes": "Esta vía corresponde a la aprobación por accionistas de una corporación de Indiana.",
+    "corp_feeBasis": "Presentación en papel ante el Secretario de Estado de Indiana",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Confirma la aprobación de la junta y la de los miembros o terceros cuando sea necesaria.",
+      "Completa la sección de votación aplicable y pide a un directivo que presente el documento.",
+      "Notifica por separado al Departamento de Ingresos y al de Desarrollo Laboral."
+    ],
+    "nonprofit_notes": "Indica los votos de miembros o delegados por clase cuando corresponda.",
+    "nonprofit_feeBasis": "Presentación en papel ante el Secretario de Estado de Indiana",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Si la LLC sigue activa en su jurisdicción de origen, marca la causa que conserva ese registro.",
+      "Si marcas la casilla de agencia comercial de recepción de correo, adjunta State Form 9900382.",
+      "Indica las direcciones postal y electrónica para notificaciones. Informa al Secretario de Estado de los cambios de domicilio. Un representante autorizado debe firmar y presentar la declaración."
+    ],
+    "foreignEntity_notes": "El retiro revoca la autoridad del agente registrado de Indiana para recibir notificaciones. El retiro de una Master LLC extranjera también retira todas las series asociadas.",
+    "foreignEntity_feeBasis": "Retiro en papel de una LLC extranjera",
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Cierra las cuentas fiscales en INTIME. Si no tienes cuenta, envía el formulario BC-100 por correo o fax, usando un solo método.",
+    "standardProcessingDays": "Consulta el plazo actual de tramitación de INBiz",
+    "boardOrMemberApproval": "Documenta la decisión de la LLC o los votos que exige el formulario corporativo.",
+    "taxAccounts": {
+      "incomeFranchise": "Comprueba el estado de la cuenta de renta con el fisco de Indiana.",
+      "salesTax": "Solicita en INTIME el cierre de toda cuenta activa del impuesto sobre ventas.",
+      "payrollWithholding": "Incluye las retenciones al revisar las cuentas abiertas en Indiana.",
+      "unemploymentSUTA": "Notifica la disolución a Indiana Department of Workforce Development.",
+      "sourceIds": [
+        "close",
+        "notice"
+      ]
+    },
+    "stateTraps": [
+      {
+        "title": "Domicilio de la LLC a distancia",
+        "description": "Si todo el negocio opera a distancia desde la vivienda de un administrador y la dirección principal es de contacto, marca la casilla, deja en blanco la línea siguiente y adjunta State Form 9900382.",
+        "deadline": "Al presentar el documento de la LLC",
+        "id": "in-filing",
+        "amount": null,
+        "inputs": [],
+        "formula": null,
+        "sourceIds": [
+          "home"
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave2",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

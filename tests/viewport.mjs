@@ -7,7 +7,7 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const origin = new URL(process.argv[2] || 'http://localhost:4198').origin;
 assert.equal(new URL(origin).hostname, 'localhost');
 const rows = JSON.parse(readFileSync('data/states/index.json'));
-const codes = ['CA', 'DE', 'TX', 'NY', 'FL', 'IL', 'NJ', 'WA', 'GA', 'WY', 'MO'];
+const codes = Object.keys(rows);
 const routes = ['', 'states/', 'pricing/', 'shutdown-agent/',
   ...codes.flatMap(code => ['states/', 'guides/'].map(dir => dir + rows[code].slug + '/')),
   ...Object.values(rows).filter(row => row.schemaVersion === 2).map(row => 'print/' + row.slug + '/')];
@@ -38,12 +38,15 @@ try {
     page.on('pageerror', e => errors.push(e.message));
     await page.route('**/*', route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
     for (const prefix of ['/', '/es/']) {
-      for (const route of routes) {
+      for (const route of prefix === '/' ? [...routes, 'wizard/', 'compare/'] : routes) {
         const path = prefix + route;
         const result = await page.goto(origin + path);
         assert.equal(result.status(), 200, path);
         assert.equal(page.url(), origin + path);
         if (route.startsWith('guides/')) await page.waitForSelector('astro-island:not([ssr])');
+        if (route.startsWith('states/') && route !== 'states/') {
+          await page.locator('main details').evaluateAll(items => items.forEach(item => { item.open = true; }));
+        }
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
         if (overflow) errors.push(`${width} ${path} overflow ${overflow}px`);
         if (process.env.SCREENSHOTS && width === 1280 && route.startsWith('print/')) {

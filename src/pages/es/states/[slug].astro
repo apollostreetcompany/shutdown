@@ -1,4 +1,5 @@
 ---
+import FilingLinks from '../../../components/FilingLinks.astro';
 import FilingDetails from '../../../components/FilingDetails.astro';
 import { money } from '../../../lib/data/money';
 import BaseLayoutES from '../../../layouts/BaseLayoutES.astro';
@@ -55,7 +56,7 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
               <span class="rounded-full bg-amber-100 px-3 py-1 text-xs font-medium text-amber-700">Liquidación Fiscal Requerida</span>
             )}
             {s.entities?.llc?.onlineFiling && (
-              <span class="rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-700">Presentación en Línea Disponible</span>
+              <span class="rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-700">Trámite en línea para LLC</span>
             )}
           </div>
         </div>
@@ -72,12 +73,10 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
       <div class="mb-8 rounded-xl border border-blue-200 bg-blue-50 p-6">
         <p class="mb-1 text-xs font-medium uppercase tracking-wider text-blue-600">Respuesta Rápida</p>
         <p class="text-sm text-slate-700">
-          Para disolver una LLC en {s.name}, presenta {s.entities?.llc?.formName || 'documentos de disolución'} con la {s.agency}.
-          La tarifa de presentación de LLC es {money(s.entities?.llc?.fee, 'es')} y la de corporación es {money(s.entities?.corporation?.fee, 'es')}.
-          {s.tax?.clearanceRequired === null ? taxNotes : s.tax?.clearanceRequired
-            ? `${s.name} requiere liquidación fiscal de la ${s.tax.taxAgency} antes de la disolución.`
-            : `${s.name} no requiere liquidación fiscal antes de presentar.`}
-          Plazo de tramitación: {s.timeline?.standardProcessingDays || 'variable'}.
+          LLC · {money(s.entities.llc.fee, 'es')}. {s.filings?.llc.fee.basis}<br />
+          Corporación · {money(s.entities.corporation.fee, 'es')}. {s.filings?.corporation.fee.basis}<br />
+          Revisa los pasos de tu entidad para identificar otros trámites y cargos.
+          {taxNotes}
         </p>
       </div>
 
@@ -115,8 +114,8 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
               <td class="px-6 py-3 text-slate-900">{s.timeline?.standardProcessingDays || '—'}</td>
             </tr>
             <tr class="border-b border-slate-100">
-              <td class="px-6 py-3 font-medium text-slate-600">Presentación en Línea</td>
-              <td class="px-6 py-3 text-slate-900">{s.entities?.llc?.onlineFiling ? 'Sí' : 'No'}</td>
+              <td class="px-6 py-3 font-medium text-slate-600">Trámite en línea para LLC</td>
+              <td class="px-6 py-3 text-slate-900">{s.entities?.llc?.onlineFiling ? 'Sí' : s.filings ? 'Consulta las instrucciones' : 'No'}</td>
             </tr>
             <tr>
               <td class="px-6 py-3 font-medium text-slate-600">Teléfono</td>
@@ -142,7 +141,7 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
               </div>
               <div class="rounded-lg bg-slate-50 p-3 text-center">
                 <div class="text-xs text-slate-500">En Línea</div>
-                <div class="text-sm font-bold text-slate-900">{s.entities.llc.onlineFiling ? 'Sí' : 'No'}</div>
+                <div class="text-sm font-bold text-slate-900">{s.entities.llc.onlineFiling ? 'Sí' : s.filings ? 'Consulta las instrucciones' : 'No'}</div>
               </div>
               <div class="rounded-lg bg-slate-50 p-3 text-center">
                 <div class="text-xs text-slate-500">Procesamiento</div>
@@ -150,7 +149,9 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
               </div>
             </div>
 
-            {s.entities.llc.formUrl && (
+            {s.filings ? (
+              <FilingLinks filing={s.filings.llc} locale={s.locale} />
+            ) : s.entities.llc.formUrl && (
               <a href={s.entities.llc.formUrl} class="mb-4 inline-block text-sm text-red-600 hover:underline" target="_blank" rel="noopener">
                 Descargar Formulario &rarr;
               </a>
@@ -189,7 +190,7 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
               </div>
               <div class="rounded-lg bg-slate-50 p-3 text-center">
                 <div class="text-xs text-slate-500">En Línea</div>
-                <div class="text-sm font-bold text-slate-900">{s.entities.corporation.onlineFiling ? 'Sí' : 'No'}</div>
+                <div class="text-sm font-bold text-slate-900">{s.entities.corporation.onlineFiling ? 'Sí' : s.filings ? 'Consulta las instrucciones' : 'No'}</div>
               </div>
               <div class="rounded-lg bg-slate-50 p-3 text-center">
                 <div class="text-xs text-slate-500">Procesamiento</div>
@@ -197,7 +198,9 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
               </div>
             </div>
 
-            {s.entities.corporation.formUrl && (
+            {s.filings ? (
+              <FilingLinks filing={s.filings.corporation} locale={s.locale} />
+            ) : s.entities.corporation.formUrl && (
               <a href={s.entities.corporation.formUrl} class="mb-4 inline-block text-sm text-red-600 hover:underline" target="_blank" rel="noopener">
                 Descargar Formulario &rarr;
               </a>
@@ -228,13 +231,13 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
             <div class="mb-4 grid grid-cols-2 gap-4">
               <div class="rounded-lg bg-slate-50 p-3">
                 <div class="text-xs text-slate-500">Liquidación Fiscal Requerida</div>
-                <div class:list={['text-sm font-bold', s.tax.clearanceRequired ? 'text-amber-600' : 'text-green-600']}>
+                <div class:list={['text-sm font-bold', s.tax.clearanceRequired === false ? 'text-green-600' : 'text-amber-700']}>
                   {s.clearanceLabel}
                 </div>
               </div>
               <div class="rounded-lg bg-slate-50 p-3">
                 <div class="text-xs text-slate-500">Declaración Final Requerida</div>
-                <div class="text-sm font-bold text-slate-900">{s.tax.finalReturnRequired ? 'Sí' : 'No'}</div>
+                <div class="text-sm font-bold text-slate-900">{s.finalReturnLabel}</div>
               </div>
             </div>
             <div class="space-y-2 text-sm text-slate-600">

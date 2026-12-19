@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def run(root, *args, expected=0):
-    result = subprocess.run(["node", "scripts/import-wave1-states.mjs", "CA", *args],
+    result = subprocess.run(["node", "scripts/import-wave1-states.mjs", "OH", *args],
                             cwd=root, capture_output=True, text=True)
     assert result.returncode == expected, result.stdout + result.stderr
     return result.stderr
@@ -25,12 +25,12 @@ with TemporaryDirectory() as directory:
         shutil.copyfile(ROOT / relative, target)
     data = root / "data/states"
     data.mkdir()
-    seed = {"code": "CA", "name": "Test", "slug": "test", "guide": {},
+    seed = {"code": "OH", "name": "Test", "slug": "test", "guide": {},
             "entities": {"llc": {"fee": 1}, "corporation": {"fee": 1}}}
     original = json.dumps(seed)
-    (data / "CA.json").write_text(original)
-    (data / "index.json").write_text(json.dumps({"CA": seed}))
-    directory = root / "var/research/wave1/CA"
+    (data / "OH.json").write_text(original)
+    (data / "index.json").write_text(json.dumps({"OH": seed}))
+    directory = root / "var/research/wave1/OH"
     raw = directory / "raw/example.html"
     raw.parent.mkdir(parents=True)
     quote = "No fee. An additional copy costs $5."
@@ -66,7 +66,9 @@ with TemporaryDirectory() as directory:
         "timeline": {"standardProcessingDays": "Varies", "expeditedAvailable": False,
                      "expeditedProcessingDays": None, "expeditedFee": None},
         "stateTraps": traps, "expedite": [],
-        "es": {**requirements, "llc_steps": ["Prueba"], "corp_steps": ["Prueba"], "standardProcessingDays": "Varía",
+        "es": {**requirements, **{key + "_steps": ["Prueba"] for key in ("llc", "corp", "nonprofit", "foreignEntity")},
+               **{key + "_feeBasis": "presentación" for key in ("llc", "corp", "nonprofit", "foreignEntity")},
+               "standardProcessingDays": "Varía",
                "stateTraps": traps, "expedite": [], "taxAccounts": accounts},
         "provenance": {"oldestFactDate": now[:10], "lastVerified": now, "waveId": "test", "verificationMethod": "test"},
         "sources": [{"id": "a", "agency": "Test", "title": "Test", "url": url, "rawPath": str(raw),
@@ -76,9 +78,39 @@ with TemporaryDirectory() as directory:
     file = directory / "packet.json"
     file.write_text(json.dumps(packet))
     run(root)
+    source = packet["sources"][0]
+    for excerpt, expected in (("Voluntary termination    No Charge. Copies $5.", 0),
+                              ("Eligible filers do not pay a fee. Copies $5.", 0),
+                              ("Fee not published. Copies $5.", 1), (quote, 0)):
+        raw.write_text(excerpt)
+        source.update(quote=excerpt, sourceSnapshotId=sha256(raw.read_bytes()).hexdigest())
+        file.write_text(json.dumps(packet))
+        error = run(root, expected=expected)
+        if expected:
+            assert "fee.amount untraced value" in error
+    for bad_code in ("ZZ", "../OH", "constructor"):
+        assert "Unknown state code" in run(root, bad_code, "--write", expected=1)
+        assert (data / "OH.json").read_text() == original
     raw.write_text("Changed")
     assert "SHA-256 mismatch" in run(root, "--write", expected=1)
     raw.write_text(quote)
+    gate = entities["corporation"]["taxGate"]
+    gate.update(type=None, agency="Test")
+    file.write_text(json.dumps(packet))
+    assert "undocumented tax uncertainty" in run(root, "--write", expected=1)
+    gate["unverifiedReason"] = "Filing instructions do not specify a clearance rule."
+    entities["corporation"]["notes"] = packet["tax"]["notes"] = "Verify clearance before filing."
+    packet["es"]["corp_notes"] = packet["es"]["tax_notes"] = "Confirma el requisito fiscal."
+    file.write_text(json.dumps(packet))
+    assert "summary must be null" in run(root, expected=1)
+    packet["tax"]["clearanceRequired"] = None
+    file.write_text(json.dumps(packet))
+    run(root)
+    gate.update(type="none", agency=None)
+    gate.pop("unverifiedReason")
+    packet["tax"]["clearanceRequired"] = False
+    entities["corporation"]["notes"] = packet["tax"]["notes"] = None
+    packet["es"]["corp_notes"] = packet["es"]["tax_notes"] = None
     entities["llc"]["fee"]["amount"] = 7
     file.write_text(json.dumps(packet))
     assert "untraced value" in run(root, "--write", expected=1)
@@ -86,12 +118,20 @@ with TemporaryDirectory() as directory:
     packet["es"]["llc_steps"] = ["$9"]
     file.write_text(json.dumps(packet))
     assert "SA-11" in run(root, "--write", expected=1)
-    assert (data / "CA.json").read_text() == original
+    assert (data / "OH.json").read_text() == original
     packet["es"]["llc_steps"] = ["Prueba"]
+    packet["es"]["foreignEntity_steps"] = []
+    file.write_text(json.dumps(packet))
+    assert "missing translated steps foreignEntity_steps" in run(root, "--write", expected=1)
+    packet["es"]["foreignEntity_steps"] = ["Prueba"]
+    packet["es"]["nonprofit_feeBasis"] = "Cuesta $15"
+    file.write_text(json.dumps(packet))
+    assert "translation nonprofit_feeBasis" in run(root, "--write", expected=1)
+    packet["es"]["nonprofit_feeBasis"] = "presentación"
     file.write_text(json.dumps(packet))
     run(root, "--write")
-    imported = json.loads((data / "CA.json").read_text())
-    assert imported == json.loads((data / "index.json").read_text())["CA"]
+    imported = json.loads((data / "OH.json").read_text())
+    assert imported == json.loads((data / "index.json").read_text())["OH"]
     assert imported["schemaVersion"] == 2 and "rawPath" not in imported["sources"][0]
     print("Wave importer verified on fixture: dry run, tamper, fee and translation rejection, clean write.")
 
@@ -138,3 +178,25 @@ for kind in ("corporation", "nonprofit", "foreignEntity"):
     gate = wa["entities"][kind]["taxGate"]
     assert gate["type"] == "certificate_before_filing" and "31 0037" in gate["form"]
 print("Reviewed batch verified: independent filing URLs and rates, share thresholds, clearance by entity.")
+
+# Real cases where the wrong column or a similarly named form gives a plausible fee.
+for code, fees in {
+    "TX": (40, 40, 5, 15), "NY": (60, 60, 30, 60), "FL": (25, 35, 35, 35),
+    "IL": (5, 5, 5, 5), "NJ": (100, 95, 75, 95), "GA": (0, 0, 0, 0),
+    "WY": (60, 60, 25, 60), "ID": (0, 0, 0, 20), "MA": (100, 100, 0, 100),
+}.items():
+    for key, fee in zip(("llc", "corporation", "nonprofit", "foreignEntity"), fees):
+        assert states[code]["entities"][key]["fee"]["amount"] == fee, (code, key)
+assert states["FL"]["entities"]["llc"]["formNumber"] == "CR2E048"
+assert states["TX"]["entities"]["llc"]["taxGate"]["form"].startswith("Form 05-305")
+assert states["TX"]["entities"]["nonprofit"]["taxGate"]["type"] == "none"
+assert states["NJ"]["entities"]["llc"]["portalInstruction"] == "Close a Business"
+assert states["ID"]["entities"]["llc"]["handlingFee"]["amount"] == 20
+assert states["MA"]["entities"]["nonprofit"]["fee"]["sourceId"] == "administrative_fee"
+assert "$315" in states["MA"]["entities"]["nonprofit"]["notes"]
+for code in ("MS", "NM"):
+    assert states[code]["entities"]["corporation"]["taxGate"]["type"] is None
+    assert states[code]["tax"]["clearanceRequired"] is None
+for code, kind in (("WV", "corporation"), ("LA", "foreignEntity")):
+    assert states[code]["entities"][kind]["taxGate"]["type"] == "agency_release_after_application"
+print("State routes verified for filing fees, handling charges, tax requests and agency releases.")

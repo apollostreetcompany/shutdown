@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "NC",
   "name": "North Carolina",
   "slug": "north-carolina",
-  "agency": "North Carolina Secretary of State, Corporations Division",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sosnc.gov/divisions/business_registration",
-  "onlinePortal": "https://www.sosnc.gov/online_services",
-  "phone": "(919) 814-5400",
-  "address": "2 South Salisbury Street, Raleigh, NC 27601-2903",
-  "email": "corpinfo@sosnc.gov",
-  "entities": {
-    "llc": {
-      "formName": "Articles of Dissolution of Limited Liability Company",
-      "formNumber": "L-07",
-      "formUrl": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/limited_liability_companies/articles_of_dissolution.pdf",
-      "fee": 30,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sosnc.gov/online_services",
-      "steps": [
-        "Vote to dissolve according to your operating agreement or by majority vote of members",
-        "Wind up business affairs and settle all debts and obligations",
-        "Notify all known creditors in writing",
-        "File final state tax returns with the NC Department of Revenue",
-        "Submit NC-BN Out-of-Business Notification to the Department of Revenue",
-        "File Articles of Dissolution (Form L-07) with the Secretary of State ($30 fee)",
-        "Cancel any licenses, permits, and assumed business names"
-      ],
-      "notes": "North Carolina does not require tax clearance before filing dissolution. Form L-07 can be filed online or by mail."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution",
-      "formNumber": "B-06",
-      "formUrl": "https://www.sosnc.gov/forms/by_title/_Business_Registration",
-      "fee": 30,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sosnc.gov/online_services",
-      "steps": [
-        "Board of directors adopts a resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Notify all known creditors and claimants in writing",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final state tax returns with the NC Department of Revenue",
-        "Submit NC-BN Out-of-Business Notification to the Department of Revenue",
-        "File Articles of Dissolution (Form B-06) with the Secretary of State ($30 fee)",
-        "Cancel all licenses, permits, and assumed business names"
-      ],
-      "notes": "Use Form B-05 ($30) if dissolving before shares have been issued. Use Form B-06 ($30) for dissolution after shares have been issued, which requires director and shareholder approval."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "North Carolina Department of Revenue",
-    "taxAgencyUrl": "https://www.ncdor.gov/",
-    "taxAgencyPhone": "(877) 252-3052",
-    "notes": "North Carolina does not require tax clearance before dissolution. However, you must file all final tax returns for income, sales, and withholding taxes. Submit the NC-BN Out-of-Business Notification form to the Department of Revenue to close your tax accounts."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "24 hours",
-    "expeditedFee": 200,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must comply with federal WARN Act for layoffs of 100+ employees. Provide final paychecks by next regular payday.",
-    "creditorNotification": "Must notify all known creditors and claimants in writing with a deadline of at least 120 days to submit claims",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete and all pending matters are resolved",
-    "windingUpPeriod": "Entity continues to exist for purposes of winding up after dissolution is filed",
-    "boardOrMemberApproval": "LLCs require member vote per operating agreement. Corporations require board resolution and shareholder majority approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,42 +16,668 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver según su Acuerdo Operativo o por voto mayoritario de los miembros",
-      "Realizar el proceso de liquidación de los asuntos del negocio y liquide todas las deudas y obligaciones",
-      "Notificar por escrito a todos los acreedores conocidos",
-      "Presentar las declaraciones de impuestos estatales finales ante el NC Department of Revenue",
-      "Presentar la notificación NC-BN de Cierre de Negocio ante el Department of Revenue",
-      "Presentar los artículos de disolución (Formulario L-07) ante la Secretaría de Estado (tarifa de presentación de $30)",
-      "Cancelar cualquier licencia, permiso y nombre comercial registrado"
-    ],
-    "llc_notes": "Carolina del Norte no requiere Liquidación Fiscal antes de presentar la disolución. El Formulario L-07 puede presentarse en línea o por correo postal.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución que recomienda la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Notificar por escrito a todos los acreedores y reclamantes conocidos",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Presentar las declaraciones de impuestos estatales finales ante el NC Department of Revenue",
-      "Presentar la notificación NC-BN de Cierre de Negocio ante el Department of Revenue",
-      "Presentar los artículos de disolución (Formulario B-06) ante la Secretaría de Estado (tarifa de presentación de $30)",
-      "Cancelar todas las licencias, permisos y nombres comerciales registrados"
-    ],
-    "corp_notes": "Use el formulario B-05 ($30) si se disuelve antes de que se hayan emitido acciones. Use el formulario B-06 ($30) para la disolución después de que se hayan emitido acciones, lo que requiere aprobación de directores y Accionistas.",
-    "tax_notes": "Carolina del Norte no requiere Liquidación Fiscal antes de la disolución. Sin embargo, debe presentar todas las declaraciones de impuestos finales de ingresos, ventas y retenciones. Presente el formulario de Notificación NC-BN de Cierre de Negocio ante el Department of Revenue para cerrar sus cuentas de impuestos.",
-    "employeeNotification": "Debe cumplir con la ley federal WARN Act para despidos masivos de 100 o más empleados. Entregue los cheques finales en la próxima fecha regular de pago.",
-    "creditorNotification": "Debe notificar por escrito a todos los acreedores y reclamantes conocidos con un plazo de al menos 120 días para presentar reclamaciones",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa y todos los asuntos pendientes sean resueltos",
-    "windingUpPeriod": "La entidad continúa existiendo para los propósitos del proceso de liquidación después de que se presenta la disolución",
-    "boardOrMemberApproval": "Las LLC requieren el voto de los miembros según el acuerdo operativo. Las Corporaciones requieren resolución de la junta directiva y aprobación por voto mayoritario de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "routes",
+      "agency": "North Carolina Secretary of State",
+      "title": "Closing a North Carolina Business",
+      "url": "https://www.sosnc.gov/divisions/business_registration/closing_nc_business",
+      "retrievedAt": "2026-12-19T14:17:52+00:00",
+      "quote": "Once you have voluntarily dissolved by filing Articles of Dissolution the company may only do those activities to\r\n            wind up the affairs of the company.",
+      "coversFields": [
+        "website",
+        "requirements.windingUpPeriod"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "b08422f963f8e6628d22a596a2812b5c651d1b0eaf1bb6ca1285101b07be56c6",
+      "httpStatus": 200
+    },
+    {
+      "id": "event",
+      "agency": "North Carolina General Assembly",
+      "title": "G.S. 57D-6-01",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_57D/GS_57D-6-01.html",
+      "retrievedAt": "2026-12-19T14:19:07+00:00",
+      "quote": "An event causing the LLC to dissolve under the operating agreement.",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_approve.html",
+      "sha256": "e98d0cfad5b32ed0fddf19a96c7907d913cc7162f247e35f6e91c159dd9bc8e0",
+      "httpStatus": 200
+    },
+    {
+      "id": "mail",
+      "agency": "North Carolina Secretary of State",
+      "title": "Business Registration Division",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/limited_liability_companies/articles_of_dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "P.O. BOX 29622                             RALEIGH, NC 27626-0622",
+      "coversFields": [
+        "filingChannel"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "1631b8978ba1188b8c381abd51026d2935679091a377e185af47d1fc0fefa2b6",
+      "httpStatus": 200
+    },
+    {
+      "id": "efilellc",
+      "agency": "North Carolina Secretary of State",
+      "title": "Online filing — L-07",
+      "url": "https://www.sosnc.gov/forms/by_title/_Business_Registration",
+      "retrievedAt": "2026-12-19T14:17:51+00:00",
+      "quote": "File L-07 Online",
+      "coversFields": [
+        "entities.llc.onlineFiling",
+        "filingChannel",
+        "onlinePortal"
+      ],
+      "snapshot": "state_form.html",
+      "sha256": "225b565126497a0be277c2e61f9083f5fba33ef37064d674ec5ea25ac9f34a16",
+      "httpStatus": 200
+    },
+    {
+      "id": "efilecorporation",
+      "agency": "North Carolina Secretary of State",
+      "title": "Online filing — B-06",
+      "url": "https://www.sosnc.gov/forms/by_title/_Business_Registration",
+      "retrievedAt": "2026-12-19T14:17:51+00:00",
+      "quote": "File B-06 Online",
+      "coversFields": [
+        "entities.corporation.onlineFiling",
+        "filingChannel",
+        "onlinePortal"
+      ],
+      "snapshot": "state_form.html",
+      "sha256": "225b565126497a0be277c2e61f9083f5fba33ef37064d674ec5ea25ac9f34a16",
+      "httpStatus": 200
+    },
+    {
+      "id": "efilenonprofit",
+      "agency": "North Carolina Secretary of State",
+      "title": "Online filing — N-06",
+      "url": "https://www.sosnc.gov/forms/by_title/_Business_Registration",
+      "retrievedAt": "2026-12-19T14:17:51+00:00",
+      "quote": "File N-06 Online",
+      "coversFields": [
+        "entities.nonprofit.onlineFiling",
+        "filingChannel",
+        "onlinePortal"
+      ],
+      "snapshot": "state_form.html",
+      "sha256": "225b565126497a0be277c2e61f9083f5fba33ef37064d674ec5ea25ac9f34a16",
+      "httpStatus": 200
+    },
+    {
+      "id": "efileforeignEntity",
+      "agency": "North Carolina Secretary of State",
+      "title": "Online filing — BE-08",
+      "url": "https://www.sosnc.gov/forms/by_title/_Business_Registration",
+      "retrievedAt": "2026-12-19T14:17:51+00:00",
+      "quote": "File BE-08 Online",
+      "coversFields": [
+        "entities.foreignEntity.onlineFiling",
+        "filingChannel",
+        "onlinePortal"
+      ],
+      "snapshot": "state_form.html",
+      "sha256": "225b565126497a0be277c2e61f9083f5fba33ef37064d674ec5ea25ac9f34a16",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_fee",
+      "agency": "North Carolina Secretary of State",
+      "title": "L-07 — Articles of Dissolution of Limited Liability Company",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/limited_liability_companies/articles_of_dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "Filing fee is $30. This document must be filed with the Secretary of State.",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "1631b8978ba1188b8c381abd51026d2935679091a377e185af47d1fc0fefa2b6",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_detail0",
+      "agency": "North Carolina Secretary of State",
+      "title": "L-07 — filing instructions",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/limited_liability_companies/articles_of_dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "Enter the effective date of the dissolution of the limited liability company.",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "entities.llc.formName",
+        "entities.llc.formNumber",
+        "entities.llc.formUrl",
+        "entities.llc.taxGate.type",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "1631b8978ba1188b8c381abd51026d2935679091a377e185af47d1fc0fefa2b6",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_detail1",
+      "agency": "North Carolina Secretary of State",
+      "title": "L-07 — filing instructions",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/limited_liability_companies/articles_of_dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "The signature of the Company Official/Officer",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "1631b8978ba1188b8c381abd51026d2935679091a377e185af47d1fc0fefa2b6",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_fee",
+      "agency": "North Carolina Secretary of State",
+      "title": "B-06 — Articles of Dissolution by Board of Directors and Shareholders",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/business_Corporations/articles_of_dissolution_by_board_of_directors_and_shareholders.pdf",
+      "retrievedAt": "2026-12-19T14:18:14+00:00",
+      "quote": "Filing fee is $30. This document must be filed with the Secretary of State.",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "fb95c9d45903b8177baa07c148950c2616e89a101c582d83823cc041598e5958",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_detail0",
+      "agency": "North Carolina Secretary of State",
+      "title": "B-06 — filing instructions",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/business_Corporations/articles_of_dissolution_by_board_of_directors_and_shareholders.pdf",
+      "retrievedAt": "2026-12-19T14:18:14+00:00",
+      "quote": "Shareholder approval for the dissolution was obtained",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.formUrl",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "fb95c9d45903b8177baa07c148950c2616e89a101c582d83823cc041598e5958",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_detail1",
+      "agency": "North Carolina Secretary of State",
+      "title": "B-06 — filing instructions",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/business_Corporations/articles_of_dissolution_by_board_of_directors_and_shareholders.pdf",
+      "retrievedAt": "2026-12-19T14:18:14+00:00",
+      "quote": "The names and business addresses of the directors",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "fb95c9d45903b8177baa07c148950c2616e89a101c582d83823cc041598e5958",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_fee",
+      "agency": "North Carolina Secretary of State",
+      "title": "N-06 — Articles of Dissolution by Directors, Members and Third Parties",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/nonprofit_corporations/articles_of_dissolution_by_directors_members_and_third_parties.pdf",
+      "retrievedAt": "2026-12-19T14:18:13+00:00",
+      "quote": "Filing Fee is $15.00.",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "366a3db719c26f308cc06984d84407b30766988c08a3855762b3d9637e081e7c",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_detail0",
+      "agency": "North Carolina Secretary of State",
+      "title": "N-06 — filing instructions",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/nonprofit_corporations/articles_of_dissolution_by_directors_members_and_third_parties.pdf",
+      "retrievedAt": "2026-12-19T14:18:13+00:00",
+      "quote": "Approval of the members was required for the dissolution",
+      "coversFields": [
+        "entities.nonprofit.steps.0",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "366a3db719c26f308cc06984d84407b30766988c08a3855762b3d9637e081e7c",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_detail1",
+      "agency": "North Carolina Secretary of State",
+      "title": "N-06 — filing instructions",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/nonprofit_corporations/articles_of_dissolution_by_directors_members_and_third_parties.pdf",
+      "retrievedAt": "2026-12-19T14:18:13+00:00",
+      "quote": "Attached is the plan of dissolution",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "366a3db719c26f308cc06984d84407b30766988c08a3855762b3d9637e081e7c",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_fee",
+      "agency": "North Carolina Secretary of State",
+      "title": "BE-08 — Application for Certificate of Withdrawal",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/business_Entities_common/application_for_certificate_of_withdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "Filing fee is $25. This application must be filed with the Secretary of State.",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "8b879e1a60c7ccd5bcf50c939cdeaee036f81f57fd6447308309a2569c6eaf68",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_detail0",
+      "agency": "North Carolina Secretary of State",
+      "title": "BE-08 — filing instructions",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/business_Entities_common/application_for_certificate_of_withdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "The corporation is not transacting business or conducting affairs in the State of North Carolina",
+      "coversFields": [
+        "entities.foreignEntity.steps.0",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "8b879e1a60c7ccd5bcf50c939cdeaee036f81f57fd6447308309a2569c6eaf68",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_detail1",
+      "agency": "North Carolina Secretary of State",
+      "title": "BE-08 — filing instructions",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/business_Entities_common/application_for_certificate_of_withdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "The mailing address to which the Secretary of State may mail a copy",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "8b879e1a60c7ccd5bcf50c939cdeaee036f81f57fd6447308309a2569c6eaf68",
+      "httpStatus": 200
+    },
+    {
+      "id": "plan",
+      "agency": "North Carolina Secretary of State",
+      "title": "Nonprofit dissolution plan",
+      "url": "https://www.sosnc.gov/divisions/business_registration/closing_nc_business",
+      "retrievedAt": "2026-12-19T14:17:52+00:00",
+      "quote": "A plan of dissolution, which specifies how the nonprofit corporation’s remaining assets shall be distributed,\r\n        must be attached to the Articles of Dissolution.",
+      "coversFields": [
+        "entities.nonprofit.notes",
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "b08422f963f8e6628d22a596a2812b5c651d1b0eaf1bb6ca1285101b07be56c6",
+      "httpStatus": 200
+    },
+    {
+      "id": "final",
+      "agency": "North Carolina Department of Revenue",
+      "title": "Corporate income and franchise tax FAQ",
+      "url": "https://www.ncdor.gov/taxes-forms/corporate-income-franchise-tax/frequently-asked-questions-and-important-notices/frequently-asked-questions-about-nc-franchise-corporate-income-and-insurance-tax",
+      "retrievedAt": "2026-12-19T14:18:53+00:00",
+      "quote": "A final return is required by the 15th day of the fourth month after the close of business.",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "tax.notes",
+        "tax.finalReturnRequired",
+        "taxAccounts.incomeFranchise",
+        "stateTraps.0.deadline"
+      ],
+      "snapshot": "state_cit.html",
+      "sha256": "1193dac248418eab9bca128dad5f5f8c1308466c84554d2a605ddc6a4b4d38e1",
+      "httpStatus": 200
+    },
+    {
+      "id": "sst",
+      "agency": "North Carolina Department of Revenue",
+      "title": "NC-BN registration exception",
+      "url": "https://www.ncdor.gov/documents/files/nc-bn-request-close-tax-account/open",
+      "retrievedAt": "2026-12-19T14:18:17+00:00",
+      "quote": "If you registered via the Streamlined Sales Tax Registration System, do not use this form.",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_bn.pdf",
+      "sha256": "8eb05d6654cbb75af32d6721e394a4951f0cbdb56b276300c933f3d0e3310230",
+      "httpStatus": 200
+    },
+    {
+      "id": "separate",
+      "agency": "North Carolina Department of Revenue",
+      "title": "E-500 closing instructions",
+      "url": "https://www.ncdor.gov/taxes-forms/sales-and-use-tax/sales-and-use-tax-forms-and-certificates/tax-return-forms-schedules/instructions-form-e-500-sales-and-use-tax-return",
+      "retrievedAt": "2026-12-19T14:18:53+00:00",
+      "quote": "If you mail the paper Form NC-BN, you must mail it separately from any return",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_sales.html",
+      "sha256": "4780fb5903fc233411841c175e9ecb4374eb85092809e7d7edd8ba9a30dcde08",
+      "httpStatus": 200
+    },
+    {
+      "id": "withhold",
+      "agency": "North Carolina Department of Revenue",
+      "title": "Withholding FAQ",
+      "url": "https://www.ncdor.gov/taxes-forms/withholding-tax/withholding-tax-frequently-asked-questions",
+      "retrievedAt": "2026-12-19T14:18:54+00:00",
+      "quote": "Request to Close Tax Account. Form NC-BN can be submitted electronically or mailed to the Department.",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_wh.html",
+      "sha256": "35c136971f83445ab5ff0d66626109d3076a11659d91025b5f946cf3db39028f",
+      "httpStatus": 200
+    },
+    {
+      "id": "des",
+      "agency": "North Carolina Division of Employment Security",
+      "title": "Employer tax FAQ",
+      "url": "https://www.des.nc.gov/need-help/faqs/employer-tax-faqs",
+      "retrievedAt": "2026-12-19T14:17:54+00:00",
+      "quote": "You must notify DES if you have closed, suspended or sold your business.",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui.html",
+      "sha256": "d3319e917c0aaf90d05b0b50ff7fad84849acb559eb373bad72d37fbb75e9b21",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "North Carolina Secretary of State",
+      "title": "Business Registration — contact information",
+      "url": "https://www.sosnc.gov/divisions/Business_Registration",
+      "retrievedAt": "2026-12-19T14:36:42+00:00",
+      "quote": "919-814-5400",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_advisor.html",
+      "sha256": "8e114b03428733ba866a542a0a4abb0317d285934f3e364b33141df3c9cb5ff5",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "North Carolina Secretary of State",
+  "agencyAbbr": "NC SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.sosnc.gov/divisions/business_registration/closing_nc_business",
+  "phone": "919-814-5400",
+  "onlinePortal": "https://www.sosnc.gov/forms/by_title/_Business_Registration",
+  "officialHosts": [
+    "www.des.nc.gov",
+    "www.ncdor.gov",
+    "www.ncleg.gov",
+    "www.sosnc.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Dissolution of Limited Liability Company",
+      "formNumber": "L-07",
+      "formUrl": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/limited_liability_companies/articles_of_dissolution.pdf",
+      "fee": {
+        "amount": 30,
+        "basis": "Base filing fee",
+        "sourceId": "llc_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "North Carolina Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm the dissolution event under the operating agreement for this route.",
+        "Enter the effective date, obtain the authorized signature and file L-07."
+      ],
+      "notes": "Use the exact registered LLC name.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sosnc.gov/forms/by_title/_Business_Registration",
+      "sourceIds": [
+        "llc_detail0",
+        "llc_fee",
+        "event",
+        "routes",
+        "llc_detail1"
+      ]
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution by Board of Directors and Shareholders",
+      "formNumber": "B-06",
+      "formUrl": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/business_Corporations/articles_of_dissolution_by_board_of_directors_and_shareholders.pdf",
+      "fee": {
+        "amount": 30,
+        "basis": "Base filing fee",
+        "sourceId": "corp_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "North Carolina Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm shareholder approval for this board and shareholder route.",
+        "List directors and business addresses on B-06 and file it."
+      ],
+      "notes": "After dissolution, limit activity to winding up.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sosnc.gov/forms/by_title/_Business_Registration",
+      "sourceIds": [
+        "corp_detail0",
+        "corp_fee",
+        "routes",
+        "corp_detail1"
+      ]
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution by Directors, Members and Third Parties",
+      "formNumber": "N-06",
+      "formUrl": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/nonprofit_corporations/articles_of_dissolution_by_directors_members_and_third_parties.pdf",
+      "fee": {
+        "amount": 15,
+        "basis": "Base filing fee",
+        "sourceId": "np_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "North Carolina Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Record the applicable director, member and third-party approvals.",
+        "Attach the dissolution plan to N-06 before filing."
+      ],
+      "notes": "Describe how remaining assets will be distributed.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sosnc.gov/forms/by_title/_Business_Registration",
+      "sourceIds": [
+        "np_detail0",
+        "np_fee",
+        "np_detail1",
+        "plan"
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Application for Certificate of Withdrawal",
+      "formNumber": "BE-08",
+      "formUrl": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/business_Entities_common/application_for_certificate_of_withdrawal.pdf",
+      "fee": {
+        "amount": 25,
+        "basis": "Base filing fee",
+        "sourceId": "foreign_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "North Carolina Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm that the foreign corporation has ceased North Carolina activities.",
+        "Enter a mailing address for legal papers and file BE-08."
+      ],
+      "notes": "For a foreign business corporation surrendering state authority.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sosnc.gov/forms/by_title/_Business_Registration",
+      "sourceIds": [
+        "foreign_detail0",
+        "foreign_fee",
+        "foreign_detail1"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "North Carolina Department of Revenue",
+    "taxAgencyUrl": "https://www.ncdor.gov/taxes-forms/corporate-income-franchise-tax/frequently-asked-questions-and-important-notices/frequently-asked-questions-about-nc-franchise-corporate-income-and-insurance-tax",
+    "taxAgencyPhone": null,
+    "clearanceRequired": false,
+    "finalReturnRequired": true,
+    "notes": "For a dissolving or withdrawing corporation, file the final return by the 15th day of the fourth month after closing."
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current turnaround before filing.",
+    "expeditedAvailable": null,
+    "expeditedFee": null,
+    "expeditedProcessingDays": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": "Limit post-dissolution activities to winding up.",
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File the final corporate return.",
+    "salesTax": "Mail NC-BN separately from returns. Streamlined registrants must use their registration system instead.",
+    "payrollWithholding": "Submit NC-BN electronically or by mail.",
+    "unemploymentSUTA": "Notify DES of closure, suspension or sale.",
+    "sourceIds": [
+      "final",
+      "sst",
+      "separate",
+      "withhold",
+      "des"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "final",
+      "sourceIds": [
+        "final"
+      ],
+      "amount": null,
+      "title": "Corporate return deadline",
+      "description": "Dissolved and withdrawing corporations must still file the final return.",
+      "deadline": "By the 15th day of the fourth month after business closes",
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "North Carolina Secretary of State",
+    "standardProcessingDays": "Consulta el plazo vigente antes de presentar la solicitud.",
+    "expedite": [],
+    "stateTraps": [
+      {
+        "id": "final",
+        "sourceIds": [
+          "final"
+        ],
+        "amount": null,
+        "title": "Plazo de la declaración societaria",
+        "description": "Las sociedades disueltas o retiradas aún deben presentar la declaración final.",
+        "deadline": "A más tardar el día 15 del cuarto mes posterior al cierre",
+        "inputs": [],
+        "formula": null
+      }
+    ],
+    "llc_steps": [
+      "Confirma el supuesto de disolución previsto en el acuerdo operativo para esta vía.",
+      "Indica la fecha efectiva, consigue la firma autorizada y presenta L-07."
+    ],
+    "llc_notes": "Usa el nombre exacto de la LLC inscrita.",
+    "llc_feeBasis": "Tarifa básica de presentación",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Confirma la aprobación de los accionistas para esta vía de la junta y los accionistas.",
+      "Indica los directores y sus domicilios comerciales en B-06 y preséntalo."
+    ],
+    "corp_notes": "Tras la disolución, limita la actividad a la liquidación.",
+    "corp_feeBasis": "Tarifa básica de presentación",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Documenta las aprobaciones aplicables de directores, miembros y terceros.",
+      "Adjunta el plan de disolución a N-06 antes de presentarlo."
+    ],
+    "nonprofit_notes": "Describe cómo se distribuirán los bienes restantes.",
+    "nonprofit_feeBasis": "Tarifa básica de presentación",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Confirma que la sociedad de otra jurisdicción haya cesado sus actividades en Carolina del Norte.",
+      "Indica la dirección para notificaciones legales y presenta BE-08."
+    ],
+    "foreignEntity_notes": "Para una sociedad mercantil de otra jurisdicción que renuncia a su autorización estatal.",
+    "foreignEntity_feeBasis": "Tarifa básica de presentación",
+    "foreignEntity_fieldTraps": [],
+    "windingUpPeriod": "Limita las actividades posteriores a la disolución a la liquidación.",
+    "tax_notes": "Para una sociedad que se disuelve o se retira, presenta la declaración final a más tardar el día 15 del cuarto mes posterior al cierre.",
+    "taxAccounts": {
+      "incomeFranchise": "Presenta la declaración societaria final.",
+      "salesTax": "Envía NC-BN aparte de las declaraciones. Los inscritos en Streamlined deben usar su sistema de registro.",
+      "payrollWithholding": "Presenta NC-BN electrónicamente o por correo.",
+      "unemploymentSUTA": "Notifica a DES el cierre, la suspensión o la venta.",
+      "sourceIds": [
+        "final",
+        "sst",
+        "separate",
+        "withhold",
+        "des"
+      ]
+    }
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review.",
+    "waveId": "wave2"
   }
 }

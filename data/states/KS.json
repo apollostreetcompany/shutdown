@@ -1,83 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "KS",
   "name": "Kansas",
   "slug": "kansas",
-  "agency": "Kansas Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.ks.gov/",
-  "onlinePortal": "https://www.sos.ks.gov/businesses/businesses.html",
-  "phone": "(785) 296-4564",
-  "address": "Memorial Hall, 1st Floor, 120 S.W. 10th Avenue, Topeka, KS 66612-1594",
-  "email": "kssos@ks.gov",
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Cancellation - Domestic (Kansas) Limited Liability Company",
-      "formNumber": "KC",
-      "formUrl": "https://www.sos.ks.gov/forms/business_services/KC.pdf",
-      "fee": 35,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.ks.gov/businesses/close-a-business.html",
-      "steps": [
-        "Vote to dissolve the LLC per your operating agreement",
-        "Ensure entity is in good standing with Kansas Secretary of State",
-        "Wind up business affairs and settle all debts and obligations",
-        "File final tax returns with Kansas Department of Revenue",
-        "Complete Form KC (Certificate of Cancellation)",
-        "File online ($35) or by paper ($35) with the Secretary of State",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and trade names"
-      ],
-      "notes": "Business must be in good standing to file. If delinquent, you must file an information report first. If forfeited, you must reinstate before closing. Fee is $35 for paper filing; online filing is $35."
-    },
-    "corporation": {
-      "formName": "Certificate of Dissolution - Domestic (Kansas) Corporation",
-      "formNumber": "DS",
-      "formUrl": "https://sos.ks.gov/forms/business_services/DS.pdf",
-      "fee": 35,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.ks.gov/businesses/close-a-business.html",
-      "steps": [
-        "Obtain board of directors resolution authorizing dissolution",
-        "Obtain shareholder approval of dissolution",
-        "Ensure entity is in good standing with Kansas Secretary of State",
-        "Wind up business affairs and settle all obligations",
-        "File final tax returns with Kansas Department of Revenue",
-        "Complete Form DS (Certificate of Dissolution)",
-        "File online ($35) or by paper ($35) with the Secretary of State",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and trade names"
-      ],
-      "notes": "This form is for corporations that have commenced business. For corporations prior to commencing business, use Form CP (Certificate of Dissolution Prior to Commencing Business)."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Kansas Department of Revenue",
-    "taxAgencyUrl": "https://www.ksrevenue.gov/",
-    "taxAgencyPhone": "(785) 368-8222",
-    "notes": "File final Kansas income tax return and any final sales tax returns. Must settle all tax obligations. Contact the Department of Revenue to close tax accounts and obtain clearance."
-  },
-  "timeline": {
-    "standardProcessingDays": "3-5 business days",
-    "expeditedAvailable": false,
-    "expeditedProcessingDays": null,
-    "expeditedFee": null,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Provide WARN Act notice if applicable (60 days for 100+ employees)",
-    "creditorNotification": "Must notify known creditors in writing with deadline for submitting claims",
-    "registeredAgentNotes": "Entity must be in good standing and current on all filings before dissolution can be accepted",
-    "windingUpPeriod": "Entity continues to exist for purpose of winding up after filing dissolution",
-    "boardOrMemberApproval": "LLC: Majority vote of members or per operating agreement. Corporation: Board resolution followed by shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -91,44 +16,512 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución de la LLC según su Acuerdo Operativo",
-      "Asegurarse de que la entidad esté en regla ante la Kansas Secretary of State",
-      "Liquidar los asuntos comerciales y saldar todas las deudas y obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Kansas Department of Revenue",
-      "Completar el formulario KC (Certificado de cancelación)",
-      "Presentar en línea ($35) o en papel ($35) ante la Secretaría de Estado",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial"
-    ],
-    "llc_notes": "La empresa debe estar en regla para poder presentar la solicitud. Si está en mora, primero debe presentar un informe de información. Si fue anulada, debe reinstalarse antes de cerrar. La tarifa es de $35 para presentación en papel; la presentación en línea también cuesta $35.",
-    "corp_steps": [
-      "Obtener la resolución de la junta directiva que autoriza la disolución",
-      "Obtener la aprobación de los accionistas para la disolución",
-      "Asegurarse de que la entidad esté en regla ante la Kansas Secretary of State",
-      "Liquidar los asuntos comerciales y saldar todas las obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Kansas Department of Revenue",
-      "Completar el formulario DS (Certificado de disolución)",
-      "Presentar en línea ($35) o en papel ($35) ante la Secretaría de Estado",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial"
-    ],
-    "corp_notes": "Este formulario es para Corporaciones que ya han iniciado operaciones. Para Corporaciones que aún no han iniciado operaciones, use el formulario CP (Certificado de disolución Previo al Inicio de Operaciones).",
-    "tax_notes": "Presente la declaración final de impuestos sobre la renta de Kansas y cualquier declaración final de impuestos sobre ventas. Debe saldar todas las obligaciones tributarias. Comuníquese con el Department of Revenue para cerrar las cuentas fiscales y obtener la liquidación fiscal.",
-    "employeeNotification": "Proporcionar aviso de la Ley WARN si corresponde (60 días para 100 o más empleados)",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos con fecha límite para presentar reclamaciones",
-    "registeredAgentNotes": "La entidad debe estar en regla y al corriente en todas sus presentaciones antes de que se pueda aceptar la disolución",
-    "windingUpPeriod": "La entidad continúa existiendo con el propósito de llevar a cabo el proceso de liquidación después de presentar la disolución",
-    "boardOrMemberApproval": "LLC: Voto mayoritario de los miembros o según el acuerdo operativo. Corporación: Resolución de la junta directiva seguida de la aprobación de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "portal",
+      "agency": "Kansas Secretary of State",
+      "title": "Online filing",
+      "url": "https://www.sos.ks.gov/eforms/user_login.aspx?frm=BS",
+      "retrievedAt": "2026-12-19T14:24:36+00:00",
+      "quote": "Customer Login",
+      "coversFields": [
+        "onlinePortal"
+      ],
+      "snapshot": "state_portal.html",
+      "sha256": "5ead6dc095142250386396ab44c625e6545526d1ff38b650eb35af873c4f9606",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms",
+      "agency": "Kansas Secretary of State",
+      "title": "Close a business",
+      "url": "https://sos.ks.gov/businesses/close-a-business.html",
+      "retrievedAt": "2026-12-19T14:23:14+00:00",
+      "quote": "If the business is in a delinquent status, it must file an information report before the closure document may be filed.",
+      "coversFields": [
+        "website",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "6ab35b1f7b0d670160cd6358f282fcd5a97ba3f87eaaed1072474b7710410974",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms-f",
+      "agency": "Kansas Secretary of State",
+      "title": "Foreign withdrawal",
+      "url": "https://sos.ks.gov/businesses/close-a-business.html",
+      "retrievedAt": "2026-12-19T14:23:14+00:00",
+      "quote": "FC - Certificate of Withdrawal",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "6ab35b1f7b0d670160cd6358f282fcd5a97ba3f87eaaed1072474b7710410974",
+      "httpStatus": 200
+    },
+    {
+      "id": "law",
+      "agency": "Kansas Office of Revisor of Statutes",
+      "title": "K.S.A. 17-76,116",
+      "url": "https://www.ksrevisor.gov/statutes/chapters/ch17/017_076_0116.html",
+      "retrievedAt": "2026-12-19T14:24:36+00:00",
+      "quote": "unless otherwise provided in an operating agreement, upon the vote, consent or approval of members",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_law.html",
+      "sha256": "0835e7c7fffc06003ffaef83ca3ef93134fb64c6e8082312c52fc8652605f06d",
+      "httpStatus": 200
+    },
+    {
+      "id": "kc",
+      "agency": "Kansas Secretary of State",
+      "title": "KC filing fees",
+      "url": "https://sos.ks.gov/forms/business_services/KC.pdf",
+      "retrievedAt": "2026-12-19T14:24:13+00:00",
+      "quote": "Online Certificate of Cancellation:....................... $30 (Series cannot",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.onlineFiling"
+      ],
+      "snapshot": "state_kc.pdf",
+      "sha256": "58891494091b4ce09ea917d118a0e3e7faedbd25fd427074deb331211c037742",
+      "httpStatus": 200
+    },
+    {
+      "id": "kc-p",
+      "agency": "Kansas Secretary of State",
+      "title": "Series attachment",
+      "url": "https://sos.ks.gov/forms/business_services/KC.pdf",
+      "retrievedAt": "2026-12-19T14:24:13+00:00",
+      "quote": "Paper Certificate of Cancellation:........................ $35 + $20 per series",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_kc.pdf",
+      "sha256": "58891494091b4ce09ea917d118a0e3e7faedbd25fd427074deb331211c037742",
+      "httpStatus": 200
+    },
+    {
+      "id": "ds",
+      "agency": "Kansas Secretary of State",
+      "title": "DS profit filing",
+      "url": "https://sos.ks.gov/forms/business_services/DS.pdf",
+      "retrievedAt": "2026-12-19T14:24:13+00:00",
+      "quote": "Online Certificate of Dissolution:................. $30",
+      "coversFields": [
+        "entities.corporation.fee.amount"
+      ],
+      "snapshot": "state_ds.pdf",
+      "sha256": "b8de292c4ddc86620756e5c444a7bf37f91091b98e9b78fbf39c954cfbc02757",
+      "httpStatus": 200
+    },
+    {
+      "id": "ds-n",
+      "agency": "Kansas Secretary of State",
+      "title": "DS nonprofit filing",
+      "url": "https://sos.ks.gov/forms/business_services/DS.pdf",
+      "retrievedAt": "2026-12-19T14:24:13+00:00",
+      "quote": "Not-For-Profit Corporation:\nPaper Certificate of Dissolution:.................. $20\nOnline Certificate of Dissolution:................. $20",
+      "coversFields": [
+        "entities.nonprofit.fee.amount"
+      ],
+      "snapshot": "state_ds.pdf",
+      "sha256": "b8de292c4ddc86620756e5c444a7bf37f91091b98e9b78fbf39c954cfbc02757",
+      "httpStatus": 200
+    },
+    {
+      "id": "ds-v",
+      "agency": "Kansas Secretary of State",
+      "title": "DS approval",
+      "url": "https://sos.ks.gov/forms/business_services/DS.pdf",
+      "retrievedAt": "2026-12-19T14:24:13+00:00",
+      "quote": "written consent of all stockholders/members of the corporation entitled to vote",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_ds.pdf",
+      "sha256": "b8de292c4ddc86620756e5c444a7bf37f91091b98e9b78fbf39c954cfbc02757",
+      "httpStatus": 200
+    },
+    {
+      "id": "fc",
+      "agency": "Kansas Secretary of State",
+      "title": "FC foreign filing",
+      "url": "https://sos.ks.gov/forms/business_services/FC.pdf",
+      "retrievedAt": "2026-12-19T14:24:13+00:00",
+      "quote": "Online Certificate of Cancellation:.................................$30",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount"
+      ],
+      "snapshot": "state_fc.pdf",
+      "sha256": "426505456cc1f7cd4b2de89b982e6db0e3943a033c1446c101349c8f6cd9353c",
+      "httpStatus": 200
+    },
+    {
+      "id": "fc-a",
+      "agency": "Kansas Secretary of State",
+      "title": "Process address",
+      "url": "https://sos.ks.gov/forms/business_services/FC.pdf",
+      "retrievedAt": "2026-12-19T14:24:13+00:00",
+      "quote": "Provide a physical address for service of process.",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_fc.pdf",
+      "sha256": "426505456cc1f7cd4b2de89b982e6db0e3943a033c1446c101349c8f6cd9353c",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Kansas Department of Revenue",
+      "title": "Business closed or sold",
+      "url": "https://www.ksrevenue.gov/busclosedsold.html",
+      "retrievedAt": "2026-12-19T14:24:07+00:00",
+      "quote": "Notice of Business Closure (CR-108)",
+      "coversFields": [
+        "tax.notes"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "c5cf920f13deb790a89fe9a7d35893aae47adda3c4145737a5f6367301dd8f8d",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax-z",
+      "agency": "Kansas Department of Revenue",
+      "title": "Zero activity",
+      "url": "https://www.ksrevenue.gov/busclosedsold.html",
+      "retrievedAt": "2026-12-19T14:24:07+00:00",
+      "quote": "if you have no sales or payroll activity during a specific tax period you must still file a tax return",
+      "coversFields": [
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "c5cf920f13deb790a89fe9a7d35893aae47adda3c4145737a5f6367301dd8f8d",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax-p",
+      "agency": "Kansas Department of Revenue",
+      "title": "Outstanding taxes",
+      "url": "https://www.ksrevenue.gov/busclosedsold.html",
+      "retrievedAt": "2026-12-19T14:24:07+00:00",
+      "quote": "Make sure all outstanding taxes are paid",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "c5cf920f13deb790a89fe9a7d35893aae47adda3c4145737a5f6367301dd8f8d",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Kansas Department of Labor",
+      "title": "Unemployment benefits",
+      "url": "https://www.dol.ks.gov/home/showpublisheddocument/1723/639135708172800000",
+      "retrievedAt": "2026-12-19T14:24:09+00:00",
+      "quote": "Overview of Unemployment Insurance",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui.pdf",
+      "sha256": "da90742f1a69141fb633fd44b52c9298d125e31c4f9da0fee2e27e4b037c5c50",
+      "httpStatus": 200
+    },
+    {
+      "id": "forfeit",
+      "agency": "Kansas Secretary of State",
+      "title": "Close a business",
+      "url": "https://sos.ks.gov/businesses/close-a-business.html",
+      "retrievedAt": "2026-12-19T14:23:14+00:00",
+      "quote": "If the business is in a forfeited status, it must reinstate before closing.",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "6ab35b1f7b0d670160cd6358f282fcd5a97ba3f87eaaed1072474b7710410974",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Kansas Secretary of State",
+      "title": "DS Certificate of Dissolution",
+      "url": "https://sos.ks.gov/forms/business_services/DS.pdf",
+      "retrievedAt": "2026-12-19T14:24:13+00:00",
+      "quote": "Topeka, KS 66612\n\n(785) 296-4564",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_ds.pdf",
+      "sha256": "b8de292c4ddc86620756e5c444a7bf37f91091b98e9b78fbf39c954cfbc02757",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Kansas Secretary of State",
+  "agencyAbbr": "KS SOS",
+  "address": null,
+  "email": null,
+  "website": "https://sos.ks.gov/businesses/close-a-business.html",
+  "phone": "(785) 296-4564",
+  "onlinePortal": "https://www.sos.ks.gov/eforms/user_login.aspx?frm=BS",
+  "officialHosts": [
+    "sos.ks.gov",
+    "www.dol.ks.gov",
+    "www.ksrevenue.gov",
+    "www.ksrevisor.gov",
+    "www.sos.ks.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Certificate of Cancellation",
+      "formNumber": "KC",
+      "formUrl": "https://sos.ks.gov/forms/business_services/KC.pdf",
+      "fee": {
+        "amount": 30,
+        "basis": "Online, ordinary Kansas LLC without series.",
+        "sourceId": "kc"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Kansas Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.ks.gov/eforms/user_login.aspx?frm=BS",
+      "notes": "Paper costs $35 plus $20 per series. Use paper for series.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "kc",
+        "kc-p",
+        "law",
+        "forms",
+        "portal"
+      ],
+      "steps": [
+        "Check the operating agreement and formation date for the applicable member vote, then wind up.",
+        "Enter the Kansas business ID, name and reason for cancellation. Have an authorized person sign KC."
+      ]
+    },
+    "corporation": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": "DS",
+      "formUrl": "https://sos.ks.gov/forms/business_services/DS.pdf",
+      "fee": {
+        "amount": 30,
+        "basis": "Online for a profit corporation after business began.",
+        "sourceId": "ds"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Kansas Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.ks.gov/eforms/user_login.aspx?frm=BS",
+      "notes": "The authorization date cannot be in the future.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "ds",
+        "ds-v",
+        "forms",
+        "portal"
+      ],
+      "steps": [
+        "For the unanimous route, collect written consent of all voting stockholders.",
+        "Record the authorization date, select the approval method and file signed DS."
+      ]
+    },
+    "nonprofit": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": "DS",
+      "formUrl": "https://sos.ks.gov/forms/business_services/DS.pdf",
+      "fee": {
+        "amount": 20,
+        "basis": "Nonprofit after starting operations, paper or online.",
+        "sourceId": "ds-n"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Kansas Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.ks.gov/eforms/user_login.aspx?frm=BS",
+      "notes": "The authorization date cannot be in the future.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "ds-n",
+        "ds-v",
+        "forms",
+        "portal"
+      ],
+      "steps": [
+        "For the unanimous route, collect written consent of all voting members.",
+        "Record the authorization date, select the approval method and file signed DS."
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Certificate of Cancellation",
+      "formNumber": "FC",
+      "formUrl": "https://sos.ks.gov/forms/business_services/FC.pdf",
+      "fee": {
+        "amount": 30,
+        "basis": "Online withdrawal of a foreign LLC.",
+        "sourceId": "fc"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Kansas Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.ks.gov/eforms/user_login.aspx?frm=BS",
+      "notes": "The index calls FC a Certificate of Withdrawal. It affects the Kansas registration only.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "fc",
+        "fc-a",
+        "forms",
+        "forms-f",
+        "portal"
+      ],
+      "steps": [
+        "Confirm Kansas status and designate an authorized signer.",
+        "Enter a physical address for service and file signed FC."
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Kansas Department of Revenue",
+    "taxAgencyUrl": "https://www.ksrevenue.gov/busclosedsold.html",
+    "taxAgencyPhone": null,
+    "finalReturnRequired": true,
+    "notes": "Report the closing date on CR-108, bring filings current and pay outstanding taxes.",
+    "clearanceRequired": false
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current turnaround with the filing office.",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Check the LLC agreement or document the corporate approval route on DS.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Check remaining income tax liabilities.",
+    "salesTax": "File even for periods without sales.",
+    "payrollWithholding": "File even for periods without payroll.",
+    "unemploymentSUTA": "Check unemployment insurance separately with the Kansas Department of Labor.",
+    "sourceIds": [
+      "tax",
+      "tax-z",
+      "tax-p",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "title": "Delinquent registration",
+      "description": "File the missing information report before submitting a closure document for a delinquent business. A forfeited business must reinstate before filing closure documents.",
+      "deadline": "Before filing",
+      "id": "filing",
+      "sourceIds": [
+        "forms",
+        "forfeit"
+      ],
+      "amount": null,
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Kansas Secretary of State",
+    "expedite": [],
+    "standardProcessingDays": "Consulta el plazo actual con la oficina de registro.",
+    "llc_feeBasis": "En línea para una LLC de Kansas sin series.",
+    "llc_notes": "En papel cuesta $35 más $20 por serie. Usa papel para las series.",
+    "llc_steps": [
+      "Revisa el acuerdo operativo y la fecha de constitución para determinar la votación aplicable y liquida la LLC.",
+      "Indica el identificador de Kansas, nombre y motivo de cancelación. Una persona autorizada debe firmar KC."
+    ],
+    "llc_fieldTraps": [],
+    "corp_feeBasis": "En línea para una corporación mercantil que inició actividades.",
+    "corp_notes": "La fecha de autorización no puede ser futura.",
+    "corp_steps": [
+      "Para la vía unánime, reúne el consentimiento escrito de todos los accionistas con voto.",
+      "Anota la fecha de autorización, marca el método de aprobación y presenta DS firmado."
+    ],
+    "corp_fieldTraps": [],
+    "nonprofit_feeBasis": "Entidad sin fines de lucro que inició actividades, en papel o en línea.",
+    "nonprofit_notes": "La fecha de autorización no puede ser futura.",
+    "nonprofit_steps": [
+      "Para la vía unánime, reúne el consentimiento escrito de todos los miembros con voto.",
+      "Anota la fecha de autorización, marca el método de aprobación y presenta DS firmado."
+    ],
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_feeBasis": "Retiro en línea de una LLC externa.",
+    "foreignEntity_notes": "El índice llama al FC Certificate of Withdrawal. Solo afecta al registro de Kansas.",
+    "foreignEntity_steps": [
+      "Comprueba el estado del registro en Kansas y designa un firmante autorizado.",
+      "Indica una dirección física para notificaciones y presenta FC firmado."
+    ],
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Comunica la fecha de cierre en CR-108, actualiza las declaraciones y paga los impuestos pendientes.",
+    "boardOrMemberApproval": "Consulta el acuerdo de la LLC o documenta la aprobación corporativa en DS.",
+    "taxAccounts": {
+      "incomeFranchise": "Revisa el impuesto sobre la renta pendiente.",
+      "salesTax": "Declara incluso los períodos sin ventas.",
+      "payrollWithholding": "Declara incluso los períodos sin nómina.",
+      "unemploymentSUTA": "Consulta el seguro de desempleo por separado con el Kansas Department of Labor.",
+      "sourceIds": [
+        "tax",
+        "tax-z",
+        "tax-p",
+        "ui"
+      ]
+    },
+    "stateTraps": [
+      {
+        "title": "Registro en mora",
+        "description": "Presenta el informe de información pendiente antes del documento de cierre de una empresa en mora. Si el registro figura como forfeited, debes restablecerlo antes de presentar los documentos de cierre.",
+        "deadline": "Antes de presentar",
+        "id": "filing",
+        "sourceIds": [
+          "forms",
+          "forfeit"
+        ],
+        "amount": null,
+        "inputs": [],
+        "formula": null
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

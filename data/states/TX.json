@@ -1,85 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "TX",
   "name": "Texas",
   "slug": "texas",
-  "agency": "Texas Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.state.tx.us/corp/",
-  "onlinePortal": "https://direct.sos.state.tx.us/acct/acct-login.asp",
-  "phone": "(512) 463-5555",
-  "address": "P.O. Box 13697, Austin, TX 78711-3697",
-  "email": "corpinfo@sos.texas.gov",
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Termination of a Domestic Entity",
-      "formNumber": "Form 651",
-      "formUrl": "https://www.sos.texas.gov/corp/forms/651_boc.doc",
-      "fee": 40,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://direct.sos.state.tx.us/acct/acct-login.asp",
-      "steps": [
-        "Vote to dissolve the LLC according to the company agreement or by member consent",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File a final franchise tax return with the Texas Comptroller of Public Accounts",
-        "Obtain a Certificate of Account Status (Comptroller Form 05-305) from the Texas Comptroller",
-        "Complete Form 651 — Certificate of Termination in duplicate",
-        "Attach the Certificate of Account Status to Form 651",
-        "File Form 651 with the Secretary of State with $40 filing fee",
-        "Cancel any licenses, permits, and registrations",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "Texas has no state income tax but imposes a franchise tax. You must obtain a Certificate of Account Status from the Texas Comptroller confirming all franchise taxes are paid before filing. The Comptroller's website printout is not sufficient — you need the official certificate. Fees paid by credit card are subject to a 2.7% convenience fee."
-    },
-    "corporation": {
-      "formName": "Certificate of Termination of a Domestic Entity",
-      "formNumber": "Form 651",
-      "formUrl": "https://www.sos.texas.gov/corp/forms/651_boc.doc",
-      "fee": 40,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://direct.sos.state.tx.us/acct/acct-login.asp",
-      "steps": [
-        "Hold a board of directors meeting to recommend dissolution",
-        "Obtain shareholder approval for the dissolution (two-thirds of outstanding shares)",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File a final franchise tax return with the Texas Comptroller of Public Accounts",
-        "Obtain a Certificate of Account Status (Comptroller Form 05-305) from the Texas Comptroller",
-        "Complete Form 651 — Certificate of Termination in duplicate",
-        "Attach the Certificate of Account Status to Form 651",
-        "File Form 651 with the Secretary of State with $40 filing fee",
-        "Cancel any licenses, permits, and registrations",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "Texas has no state income tax but imposes a franchise tax. You must obtain a Certificate of Account Status from the Texas Comptroller confirming all franchise taxes are paid before filing. Submit two signed copies of the certificate of termination. Fees paid by credit card are subject to a 2.7% convenience fee."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Texas Comptroller of Public Accounts",
-    "taxAgencyUrl": "https://comptroller.texas.gov/taxes/franchise/",
-    "taxAgencyPhone": "(512) 463-4600",
-    "notes": "Texas has no state income tax but imposes a franchise tax on all entities. You must file a final franchise tax return and obtain a Certificate of Account Status (Form 05-305) from the Comptroller before filing termination papers with the Secretary of State. The certificate must remain valid through your filing date. Contact the Comptroller at (800) 252-1381 (toll-free) for assistance."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-7 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "1-2 business days",
-    "expeditedFee": 25,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must provide WARN Act notice (60 days) if 100+ employees. Texas does not have a state-specific WARN Act.",
-    "creditorNotification": "Must notify known creditors of the winding up and provide a reasonable deadline for claims",
-    "registeredAgentNotes": "Registered agent designation terminates upon filing of Certificate of Termination",
-    "windingUpPeriod": "Three years after termination, during which claims may still be made against the entity",
-    "boardOrMemberApproval": "LLC: Consent of members as required by the company agreement. Corporation: Board resolution followed by two-thirds shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -93,46 +16,786 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución de la LLC de acuerdo con el acuerdo de la empresa o por consentimiento de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar una declaración de impuestos de franquicia final ante el Texas Comptroller of Public Accounts",
-      "Obtener un Certificado de Estado de Cuenta (Formulario 05-305 del Comptroller) del Texas Comptroller",
-      "Completar el formulario 651 — Certificado de Terminación por duplicado",
-      "Adjuntar el certificado de Estado de Cuenta al Formulario 651",
-      "Presentar el formulario 651 ante la Secretaría de Estado con una tarifa de presentación de $40",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "llc_notes": "Texas no tiene impuesto estatal sobre la renta, pero impone un impuesto de franquicia. Debe obtener un Certificado de Estado de Cuenta del Texas Comptroller que confirme que todos los impuestos de franquicia han sido pagados antes de realizar la presentación. La impresión del sitio web del Comptroller no es suficiente — necesita el certificado oficial. Los pagos realizados con tarjeta de crédito están sujetos a una tarifa de conveniencia del 2.7%.",
-    "corp_steps": [
-      "Celebrar una reunión de la junta directiva para recomendar la disolución",
-      "Obtener la aprobación de los accionistas para la disolución (dos tercios de las acciones en circulación)",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar una declaración de impuestos de franquicia final ante el Texas Comptroller of Public Accounts",
-      "Obtener un Certificado de Estado de Cuenta (Formulario 05-305 del Comptroller) del Texas Comptroller",
-      "Completar el formulario 651 — Certificado de Terminación por duplicado",
-      "Adjuntar el certificado de Estado de Cuenta al Formulario 651",
-      "Presentar el formulario 651 ante la Secretaría de Estado con una tarifa de presentación de $40",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "corp_notes": "Texas no tiene impuesto estatal sobre la renta, pero impone un impuesto de franquicia. Debe obtener un Certificado de Estado de Cuenta del Texas Comptroller que confirme que todos los impuestos de franquicia han sido pagados antes de realizar la presentación. Presente dos copias firmadas del certificado de terminación. Los pagos realizados con tarjeta de crédito están sujetos a una tarifa de conveniencia del 2.7%.",
-    "tax_notes": "Texas no tiene impuesto estatal sobre la renta, pero impone un impuesto de franquicia a todas las entidades. Debe presentar una declaración de impuestos de franquicia final y obtener un Certificado de Estado de Cuenta (Formulario 05-305) del Comptroller antes de presentar los documentos de terminación ante la Secretaría de Estado. El certificado debe permanecer vigente hasta la fecha de su presentación. Comuníquese con el Comptroller al (800) 252-1381 (línea gratuita) para obtener asistencia.",
-    "employeeNotification": "Debe proporcionar notificación bajo la Ley WARN (60 días) si tiene 100 o más empleados. Texas no tiene una ley WARN estatal.",
-    "creditorNotification": "Debe notificar a los acreedores conocidos sobre el proceso de liquidación y proporcionar un plazo razonable para presentar reclamaciones",
-    "registeredAgentNotes": "La designación del agente registrado termina al momento de presentar el certificado de Terminación",
-    "windingUpPeriod": "Tres años después de la terminación, durante los cuales aún se pueden presentar reclamaciones contra la entidad",
-    "boardOrMemberApproval": "LLC: Consentimiento de los miembros según lo requerido por el acuerdo de la empresa. Corporación: Resolución de la junta directiva seguida de la aprobación de los accionistas por dos tercios.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "sos",
+      "agency": "Texas Secretary of State",
+      "title": "Terminate or withdraw a business entity or registration",
+      "url": "https://www.sos.texas.gov/business/terminate-or-withdraw-a-business-entity-or-registration",
+      "retrievedAt": "2026-12-19T14:09:34.829612+00:00",
+      "quote": "Unless the entity is a nonprofit, the certificate must be attached to the termination or withdrawal form",
+      "coversFields": [
+        "website",
+        "onlinePortal",
+        "entities.nonprofit.taxGate.type",
+        "entities.foreignEntity.taxGate.type",
+        "tax.notes"
+      ],
+      "snapshot": "r3_sos.html",
+      "sha256": "1a8b66a8c2cf4580edc3c94f6e9e491ed3b8672282044819a06e65e30d785bdb",
+      "httpStatus": 200
+    },
+    {
+      "id": "comp",
+      "agency": "Texas Comptroller of Public Accounts",
+      "title": "Reinstating or Terminating a Business",
+      "url": "https://comptroller.texas.gov/taxes/franchise/reinstate-terminate.php",
+      "retrievedAt": "2026-12-19T14:09:34.809327+00:00",
+      "quote": "The certificate is valid through Dec. 31 of the year issued.",
+      "coversFields": [
+        "stateTraps.0.deadline",
+        "tax.taxAgencyUrl"
+      ],
+      "snapshot": "r3_comp.html",
+      "sha256": "16a54c04cd17f3b3404af37b519744eb5921a2c4e508866c805809fa21176bd7",
+      "httpStatus": 200
+    },
+    {
+      "id": "final",
+      "agency": "Texas Comptroller of Public Accounts",
+      "title": "Franchise tax termination steps",
+      "url": "https://comptroller.texas.gov/taxes/franchise/reinstate-terminate.php",
+      "retrievedAt": "2026-12-19T14:09:34.809327+00:00",
+      "quote": "File any required Final Franchise Tax Report",
+      "coversFields": [
+        "taxAccounts.incomeFranchise",
+        "entities.llc.steps.1",
+        "entities.corporation.steps.1",
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "r3_comp.html",
+      "sha256": "16a54c04cd17f3b3404af37b519744eb5921a2c4e508866c805809fa21176bd7",
+      "httpStatus": 200
+    },
+    {
+      "id": "req",
+      "agency": "Texas Comptroller of Public Accounts",
+      "title": "Form 05-359",
+      "url": "https://comptroller.texas.gov/forms/05-359.pdf",
+      "retrievedAt": "2026-12-19T14:11:05.175615+00:00",
+      "quote": "Request for Certificate of Account Status to\nTerminate a Taxable Entity’s Existence in Texas",
+      "coversFields": [
+        "stateTraps.0.description",
+        "tax.notes",
+        "entities.llc.steps.2",
+        "entities.corporation.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "r3_req.pdf",
+      "sha256": "7a5ea3ea120d6b543dd062c676c26b695cb75515f91e5920ae455bde67d7d86c",
+      "httpStatus": 200
+    },
+    {
+      "id": "sale",
+      "agency": "Texas Comptroller of Public Accounts",
+      "title": "Buying, Selling or Discontinuing a Business",
+      "url": "https://comptroller.texas.gov/taxes/sales/faq/buy-sell.php",
+      "retrievedAt": "2026-12-19T14:10:03.327111+00:00",
+      "quote": "You can notify the Comptroller's office that you are closing your account",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "r3_sale.html",
+      "sha256": "9865b338c84067758654c07080c0ba1b5ded317e53e4b1cbb755514eb0a7d5b8",
+      "httpStatus": 200
+    },
+    {
+      "id": "mail",
+      "agency": "Texas Secretary of State",
+      "title": "Form 651 delivery instructions",
+      "url": "https://www.sos.texas.gov/business/form-651-instructions",
+      "retrievedAt": "2026-12-19T14:10:03.156972+00:00",
+      "quote": "Mail filings to: P.O. Box 13697, Austin, TX 78711-3697",
+      "coversFields": [
+        "address",
+        "filingChannel"
+      ],
+      "snapshot": "r3_i651.html",
+      "sha256": "021d3420a124864f079bbedda9b1af5dffe8d7ed74c32bd002d80cd8efe5fdd8",
+      "httpStatus": 200
+    },
+    {
+      "id": "approval",
+      "agency": "Texas Secretary of State",
+      "title": "Voluntary winding up",
+      "url": "https://www.sos.texas.gov/business/form-651-instructions",
+      "retrievedAt": "2026-12-19T14:10:03.156972+00:00",
+      "quote": "approval of a voluntary decision to wind up the entity",
+      "coversFields": [
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "r3_i651.html",
+      "sha256": "021d3420a124864f079bbedda9b1af5dffe8d7ed74c32bd002d80cd8efe5fdd8",
+      "httpStatus": 200
+    },
+    {
+      "id": "i651",
+      "agency": "Texas Secretary of State",
+      "title": "Form 651 instructions",
+      "url": "https://www.sos.texas.gov/business/form-651-instructions",
+      "retrievedAt": "2026-12-19T14:10:03.156972+00:00",
+      "quote": "The filing fee for a certificate of termination is <strong>$40</strong>",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.corporation.fee.amount"
+      ],
+      "snapshot": "r3_i651.html",
+      "sha256": "021d3420a124864f079bbedda9b1af5dffe8d7ed74c32bd002d80cd8efe5fdd8",
+      "httpStatus": 200
+    },
+    {
+      "id": "651",
+      "agency": "Texas Secretary of State",
+      "title": "Certificate of Termination of a Domestic Entity",
+      "url": "https://www.sos.texas.gov/sites/default/files/form-library/documents/651_boc_1.pdf",
+      "retrievedAt": "2026-12-19T14:09:35.581688+00:00",
+      "quote": "Form 651\n(Revised 09/26)",
+      "coversFields": [
+        "entities.llc.formUrl",
+        "entities.corporation.formUrl"
+      ],
+      "snapshot": "r3_651.pdf",
+      "sha256": "b1d77cff975bbc1d7bb250845a6e84188a6e81e4cc018e794b9147b5f426cecd",
+      "httpStatus": 200
+    },
+    {
+      "id": "i652",
+      "agency": "Texas Secretary of State",
+      "title": "Form 652 instructions",
+      "url": "https://www.sos.texas.gov/business/form-652-instructions",
+      "retrievedAt": "2026-12-19T14:10:03.290646+00:00",
+      "quote": "for a nonprofit corporation or cooperative association is <strong>$5</strong>",
+      "coversFields": [
+        "entities.nonprofit.fee.amount"
+      ],
+      "snapshot": "r3_i652.html",
+      "sha256": "39b9aa092afd11a5ce40498fda5e54b251594107592ea2bb83eb9922ba8b4edd",
+      "httpStatus": 200
+    },
+    {
+      "id": "652",
+      "agency": "Texas Secretary of State",
+      "title": "Certificate of Termination of a Domestic Nonprofit Corporation or Cooperative Association",
+      "url": "https://www.sos.texas.gov/sites/default/files/form-library/documents/652_boc_1.pdf",
+      "retrievedAt": "2026-12-19T14:09:35.500940+00:00",
+      "quote": "Form 652\n(Revised 09/26)",
+      "coversFields": [
+        "entities.nonprofit.formUrl"
+      ],
+      "snapshot": "r3_652.pdf",
+      "sha256": "209708ecd606b95740b789098ff767261526c6eacc43caa5e0d2ce548dceadc0",
+      "httpStatus": 200
+    },
+    {
+      "id": "i608",
+      "agency": "Texas Secretary of State",
+      "title": "Form 608 instructions",
+      "url": "https://www.sos.texas.gov/business/form-608-instructions",
+      "retrievedAt": "2026-12-19T14:10:03.293544+00:00",
+      "quote": "The filing fee for a certificate of withdrawal of registration is $15, unless the foreign filing entity is a nonprofit corporation",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount"
+      ],
+      "snapshot": "r3_i608.html",
+      "sha256": "fca3421c18128e1bb59bfc49bc7efc3b8ec33b75bd41ee77d99bafe0a24c2a25",
+      "httpStatus": 200
+    },
+    {
+      "id": "608",
+      "agency": "Texas Secretary of State",
+      "title": "Certificate of Withdrawal of Registration",
+      "url": "https://www.sos.texas.gov/sites/default/files/form-library/documents/608_boc_2.pdf",
+      "retrievedAt": "2026-12-19T14:09:34.701584+00:00",
+      "quote": "Form 608\n(Revised 09/26)",
+      "coversFields": [
+        "entities.foreignEntity.formUrl"
+      ],
+      "snapshot": "r3_608.pdf",
+      "sha256": "0e0fef1937e38540bbc22ba52fdc37af5cff2fcf1fa0cdccac0545e8b289e08f",
+      "httpStatus": 200
+    },
+    {
+      "id": "rush0",
+      "agency": "Texas Secretary of State",
+      "title": "Texas Express",
+      "url": "https://www.sos.texas.gov/business/fee-schedule/texas-express",
+      "retrievedAt": "2026-12-19T14:10:03.293138+00:00",
+      "quote": "typically within 2-3 business days.</p><h2>$50 per document",
+      "coversFields": [
+        "expedite.0.fee",
+        "expedite.0.turnaround",
+        "timeline.expeditedFee"
+      ],
+      "snapshot": "r3_speed.html",
+      "sha256": "0f3614672ea8a265b73916b9f1838ef16f031095340602a40958e2ed4c5943f4",
+      "httpStatus": 200
+    },
+    {
+      "id": "rush1",
+      "agency": "Texas Secretary of State",
+      "title": "Texas Express",
+      "url": "https://www.sos.texas.gov/business/fee-schedule/texas-express",
+      "retrievedAt": "2026-12-19T14:10:03.293138+00:00",
+      "quote": "12:00 p.m.</strong> are processed by close of business the next business day.</p><h2>$500 per document",
+      "coversFields": [
+        "expedite.1.fee",
+        "expedite.1.turnaround"
+      ],
+      "snapshot": "r3_speed.html",
+      "sha256": "0f3614672ea8a265b73916b9f1838ef16f031095340602a40958e2ed4c5943f4",
+      "httpStatus": 200
+    },
+    {
+      "id": "rush2",
+      "agency": "Texas Secretary of State",
+      "title": "Texas Express",
+      "url": "https://www.sos.texas.gov/business/fee-schedule/texas-express",
+      "retrievedAt": "2026-12-19T14:10:03.293138+00:00",
+      "quote": "12:00 p.m.</strong> are processed by close of business the same day.</p><h2>$750 per document",
+      "coversFields": [
+        "expedite.2.fee",
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "r3_speed.html",
+      "sha256": "0f3614672ea8a265b73916b9f1838ef16f031095340602a40958e2ed4c5943f4",
+      "httpStatus": 200
+    },
+    {
+      "id": "biz",
+      "agency": "Texas Comptroller of Public Accounts",
+      "title": "Texas Small Business Report",
+      "url": "https://comptroller.texas.gov/economy/in-depth/special-reports/small-business/small-business-report.pdf",
+      "retrievedAt": "2026-12-19T14:16:53.695963+00:00",
+      "quote": "The Texas Workforce Commission (TWC) administers the Unemployment Tax program",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "r3_biz.pdf",
+      "sha256": "f9d0dbd352a7c59cfbe50f35ddd498db52e9f733311174b5aa02cbdf72be03e6",
+      "httpStatus": 200
+    },
+    {
+      "id": "issued",
+      "agency": "Texas Comptroller of Public Accounts",
+      "title": "Reinstating or Terminating a Business",
+      "url": "https://comptroller.texas.gov/taxes/franchise/reinstate-terminate.php",
+      "retrievedAt": "2026-12-19T14:09:34.809327+00:00",
+      "quote": "Form 05-305, <em>Certificate of Account Status to Terminate Texas Registration</em>",
+      "coversFields": [
+        "entities.llc.taxGate.form",
+        "entities.corporation.taxGate.form",
+        "entities.foreignEntity.taxGate.form",
+        "entities.llc.steps.3",
+        "entities.corporation.steps.3",
+        "entities.foreignEntity.steps.3"
+      ],
+      "snapshot": "r3_comp.html",
+      "sha256": "16a54c04cd17f3b3404af37b519744eb5921a2c4e508866c805809fa21176bd7",
+      "httpStatus": 200
+    },
+    {
+      "id": "validity",
+      "agency": "Texas Secretary of State",
+      "title": "Form 651 instructions",
+      "url": "https://www.sos.texas.gov/business/form-651-instructions",
+      "retrievedAt": "2026-12-19T14:10:03.156972+00:00",
+      "quote": "The certificate of account status must be good through the effective date of filing",
+      "coversFields": [
+        "entities.llc.steps.3",
+        "entities.corporation.steps.3",
+        "entities.foreignEntity.steps.3"
+      ],
+      "snapshot": "r3_i651.html",
+      "sha256": "021d3420a124864f079bbedda9b1af5dffe8d7ed74c32bd002d80cd8efe5fdd8",
+      "httpStatus": 200
+    },
+    {
+      "id": "printout",
+      "agency": "Texas Secretary of State",
+      "title": "Form 651 instructions",
+      "url": "https://www.sos.texas.gov/business/form-651-instructions",
+      "retrievedAt": "2026-12-19T14:10:03.156972+00:00",
+      "quote": "A printout of the entity’s franchise tax account status obtained from the Comptroller’s website is not sufficient.",
+      "coversFields": [
+        "entities.llc.steps.3",
+        "entities.corporation.steps.3",
+        "entities.foreignEntity.steps.3"
+      ],
+      "snapshot": "r3_i651.html",
+      "sha256": "021d3420a124864f079bbedda9b1af5dffe8d7ed74c32bd002d80cd8efe5fdd8",
+      "httpStatus": 200
+    },
+    {
+      "id": "annual",
+      "agency": "Texas Comptroller of Public Accounts",
+      "title": "Reinstating or Terminating a Business",
+      "url": "https://comptroller.texas.gov/taxes/franchise/reinstate-terminate.php",
+      "retrievedAt": "2026-12-19T14:09:34.809327+00:00",
+      "quote": "File all outstanding annual Franchise Tax and Public/Ownership Information Reports.",
+      "coversFields": [
+        "entities.llc.steps.1",
+        "entities.corporation.steps.1",
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "r3_comp.html",
+      "sha256": "16a54c04cd17f3b3404af37b519744eb5921a2c4e508866c805809fa21176bd7",
+      "httpStatus": 200
+    },
+    {
+      "id": "other",
+      "agency": "Texas Comptroller of Public Accounts",
+      "title": "Reinstating or Terminating a Business",
+      "url": "https://comptroller.texas.gov/taxes/franchise/reinstate-terminate.php",
+      "retrievedAt": "2026-12-19T14:09:34.809327+00:00",
+      "quote": "File, pay, and close all other tax accounts with the Comptroller’s office.",
+      "coversFields": [
+        "entities.llc.steps.2",
+        "entities.corporation.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "r3_comp.html",
+      "sha256": "16a54c04cd17f3b3404af37b519744eb5921a2c4e508866c805809fa21176bd7",
+      "httpStatus": 200
+    },
+    {
+      "id": "home",
+      "agency": "Texas Secretary of State",
+      "title": "Form 608 instructions",
+      "url": "https://www.sos.texas.gov/business/form-608-instructions",
+      "retrievedAt": "2026-12-19T14:10:03.293544+00:00",
+      "quote": "A foreign entity that has terminated its existence in its jurisdiction of formation because of dissolution, termination, or merger",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "r3_i608.html",
+      "sha256": "fca3421c18128e1bb59bfc49bc7efc3b8ec33b75bd41ee77d99bafe0a24c2a25",
+      "httpStatus": 200
+    },
+    {
+      "id": "terminated",
+      "agency": "Texas Secretary of State",
+      "title": "Form 608 instructions",
+      "url": "https://www.sos.texas.gov/business/form-608-instructions",
+      "retrievedAt": "2026-12-19T14:10:03.293544+00:00",
+      "quote": "Form 612: Termination of Registration",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "r3_i608.html",
+      "sha256": "fca3421c18128e1bb59bfc49bc7efc3b8ec33b75bd41ee77d99bafe0a24c2a25",
+      "httpStatus": 200
+    },
+    {
+      "id": "plan",
+      "agency": "Texas Secretary of State",
+      "title": "Form 652 instructions",
+      "url": "https://www.sos.texas.gov/business/form-652-instructions",
+      "retrievedAt": "2026-12-19T14:10:03.290646+00:00",
+      "quote": "the distribution of that property has been effected in accordance with a plan of distribution",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "r3_i652.html",
+      "sha256": "39b9aa092afd11a5ce40498fda5e54b251594107592ea2bb83eb9922ba8b4edd",
+      "httpStatus": 200
+    },
+    {
+      "id": "property",
+      "agency": "Texas Secretary of State",
+      "title": "Certificate of Termination of a Domestic Nonprofit Corporation or Cooperative Association",
+      "url": "https://www.sos.texas.gov/sites/default/files/form-library/documents/652_boc_1.pdf",
+      "retrievedAt": "2026-12-19T14:09:35.500940+00:00",
+      "quote": "Any property of the nonprofit corporation has been transferred, conveyed, applied, or distributed",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "r3_652.pdf",
+      "sha256": "209708ecd606b95740b789098ff767261526c6eacc43caa5e0d2ce548dceadc0",
+      "httpStatus": 200
+    },
+    {
+      "id": "suits",
+      "agency": "Texas Secretary of State",
+      "title": "Certificate of Termination of a Domestic Nonprofit Corporation or Cooperative Association",
+      "url": "https://www.sos.texas.gov/sites/default/files/form-library/documents/652_boc_1.pdf",
+      "retrievedAt": "2026-12-19T14:09:35.500940+00:00",
+      "quote": "There is no suit pending against the nonprofit corporation or that adequate provision has been",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "r3_652.pdf",
+      "sha256": "209708ecd606b95740b789098ff767261526c6eacc43caa5e0d2ce548dceadc0",
+      "httpStatus": 200
+    },
+    {
+      "id": "channels",
+      "agency": "Texas Secretary of State",
+      "title": "Texas Express",
+      "url": "https://www.sos.texas.gov/business/fee-schedule/texas-express",
+      "retrievedAt": "2026-12-19T14:10:03.293138+00:00",
+      "quote": "by mail or in-person delivery. Include a cover letter with your email, phone number, and a request for expedited processing.",
+      "coversFields": [
+        "expedite.0.tier"
+      ],
+      "snapshot": "r3_speed.html",
+      "sha256": "0f3614672ea8a265b73916b9f1838ef16f031095340602a40958e2ed4c5943f4",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Texas Secretary of State",
+      "title": "Secretary of State contact directory",
+      "url": "https://www.sos.texas.gov/contact",
+      "retrievedAt": "2026-12-19T14:37:11+00:00",
+      "quote": "SOSPortal - Online business filings and searching</strong><br><strong>Phone </strong><a href=\"tel:5124635555\">(512) 463-5555",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_advisor2.html",
+      "sha256": "0b598d16e0082edfac36c13ad872254a1cbfeb6f72dae8b92764c1ec9447e266",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Texas Secretary of State",
+  "agencyAbbr": "TX SOS",
+  "address": "P.O. Box 13697, Austin, TX 78711-3697",
+  "email": null,
+  "website": "https://www.sos.texas.gov/business/terminate-or-withdraw-a-business-entity-or-registration",
+  "phone": "(512) 463-5555",
+  "onlinePortal": "https://www.sos.texas.gov/business/terminate-or-withdraw-a-business-entity-or-registration",
+  "officialHosts": [
+    "comptroller.texas.gov",
+    "www.sos.texas.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Certificate of Termination of a Domestic Entity",
+      "formNumber": "Form 651",
+      "formUrl": "https://www.sos.texas.gov/sites/default/files/form-library/documents/651_boc_1.pdf",
+      "fee": {
+        "amount": 40,
+        "basis": "Domestic LLC, base filing only",
+        "sourceId": "i651"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "Texas Comptroller of Public Accounts",
+        "form": "Form 05-305 (Certificate of Account Status)",
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.texas.gov/business/terminate-or-withdraw-a-business-entity-or-registration",
+      "sourceIds": [
+        "i651",
+        "651",
+        "sos",
+        "mail",
+        "approval",
+        "comp",
+        "final",
+        "req",
+        "issued",
+        "validity",
+        "printout",
+        "annual",
+        "other"
+      ],
+      "steps": [
+        "Record approval for voluntary winding up and complete the winding-up process.",
+        "File overdue annual franchise tax and public or ownership information reports, plus any required final franchise tax report.",
+        "Pay taxes, penalties and interest. File, pay and close all other Comptroller tax accounts before requesting clearance through Webfile or Form 05-359.",
+        "Attach issued Form 05-305, valid through the effective filing date, to Form 651 in SOSPortal or by mail. A status printout is insufficient."
+      ],
+      "notes": "Use the certificate issued for termination.",
+      "fieldTraps": []
+    },
+    "corporation": {
+      "formName": "Certificate of Termination of a Domestic Entity",
+      "formNumber": "Form 651",
+      "formUrl": "https://www.sos.texas.gov/sites/default/files/form-library/documents/651_boc_1.pdf",
+      "fee": {
+        "amount": 40,
+        "basis": "Domestic for-profit corporation, base filing only",
+        "sourceId": "i651"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "Texas Comptroller of Public Accounts",
+        "form": "Form 05-305 (Certificate of Account Status)",
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.texas.gov/business/terminate-or-withdraw-a-business-entity-or-registration",
+      "sourceIds": [
+        "i651",
+        "651",
+        "sos",
+        "mail",
+        "approval",
+        "comp",
+        "final",
+        "req",
+        "issued",
+        "validity",
+        "printout",
+        "annual",
+        "other"
+      ],
+      "steps": [
+        "Record approval for voluntary winding up and complete the winding-up process.",
+        "File overdue annual franchise tax and public or ownership information reports, plus any required final franchise tax report.",
+        "Pay taxes, penalties and interest. File, pay and close all other Comptroller tax accounts before requesting clearance through Webfile or Form 05-359.",
+        "Attach issued Form 05-305, valid through the effective filing date, to Form 651 in SOSPortal or by mail. A status printout is insufficient."
+      ],
+      "notes": "Use the certificate issued for termination.",
+      "fieldTraps": []
+    },
+    "nonprofit": {
+      "formName": "Certificate of Termination of a Domestic Nonprofit Corporation or Cooperative Association",
+      "formNumber": "Form 652",
+      "formUrl": "https://www.sos.texas.gov/sites/default/files/form-library/documents/652_boc_1.pdf",
+      "fee": {
+        "amount": 5,
+        "basis": "Domestic nonprofit corporation, base filing only",
+        "sourceId": "i652"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Texas Comptroller of Public Accounts",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.texas.gov/business/terminate-or-withdraw-a-business-entity-or-registration",
+      "sourceIds": [
+        "i652",
+        "652",
+        "sos",
+        "mail",
+        "approval",
+        "plan",
+        "property",
+        "suits"
+      ],
+      "steps": [
+        "Record approval for voluntary winding up and complete the winding-up process.",
+        "Confirm lawful property distribution in the termination statement, including a compliant distribution plan for restricted assets where required.",
+        "Confirm no pending suit or adequate provision for any judgment. File Form 652 through SOSPortal or by mail."
+      ],
+      "notes": "The ordinary nonprofit termination does not require this certificate.",
+      "fieldTraps": []
+    },
+    "foreignEntity": {
+      "formName": "Certificate of Withdrawal of Registration",
+      "formNumber": "Form 608",
+      "formUrl": "https://www.sos.texas.gov/sites/default/files/form-library/documents/608_boc_2.pdf",
+      "fee": {
+        "amount": 15,
+        "basis": "Foreign for-profit LLC still active at home, base filing only",
+        "sourceId": "i608"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "Texas Comptroller of Public Accounts",
+        "form": "Form 05-305 (Certificate of Account Status)",
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.texas.gov/business/terminate-or-withdraw-a-business-entity-or-registration",
+      "sourceIds": [
+        "i608",
+        "608",
+        "sos",
+        "mail",
+        "approval",
+        "comp",
+        "final",
+        "req",
+        "issued",
+        "validity",
+        "printout",
+        "annual",
+        "other",
+        "home",
+        "terminated"
+      ],
+      "steps": [
+        "Confirm the foreign LLC still exists in its home jurisdiction and has ceased business in Texas.",
+        "File overdue annual franchise tax and public or ownership information reports, plus any required final franchise tax report.",
+        "Pay taxes, penalties and interest. File, pay and close all other Comptroller tax accounts before requesting clearance through Webfile or Form 05-359.",
+        "Attach issued Form 05-305, valid through the effective filing date, to Form 608 in SOSPortal or by mail. A status printout is insufficient."
+      ],
+      "notes": "Form 608 ends only the Texas registration. If the entity already terminated in its home jurisdiction, use Form 612 instead.",
+      "fieldTraps": []
+    }
+  },
+  "tax": {
+    "taxAgency": "Texas Comptroller of Public Accounts",
+    "taxAgencyUrl": "https://comptroller.texas.gov/taxes/franchise/reinstate-terminate.php",
+    "taxAgencyPhone": null,
+    "notes": "Taxable LLCs and for-profit corporations need the issued Certificate of Account Status. Form 05-359 requests it. Nonprofit corporations are excepted from this attachment.",
+    "clearanceRequired": true,
+    "finalReturnRequired": null
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current standard processing times with the Secretary of State.",
+    "expeditedAvailable": true,
+    "expeditedProcessingDays": null,
+    "expeditedFee": 50
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Confirm authorization to wind up under the governing documents.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File any required final franchise tax report.",
+    "salesTax": "Use Close Business Location to close all outlets when ending all sales.",
+    "payrollWithholding": "Check payroll accounts separately with your payroll provider.",
+    "unemploymentSUTA": "Check unemployment tax and wage reporting with the Texas Workforce Commission.",
+    "sourceIds": [
+      "final",
+      "sale",
+      "biz"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "validity",
+      "title": "Certificate expiration",
+      "description": "Attach the issued certificate, not the request on Form 05-359, when the filing requires it.",
+      "deadline": "Valid through December 31 of the issue year",
+      "amount": null,
+      "inputs": [],
+      "formula": null,
+      "sourceIds": [
+        "sos",
+        "comp",
+        "req"
+      ]
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Standard expedited (online, mail or in person)",
+      "turnaround": "Typically within 2-3 business days",
+      "fee": 50,
+      "sourceId": "rush0"
+    },
+    {
+      "tier": "Next business day (online or in person)",
+      "turnaround": "By close of the next business day if received by noon",
+      "fee": 500,
+      "sourceId": "rush1"
+    },
+    {
+      "tier": "Same day (online or in person)",
+      "turnaround": "By close of business if received by noon",
+      "fee": 750,
+      "sourceId": "rush2"
+    }
+  ],
+  "es": {
+    "agency": "Secretaría de Estado de Texas",
+    "expedite": [
+      {
+        "tier": "Trámite acelerado estándar (en línea, por correo o en persona)",
+        "turnaround": "Normalmente en 2-3 días hábiles",
+        "fee": 50,
+        "sourceId": "rush0"
+      },
+      {
+        "tier": "Día hábil siguiente (en línea o en persona)",
+        "turnaround": "Al cierre del siguiente día hábil si se recibe antes del mediodía",
+        "fee": 500,
+        "sourceId": "rush1"
+      },
+      {
+        "tier": "Mismo día (en línea o en persona)",
+        "turnaround": "Al cierre del mismo día si se recibe antes del mediodía",
+        "fee": 750,
+        "sourceId": "rush2"
+      }
+    ],
+    "llc_steps": [
+      "Documenta la aprobación del cierre voluntario y termina la liquidación.",
+      "Presenta los informes anuales pendientes de impuestos de franquicia y de información pública o de propietarios, y el informe final de franquicia si corresponde.",
+      "Paga impuestos, multas e intereses. Declara, paga y cierra las demás cuentas fiscales de la Contraloría antes de solicitar el certificado por Webfile o con el formulario 05-359.",
+      "Adjunta el formulario 05-305 emitido, vigente hasta la fecha efectiva, al formulario 651 en SOSPortal o por correo. Una impresión del estado de la cuenta no basta."
+    ],
+    "llc_notes": "Usa el certificado emitido para la terminación.",
+    "corp_steps": [
+      "Documenta la aprobación del cierre voluntario y termina la liquidación.",
+      "Presenta los informes anuales pendientes de impuestos de franquicia y de información pública o de propietarios, y el informe final de franquicia si corresponde.",
+      "Paga impuestos, multas e intereses. Declara, paga y cierra las demás cuentas fiscales de la Contraloría antes de solicitar el certificado por Webfile o con el formulario 05-359.",
+      "Adjunta el formulario 05-305 emitido, vigente hasta la fecha efectiva, al formulario 651 en SOSPortal o por correo. Una impresión del estado de la cuenta no basta."
+    ],
+    "corp_notes": "Usa el certificado emitido para la terminación.",
+    "nonprofit_steps": [
+      "Documenta la aprobación del cierre voluntario y termina la liquidación.",
+      "Confirma en la declaración de terminación la distribución legal de bienes, incluido el plan de distribución exigido para bienes restringidos cuando corresponda.",
+      "Confirma que no hay litigios pendientes o que se han previsto recursos suficientes para cualquier sentencia. Presenta el formulario 652 por SOSPortal o por correo."
+    ],
+    "nonprofit_notes": "La terminación ordinaria de una entidad sin fines de lucro no exige este certificado.",
+    "foreignEntity_steps": [
+      "Confirma que la LLC extranjera sigue vigente donde se constituyó y dejó de operar en Texas.",
+      "Presenta los informes anuales pendientes de impuestos de franquicia y de información pública o de propietarios, y el informe final de franquicia si corresponde.",
+      "Paga impuestos, multas e intereses. Declara, paga y cierra las demás cuentas fiscales de la Contraloría antes de solicitar el certificado por Webfile o con el formulario 05-359.",
+      "Adjunta el formulario 05-305 emitido, vigente hasta la fecha efectiva, al formulario 608 en SOSPortal o por correo. Una impresión del estado de la cuenta no basta."
+    ],
+    "foreignEntity_notes": "El formulario 608 solo cancela el registro en Texas. Si la entidad ya se extinguió en su jurisdicción de origen, usa el formulario 612.",
+    "boardOrMemberApproval": "Confirma la autorización para liquidar la entidad conforme a sus documentos constitutivos.",
+    "tax_notes": "Las LLC sujetas al impuesto y las sociedades con fines de lucro necesitan el certificado de estado de cuenta emitido. Se solicita con el formulario 05-359. Las entidades sin fines de lucro están exentas de adjuntarlo.",
+    "standardProcessingDays": "Consulta los plazos ordinarios vigentes con la Secretaría de Estado.",
+    "stateTraps": [
+      {
+        "id": "validity",
+        "title": "Vencimiento del certificado",
+        "description": "Cuando sea obligatorio, adjunta el certificado emitido en lugar de la solicitud del formulario 05-359.",
+        "deadline": "Vigente hasta el 31 de diciembre del año de emisión",
+        "amount": null,
+        "inputs": [],
+        "formula": null,
+        "sourceIds": [
+          "sos",
+          "comp",
+          "req"
+        ]
+      }
+    ],
+    "taxAccounts": {
+      "incomeFranchise": "Presenta la declaración final del impuesto de franquicia si corresponde.",
+      "salesTax": "Usa Close Business Location para cerrar todos los puntos de venta al cesar todas las ventas.",
+      "payrollWithholding": "Revisa las cuentas de nómina por separado con tu proveedor.",
+      "unemploymentSUTA": "Consulta los impuestos de desempleo y los informes salariales con la Comisión de la Fuerza Laboral de Texas.",
+      "sourceIds": [
+        "final",
+        "sale",
+        "biz"
+      ]
+    },
+    "llc_feeBasis": "LLC de Texas, solo tarifa base",
+    "llc_fieldTraps": [],
+    "corp_feeBasis": "Sociedad con fines de lucro de Texas, solo tarifa base",
+    "corp_fieldTraps": [],
+    "nonprofit_feeBasis": "Entidad sin fines de lucro de Texas, solo tarifa base",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_feeBasis": "LLC extranjera con fines de lucro vigente en su jurisdicción, solo tarifa base",
+    "foreignEntity_fieldTraps": []
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave1",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

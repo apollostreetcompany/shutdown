@@ -1,79 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "AR",
   "name": "Arkansas",
   "slug": "arkansas",
-  "agency": "Arkansas Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.arkansas.gov",
-  "onlinePortal": "https://www.sos.arkansas.gov/business-commercial-services-bcs",
-  "phone": "(501) 682-3409",
-  "address": "1401 W. Capitol Ave., Suite 250, Little Rock, AR 72201",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Statement of Dissolution",
-      "formNumber": "LL-04",
-      "formUrl": "https://www.sos.arkansas.gov/uploads/bcs/LL-04.pdf",
-      "fee": 45,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.arkansas.gov/business-commercial-services-bcs",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority of members",
-        "Wind up business affairs and settle debts",
-        "File final franchise tax report and pay $150 franchise tax fee",
-        "File Statement of Dissolution (Form LL-04) with Secretary of State",
-        "Pay $45 filing fee (online) or $50 (by mail)",
-        "File final state tax returns with Arkansas Department of Finance and Administration"
-      ],
-      "notes": "Must file final franchise tax report ($150) along with the dissolution filing. Online filing fee is $45; paper filing fee is $50."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution",
-      "formNumber": null,
-      "formUrl": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/corporations",
-      "fee": 45,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.arkansas.gov/business-commercial-services-bcs",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File final franchise tax report and pay applicable fees",
-        "File Articles of Dissolution with Secretary of State",
-        "Pay $45 filing fee (online) or $50 (by mail)",
-        "File final state tax returns with Arkansas Department of Finance and Administration"
-      ],
-      "notes": "Online filing fee is $45; paper filing fee is $50."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Arkansas Department of Finance and Administration",
-    "taxAgencyUrl": "https://www.dfa.arkansas.gov",
-    "taxAgencyPhone": "(501) 682-1100",
-    "notes": "Must file final franchise tax report ($150 fee) and obtain tax clearance. Close all state tax accounts with the Department of Finance and Administration."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "1-2 business days",
-    "expeditedFee": 25,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Reasonable time to wind up affairs",
-    "boardOrMemberApproval": "Majority vote of members (LLC) or shareholders (Corp) required"
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -87,40 +16,712 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver conforme al acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio y saldar las deudas",
-      "Presentar el informe final de impuesto de franquicia y pagar la tarifa de impuesto de franquicia de $150",
-      "Presentar la Declaración de disolución (Formulario LL-04) ante la Secretaría de Estado",
-      "Pagar la tarifa de presentación de $45 (en línea) o $50 (por correo)",
-      "Presentar las declaraciones de impuestos estatales finales ante Arkansas Department of Finance and Administration"
-    ],
-    "llc_notes": "Se debe presentar el informe final de impuesto de franquicia ($150) junto con la presentación de la disolución. La tarifa de presentación en línea es $45; la tarifa de presentación en papel es $50.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar las deudas",
-      "Presentar el informe final de impuesto de franquicia y pagar las tarifas correspondientes",
-      "Presentar los artículos de disolución ante la Secretaría de Estado",
-      "Pagar la tarifa de presentación de $45 (en línea) o $50 (por correo)",
-      "Presentar las declaraciones de impuestos estatales finales ante Arkansas Department of Finance and Administration"
-    ],
-    "corp_notes": "La tarifa de presentación en línea es $45; la tarifa de presentación en papel es $50.",
-    "tax_notes": "Se debe presentar el informe final de impuesto de franquicia (tarifa de $150) y obtener la liquidación fiscal. Cerrar todas las cuentas fiscales estatales ante Arkansas Department of Finance and Administration.",
-    "employeeNotification": "Cumplir con la Ley WARN federal si se tienen 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "Tiempo razonable para liquidar los asuntos del negocio",
-    "boardOrMemberApproval": "Se requiere voto mayoritario de los miembros (LLC) o Accionistas (Corporación)",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "forms",
+      "agency": "Arkansas Secretary of State",
+      "title": "Domestic LLC Forms and Fees",
+      "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc",
+      "retrievedAt": "2026-12-19T14:26:17+00:00",
+      "quote": "Final Franchise Tax Report (Must be submitted with form LL-04, Statement of Dissolution)",
+      "coversFields": [
+        "website",
+        "entities.llc.taxGate.form",
+        "stateTraps.0.deadline",
+        "tax.notes"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "c7bbe382f030b14b1b0046ad037a286d840300a95b6c77ea2e688f663b92c2ad",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpindex",
+      "agency": "Arkansas Secretary of State",
+      "title": "Corporation Forms and Fees",
+      "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/corporations",
+      "retrievedAt": "2026-12-19T14:26:41+00:00",
+      "quote": "Final Franchise Tax Report (Must be submitted with the Articles of Dissolution)",
+      "coversFields": [
+        "entities.corporation.taxGate.form",
+        "tax.notes"
+      ],
+      "snapshot": "state_corpindex.html",
+      "sha256": "c69083b8accb8af7863edbb3ae0bf54febfae323730f62723151a034611a86f0",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignindex",
+      "agency": "Arkansas Secretary of State",
+      "title": "Foreign LLC Forms and Fees",
+      "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc/foreign-llc",
+      "retrievedAt": "2026-12-19T14:26:41+00:00",
+      "quote": "Final Franchise Tax Report (Must be submitted with the Certificate of Cancellation by FLLC)",
+      "coversFields": [
+        "entities.foreignEntity.taxGate.form",
+        "tax.notes"
+      ],
+      "snapshot": "state_foreignindex.html",
+      "sha256": "b94d86d7bb7394fb1e27645b4c8e8d315495867a113dbaf7c623983ee42e6559",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Arkansas Department of Finance and Administration",
+      "title": "Withholding Instructions for Employers",
+      "url": "https://www.dfa.arkansas.gov/wp-content/uploads/withholdInstructions_2026.pdf",
+      "retrievedAt": "2026-12-19T14:27:19+00:00",
+      "quote": "Withholding Tax account file form AR-20/40",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_tax.pdf",
+      "sha256": "6626a41766e3a1ad0512a4e3c80f207e5a53789b23fee55f9bc96c29903c81c7",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "Arkansas Department of Finance and Administration",
+      "title": "Sales and Use Tax Rules",
+      "url": "https://www.dfa.arkansas.gov/wp-content/uploads/et2008_3.pdf",
+      "retrievedAt": "2026-12-19T14:27:44+00:00",
+      "quote": "Every permit obtained must be surrendered to the Department of Finance and",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_sales.pdf",
+      "sha256": "e954fb6262bfede50df043d60433fddb362240a946206947e8cd2ff70bb2a7e5",
+      "httpStatus": 200
+    },
+    {
+      "id": "uc",
+      "agency": "Arkansas Department of Workforce Services",
+      "title": "Notification of Change in Status",
+      "url": "https://dws.arkansas.gov/wp-content/uploads/DWS-ARK-209STA.pdf",
+      "retrievedAt": "2026-12-19T14:27:18+00:00",
+      "quote": "DISCONTINUED",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_uc.pdf",
+      "sha256": "a170ff8288d73ed6cff22ee13687c0121b054f33c9bd6fa4dd485b7aa3a4b478",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcrule",
+      "agency": "Arkansas Secretary of State",
+      "title": "Statement of Dissolution",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/LL-04_%281%29_1.pdf",
+      "retrievedAt": "2026-12-19T14:27:10+00:00",
+      "quote": "Reason for filing Statement of Dissolution",
+      "coversFields": [
+        "entities.llc.notes",
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "a13814dd28fd78593263aa7184c325dc23dff3ed2669e29f469774b06c5e399e",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcnum",
+      "agency": "Arkansas Secretary of State",
+      "title": "Statement of Dissolution",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/LL-04_%281%29_1.pdf",
+      "retrievedAt": "2026-12-19T14:27:10+00:00",
+      "quote": "LL-04",
+      "coversFields": [
+        "entities.llc.formNumber"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "a13814dd28fd78593263aa7184c325dc23dff3ed2669e29f469774b06c5e399e",
+      "httpStatus": 200
+    },
+    {
+      "id": "llconline",
+      "agency": "Arkansas Secretary of State",
+      "title": "Domestic LLC Forms and Fees",
+      "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc",
+      "retrievedAt": "2026-12-19T14:26:17+00:00",
+      "quote": "LL-04</td>\n\t\t\t<td>$45.00</td>\n\t\t\t<td>$50.00",
+      "coversFields": [
+        "entities.llc.fee.basis",
+        "entities.llc.onlineFiling",
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "c7bbe382f030b14b1b0046ad037a286d840300a95b6c77ea2e688f663b92c2ad",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Arkansas Secretary of State",
+      "title": "Statement of Dissolution",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/LL-04_%281%29_1.pdf",
+      "retrievedAt": "2026-12-19T14:27:10+00:00",
+      "quote": "Fee: $50.00 payable to Arkansas Secretary of State",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "a13814dd28fd78593263aa7184c325dc23dff3ed2669e29f469774b06c5e399e",
+      "httpStatus": 200
+    },
+    {
+      "id": "corprule",
+      "agency": "Arkansas Secretary of State",
+      "title": "Articles of Dissolution",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/DN-10_2.pdf",
+      "retrievedAt": "2026-12-19T14:27:09+00:00",
+      "quote": "If dissolution was approved by the shareholders",
+      "coversFields": [
+        "entities.corporation.notes",
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "ff403f006f12bbf10a77356959ebc37378a6da22ba0d15765ecfe8e7bb0a3c6b",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpnum",
+      "agency": "Arkansas Secretary of State",
+      "title": "Articles of Dissolution",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/DN-10_2.pdf",
+      "retrievedAt": "2026-12-19T14:27:09+00:00",
+      "quote": "DN-10",
+      "coversFields": [
+        "entities.corporation.formNumber"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "ff403f006f12bbf10a77356959ebc37378a6da22ba0d15765ecfe8e7bb0a3c6b",
+      "httpStatus": 200
+    },
+    {
+      "id": "corponline",
+      "agency": "Arkansas Secretary of State",
+      "title": "Corporation Forms and Fees",
+      "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/corporations",
+      "retrievedAt": "2026-12-19T14:26:41+00:00",
+      "quote": "DN-10</td>\n\t\t\t<td>$45.00</td>\n\t\t\t<td>$50.00",
+      "coversFields": [
+        "entities.corporation.fee.basis",
+        "entities.corporation.onlineFiling",
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corpindex.html",
+      "sha256": "c69083b8accb8af7863edbb3ae0bf54febfae323730f62723151a034611a86f0",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "Arkansas Secretary of State",
+      "title": "Articles of Dissolution",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/DN-10_2.pdf",
+      "retrievedAt": "2026-12-19T14:27:09+00:00",
+      "quote": "Fee: $50.00 payable to Arkansas Secretary of State",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "ff403f006f12bbf10a77356959ebc37378a6da22ba0d15765ecfe8e7bb0a3c6b",
+      "httpStatus": 200
+    },
+    {
+      "id": "nprule",
+      "agency": "Arkansas Secretary of State",
+      "title": "Certificate of Dissolution of a Non-Profit Corporation",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/no-7_2.pdf",
+      "retrievedAt": "2026-12-19T14:27:09+00:00",
+      "quote": "Organized Under Act 176 of 1963",
+      "coversFields": [
+        "entities.nonprofit.notes",
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "7ee8e52c119e53c8f370e8ce55daf99fad1d3a43694bc0461f21c33ecd61f408",
+      "httpStatus": 200
+    },
+    {
+      "id": "npnum",
+      "agency": "Arkansas Secretary of State",
+      "title": "Certificate of Dissolution of a Non-Profit Corporation",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/no-7_2.pdf",
+      "retrievedAt": "2026-12-19T14:27:09+00:00",
+      "quote": "NO-7",
+      "coversFields": [
+        "entities.nonprofit.formNumber"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "7ee8e52c119e53c8f370e8ce55daf99fad1d3a43694bc0461f21c33ecd61f408",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "Arkansas Secretary of State",
+      "title": "Certificate of Dissolution of a Non-Profit Corporation",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/no-7_2.pdf",
+      "retrievedAt": "2026-12-19T14:27:09+00:00",
+      "quote": "$50.00 Filing Fee Payable to Arkansas Secretary of State",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "7ee8e52c119e53c8f370e8ce55daf99fad1d3a43694bc0461f21c33ecd61f408",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignrule",
+      "agency": "Arkansas Secretary of State",
+      "title": "Application for Cancellation by Foreign Limited Liability Company",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/FL-04_2.pdf",
+      "retrievedAt": "2026-12-19T14:27:09+00:00",
+      "quote": "The Foreign Limited Liability Company revokes the authority of its registered agent",
+      "coversFields": [
+        "entities.foreignEntity.notes",
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "b33203451c0fe5cc2964d6da1542bd64e3dec8066ca053af66301e510e2fd0bb",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignnum",
+      "agency": "Arkansas Secretary of State",
+      "title": "Application for Cancellation by Foreign Limited Liability Company",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/FL-04_2.pdf",
+      "retrievedAt": "2026-12-19T14:27:09+00:00",
+      "quote": "FL-04",
+      "coversFields": [
+        "entities.foreignEntity.formNumber"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "b33203451c0fe5cc2964d6da1542bd64e3dec8066ca053af66301e510e2fd0bb",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignonline",
+      "agency": "Arkansas Secretary of State",
+      "title": "Foreign LLC Forms and Fees",
+      "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc/foreign-llc",
+      "retrievedAt": "2026-12-19T14:26:41+00:00",
+      "quote": "FL-04</td>\n\t\t\t<td class=\"tableCell\">$45.00</td>\n\t\t\t<td class=\"tableCell\">$50.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.onlineFiling",
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreignindex.html",
+      "sha256": "b94d86d7bb7394fb1e27645b4c8e8d315495867a113dbaf7c623983ee42e6559",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign",
+      "agency": "Arkansas Secretary of State",
+      "title": "Application for Cancellation by Foreign Limited Liability Company",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/FL-04_2.pdf",
+      "retrievedAt": "2026-12-19T14:27:09+00:00",
+      "quote": "Fee: $50.00 payable to Arkansas Secretary of State",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "b33203451c0fe5cc2964d6da1542bd64e3dec8066ca053af66301e510e2fd0bb",
+      "httpStatus": 200
+    },
+    {
+      "id": "resolution",
+      "agency": "Arkansas Secretary of State",
+      "title": "Certificate of Dissolution of a Non-Profit Corporation",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/no-7_2.pdf",
+      "retrievedAt": "2026-12-19T14:27:09+00:00",
+      "quote": "A copy of the resolution directing the dissolution of this corporation is attached.",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "7ee8e52c119e53c8f370e8ce55daf99fad1d3a43694bc0461f21c33ecd61f408",
+      "httpStatus": 200
+    },
+    {
+      "id": "signature",
+      "agency": "Arkansas Secretary of State",
+      "title": "Certificate of Dissolution of a Non-Profit Corporation",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/no-7_2.pdf",
+      "retrievedAt": "2026-12-19T14:27:09+00:00",
+      "quote": "Secretary. The fee for this filing is $50.00)",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "7ee8e52c119e53c8f370e8ce55daf99fad1d3a43694bc0461f21c33ecd61f408",
+      "httpStatus": 200
+    },
+    {
+      "id": "franchise",
+      "agency": "Arkansas Secretary of State",
+      "title": "Domestic LLC Forms and Fees",
+      "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc",
+      "retrievedAt": "2026-12-19T14:26:17+00:00",
+      "quote": "$150.00",
+      "coversFields": [
+        "stateTraps.0.description",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "c7bbe382f030b14b1b0046ad037a286d840300a95b6c77ea2e688f663b92c2ad",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpindexamount",
+      "agency": "Arkansas Secretary of State",
+      "title": "Corporation Forms and Fees",
+      "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/corporations",
+      "retrievedAt": "2026-12-19T14:26:41+00:00",
+      "quote": "Minimum $150.00",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corpindex.html",
+      "sha256": "c69083b8accb8af7863edbb3ae0bf54febfae323730f62723151a034611a86f0",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignindexamount",
+      "agency": "Arkansas Secretary of State",
+      "title": "Foreign LLC Forms and Fees",
+      "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc/foreign-llc",
+      "retrievedAt": "2026-12-19T14:26:41+00:00",
+      "quote": "$150.00",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreignindex.html",
+      "sha256": "b94d86d7bb7394fb1e27645b4c8e8d315495867a113dbaf7c623983ee42e6559",
+      "httpStatus": 200
+    },
+    {
+      "id": "seal",
+      "agency": "Arkansas Secretary of State",
+      "title": "Certificate of Dissolution of a Non-Profit Corporation",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/no-7_2.pdf",
+      "retrievedAt": "2026-12-19T14:27:09+00:00",
+      "quote": "its corporate seal hereto affixed and duly attested by its Secretary",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "7ee8e52c119e53c8f370e8ce55daf99fad1d3a43694bc0461f21c33ecd61f408",
+      "httpStatus": 200
+    },
+    {
+      "id": "groups",
+      "agency": "Arkansas Secretary of State",
+      "title": "Articles of Dissolution",
+      "url": "https://www.sos.arkansas.gov/uploads/bcs/DN-10_2.pdf",
+      "retrievedAt": "2026-12-19T14:27:09+00:00",
+      "quote": "If voting by voting groups was required, the information in above paragraph (3) must be provided for each group.",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "ff403f006f12bbf10a77356959ebc37378a6da22ba0d15765ecfe8e7bb0a3c6b",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Arkansas Secretary of State",
+      "title": "Domestic LLC Forms and Fees",
+      "url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc",
+      "retrievedAt": "2026-12-19T14:26:17+00:00",
+      "quote": "888-233-0325 or 501-682-3409",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "c7bbe382f030b14b1b0046ad037a286d840300a95b6c77ea2e688f663b92c2ad",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Arkansas Secretary of State",
+  "agencyAbbr": "AR SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc",
+  "phone": "501-682-3409",
+  "onlinePortal": null,
+  "officialHosts": [
+    "dws.arkansas.gov",
+    "www.dfa.arkansas.gov",
+    "www.sos.arkansas.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formNumber": "LL-04",
+      "formName": "Statement of Dissolution",
+      "formUrl": "https://www.sos.arkansas.gov/uploads/bcs/LL-04_%281%29_1.pdf",
+      "fee": {
+        "amount": 50,
+        "basis": "Paper filing only, excluding franchise tax",
+        "sourceId": "llc"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Arkansas Department of Finance and Administration",
+        "form": "Final Franchise Tax Report",
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Confirm dissolution authority under the LLC agreement. List the organization and amendment dates and the reason for dissolution.",
+        "Submit the signed statement with the final franchise tax report. Online filing costs $45 before tax."
+      ],
+      "notes": "Use the separate date field only for a different effective date.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llc",
+        "llcrule",
+        "llcnum",
+        "forms",
+        "llconline"
+      ]
+    },
+    "corporation": {
+      "formNumber": "DN-10",
+      "formName": "Articles of Dissolution",
+      "formUrl": "https://www.sos.arkansas.gov/uploads/bcs/DN-10_2.pdf",
+      "fee": {
+        "amount": 50,
+        "basis": "Paper filing only, excluding franchise tax",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Arkansas Department of Finance and Administration",
+        "form": "Final Franchise Tax Report",
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Enter the authorization date and report shareholder vote totals or sufficient undisputed votes as applicable. Attach totals by voting group where required.",
+        "Have an authorized officer sign and include the final franchise tax report. Online filing costs $45 before tax. The separate final franchise tax is at least $150."
+      ],
+      "notes": "For domestic business corporations under the new code.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corp",
+        "corprule",
+        "corpnum",
+        "corpindex",
+        "corponline",
+        "corpindexamount",
+        "groups"
+      ]
+    },
+    "nonprofit": {
+      "formNumber": "NO-7",
+      "formName": "Certificate of Dissolution of a Non-Profit Corporation",
+      "formUrl": "https://www.sos.arkansas.gov/uploads/bcs/no-7_2.pdf",
+      "fee": {
+        "amount": 50,
+        "basis": "Paper filing only, excluding franchise tax",
+        "sourceId": "np"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Arkansas Department of Finance and Administration",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Record the membership or board vote and attach the dissolution resolution.",
+        "Submit duplicate certificates executed by the president or vice president and secretary. Affix the corporate seal and obtain the secretary’s attestation."
+      ],
+      "notes": "Only for nonprofits organized under Act 176 of 1963.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "np",
+        "nprule",
+        "npnum",
+        "resolution",
+        "signature",
+        "seal"
+      ]
+    },
+    "foreignEntity": {
+      "formNumber": "FL-04",
+      "formName": "Application for Cancellation by Foreign Limited Liability Company",
+      "formUrl": "https://www.sos.arkansas.gov/uploads/bcs/FL-04_2.pdf",
+      "fee": {
+        "amount": 50,
+        "basis": "Paper filing only, excluding franchise tax",
+        "sourceId": "foreign"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Arkansas Department of Finance and Administration",
+        "form": "Final Franchise Tax Report",
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Confirm the foreign LLC stopped Arkansas business and authorize cancellation.",
+        "Give a forwarding address for process and include the final franchise tax report. Online filing costs $45 before tax. The separate final franchise tax is $150."
+      ],
+      "notes": "Only Arkansas authority ends. The Secretary of State receives process for prior Arkansas activity.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "foreign",
+        "foreignrule",
+        "foreignnum",
+        "foreignindex",
+        "foreignonline",
+        "foreignindexamount"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Arkansas Department of Finance and Administration",
+    "taxAgencyUrl": "https://www.dfa.arkansas.gov/wp-content/uploads/withholdInstructions_2026.pdf",
+    "taxAgencyPhone": null,
+    "notes": "Include the final franchise report for domestic and foreign LLCs and business corporations. The nonprofit certificate lists no tax attachment.",
+    "clearanceRequired": false,
+    "finalReturnRequired": null
+  },
+  "timeline": {
+    "standardProcessingDays": "Confirm turnaround with Arkansas Secretary of State",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Check the shareholder vote or nonprofit resolution before signing.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Submit the final franchise report with the applicable filing.",
+    "salesTax": "Surrender the sales permit for each discontinued location to DFA.",
+    "payrollWithholding": "File AR-20/40 to close the withholding account.",
+    "unemploymentSUTA": "Mark Discontinued on Notification of Change in Status and give the change date.",
+    "sourceIds": [
+      "forms",
+      "corpindex",
+      "foreignindex",
+      "tax",
+      "sales",
+      "uc"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "filing",
+      "title": "Separate LLC franchise tax",
+      "description": "The domestic LLC schedule lists $150 for the final franchise tax report in addition to the dissolution fee.",
+      "deadline": "With LL-04",
+      "sourceIds": [
+        "forms",
+        "franchise"
+      ],
+      "amount": null,
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Arkansas Secretary of State",
+    "standardProcessingDays": "Confirma el plazo con Arkansas Secretary of State",
+    "expedite": [],
+    "llc_steps": [
+      "Confirma la autorización según el acuerdo de la LLC. Indica las fechas de constitución y enmiendas y el motivo de disolución.",
+      "Presenta la declaración firmada junto con el informe final del impuesto de franquicia. La presentación en línea cuesta $45 antes de impuestos."
+    ],
+    "llc_notes": "Indica una fecha efectiva solo si difiere de la presentación.",
+    "llc_fieldTraps": [],
+    "llc_feeBasis": "Solo presentación en papel, sin impuesto de franquicia",
+    "corp_steps": [
+      "Indica la fecha de autorización y los totales de votos de accionistas o los votos suficientes no impugnados según corresponda. Adjunta los totales por grupo de votación cuando corresponda.",
+      "Pide la firma de un directivo autorizado y adjunta el informe final del impuesto de franquicia. La presentación en línea cuesta $45 antes de impuestos. El impuesto final de franquicia se paga aparte y es de al menos $150."
+    ],
+    "corp_notes": "Para sociedades comerciales locales bajo el código nuevo.",
+    "corp_fieldTraps": [],
+    "corp_feeBasis": "Solo presentación en papel, sin impuesto de franquicia",
+    "nonprofit_steps": [
+      "Registra el voto de los miembros o la junta y adjunta la resolución de disolución.",
+      "Presenta dos ejemplares firmados por el presidente o vicepresidente y el secretario. Estampa el sello corporativo y pide al secretario que lo certifique."
+    ],
+    "nonprofit_notes": "Solo para entidades constituidas bajo la Ley 176 de 1963.",
+    "nonprofit_fieldTraps": [],
+    "nonprofit_feeBasis": "Solo presentación en papel, sin impuesto de franquicia",
+    "foreignEntity_steps": [
+      "Confirma el cese en Arkansas de la LLC extranjera y autoriza la cancelación.",
+      "Indica una dirección para las notificaciones e incluye el informe final del impuesto de franquicia. La presentación en línea cuesta $45 antes de impuestos. El impuesto final de franquicia se paga aparte y es de $150."
+    ],
+    "foreignEntity_notes": "Solo termina la autorización en Arkansas. La Secretaría de Estado recibe notificaciones por actividades anteriores en Arkansas.",
+    "foreignEntity_fieldTraps": [],
+    "foreignEntity_feeBasis": "Solo presentación en papel, sin impuesto de franquicia",
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Verifica el voto de accionistas o la resolución sin fines de lucro antes de firmar.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null,
+    "tax_notes": "Incluye el informe final de franquicia para LLC locales y extranjeras y sociedades comerciales. El certificado sin fines de lucro no enumera anexos fiscales.",
+    "taxAccounts": {
+      "incomeFranchise": "Adjunta el informe final de franquicia al trámite correspondiente.",
+      "salesTax": "Devuelve al DFA el permiso de ventas de cada establecimiento cerrado.",
+      "payrollWithholding": "Presenta AR-20/40 para cerrar la cuenta de retenciones.",
+      "unemploymentSUTA": "Marca Discontinued en Notification of Change in Status e indica la fecha.",
+      "sourceIds": [
+        "forms",
+        "corpindex",
+        "foreignindex",
+        "tax",
+        "sales",
+        "uc"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "filing",
+        "title": "Impuesto de franquicia separado de la LLC",
+        "description": "El tarifario de LLC locales indica $150 por el informe final de franquicia además de la tarifa de disolución.",
+        "deadline": "Junto con LL-04",
+        "sourceIds": [
+          "forms",
+          "franchise"
+        ],
+        "amount": null,
+        "inputs": [],
+        "formula": null
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

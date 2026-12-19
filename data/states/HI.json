@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "HI",
   "name": "Hawaii",
   "slug": "hawaii",
-  "agency": "Department of Commerce and Consumer Affairs, Business Registration Division",
-  "agencyAbbr": "DCCA/BREG",
-  "website": "https://cca.hawaii.gov/breg/",
-  "onlinePortal": "https://hbe.ehawaii.gov/BizEx/home.eb",
-  "phone": "(808) 586-2727",
-  "address": "King Kalakaua Building, 335 Merchant Street, Room 201, Honolulu, HI 96813",
-  "email": "breg@dcca.hawaii.gov",
-  "entities": {
-    "llc": {
-      "formName": "Articles of Termination",
-      "formNumber": "LLC-11",
-      "formUrl": "https://cca.hawaii.gov/breg/files/2015/11/llc-11.pdf",
-      "fee": 50,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://hbe.ehawaii.gov/BizEx/home.eb",
-      "steps": [
-        "Vote to dissolve the LLC per your operating agreement",
-        "Wind up business affairs and settle debts",
-        "File final tax returns with Hawaii Department of Taxation",
-        "Complete Form LLC-11 (Articles of Termination)",
-        "Submit form with $50 filing fee to DCCA BREG by mail, fax, or in person",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and DBAs"
-      ],
-      "notes": "Filing fee is nonrefundable. Form can also be filed by fax with credit card payment information included."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution",
-      "formNumber": "DC-13",
-      "formUrl": "https://files.hawaii.gov/dcca/breg/registration/forms/dc-13-pdf.pdf",
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://hbe.ehawaii.gov/BizEx/home.eb",
-      "steps": [
-        "Obtain board of directors resolution authorizing dissolution",
-        "Obtain shareholder approval of dissolution",
-        "Wind up business affairs and settle all debts and obligations",
-        "File final tax returns with Hawaii Department of Taxation",
-        "Complete Form DC-13 (Articles of Dissolution)",
-        "Submit form with $25 filing fee to DCCA BREG",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and assumed names"
-      ],
-      "notes": "There is also a Form DC-12 for dissolution by incorporators or initial directors before shares are issued."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Hawaii Department of Taxation",
-    "taxAgencyUrl": "https://tax.hawaii.gov/",
-    "taxAgencyPhone": "(808) 587-4242",
-    "notes": "File final General Excise Tax (GET) return, income tax return, and withholding tax returns. Request a tax clearance certificate from the Department of Taxation before filing dissolution documents."
-  },
-  "timeline": {
-    "standardProcessingDays": "5 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "1-3 business days",
-    "expeditedFee": 25,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Provide WARN Act notice if applicable (60 days for 50+ employees)",
-    "creditorNotification": "Must notify known creditors and claimants of dissolution and provide deadline for claims",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Reasonable period to wind up affairs after filing",
-    "boardOrMemberApproval": "LLC: Majority vote of members or per operating agreement. Corporation: Board resolution followed by shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,42 +16,638 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución de la LLC según su Acuerdo Operativo",
-      "Liquidar los asuntos comerciales y saldar las deudas",
-      "Presentar las declaraciones de impuestos finales ante el Hawaii Department of Taxation",
-      "Completar el formulario LLC-11 (Artículos de Terminación)",
-      "Enviar el formulario con la tarifa de presentación de $50 al DCCA BREG por correo, fax o en persona",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial registrado (DBA)"
-    ],
-    "llc_notes": "La tarifa de presentación no es reembolsable. El formulario también puede presentarse por fax incluyendo la información de pago con tarjeta de crédito.",
-    "corp_steps": [
-      "Obtener la resolución de la junta directiva que autoriza la disolución",
-      "Obtener la aprobación de los accionistas para la disolución",
-      "Liquidar los asuntos comerciales y saldar todas las deudas y obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Hawaii Department of Taxation",
-      "Completar el formulario DC-13 (Artículos de disolución)",
-      "Enviar el formulario con la tarifa de presentación de $25 al DCCA BREG",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial asumido"
-    ],
-    "corp_notes": "También existe el formulario DC-12 para la disolución por parte de los incorporadores o directores iniciales antes de que se emitan acciones.",
-    "tax_notes": "Presente la declaración final del Impuesto General sobre el Consumo (GET), la declaración de impuestos sobre la renta y las declaraciones de retención de impuestos. Solicite un certificado de liquidación fiscal al Department of Taxation antes de presentar los documentos de disolución.",
-    "employeeNotification": "Proporcionar aviso de la Ley WARN si corresponde (60 días para 50 o más empleados)",
-    "creditorNotification": "Se debe notificar a los acreedores y reclamantes conocidos sobre la disolución y proporcionar una fecha límite para las reclamaciones",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "Período razonable para liquidar los asuntos comerciales después de la presentación",
-    "boardOrMemberApproval": "LLC: Voto mayoritario de los miembros o según el acuerdo operativo. Corporación: Resolución de la junta directiva seguida de la aprobación de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "main",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Business Registration Division",
+      "url": "https://cca.hawaii.gov/breg/",
+      "retrievedAt": "2026-12-19T14:33:26+00:00",
+      "quote": "Filings via email, mail, and fax will be accepted, however, processing times may be delayed",
+      "coversFields": [
+        "timeline.standardProcessingDays",
+        "website",
+        "filingChannel"
+      ],
+      "snapshot": "state_main.html",
+      "sha256": "ad5e638aac9c74fae52898c13c095e01e7c666a0a2f74df963d1bf1c02a7436b",
+      "httpStatus": 200
+    },
+    {
+      "id": "time",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Portal FAQ",
+      "url": "https://cca.hawaii.gov/breg/new-hawaii-business-registration-portal-faqs/",
+      "retrievedAt": "2026-12-19T14:33:26+00:00",
+      "quote": "At this time, expedited processing is not available.",
+      "coversFields": [
+        "timeline.expeditedAvailable"
+      ],
+      "snapshot": "state_time.html",
+      "sha256": "0ba6793ff1046575cb6129e22fae4cdcbec05c079f5c2da072ad0617ba4452e5",
+      "httpStatus": 200
+    },
+    {
+      "id": "portal",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Manage business",
+      "url": "https://hbe.dcca.hawaii.gov/manage",
+      "retrievedAt": "2026-12-19T14:34:05+00:00",
+      "quote": "Hawaii Business Express",
+      "coversFields": [
+        "onlinePortal"
+      ],
+      "snapshot": "state_portal.html",
+      "sha256": "9eb1d444fae61cb80acd761fe9a6412debcac7400b2af9d39ed7bf0561b458c4",
+      "httpStatus": 200
+    },
+    {
+      "id": "law",
+      "agency": "Hawaii State Legislature",
+      "title": "Events causing dissolution",
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol08_Ch0401-0429/HRS0428/HRS_0428-0801.htm",
+      "retrievedAt": "2026-12-19T14:33:26+00:00",
+      "quote": "Consent of the number or percentage of members",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_law.html",
+      "sha256": "e6a657acc1dc4c22486b2a2767924de230ea938711b9083f416548580b2b00b8",
+      "httpStatus": 200
+    },
+    {
+      "id": "dom",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Articles of Termination",
+      "url": "https://cca.hawaii.gov/wp-content/uploads/2026/05/form_llc-11.pdf",
+      "retrievedAt": "2026-12-19T14:32:27+00:00",
+      "quote": "Nonrefundable Filing Fee: $25.00",
+      "coversFields": [
+        "agency",
+        "entities.llc.formUrl",
+        "entities.llc.formName",
+        "entities.llc.formNumber",
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.steps",
+        "entities.llc.notes",
+        "entities.llc.fieldTraps",
+        "entities.llc.taxGate.type",
+        "entities.llc.onlineFiling"
+      ],
+      "snapshot": "state_dom.pdf",
+      "sha256": "7863cf9f2d70a5b6ab357489d7c8f77e51434465d76c1a4d7cdc4e6912e5884a",
+      "httpStatus": 200
+    },
+    {
+      "id": "domweb",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Online filing options",
+      "url": "https://cca.hawaii.gov/breg/what-breg-forms-can-i-file-online/",
+      "retrievedAt": "2026-12-19T14:32:27+00:00",
+      "quote": "LLC-11:",
+      "coversFields": [
+        "entities.llc.onlineFiling",
+        "entities.llc.onlineFilingUrl"
+      ],
+      "snapshot": "state_online.html",
+      "sha256": "99f63e7d7cefec9e008eee689334bc421c24741b340a613ee17a7ec196d6fda7",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Articles of Dissolution",
+      "url": "https://cca.hawaii.gov/wp-content/uploads/2026/09/DC-13-ARTICLES-OF-DISSOLUTION-FOR-A-HAWAII-DOMESTIC-PROFIT-CORPORATION-11-2025.pdf",
+      "retrievedAt": "2026-12-19T14:32:27+00:00",
+      "quote": "Nonrefundable Filing Fee: $25.00",
+      "coversFields": [
+        "agency",
+        "entities.corporation.formUrl",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.steps",
+        "entities.corporation.notes",
+        "entities.corporation.fieldTraps",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.onlineFiling"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "1aa7b27220293e4837783bf764604840aaa7d9b3babec74ef389a3a5e65ccc6a",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpweb",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Online filing options",
+      "url": "https://cca.hawaii.gov/breg/what-breg-forms-can-i-file-online/",
+      "retrievedAt": "2026-12-19T14:32:27+00:00",
+      "quote": "DC-13:",
+      "coversFields": [
+        "entities.corporation.onlineFiling",
+        "entities.corporation.onlineFilingUrl"
+      ],
+      "snapshot": "state_online.html",
+      "sha256": "99f63e7d7cefec9e008eee689334bc421c24741b340a613ee17a7ec196d6fda7",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Nonprofit Articles of Dissolution",
+      "url": "https://files.hawaii.gov/dcca/breg/registration/forms/dnp-7-pdf.pdf",
+      "retrievedAt": "2026-12-19T14:32:27+00:00",
+      "quote": "Nonrefundable Filing Fee: $10.00",
+      "coversFields": [
+        "agency",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.steps",
+        "entities.nonprofit.notes",
+        "entities.nonprofit.fieldTraps",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.onlineFiling"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "9ffe6e938bd4139fbdc28bdbb36a86627b6dee9c79ffe96e5916791b54a067ea",
+      "httpStatus": 200
+    },
+    {
+      "id": "npweb",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Online filing options",
+      "url": "https://cca.hawaii.gov/breg/what-breg-forms-can-i-file-online/",
+      "retrievedAt": "2026-12-19T14:32:27+00:00",
+      "quote": "DNP-7:",
+      "coversFields": [
+        "entities.nonprofit.onlineFiling",
+        "entities.nonprofit.onlineFilingUrl"
+      ],
+      "snapshot": "state_online.html",
+      "sha256": "99f63e7d7cefec9e008eee689334bc421c24741b340a613ee17a7ec196d6fda7",
+      "httpStatus": 200
+    },
+    {
+      "id": "fo",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Application for Certificate of Cancellation",
+      "url": "https://cca.hawaii.gov/wp-content/uploads/2026/01/fllc-2.pdf",
+      "retrievedAt": "2026-12-19T14:32:26+00:00",
+      "quote": "Nonrefundable Filing Fee: $25.00",
+      "coversFields": [
+        "agency",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.steps",
+        "entities.foreignEntity.notes",
+        "entities.foreignEntity.fieldTraps",
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.onlineFiling"
+      ],
+      "snapshot": "state_fo.pdf",
+      "sha256": "8532e1a91cd01bb86a6a21e451142de05936d95061c0077349a7e71573c70349",
+      "httpStatus": 200
+    },
+    {
+      "id": "foweb",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Online filing options",
+      "url": "https://cca.hawaii.gov/breg/what-breg-forms-can-i-file-online/",
+      "retrievedAt": "2026-12-19T14:32:27+00:00",
+      "quote": "FLLC-2:",
+      "coversFields": [
+        "entities.foreignEntity.onlineFiling",
+        "entities.foreignEntity.onlineFilingUrl"
+      ],
+      "snapshot": "state_online.html",
+      "sha256": "99f63e7d7cefec9e008eee689334bc421c24741b340a613ee17a7ec196d6fda7",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Public benefit notice",
+      "url": "https://files.hawaii.gov/dcca/breg/registration/forms/dnp-7-pdf.pdf",
+      "retrievedAt": "2026-12-19T14:32:27+00:00",
+      "quote": "The plan of dissolution must accompany the written notice.",
+      "coversFields": [
+        "stateTraps.0.description",
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "9ffe6e938bd4139fbdc28bdbb36a86627b6dee9c79ffe96e5916791b54a067ea",
+      "httpStatus": 200
+    },
+    {
+      "id": "wait",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Asset transfer restriction",
+      "url": "https://files.hawaii.gov/dcca/breg/registration/forms/dnp-7-pdf.pdf",
+      "retrievedAt": "2026-12-19T14:32:27+00:00",
+      "quote": "No assets shall be transferred or conveyed by a public benefit corporation as part of the dissolution process until twenty days",
+      "coversFields": [
+        "stateTraps.0.deadline",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "9ffe6e938bd4139fbdc28bdbb36a86627b6dee9c79ffe96e5916791b54a067ea",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Hawaii Department of Taxation",
+      "title": "Licensing",
+      "url": "https://tax.hawaii.gov/geninfo/licensing/",
+      "retrievedAt": "2026-12-19T14:32:28+00:00",
+      "quote": "Cancel your license by signing into Hawaii Tax Online",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "tax.notes",
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "b29bff62c3d5d280ddd38d0fdb26777e1b69e854247fe21b5f7d4f06e752328f",
+      "httpStatus": 200
+    },
+    {
+      "id": "cancel",
+      "agency": "Hawaii Department of Taxation",
+      "title": "GEW-TA-RV-1",
+      "url": "https://files.hawaii.gov/tax/forms/current/gewtarv1_i.pdf",
+      "retrievedAt": "2026-12-19T14:34:05+00:00",
+      "quote": "CANCEL MY TAX ACCOUNT(S) AS INDICATED BELOW",
+      "coversFields": [
+        "tax.notes",
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_cancel.pdf",
+      "sha256": "f68f6cbc4c5f7e6f8f7d1807083eb51b109a045166e7573a3d87cb994ea3ee79",
+      "httpStatus": 200
+    },
+    {
+      "id": "wh",
+      "agency": "Hawaii Department of Taxation",
+      "title": "Withholding forms",
+      "url": "https://tax.hawaii.gov/forms/a1_b1_5whhold/",
+      "retrievedAt": "2026-12-19T14:33:27+00:00",
+      "quote": "Notification of Cancellation of Tax Licenses and Tax Permits",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_wh.html",
+      "sha256": "5034ecb9bcd218f2bd9be8e385ef3201011642171d7291a9da2228c4c6af420b",
+      "httpStatus": 200
+    },
+    {
+      "id": "period",
+      "agency": "Hawaii Department of Taxation",
+      "title": "GEW-TA-RV-1",
+      "url": "https://files.hawaii.gov/tax/forms/current/gewtarv1_i.pdf",
+      "retrievedAt": "2026-12-19T14:34:05+00:00",
+      "quote": "cancellation is the last day of the filing period for the last tax return that is required to be filed",
+      "coversFields": [
+        "tax.notes",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "state_cancel.pdf",
+      "sha256": "f68f6cbc4c5f7e6f8f7d1807083eb51b109a045166e7573a3d87cb994ea3ee79",
+      "httpStatus": 200
+    },
+    {
+      "id": "dompublication",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Articles of Termination",
+      "url": "https://cca.hawaii.gov/wp-content/uploads/2026/05/form_llc-11.pdf",
+      "retrievedAt": "2026-12-19T14:32:27+00:00",
+      "quote": "at least once in each of four successive weeks (four\npublications) in a daily or weekly publication of statewide circulation",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_dom.pdf",
+      "sha256": "7863cf9f2d70a5b6ab357489d7c8f77e51434465d76c1a4d7cdc4e6912e5884a",
+      "httpStatus": 200
+    },
+    {
+      "id": "fopublication",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Application for Certificate of Cancellation",
+      "url": "https://cca.hawaii.gov/wp-content/uploads/2026/01/fllc-2.pdf",
+      "retrievedAt": "2026-12-19T14:32:26+00:00",
+      "quote": "at least once in each of four successive weeks (four\npublications) in a daily or weekly publication of statewide circulation",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_fo.pdf",
+      "sha256": "8532e1a91cd01bb86a6a21e451142de05936d95061c0077349a7e71573c70349",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+      "title": "Business Registration Division",
+      "url": "https://cca.hawaii.gov/breg/",
+      "retrievedAt": "2026-12-19T14:33:26+00:00",
+      "quote": "1-844-808-3222</a> (select option 2)",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_main.html",
+      "sha256": "ad5e638aac9c74fae52898c13c095e01e7c666a0a2f74df963d1bf1c02a7436b",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+  "agencyAbbr": "BREG",
+  "address": null,
+  "email": null,
+  "website": "https://cca.hawaii.gov/breg/",
+  "phone": "1-844-808-3222",
+  "onlinePortal": "https://hbe.dcca.hawaii.gov/manage",
+  "officialHosts": [
+    "cca.hawaii.gov",
+    "data.capitol.hawaii.gov",
+    "files.hawaii.gov",
+    "hbe.dcca.hawaii.gov",
+    "tax.hawaii.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Termination",
+      "formNumber": "LLC-11",
+      "formUrl": "https://cca.hawaii.gov/wp-content/uploads/2026/05/form_llc-11.pdf",
+      "fee": {
+        "amount": 25,
+        "basis": "Standard filing without optional services",
+        "sourceId": "dom"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Hawaii Department of Taxation",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://hbe.dcca.hawaii.gov/manage",
+      "steps": [
+        "For the consent route, obtain the member consent specified in the operating agreement.",
+        "If you did not publish notice, select “Publication was not made.” Otherwise, enter all four dates and the newspaper name or names. Publish at least once in each of four successive weeks in a daily or weekly newspaper with statewide circulation or in daily or weekly newspapers whose combined circulation covers the state.",
+        "Cover debts and pending judgments, distribute remaining assets and finish winding up before signing.",
+        "File through Hawaii Business Express or by mail. Personal and business checks are not accepted."
+      ],
+      "notes": "A manager signs for a manager-managed LLC and a member signs for a member-managed LLC.",
+      "fieldTraps": [
+        "A manager signs for a manager-managed LLC and a member signs for a member-managed LLC."
+      ],
+      "sourceIds": [
+        "dom",
+        "law",
+        "domweb",
+        "portal",
+        "dompublication"
+      ]
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "DC-13",
+      "formUrl": "https://cca.hawaii.gov/wp-content/uploads/2026/09/DC-13-ARTICLES-OF-DISSOLUTION-FOR-A-HAWAII-DOMESTIC-PROFIT-CORPORATION-11-2025.pdf",
+      "fee": {
+        "amount": 25,
+        "basis": "Standard filing without optional services",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Hawaii Department of Taxation",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://hbe.dcca.hawaii.gov/manage",
+      "steps": [
+        "For the written route, obtain consent from all shareholders entitled to vote.",
+        "Enter the authorization and consent dates, select the effective date and have an authorized officer sign.",
+        "File through Hawaii Business Express or by mail. Personal and business checks are not accepted."
+      ],
+      "notes": "For a meeting vote, check the incorporation date before selecting the required majority.",
+      "fieldTraps": [
+        "For a meeting vote, check the incorporation date before selecting the required majority."
+      ],
+      "sourceIds": [
+        "corp",
+        "corpweb",
+        "portal"
+      ]
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "DNP-7",
+      "formUrl": "https://files.hawaii.gov/dcca/breg/registration/forms/dnp-7-pdf.pdf",
+      "fee": {
+        "amount": 10,
+        "basis": "Standard filing without optional services",
+        "sourceId": "np"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Hawaii Department of Taxation",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://hbe.dcca.hawaii.gov/manage",
+      "steps": [
+        "For written member consent, document at least eighty percent of voting power and secure any separate written approval required by the articles.",
+        "Public benefit corporations must notify the attorney general in writing with the plan before filing. Have an authorized officer sign.",
+        "File through Hawaii Business Express or by mail. Personal and business checks are not accepted."
+      ],
+      "notes": "After transferring all or substantially all assets, the public benefit board reports noncreditor recipients, addresses and assets to the attorney general.",
+      "fieldTraps": [
+        "After transferring all or substantially all assets, the public benefit board reports noncreditor recipients, addresses and assets to the attorney general."
+      ],
+      "sourceIds": [
+        "np",
+        "npweb",
+        "portal",
+        "notice",
+        "wait"
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Application for Certificate of Cancellation",
+      "formNumber": "FLLC-2",
+      "formUrl": "https://cca.hawaii.gov/wp-content/uploads/2026/01/fllc-2.pdf",
+      "fee": {
+        "amount": 25,
+        "basis": "Standard filing without optional services",
+        "sourceId": "fo"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Hawaii Department of Taxation",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://hbe.dcca.hawaii.gov/manage",
+      "steps": [
+        "Cease Hawaii business and pay or adequately provide for Hawaii taxes, debts and liabilities.",
+        "If you did not publish notice, select “Publication was not made.” Otherwise, enter all four dates and the newspaper name or names. Publish at least once in each of four successive weeks in a daily or weekly newspaper with statewide circulation or in daily or weekly newspapers whose combined circulation covers the state.",
+        "Give a forwarding address for process and have a manager, member or other authorized signer sign according to the management and formation rules.",
+        "File through Hawaii Business Express or by mail. Personal and business checks are not accepted."
+      ],
+      "notes": "The foreign LLC surrenders Hawaii authority and revokes its local process agent’s authority.",
+      "fieldTraps": [
+        "The foreign LLC surrenders Hawaii authority and revokes its local process agent’s authority."
+      ],
+      "sourceIds": [
+        "fo",
+        "foweb",
+        "portal",
+        "fopublication"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Hawaii Department of Taxation",
+    "taxAgencyUrl": "https://tax.hawaii.gov/geninfo/licensing/",
+    "taxAgencyPhone": null,
+    "clearanceRequired": false,
+    "finalReturnRequired": true,
+    "notes": "Cancel licenses via Hawaii Tax Online or sign GEW-TA-RV-1 and send it with the licenses. Use the last day of the last required filing period, even if no tax is due. File all required periodic and annual returns and pay in full. Unresolved taxes can keep an account open after license cancellation."
+  },
+  "timeline": {
+    "standardProcessingDays": "BREG warns of delays for mailed, emailed and faxed filings.",
+    "expeditedAvailable": false,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Confirm final income reporting separately.",
+    "salesTax": "List the General Excise Tax license number and cancellation date.",
+    "payrollWithholding": "Check withholding registration on the cancellation form.",
+    "unemploymentSUTA": "Check employer unemployment status separately.",
+    "sourceIds": [
+      "tax",
+      "cancel",
+      "wh"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "filing",
+      "title": "Public benefit asset transfers",
+      "description": "Notify the attorney general with the plan before filing. Transfer earlier only with written consent to dissolution or written confirmation of no action on the transfer.",
+      "deadline": "Wait twenty days after notice unless released earlier",
+      "amount": null,
+      "sourceIds": [
+        "notice",
+        "wait"
+      ],
+      "formula": null,
+      "inputs": []
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Hawaii Department of Commerce and Consumer Affairs, Business Registration Division",
+    "standardProcessingDays": "BREG advierte de demoras en los trámites por correo postal, correo electrónico y fax.",
+    "expedite": [],
+    "taxAccounts": {
+      "incomeFranchise": "Confirma la declaración final de renta por separado.",
+      "salesTax": "Anota el número de licencia de General Excise Tax y la fecha de cancelación.",
+      "payrollWithholding": "Revisa la inscripción de retenciones en el formulario de cancelación.",
+      "unemploymentSUTA": "Comprueba por separado el estado de la cuenta patronal de desempleo.",
+      "sourceIds": [
+        "tax",
+        "cancel",
+        "wh"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "filing",
+        "title": "Transferencias de bienes de beneficio público",
+        "description": "Notifica al fiscal general con el plan antes de presentar. Transfiere antes del plazo solo con consentimiento escrito a la disolución o confirmación escrita de que no se actuará sobre la transferencia.",
+        "deadline": "Espera veinte días desde el aviso salvo autorización anticipada",
+        "amount": null,
+        "sourceIds": [
+          "notice",
+          "wait"
+        ],
+        "formula": null,
+        "inputs": []
+      }
+    ],
+    "llc_steps": [
+      "Para la vía de consentimiento, obtén la aprobación de socios prevista en el acuerdo operativo.",
+      "Si no publicaste el aviso, marca “Publication was not made.” Si lo publicaste, indica las cuatro fechas y el nombre de cada periódico. Publica al menos una vez por semana durante cuatro semanas consecutivas en un periódico diario o semanal de circulación estatal o en varios diarios o semanarios cuya circulación conjunta cubra todo el estado.",
+      "Cubre deudas y posibles sentencias, distribuye los bienes restantes y termina la liquidación antes de firmar.",
+      "Presenta por Hawaii Business Express o correo. No se aceptan cheques personales ni de empresa."
+    ],
+    "llc_notes": "Firma un administrador si los administradores gestionan la LLC o un socio si la gestionan los socios.",
+    "llc_fieldTraps": [
+      "Firma un administrador si los administradores gestionan la LLC o un socio si la gestionan los socios."
+    ],
+    "llc_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "corp_steps": [
+      "Para la vía escrita, obtén el consentimiento de todos los accionistas con voto.",
+      "Anota las fechas de autorización y consentimiento, elige la fecha de efecto y pide la firma de un funcionario autorizado.",
+      "Presenta por Hawaii Business Express o correo. No se aceptan cheques personales ni de empresa."
+    ],
+    "corp_notes": "En una votación en junta, verifica la fecha de constitución antes de determinar la mayoría necesaria.",
+    "corp_fieldTraps": [
+      "En una votación en junta, verifica la fecha de constitución antes de determinar la mayoría necesaria."
+    ],
+    "corp_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "nonprofit_steps": [
+      "Para el consentimiento escrito de miembros, documenta al menos el ochenta por ciento del poder de voto y obtén cualquier aprobación escrita adicional exigida por los estatutos.",
+      "Las sociedades de beneficio público deben notificar por escrito al fiscal general con el plan antes de presentar. Obtén la firma de un funcionario autorizado.",
+      "Presenta por Hawaii Business Express o correo. No se aceptan cheques personales ni de empresa."
+    ],
+    "nonprofit_notes": "Tras transferir todos o casi todos los bienes, la junta de beneficio público informa al fiscal general sobre destinatarios no acreedores, direcciones y bienes.",
+    "nonprofit_fieldTraps": [
+      "Tras transferir todos o casi todos los bienes, la junta de beneficio público informa al fiscal general sobre destinatarios no acreedores, direcciones y bienes."
+    ],
+    "nonprofit_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "foreignEntity_steps": [
+      "Cesa la actividad en Hawái y paga o cubre adecuadamente los impuestos, deudas y obligaciones de Hawái.",
+      "Si no publicaste el aviso, marca “Publication was not made.” Si lo publicaste, indica las cuatro fechas y el nombre de cada periódico. Publica al menos una vez por semana durante cuatro semanas consecutivas en un periódico diario o semanal de circulación estatal o en varios diarios o semanarios cuya circulación conjunta cubra todo el estado.",
+      "Indica una dirección para notificaciones y obtén la firma del administrador, socio u otra persona autorizada según las reglas de gestión y constitución.",
+      "Presenta por Hawaii Business Express o correo. No se aceptan cheques personales ni de empresa."
+    ],
+    "foreignEntity_notes": "La LLC extranjera renuncia a su autorización en Hawái y revoca la de su agente local de notificaciones.",
+    "foreignEntity_fieldTraps": [
+      "La LLC extranjera renuncia a su autorización en Hawái y revoca la de su agente local de notificaciones."
+    ],
+    "foreignEntity_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "tax_notes": "Cancela las licencias por Hawaii Tax Online o firma GEW-TA-RV-1 y envíalo con las licencias. Usa el último día del último período de declaración obligatorio, aunque no debas impuestos. Presenta las declaraciones periódicas y anuales exigidas y paga todo el saldo. Las obligaciones pendientes pueden mantener abierta la cuenta tras cancelar la licencia."
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

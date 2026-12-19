@@ -1,78 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "NE",
   "name": "Nebraska",
   "slug": "nebraska",
-  "agency": "Nebraska Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://sos.nebraska.gov",
-  "onlinePortal": "https://sos.nebraska.gov/business-services",
-  "phone": "(402) 471-4079",
-  "address": "1201 N Street, Suite 120, Lincoln, NE 68508",
-  "email": "sos.corp@nebraska.gov",
-  "entities": {
-    "llc": {
-      "formName": "Statement of Dissolution (Domestic LLC)",
-      "formNumber": null,
-      "formUrl": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Forms/StatementofDissolution.pdf",
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://sos.nebraska.gov/business-services/corporate-business-document-edelivery",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File Statement of Dissolution with Secretary of State ($25 online, $30 in-office)",
-        "File final Nebraska state tax returns",
-        "Close all tax accounts with the Nebraska Department of Revenue",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "Filing fee is $25 for online filing or $30 for in-office filing. LLCs formed after January 1, 2011 file a Statement of Dissolution. LLCs formed before that date may need to file a Declaration of Dissolution."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution (Domestic Business Corporation)",
-      "formNumber": null,
-      "formUrl": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://sos.nebraska.gov/business-services/corporate-business-document-edelivery",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File Articles of Dissolution with Secretary of State ($25 online, $30 in-office)",
-        "File final Nebraska state tax returns",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "Filing fee is $25 for online filing or $30 for in-office filing. Processing typically takes 2-3 business days."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Nebraska Department of Revenue",
-    "taxAgencyUrl": "https://revenue.nebraska.gov",
-    "taxAgencyPhone": "(402) 471-5729",
-    "notes": "File final Nebraska corporate income tax return and mark as final. Close all tax accounts with the Department of Revenue. Notify the DOR of business dissolution."
-  },
-  "timeline": {
-    "standardProcessingDays": "2-3 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "Same day (in-person)",
-    "expeditedFee": 5,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": true,
-    "publicationDetails": "Must publish notice of dissolution in a legal newspaper of general circulation for three consecutive weeks in the county of the entity's principal office.",
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing; unknown creditors may be notified by publication",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Reasonable time to wind up affairs after dissolution",
-    "boardOrMemberApproval": "LLCs require majority vote of members. Corporations require board resolution and majority shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -86,39 +16,634 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución según el acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar la Declaración de disolución ante la Secretaría de Estado ($25 en línea, $30 en oficina)",
-      "Presentar las declaraciones de impuestos finales del estado de Nebraska",
-      "Cerrar todas las cuentas tributarias con el Nebraska Department of Revenue",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "llc_notes": "La tarifa de presentación es de $25 para presentación en línea o $30 para presentación en oficina. Las LLC constituidas después del 1 de enero de 2011 presentan una Declaración de disolución. Las LLC constituidas antes de esa fecha podrían necesitar presentar una Declaración de disolución diferente.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar deudas",
-      "Presentar los artículos de disolución ante la Secretaría de Estado ($25 en línea, $30 en oficina)",
-      "Presentar las declaraciones de impuestos finales del estado de Nebraska",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "corp_notes": "La tarifa de presentación es de $25 para presentación en línea o $30 para presentación en oficina. El procesamiento generalmente toma de 2 a 3 días hábiles.",
-    "tax_notes": "Presentar la declaración final del impuesto sobre la renta corporativa de Nebraska y marcarla como final. Cerrar todas las cuentas tributarias con el Department of Revenue. Notificar al DOR sobre la disolución del negocio.",
-    "employeeNotification": "Seguir la Ley WARN federal si hay 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; los acreedores desconocidos pueden ser notificados mediante publicación",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "Tiempo razonable para liquidar los asuntos después de la disolución",
-    "boardOrMemberApproval": "Las LLC requieren voto mayoritario de los miembros. Las Corporaciones requieren resolución de la junta directiva y aprobación mayoritaria de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "forms",
+      "agency": "Nebraska Secretary of State",
+      "title": "Online filing instructions",
+      "url": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
+      "retrievedAt": "2026-12-19T14:25:39+00:00",
+      "quote": "with entity name then select 'File Amendment'",
+      "coversFields": [
+        "website",
+        "entities.corporation.portalUrl",
+        "entities.nonprofit.portalUrl"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "eb7b0411d6b72f7531a4fe8a5a1c2f9e3594eba050bc430f2528370438990630",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms-mail",
+      "agency": "Nebraska Secretary of State",
+      "title": "Paper filings",
+      "url": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
+      "retrievedAt": "2026-12-19T14:25:39+00:00",
+      "quote": "draft your document if you'd prefer to file by mail",
+      "coversFields": [
+        "filingChannel"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "eb7b0411d6b72f7531a4fe8a5a1c2f9e3594eba050bc430f2528370438990630",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Nebraska Secretary of State",
+      "title": "llc fees",
+      "url": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Forms/StatementofDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:26:11+00:00",
+      "quote": "$30.00 (In-Office) / $25.00 (Online)",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "9f6999a619c8123d7abd6fb02e7524fb0b06684c6bec89bbcdd0eab745442722",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms-c",
+      "agency": "Nebraska Secretary of State",
+      "title": "corporation fees",
+      "url": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
+      "retrievedAt": "2026-12-19T14:25:39+00:00",
+      "quote": "$30 (In-Office) / $25 (Online)",
+      "coversFields": [
+        "entities.corporation.fee.amount"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "eb7b0411d6b72f7531a4fe8a5a1c2f9e3594eba050bc430f2528370438990630",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms-n",
+      "agency": "Nebraska Secretary of State",
+      "title": "nonprofit fees",
+      "url": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
+      "retrievedAt": "2026-12-19T14:25:39+00:00",
+      "quote": "$30 (In-Office) / $25 (Online)",
+      "coversFields": [
+        "entities.nonprofit.fee.amount"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "eb7b0411d6b72f7531a4fe8a5a1c2f9e3594eba050bc430f2528370438990630",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign",
+      "agency": "Nebraska Secretary of State",
+      "title": "foreignEntity fees",
+      "url": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Forms/CertificateofWithdrawalCorp.pdf",
+      "retrievedAt": "2026-12-19T14:26:11+00:00",
+      "quote": "$30.00 (In-Office) / $25.00 (Online)",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "cb37d0edd3f342b49224fab766322215633872c2a31e94f319995cba00d24985",
+      "httpStatus": 200
+    },
+    {
+      "id": "l0",
+      "agency": "Nebraska Legislature",
+      "title": "Nebraska statute 21-193",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-193",
+      "retrievedAt": "2026-12-19T14:27:30+00:00",
+      "quote": "Proof of publication of any of the notices shall be filed",
+      "coversFields": [
+        "requirements.publicationDetails"
+      ],
+      "snapshot": "state_l0.html",
+      "sha256": "3f89fbaac4db5e807850bf1ad8ae5a8626a0fa059b7769c31dcb85f3407e3bae",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice",
+      "agency": "Nebraska Legislature",
+      "title": "Nebraska statute 21-150",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-150",
+      "retrievedAt": "2026-12-19T14:27:46+00:00",
+      "quote": "be published three successive weeks in some legal",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_notice.html",
+      "sha256": "97f4dc111172144f1bd6de249656ad876d78ad087c5eeaa710475d7376fd3f25",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice-b",
+      "agency": "Nebraska Legislature",
+      "title": "Nebraska statute 21-150 claims",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-150",
+      "retrievedAt": "2026-12-19T14:27:46+00:00",
+      "quote": "five years after the publication date of the third required notice",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_notice.html",
+      "sha256": "97f4dc111172144f1bd6de249656ad876d78ad087c5eeaa710475d7376fd3f25",
+      "httpStatus": 200
+    },
+    {
+      "id": "l1",
+      "agency": "Nebraska Legislature",
+      "title": "Nebraska statute 21-147",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-147",
+      "retrievedAt": "2026-12-19T14:27:19+00:00",
+      "quote": "the consent of all the members",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_l1.html",
+      "sha256": "81757fe766d35accca928ec95fb9e6a90425efa6a409a02127cfb455cd887918",
+      "httpStatus": 200
+    },
+    {
+      "id": "l2",
+      "agency": "Nebraska Legislature",
+      "title": "Nebraska statute 21-148",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-148",
+      "retrievedAt": "2026-12-19T14:27:19+00:00",
+      "quote": "State for filing a statement of dissolution stating the name of the company",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_l2.html",
+      "sha256": "366479af6c5c388536b8555abb88ce4c1bc482267c595d49d4bf48c5c91a1eeb",
+      "httpStatus": 200
+    },
+    {
+      "id": "l3",
+      "agency": "Nebraska Legislature",
+      "title": "Nebraska statute 21-2,185",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-2%2C185",
+      "retrievedAt": "2026-12-19T14:27:20+00:00",
+      "quote": "board of directors may propose dissolution",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_l3.html",
+      "sha256": "82e7b3773e4a4d91f637d0664513b93c798f9afa7ca9a36bcf43c22fea43017d",
+      "httpStatus": 200
+    },
+    {
+      "id": "l4",
+      "agency": "Nebraska Legislature",
+      "title": "Nebraska statute 21-2,186",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-2%2C186",
+      "retrievedAt": "2026-12-19T14:27:22+00:00",
+      "quote": "to dissolve was duly approved by the shareholders",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_l4.html",
+      "sha256": "dda14967c7fed646f44e04501908de183733b8d9de5005f6777ed2a3e3264fbc",
+      "httpStatus": 200
+    },
+    {
+      "id": "l5",
+      "agency": "Nebraska Legislature",
+      "title": "Nebraska statute 21-19,130",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-19%2C130",
+      "retrievedAt": "2026-12-19T14:27:24+00:00",
+      "quote": "Dissolution by directors, members, and third persons",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_l5.html",
+      "sha256": "9058835009c4ed450064b9c6019bd0529c68fa1ed35c286b86bc97f6dacce01d",
+      "httpStatus": 200
+    },
+    {
+      "id": "l6",
+      "agency": "Nebraska Legislature",
+      "title": "Nebraska statute 21-19,131",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-19%2C131",
+      "retrievedAt": "2026-12-19T14:27:30+00:00",
+      "quote": "A public benefit or religious corporation shall give the Attorney General written notice",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_l6.html",
+      "sha256": "a1fc0017433995615988fd352a92d98b30ac165a6943375eea6300b01012f8be",
+      "httpStatus": 200
+    },
+    {
+      "id": "l7",
+      "agency": "Nebraska Legislature",
+      "title": "Nebraska statute 21-19,132",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-19%2C132",
+      "retrievedAt": "2026-12-19T14:27:23+00:00",
+      "quote": "The date dissolution was authorized",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_l7.html",
+      "sha256": "dc61328f5ea959594d8325a9014e3441533280ac10734abb6a9f29a866224808",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign-s",
+      "agency": "Nebraska Secretary of State",
+      "title": "Service of process",
+      "url": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Forms/CertificateofWithdrawalCorp.pdf",
+      "retrievedAt": "2026-12-19T14:26:11+00:00",
+      "quote": "This corporation revokes the authority of its registered agent",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "cb37d0edd3f342b49224fab766322215633872c2a31e94f319995cba00d24985",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Nebraska Department of Revenue",
+      "title": "Closing your business",
+      "url": "https://revenue.nebraska.gov/businesses/closing-your-business-nebraska",
+      "retrievedAt": "2026-12-19T14:25:38+00:00",
+      "quote": "A final return must be filed within 20 days after you cease business operations",
+      "coversFields": [
+        "tax.notes",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "64a5c168438df92ac080ac24d3f2feae99a61d4835dcf23a29abd1c7b7194631",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax-f",
+      "agency": "Nebraska Department of Revenue",
+      "title": "Final tax periods",
+      "url": "https://revenue.nebraska.gov/businesses/closing-your-business-nebraska",
+      "retrievedAt": "2026-12-19T14:25:38+00:00",
+      "quote": "through the date of your last transaction or last wage payment",
+      "coversFields": [
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "64a5c168438df92ac080ac24d3f2feae99a61d4835dcf23a29abd1c7b7194631",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Nebraska Department of Labor",
+      "title": "Taxable and exempt items",
+      "url": "https://dol.nebraska.gov/webdocs/Resources/Items/Taxability%20Table.pdf",
+      "retrievedAt": "2026-12-19T14:27:35+00:00",
+      "quote": "Unemployment Insurance Tax",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui.pdf",
+      "sha256": "a22ee95abc6bd30f10e20dd7e7349b5ced8a182eebf607bc302b78bf66ca4828",
+      "httpStatus": 200
+    },
+    {
+      "id": "proof",
+      "agency": "Nebraska Secretary of State",
+      "title": "Online filing instructions",
+      "url": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
+      "retrievedAt": "2026-12-19T14:25:39+00:00",
+      "quote": "Affidavit/Proof of Publication</td>\n<td>$30 (In-Office) / $25 (Online)",
+      "coversFields": [
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "eb7b0411d6b72f7531a4fe8a5a1c2f9e3594eba050bc430f2528370438990630",
+      "httpStatus": 200
+    },
+    {
+      "id": "outside",
+      "agency": "Nebraska Legislature",
+      "title": "Nebraska statute 21-19,132",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-19%2C132",
+      "retrievedAt": "2026-12-19T14:27:23+00:00",
+      "quote": "a statement that the approval was obtained",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_l7.html",
+      "sha256": "dc61328f5ea959594d8325a9014e3441533280ac10734abb6a9f29a866224808",
+      "httpStatus": 200
+    },
+    {
+      "id": "wait",
+      "agency": "Nebraska Legislature",
+      "title": "Nebraska statute 21-19,131",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-19%2C131",
+      "retrievedAt": "2026-12-19T14:27:30+00:00",
+      "quote": "until twenty days after it has given the written notice",
+      "coversFields": [
+        "entities.nonprofit.steps.3"
+      ],
+      "snapshot": "state_l6.html",
+      "sha256": "a1fc0017433995615988fd352a92d98b30ac165a6943375eea6300b01012f8be",
+      "httpStatus": 200
+    },
+    {
+      "id": "list",
+      "agency": "Nebraska Legislature",
+      "title": "Nebraska statute 21-19,131",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-19%2C131",
+      "retrievedAt": "2026-12-19T14:27:30+00:00",
+      "quote": "the board shall deliver to the Attorney General a list",
+      "coversFields": [
+        "entities.nonprofit.steps.3"
+      ],
+      "snapshot": "state_l6.html",
+      "sha256": "a1fc0017433995615988fd352a92d98b30ac165a6943375eea6300b01012f8be",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Nebraska Secretary of State",
+      "title": "Business Services Division, Corporate",
+      "url": "https://sos.nebraska.gov/business-services/business-services-division",
+      "retrievedAt": "2026-12-19T14:36:48+00:00",
+      "quote": "(402) 471-4079",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_advisor.html",
+      "sha256": "b28f9204979695387653fb94edfdedf920939cec0ba09702bcf6c05830ed47ba",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Nebraska Secretary of State",
+  "agencyAbbr": "NE SOS",
+  "address": "P.O. Box 94608, Lincoln, NE 68509-4608",
+  "email": null,
+  "website": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
+  "phone": "(402) 471-4079",
+  "onlinePortal": null,
+  "officialHosts": [
+    "dol.nebraska.gov",
+    "nebraskalegislature.gov",
+    "revenue.nebraska.gov",
+    "sos.nebraska.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Statement of Dissolution",
+      "formNumber": null,
+      "formUrl": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Forms/StatementofDissolution.pdf",
+      "fee": {
+        "amount": 25,
+        "basis": "Online statement only. Mandatory proof of publication costs another $25 online or $30 in office, plus separate newspaper charges.",
+        "sourceId": "llc"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Nebraska Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "notes": "Include claim instructions, a mailing address and the statutory five-year enforcement warning measured from the third publication.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llc",
+        "forms",
+        "l0",
+        "l1",
+        "l2",
+        "notice",
+        "notice-b",
+        "proof"
+      ],
+      "steps": [
+        "Document unanimous member consent for a voluntary dissolution and wind up the business.",
+        "File the signed statement with the LLC name and publish the claims notice."
+      ]
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 25,
+        "basis": "Online business corporation filing.",
+        "sourceId": "forms-c"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Nebraska Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "notes": "Search the entity and choose File Amendment.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "forms",
+        "forms-c",
+        "l3",
+        "l4"
+      ],
+      "steps": [
+        "Submit the board proposal to shareholders for approval.",
+        "File the name, date of authorization and shareholder approval statement."
+      ],
+      "portalUrl": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
+      "portalInstruction": "File Amendment"
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 25,
+        "basis": "Online nonprofit filing.",
+        "sourceId": "forms-n"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Nebraska Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "notes": "Public benefit and religious corporations must notify the Attorney General in writing with the plan or summary by filing and observe transfer restrictions.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "forms",
+        "forms-n",
+        "l5",
+        "l6",
+        "l7",
+        "outside",
+        "wait",
+        "list"
+      ],
+      "steps": [
+        "Prepare the plan and obtain board, member and third-party approvals as applicable.",
+        "Use File Amendment to submit the articles with the authorization date and voting details.",
+        "State in the articles that any required outside approval was obtained and any required Attorney General notice was given.",
+        "Public benefit and religious corporations must wait twenty days after notice before transferring assets unless the Attorney General gives earlier written consent or a written no-action response. After transferring all or substantially all assets, a public benefit board must report noncreditor recipients, addresses and transfers to the Attorney General."
+      ],
+      "portalUrl": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
+      "portalInstruction": "File Amendment"
+    },
+    "foreignEntity": {
+      "formName": "Certificate of Withdrawal",
+      "formNumber": null,
+      "formUrl": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Forms/CertificateofWithdrawalCorp.pdf",
+      "fee": {
+        "amount": 25,
+        "basis": "Online withdrawal of a foreign business corporation.",
+        "sourceId": "foreign"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Nebraska Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "notes": "Only Nebraska authority is surrendered.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "foreign",
+        "foreign-s",
+        "forms"
+      ],
+      "steps": [
+        "Confirm Nebraska operations have ended and arrange signature by an officer.",
+        "Revoke agent authority, provide the mailing address for service and file the certificate."
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Nebraska Department of Revenue",
+    "taxAgencyUrl": "https://revenue.nebraska.gov/businesses/closing-your-business-nebraska",
+    "taxAgencyPhone": null,
+    "finalReturnRequired": true,
+    "notes": "File final returns within 20 days after operations cease. Check the cancellation box for each applicable program.",
+    "clearanceRequired": false
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current turnaround with the filing office.",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": "For voluntary LLC dissolution, publish the claims notice and file proof with the Secretary of State.",
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Document member consent or the applicable corporate vote.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Review income tax separately for the entity.",
+    "salesTax": "Report through the last transaction.",
+    "payrollWithholding": "Report through the last wage payment and check reconciliation duties.",
+    "unemploymentSUTA": "Review unemployment tax with Nebraska Department of Labor.",
+    "sourceIds": [
+      "tax",
+      "tax-f",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "title": "LLC publication",
+      "description": "Publish in a qualifying legal newspaper for three successive weeks in the Nebraska principal office county. If there is no Nebraska principal office, use the current or last designated office county. File proof with the Secretary of State.",
+      "deadline": "Upon voluntary LLC dissolution",
+      "id": "filing",
+      "sourceIds": [
+        "l0",
+        "notice"
+      ],
+      "amount": null,
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Nebraska Secretary of State",
+    "expedite": [],
+    "standardProcessingDays": "Consulta el plazo actual con la oficina de registro.",
+    "publicationDetails": "Para la disolución voluntaria de una LLC, publica el aviso a acreedores y presenta la prueba ante el Secretary of State.",
+    "llc_feeBasis": "Solo la declaración en línea. La presentación obligatoria de la prueba de publicación cuesta otros $25 en línea o $30 en oficina, más el costo del periódico.",
+    "llc_notes": "Incluye instrucciones para reclamar, una dirección postal y la advertencia legal sobre el plazo de cinco años para demandar desde la tercera publicación.",
+    "llc_steps": [
+      "Documenta el consentimiento unánime de los socios para la disolución voluntaria y liquida el negocio.",
+      "Presenta la declaración firmada con el nombre de la LLC y publica el aviso a acreedores."
+    ],
+    "llc_fieldTraps": [],
+    "corp_feeBasis": "Presentación en línea para corporación mercantil.",
+    "corp_notes": "Busca la entidad y elige File Amendment.",
+    "corp_steps": [
+      "Somete la propuesta de la junta a los accionistas para su aprobación.",
+      "Presenta el nombre, la fecha de autorización y la declaración de aprobación de los accionistas."
+    ],
+    "corp_fieldTraps": [],
+    "nonprofit_feeBasis": "Presentación en línea para entidad sin fines de lucro.",
+    "nonprofit_notes": "Las corporaciones de beneficio público y religiosas deben avisar por escrito al fiscal general con el plan o resumen a más tardar al presentar el documento y respetar las restricciones de transferencia.",
+    "nonprofit_steps": [
+      "Prepara el plan y obtén la aprobación de la junta, miembros y terceros según corresponda.",
+      "Usa File Amendment para presentar el documento con fecha de autorización y detalles de votación.",
+      "Declara en el documento que obtuviste la aprobación externa y notificaste al fiscal general cuando corresponda.",
+      "Las corporaciones religiosas y de beneficio público deben esperar veinte días tras el aviso antes de transferir bienes, salvo consentimiento previo por escrito del fiscal general o confirmación escrita de que no actuará. Tras transferir todos o casi todos los bienes, la junta de beneficio público debe informar al fiscal general de los destinatarios que no sean acreedores, sus direcciones y las transferencias."
+    ],
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_feeBasis": "Retiro en línea de una corporación mercantil externa.",
+    "foreignEntity_notes": "Solo se renuncia a la autorización de Nebraska.",
+    "foreignEntity_steps": [
+      "Confirma el cese de actividades en Nebraska y la firma de un directivo.",
+      "Revoca la autoridad del agente, indica la dirección postal para notificaciones y presenta el certificado."
+    ],
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Presenta las declaraciones finales dentro de 20 días tras el cese. Marca la casilla de cancelación de cada programa aplicable.",
+    "boardOrMemberApproval": "Documenta el consentimiento de socios o la votación corporativa correspondiente.",
+    "taxAccounts": {
+      "incomeFranchise": "Revisa por separado el impuesto sobre la renta de la entidad.",
+      "salesTax": "Declara hasta la última transacción.",
+      "payrollWithholding": "Declara hasta el último pago salarial y revisa la conciliación.",
+      "unemploymentSUTA": "Revisa el impuesto de desempleo con Nebraska Department of Labor.",
+      "sourceIds": [
+        "tax",
+        "tax-f",
+        "ui"
+      ]
+    },
+    "stateTraps": [
+      {
+        "title": "Publicación de la LLC",
+        "description": "Publica en un periódico legal autorizado durante tres semanas consecutivas en el condado de la oficina principal de Nebraska. Si no existe, usa el condado de la oficina designada actual o última. Presenta la prueba ante el Secretary of State.",
+        "deadline": "Al disolver voluntariamente la LLC",
+        "id": "filing",
+        "sourceIds": [
+          "l0",
+          "notice"
+        ],
+        "amount": null,
+        "inputs": [],
+        "formula": null
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

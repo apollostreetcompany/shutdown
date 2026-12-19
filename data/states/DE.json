@@ -580,6 +580,23 @@
         "fee": 200,
         "sourceId": "rates"
       }
+    ],
+    "llc_feeBasis": "LLC de Delaware, antes de impuestos y cargos por series registradas",
+    "corp_feeBasis": "Disolución ordinaria de una página para corporaciones con acciones, sección 275",
+    "nonprofit_feeBasis": "Tarifa ordinaria para entidades sin acciones. Confirma las tarifas para entidades exentas.",
+    "foreignEntity_feeBasis": "Solo para cancelar el registro de una LLC de otra jurisdicción",
+    "nonprofit_steps": [
+      "Confirma con la Franchise Tax Section qué informes anuales debes presentar.",
+      "Usa el formulario de disolución que corresponda a la entidad sin acciones."
+    ],
+    "nonprofit_notes": "Consulta las tarifas para corporaciones exentas con la División antes de presentar la solicitud.",
+    "foreignEntity_steps": [
+      "Confirma con la Franchise Tax Section los impuestos anuales adeudados hasta la cancelación.",
+      "Envía el certificado de cancelación firmado junto con una hoja de presentación."
+    ],
+    "foreignEntity_notes": "Incluye con el certificado la tarifa de la LLC de otra jurisdicción y los impuestos adeudados.",
+    "corp_fieldTraps": [
+      "Confirma que ya no hay activos ni operaciones, que desde la constitución solo correspondió el impuesto mínimo de franquicia y que se han pagado los importes hasta el año de presentación inclusive."
     ]
   },
   "provenance": {

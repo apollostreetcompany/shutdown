@@ -1,83 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "OH",
   "name": "Ohio",
   "slug": "ohio",
-  "agency": "Ohio Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://www.ohiosos.gov/businesses/filing-forms--fee-schedule/",
-  "onlinePortal": "https://www.ohiobusinesscentral.gov/",
-  "phone": "(877) 767-3453",
-  "address": "22 North Fourth Street, Columbus, OH 43215",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Dissolution of Domestic Limited Liability Company",
-      "formNumber": "Form 562",
-      "formUrl": "https://www.ohiosos.gov/globalassets/business/forms/562.pdf",
-      "fee": 50,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.ohiobusinesscentral.gov/",
-      "steps": [
-        "Vote to dissolve according to your operating agreement or by majority vote of members",
-        "Wind up business affairs, settle all debts and obligations",
-        "Notify all known creditors in writing",
-        "File final tax returns with the Ohio Department of Taxation",
-        "Submit Notification of Dissolution or Surrender (Form D5) to the Ohio Department of Taxation",
-        "Obtain Certificate of Tax Clearance from the Ohio Department of Taxation",
-        "File Certificate of Dissolution (Form 562) with the Secretary of State ($50 fee)",
-        "Cancel any licenses, permits, and trade names"
-      ],
-      "notes": "Ohio requires tax clearance from the Department of Taxation. Submit Form D5 at least 30 days before your intended dissolution date. File online through Ohio Business Central."
-    },
-    "corporation": {
-      "formName": "Certificate of Dissolution of For-Profit Domestic Corporation",
-      "formNumber": "Form 561",
-      "formUrl": "https://www.ohiosos.gov/globalassets/business/forms/561.pdf",
-      "fee": 50,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.ohiobusinesscentral.gov/",
-      "steps": [
-        "Board of directors adopts a resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Notify all known creditors and claimants in writing",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final tax returns with the Ohio Department of Taxation",
-        "Submit Notification of Dissolution or Surrender (Form D5) to the Department of Taxation",
-        "Obtain Certificate of Tax Clearance from the Department of Taxation",
-        "File Certificate of Dissolution (Form 561) with the Secretary of State ($50 fee)",
-        "Cancel all business licenses and permits"
-      ],
-      "notes": "Form D5 must be submitted to the Department of Taxation at least 30 days before the intended filing date with the Secretary of State. A tax clearance certificate will not be issued until all taxes are filed and paid."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Ohio Department of Taxation",
-    "taxAgencyUrl": "https://tax.ohio.gov/",
-    "taxAgencyPhone": "(614) 387-1801",
-    "notes": "Tax clearance is required before dissolution. Submit Form D5 (Notification of Dissolution or Surrender) to the Ohio Department of Taxation Tax Release Unit at least 30 days before your planned dissolution filing date. The Department will review all business tax accounts. A Certificate of Tax Clearance will not be issued until all returns are filed and all taxes/fees are paid."
-  },
-  "timeline": {
-    "standardProcessingDays": "3-7 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "2 business days",
-    "expeditedFee": 100,
-    "waitingPeriods": "Tax clearance must be submitted at least 30 days before filing dissolution"
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must comply with federal WARN Act for layoffs of 100+ employees. Provide final paychecks by next regular payday or within 15 days of termination.",
-    "creditorNotification": "Must notify all known creditors and claimants in writing with a deadline to submit claims",
-    "registeredAgentNotes": "Statutory agent must be maintained until dissolution is complete and all affairs are wound up",
-    "windingUpPeriod": "Entity continues to exist for purposes of winding up after dissolution is filed",
-    "boardOrMemberApproval": "LLCs require member vote per operating agreement. Corporations require board resolution and shareholder majority approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -91,45 +16,688 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver según su Acuerdo Operativo o por voto mayoritario de los miembros",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide todas las deudas y obligaciones",
-      "Notificar por escrito a todos los acreedores conocidos",
-      "Presentar las declaraciones de impuestos finales ante el Ohio Department of Taxation",
-      "Presentar la notificación de disolución o Entrega (Formulario D5) ante el Ohio Department of Taxation",
-      "Obtener el certificado de liquidación fiscal del Ohio Department of Taxation",
-      "Presentar el certificado de disolución (Formulario 562) ante la Secretaría de Estado (tarifa de presentación de $50)",
-      "Cancelar cualquier licencia, permiso y nombre comercial"
-    ],
-    "llc_notes": "Ohio requiere Liquidación Fiscal del Department of Taxation. Presente el formulario D5 al menos 30 días antes de la fecha de disolución prevista. Presente en línea a través de Ohio Business Central.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución que recomienda la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Notificar por escrito a todos los acreedores y reclamantes conocidos",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Presentar las declaraciones de impuestos finales ante el Ohio Department of Taxation",
-      "Presentar la notificación de disolución o Entrega (Formulario D5) ante el Department of Taxation",
-      "Obtener el certificado de liquidación fiscal del Department of Taxation",
-      "Presentar el certificado de disolución (Formulario 561) ante la Secretaría de Estado (tarifa de presentación de $50)",
-      "Cancelar todas las licencias y permisos comerciales"
-    ],
-    "corp_notes": "El Formulario D5 debe presentarse ante el Department of Taxation al menos 30 días antes de la fecha de presentación prevista ante la Secretaría de Estado. No se emitirá el certificado de liquidación fiscal hasta que todas las declaraciones de impuestos hayan sido presentadas y todos los impuestos pagados.",
-    "tax_notes": "Se requiere Liquidación Fiscal antes de la disolución. Presente el formulario D5 (Notificación de disolución o Entrega) ante la Unidad de liquidación fiscal del Ohio Department of Taxation al menos 30 días antes de la fecha de presentación de disolución planificada. El Department revisará todas las cuentas de impuestos comerciales. No se emitirá el certificado de liquidación fiscal hasta que todas las declaraciones hayan sido presentadas y todos los impuestos y tarifas hayan sido pagados.",
-    "timeline_waitingPeriods": "La Liquidación Fiscal debe presentarse al menos 30 días antes de presentar la disolución",
-    "employeeNotification": "Debe cumplir con la ley federal WARN Act para despidos masivos de 100 o más empleados. Entregue los cheques finales en la próxima fecha regular de pago o dentro de los 15 días posteriores a la terminación.",
-    "creditorNotification": "Debe notificar por escrito a todos los acreedores y reclamantes conocidos con un plazo para presentar reclamaciones",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa y todos los asuntos hayan sido liquidados",
-    "windingUpPeriod": "La entidad continúa existiendo para los propósitos del proceso de liquidación después de que se presenta la disolución",
-    "boardOrMemberApproval": "Las LLC requieren el voto de los miembros según el acuerdo operativo. Las Corporaciones requieren resolución de la junta directiva y aprobación por voto mayoritario de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "forms",
+      "agency": "Ohio Secretary of State",
+      "title": "Business Filing Forms & Fee Schedule",
+      "url": "https://www.ohiosos.gov/business/business-filing-forms",
+      "retrievedAt": "2026-12-19T14:18:54+00:00",
+      "quote": "Download Certificate of Dissolution (PDF)",
+      "coversFields": [
+        "website",
+        "filingChannel"
+      ],
+      "snapshot": "state_corp.html",
+      "sha256": "27831688ade2bd88f4df2b8d2bc5782704603491c9a4fe7407d96b09ee03a45e",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Ohio Secretary of State",
+      "title": "Ohio Form 616",
+      "url": "https://www.ohiosos.gov/assets/616.pdf",
+      "retrievedAt": "2026-12-19T14:20:28+00:00",
+      "quote": "Filing Fee: $50",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.formName",
+        "entities.llc.formNumber",
+        "entities.llc.formUrl"
+      ],
+      "snapshot": "state_f616.pdf",
+      "sha256": "2d7e670322be2cff94065c24b43924b853741d03bee47779e37656be6db4275e",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporation",
+      "agency": "Ohio Secretary of State",
+      "title": "Ohio Form 561",
+      "url": "https://www.ohiosos.gov/assets/561.pdf",
+      "retrievedAt": "2026-12-19T14:19:05+00:00",
+      "quote": "Filing Fee: $50",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.formUrl"
+      ],
+      "snapshot": "state_f561.pdf",
+      "sha256": "6aa4f0f785aad7918adbad1af5476f52dabc25080671b4b37e9f1130b56c303f",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofit",
+      "agency": "Ohio Secretary of State",
+      "title": "Ohio Form 560",
+      "url": "https://www.ohiosos.gov/assets/560.pdf",
+      "retrievedAt": "2026-12-19T14:19:18+00:00",
+      "quote": "Filing Fee: $50",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.formUrl"
+      ],
+      "snapshot": "state_f560.pdf",
+      "sha256": "86973c3c485b93fb8681b60e5306ed7a357647a72e5476c3d12848a9eaa64536",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntity",
+      "agency": "Ohio Secretary of State",
+      "title": "Ohio Form 618",
+      "url": "https://www.ohiosos.gov/assets/618.pdf",
+      "retrievedAt": "2026-12-19T14:19:06+00:00",
+      "quote": "Filing Fee: $50",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.formUrl"
+      ],
+      "snapshot": "state_f618.pdf",
+      "sha256": "683669a4d15b620ef5e12f708485a2c675eca5e85ad1db5332da1626acfb8c0e",
+      "httpStatus": 200
+    },
+    {
+      "id": "time",
+      "agency": "Ohio Secretary of State",
+      "title": "Service options",
+      "url": "https://www.ohiosos.gov/assets/616.pdf",
+      "retrievedAt": "2026-12-19T14:20:28+00:00",
+      "quote": "processed in approximately 3-7 business days",
+      "coversFields": [
+        "timeline.standardProcessingDays"
+      ],
+      "snapshot": "state_f616.pdf",
+      "sha256": "2d7e670322be2cff94065c24b43924b853741d03bee47779e37656be6db4275e",
+      "httpStatus": 200
+    },
+    {
+      "id": "vote",
+      "agency": "Ohio General Assembly",
+      "title": "Ohio Revised Code 1706.47",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1706.47",
+      "retrievedAt": "2026-12-19T14:18:18+00:00",
+      "quote": "The consent of all the members",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_law.html",
+      "sha256": "8b6bd32320a77e10e4bcf190715a20439ac578c30e0bdb5e1aec9dd807c820bc",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice",
+      "agency": "Ohio Secretary of State",
+      "title": "Creditor notice",
+      "url": "https://www.ohiosos.gov/assets/561.pdf",
+      "retrievedAt": "2026-12-19T14:19:05+00:00",
+      "quote": "Please attach a copy of the notice provided by the corporation",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_f561.pdf",
+      "sha256": "6aa4f0f785aad7918adbad1af5476f52dabc25080671b4b37e9f1130b56c303f",
+      "httpStatus": 200
+    },
+    {
+      "id": "company",
+      "agency": "Ohio General Assembly",
+      "title": "Ohio Revised Code 1701.86",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1701.86",
+      "retrievedAt": "2026-12-19T14:19:40+00:00",
+      "quote": "In lieu of the receipt, certificate, or other evidence described in division (H)(2), (3), (4), or (5)",
+      "coversFields": [
+        "entities.corporation.taxGate.type",
+        "entities.corporation.steps.2"
+      ],
+      "snapshot": "state_cl.html",
+      "sha256": "3110228c233a298453d968b2fc25aef36710c3d83b1b3d02ceda51ab1d76a017",
+      "httpStatus": 200
+    },
+    {
+      "id": "charity",
+      "agency": "Ohio General Assembly",
+      "title": "Ohio Revised Code 1702.47",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1702.47",
+      "retrievedAt": "2026-12-19T14:19:41+00:00",
+      "quote": "In lieu of the receipt, certificate, or other evidence  described in division (G)(1) or (2)",
+      "coversFields": [
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_nl.html",
+      "sha256": "86f72a7f2128ca3af6b9d878b177c62325068c04e5f995313b231fcc4086b914",
+      "httpStatus": 200
+    },
+    {
+      "id": "agent",
+      "agency": "Ohio Secretary of State",
+      "title": "Foreign registration cancellation",
+      "url": "https://www.ohiosos.gov/assets/618.pdf",
+      "retrievedAt": "2026-12-19T14:19:06+00:00",
+      "quote": "The cancellation of registration of a foreign limited liability company shall be effective upon filing by the secretary of state.",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_f618.pdf",
+      "sha256": "683669a4d15b620ef5e12f708485a2c675eca5e85ad1db5332da1626acfb8c0e",
+      "httpStatus": 200
+    },
+    {
+      "id": "cat",
+      "agency": "Ohio Department of Taxation",
+      "title": "Commercial Activity Tax",
+      "url": "https://tax.ohio.gov/help-center/faqs/commercial-activity-tax-cat/",
+      "retrievedAt": "2026-12-19T14:19:46+00:00",
+      "quote": "Returns must be filed for all periods in which the account was active.",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "taxAccounts.incomeFranchise",
+        "tax.notes"
+      ],
+      "snapshot": "state_cat.html",
+      "sha256": "5805fa0ca6b396328bc926a5c1e88585cfc69329a6b537ee020648f19f3ef429",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "Ohio General Assembly",
+      "title": "Ohio Revised Code 5739.14",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5739.14",
+      "retrievedAt": "2026-12-19T14:20:28+00:00",
+      "quote": "final return within fifteen days after the date of selling or quitting business",
+      "coversFields": [
+        "tax.finalReturnRequired",
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_sales.html",
+      "sha256": "91dfb827f0e508aa6f5899f5fbe111b0534b737f6d34ec97e52c27eb6c646ba2",
+      "httpStatus": 200
+    },
+    {
+      "id": "pay",
+      "agency": "Ohio General Assembly",
+      "title": "Ohio Revised Code 5747.07",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-5747.07",
+      "retrievedAt": "2026-12-19T14:20:28+00:00",
+      "quote": "final return within fifteen days after the date of selling or quitting business",
+      "coversFields": [
+        "tax.finalReturnRequired",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_pay.html",
+      "sha256": "8b3db93e334cc3e4c032bb341c1a99683c01f985066a706a751e0da6205ba010",
+      "httpStatus": 200
+    },
+    {
+      "id": "jobs",
+      "agency": "Ohio General Assembly",
+      "title": "Employer contributions",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-1701.86",
+      "retrievedAt": "2026-12-19T14:19:40+00:00",
+      "quote": "director of job and family services showing that all contributions due from the corporation as an employer have been paid",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_cl.html",
+      "sha256": "3110228c233a298453d968b2fc25aef36710c3d83b1b3d02ceda51ab1d76a017",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed0time",
+      "agency": "Ohio Secretary of State",
+      "title": "OH optional expedited service",
+      "url": "https://www.ohiosos.gov/assets/561.pdf",
+      "retrievedAt": "2026-12-19T14:19:05+00:00",
+      "quote": "Processing Time: 2 business days after receipt.",
+      "coversFields": [
+        "expedite.0.turnaround"
+      ],
+      "snapshot": "state_f561.pdf",
+      "sha256": "6aa4f0f785aad7918adbad1af5476f52dabc25080671b4b37e9f1130b56c303f",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed0",
+      "agency": "Ohio Secretary of State",
+      "title": "OH optional expedited service",
+      "url": "https://www.ohiosos.gov/assets/561.pdf",
+      "retrievedAt": "2026-12-19T14:19:05+00:00",
+      "quote": "Fee: $100",
+      "coversFields": [
+        "expedite.0.fee",
+        "expedite.0.turnaround"
+      ],
+      "snapshot": "state_f561.pdf",
+      "sha256": "6aa4f0f785aad7918adbad1af5476f52dabc25080671b4b37e9f1130b56c303f",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed1time",
+      "agency": "Ohio Secretary of State",
+      "title": "OH optional expedited service",
+      "url": "https://www.ohiosos.gov/assets/561.pdf",
+      "retrievedAt": "2026-12-19T14:19:05+00:00",
+      "quote": "Processing Time: 1 business day after receipt.",
+      "coversFields": [
+        "expedite.1.turnaround"
+      ],
+      "snapshot": "state_f561.pdf",
+      "sha256": "6aa4f0f785aad7918adbad1af5476f52dabc25080671b4b37e9f1130b56c303f",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed1",
+      "agency": "Ohio Secretary of State",
+      "title": "OH optional expedited service",
+      "url": "https://www.ohiosos.gov/assets/561.pdf",
+      "retrievedAt": "2026-12-19T14:19:05+00:00",
+      "quote": "Fee: $200",
+      "coversFields": [
+        "expedite.1.fee",
+        "expedite.1.turnaround"
+      ],
+      "snapshot": "state_f561.pdf",
+      "sha256": "6aa4f0f785aad7918adbad1af5476f52dabc25080671b4b37e9f1130b56c303f",
+      "httpStatus": 200
+    },
+    {
+      "id": "walk",
+      "agency": "Ohio Secretary of State",
+      "title": "OH optional expedited service",
+      "url": "https://www.ohiosos.gov/assets/616.pdf",
+      "retrievedAt": "2026-12-19T14:20:28+00:00",
+      "quote": "service is only available to walk-in customers who hand deliver the document to the Client Service Center.",
+      "coversFields": [
+        "expedite.1.turnaround",
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "state_f616.pdf",
+      "sha256": "2d7e670322be2cff94065c24b43924b853741d03bee47779e37656be6db4275e",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed2time",
+      "agency": "Ohio Secretary of State",
+      "title": "OH optional expedited service",
+      "url": "https://www.ohiosos.gov/assets/561.pdf",
+      "retrievedAt": "2026-12-19T14:19:05+00:00",
+      "quote": "Processing Time: 4 hours if received by 1:00 p.m.",
+      "coversFields": [
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "state_f561.pdf",
+      "sha256": "6aa4f0f785aad7918adbad1af5476f52dabc25080671b4b37e9f1130b56c303f",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed2",
+      "agency": "Ohio Secretary of State",
+      "title": "OH optional expedited service",
+      "url": "https://www.ohiosos.gov/assets/561.pdf",
+      "retrievedAt": "2026-12-19T14:19:05+00:00",
+      "quote": "Fee: $300",
+      "coversFields": [
+        "expedite.2.fee",
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "state_f561.pdf",
+      "sha256": "6aa4f0f785aad7918adbad1af5476f52dabc25080671b4b37e9f1130b56c303f",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporationlate",
+      "agency": "Ohio Secretary of State",
+      "title": "OH optional expedited service",
+      "url": "https://www.ohiosos.gov/assets/561.pdf",
+      "retrievedAt": "2026-12-19T14:19:05+00:00",
+      "quote": "processed by noon the following business day.",
+      "coversFields": [
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "state_f561.pdf",
+      "sha256": "6aa4f0f785aad7918adbad1af5476f52dabc25080671b4b37e9f1130b56c303f",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitlate",
+      "agency": "Ohio Secretary of State",
+      "title": "OH optional expedited service",
+      "url": "https://www.ohiosos.gov/assets/560.pdf",
+      "retrievedAt": "2026-12-19T14:19:18+00:00",
+      "quote": "processed by noon the following business day.",
+      "coversFields": [
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "state_f560.pdf",
+      "sha256": "86973c3c485b93fb8681b60e5306ed7a357647a72e5476c3d12848a9eaa64536",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntitylate",
+      "agency": "Ohio Secretary of State",
+      "title": "OH optional expedited service",
+      "url": "https://www.ohiosos.gov/assets/618.pdf",
+      "retrievedAt": "2026-12-19T14:19:06+00:00",
+      "quote": "processed by noon the following business day.",
+      "coversFields": [
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "state_f618.pdf",
+      "sha256": "683669a4d15b620ef5e12f708485a2c675eca5e85ad1db5332da1626acfb8c0e",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Ohio Secretary of State",
+      "title": "Form 561 filing cover letter",
+      "url": "https://www.ohiosos.gov/assets/561.pdf",
+      "retrievedAt": "2026-12-19T14:19:05+00:00",
+      "quote": "Toll-free: 877.767.3453",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_f561.pdf",
+      "sha256": "6aa4f0f785aad7918adbad1af5476f52dabc25080671b4b37e9f1130b56c303f",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Ohio Secretary of State",
+  "agencyAbbr": "Ohio SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.ohiosos.gov/business/business-filing-forms",
+  "phone": "877.767.3453",
+  "onlinePortal": null,
+  "officialHosts": [
+    "codes.ohio.gov",
+    "tax.ohio.gov",
+    "www.ohiosos.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": "616",
+      "fee": {
+        "amount": 50,
+        "basis": "Standard filing without expedited service",
+        "sourceId": "llc"
+      },
+      "formUrl": "https://www.ohiosos.gov/assets/616.pdf",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "llc",
+        "vote",
+        "forms"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Ohio Department of Taxation",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Document the dissolution event under the operating agreement or obtain consent from all members.",
+        "Enter the Ohio name and registration number. Have an authorized signer submit the certificate to the Secretary of State."
+      ],
+      "notes": "Review any delayed effective date before signing."
+    },
+    "corporation": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": "561",
+      "fee": {
+        "amount": 50,
+        "basis": "Standard filing without expedited service",
+        "sourceId": "corporation"
+      },
+      "formUrl": "https://www.ohiosos.gov/assets/561.pdf",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "corporation",
+        "notice",
+        "company",
+        "forms"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "consent_with_filing",
+        "agency": "Ohio Department of Taxation",
+        "form": "Agency releases or statutory affidavit",
+        "typicalWait": null
+      },
+      "steps": [
+        "Record the shareholder resolution and how it passed. Check the statutory grounds before using the director route.",
+        "Attach a copy of the creditor notice or complete the included notice.",
+        "File the personal property affidavit with the certificate. Supply agency releases or follow the affidavit alternative after written notices and the prescribed tax submission."
+      ],
+      "notes": "Dissolution leaves outstanding tax debts in place."
+    },
+    "nonprofit": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": "560",
+      "fee": {
+        "amount": 50,
+        "basis": "Standard filing without expedited service",
+        "sourceId": "nonprofit"
+      },
+      "formUrl": "https://www.ohiosos.gov/assets/560.pdf",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "nonprofit",
+        "charity",
+        "forms"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "consent_with_filing",
+        "agency": "Ohio Department of Taxation",
+        "form": "Agency evidence or notice affidavit",
+        "typicalWait": null
+      },
+      "steps": [
+        "Record the member resolution or explain the directors’ authority to dissolve.",
+        "Submit the certificate with agency evidence or send written notices and complete the alternative sworn statement."
+      ],
+      "notes": "The affidavit records the dates each agency received notice. Keep copies."
+    },
+    "foreignEntity": {
+      "formName": "Certificate of Cancellation of Registration of a Foreign Limited Liability Company",
+      "formNumber": "618",
+      "fee": {
+        "amount": 50,
+        "basis": "Foreign LLC registration cancellation",
+        "sourceId": "foreignEntity"
+      },
+      "formUrl": "https://www.ohiosos.gov/assets/618.pdf",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "foreignEntity",
+        "agent",
+        "forms"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Ohio Department of Taxation",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm signing authority and enter the address for service of process.",
+        "File the cancellation for the Ohio registration. Handle any dissolution separately in the home jurisdiction."
+      ],
+      "notes": "Ohio cancellation takes effect upon filing by the Secretary of State."
+    }
+  },
+  "tax": {
+    "taxAgency": "Ohio Department of Taxation",
+    "taxAgencyUrl": "https://tax.ohio.gov/help-center/faqs/commercial-activity-tax-cat/",
+    "taxAgencyPhone": null,
+    "notes": "Check each tax account separately. Corporations can use the statutory affidavit route instead of agency releases.",
+    "clearanceRequired": null,
+    "finalReturnRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Approximately 3-7 business days",
+    "expeditedAvailable": true,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Check the LLC agreement or document the corporate resolution and its adoption.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File Commercial Activity Tax returns for all active periods if registered.",
+    "salesTax": "Vendors must file within fifteen days after sale or closure.",
+    "payrollWithholding": "File final withholding within fifteen days of sale or closure.",
+    "unemploymentSUTA": "Check outstanding employer contributions with Ohio Job and Family Services.",
+    "sourceIds": [
+      "cat",
+      "sales",
+      "pay",
+      "jobs"
     ]
+  },
+  "stateTraps": [
+    {
+      "title": "Creditor notice attachment",
+      "description": "Ohio requires the for-profit corporation to include its creditor notice. Use the notice page in the packet if you do not attach a separate copy.",
+      "deadline": "With the corporate certificate",
+      "id": "oh-filing",
+      "amount": null,
+      "inputs": [],
+      "formula": null,
+      "sourceIds": [
+        "notice"
+      ]
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Optional surcharge",
+      "turnaround": "Two business days after receipt",
+      "fee": 100,
+      "sourceId": "speed0"
+    },
+    {
+      "tier": "Optional surcharge",
+      "turnaround": "One business day after receipt. Form 616 requires hand delivery at the Client Service Center.",
+      "fee": 200,
+      "sourceId": "speed1"
+    },
+    {
+      "tier": "Optional surcharge",
+      "turnaround": "In person by 1:00 p.m. for four-hour processing. Forms 560, 561 and 618 specify noon the next business day for later arrivals.",
+      "fee": 300,
+      "sourceId": "speed2"
+    }
+  ],
+  "es": {
+    "agency": "Ohio Secretary of State",
+    "expedite": [
+      {
+        "tier": "Recargo opcional",
+        "turnaround": "Dos días hábiles tras la recepción",
+        "fee": 100,
+        "sourceId": "speed0"
+      },
+      {
+        "tier": "Recargo opcional",
+        "turnaround": "Un día hábil tras la recepción. El formulario 616 exige entrega personal en el Client Service Center.",
+        "fee": 200,
+        "sourceId": "speed1"
+      },
+      {
+        "tier": "Recargo opcional",
+        "turnaround": "En persona hasta la 1:00 p.m. para trámite en cuatro horas. Los formularios 560, 561 y 618 indican el mediodía del siguiente día hábil para entregas posteriores.",
+        "fee": 300,
+        "sourceId": "speed2"
+      }
+    ],
+    "llc_steps": [
+      "Documenta la causa de disolución prevista en el acuerdo operativo u obtén el consentimiento de todos los socios.",
+      "Indica el nombre y número de registro de Ohio. Una persona autorizada debe firmar y presentar el certificado ante el Secretario de Estado."
+    ],
+    "llc_notes": "Revisa cualquier fecha de vigencia diferida antes de firmar.",
+    "llc_feeBasis": "Presentación ordinaria sin servicio urgente",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Documenta la resolución de los accionistas y cómo se aprobó. Comprueba los requisitos legales antes de usar la vía de los directores.",
+      "Adjunta copia del aviso a los acreedores o completa el aviso incluido.",
+      "Presenta la declaración jurada de bienes muebles con el certificado. Adjunta las constancias oficiales o usa la declaración jurada alternativa tras los avisos escritos y el trámite tributario exigido."
+    ],
+    "corp_notes": "La disolución no elimina las deudas tributarias pendientes.",
+    "corp_feeBasis": "Presentación ordinaria sin servicio urgente",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Documenta la resolución de los miembros o explica la autoridad de los directores para disolver.",
+      "Presenta el certificado con las constancias oficiales o envía avisos escritos y completa la declaración jurada alternativa."
+    ],
+    "nonprofit_notes": "La declaración indica las fechas de notificación a cada organismo. Guarda copias.",
+    "nonprofit_feeBasis": "Presentación ordinaria sin servicio urgente",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Confirma la autoridad para firmar e indica la dirección para notificaciones judiciales.",
+      "Presenta la cancelación del registro en Ohio. Tramita cualquier disolución por separado en la jurisdicción de origen."
+    ],
+    "foreignEntity_notes": "La cancelación en Ohio surte efecto cuando el Secretario de Estado registra el documento.",
+    "foreignEntity_feeBasis": "Cancelación del registro de una LLC extranjera",
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Revisa cada cuenta fiscal por separado. Las corporaciones pueden usar la declaración jurada prevista por ley en lugar de las constancias oficiales.",
+    "standardProcessingDays": "Aproximadamente 3-7 días hábiles",
+    "boardOrMemberApproval": "Comprueba el acuerdo de la LLC o documenta la resolución corporativa y su aprobación.",
+    "taxAccounts": {
+      "incomeFranchise": "Si tienes registro de Commercial Activity Tax, declara todos los períodos activos.",
+      "salesTax": "Los vendedores deben declarar dentro de los quince días siguientes a la venta o cierre.",
+      "payrollWithholding": "Declara las retenciones finales dentro de los quince días siguientes a la venta o cierre.",
+      "unemploymentSUTA": "Verifica las aportaciones patronales pendientes con Ohio Job and Family Services.",
+      "sourceIds": [
+        "cat",
+        "sales",
+        "pay",
+        "jobs"
+      ]
+    },
+    "stateTraps": [
+      {
+        "title": "Anexo de aviso a acreedores",
+        "description": "Ohio exige que la corporación con fines de lucro incluya su aviso a los acreedores. Usa la página de aviso incluida si no adjuntas una copia aparte.",
+        "deadline": "Al presentar el certificado corporativo",
+        "id": "oh-filing",
+        "amount": null,
+        "inputs": [],
+        "formula": null,
+        "sourceIds": [
+          "notice"
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave2",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

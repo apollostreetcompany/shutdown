@@ -1,80 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "NV",
   "name": "Nevada",
   "slug": "nevada",
-  "agency": "Nevada Secretary of State, Commercial Recordings Division",
-  "agencyAbbr": "SoS",
-  "website": "https://www.nvsos.gov",
-  "onlinePortal": "https://www.nvsilverflume.gov",
-  "phone": "(775) 684-5708",
-  "address": "Commercial Recordings Division, 202 North Carson Street, Carson City, NV 89701-4201",
-  "email": "support@nvsilverflume.gov",
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Cancellation (Domestic LLC)",
-      "formNumber": null,
-      "formUrl": "https://www.nvsos.gov/sos/businesses/close-a-business/limited-liability-company",
-      "fee": 100,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.nvsilverflume.gov",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File Certificate of Cancellation with Secretary of State ($100 fee)",
-        "File final Nevada Commerce Tax return if applicable",
-        "Separately cancel state business license through SilverFlume",
-        "Notify Nevada Department of Taxation and close tax accounts",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "Nevada uses Certificate of Cancellation for LLCs. If the LLC has never conducted business, a Certificate of Dissolution may be used instead. Dissolving your entity does NOT automatically cancel your state business license -- you must separately close it through SilverFlume. Expedited processing available: $125 for 24-hour, $500 for 2-hour, $1,000 for 1-hour service."
-    },
-    "corporation": {
-      "formName": "Certificate of Dissolution (Domestic Corporation)",
-      "formNumber": null,
-      "formUrl": "https://www.nvsos.gov/sos/businesses/close-a-business/corporation",
-      "fee": 100,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.nvsilverflume.gov",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File Certificate of Dissolution with Secretary of State ($100 fee)",
-        "File final Nevada Commerce Tax return if applicable",
-        "Separately cancel state business license through SilverFlume",
-        "Notify Nevada Department of Taxation and close tax accounts"
-      ],
-      "notes": "Corporations that have not commenced business may use a simplified Certificate of Dissolution. Corporations that have commenced business use a different dissolution form. State business license must be separately canceled through SilverFlume."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Nevada Department of Taxation",
-    "taxAgencyUrl": "https://tax.nv.gov",
-    "taxAgencyPhone": "(866) 962-3707",
-    "notes": "Nevada has no corporate income tax or personal income tax. However, businesses may be subject to the Commerce Tax (gross revenue over $4 million) and must file a final return. State business license must be separately canceled. Close all accounts with the Department of Taxation."
-  },
-  "timeline": {
-    "standardProcessingDays": "3-5 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "24 hours ($125), 2 hours ($500), or 1 hour ($1,000)",
-    "expeditedFee": 125,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing; unknown creditors may be notified by publication",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete. Nevada requires a registered agent for all business entities.",
-    "windingUpPeriod": "Corporation or LLC continues for winding up purposes after dissolution filing",
-    "boardOrMemberApproval": "LLCs require majority vote of members. Corporations require board resolution and majority shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -88,41 +16,701 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución según el acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar el certificado de cancelación ante la Secretaría de Estado (tarifa de $100)",
-      "Presentar la declaración final del impuesto comercial de Nevada si aplica",
-      "Cancelar por separado la licencia comercial estatal a través de SilverFlume",
-      "Notificar al Nevada Department of Taxation y cerrar las cuentas tributarias",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "llc_notes": "Nevada utiliza el certificado de cancelación para las LLC. Si la LLC nunca ha realizado actividades comerciales, se puede usar un Certificado de disolución en su lugar. Disolver su entidad NO cancela automáticamente su licencia comercial estatal -- debe cerrarla por separado a través de SilverFlume. Procesamiento acelerado disponible: $125 para servicio en 24 horas, $500 para servicio en 2 horas, $1,000 para servicio en 1 hora.",
-    "corp_steps": [
-      "La junta directiva adopta una resolución recomendando la disolución",
-      "Los accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar deudas",
-      "Presentar el certificado de disolución ante la Secretaría de Estado (tarifa de $100)",
-      "Presentar la declaración final del impuesto comercial de Nevada si aplica",
-      "Cancelar por separado la licencia comercial estatal a través de SilverFlume",
-      "Notificar al Nevada Department of Taxation y cerrar las cuentas tributarias"
-    ],
-    "corp_notes": "Las corporaciones que no han iniciado operaciones pueden usar un Certificado de disolución simplificado. Las corporaciones que han iniciado operaciones usan un formulario de disolución diferente. La licencia comercial estatal debe cancelarse por separado a través de SilverFlume.",
-    "tax_notes": "Nevada no tiene impuesto sobre la renta corporativa ni impuesto sobre la renta personal. Sin embargo, los negocios pueden estar sujetos al impuesto comercial (ingresos brutos superiores a $4 millones) y deben presentar una declaración final. La licencia comercial estatal debe cancelarse por separado. Cierre todas las cuentas con el Department of Taxation.",
-    "employeeNotification": "Seguir la Ley WARN federal si hay 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; los acreedores desconocidos pueden ser notificados mediante publicación",
-    "registeredAgentNotes": "El agente registrado debe mantenerse hasta que la disolución esté completa. Nevada exige un agente registrado para todas las entidades comerciales.",
-    "windingUpPeriod": "La corporación o LLC continúa vigente para efectos del proceso de liquidación después de presentar la disolución",
-    "boardOrMemberApproval": "Las LLC requieren voto mayoritario de los miembros. Las corporaciones requieren resolución de la junta directiva y aprobación mayoritaria de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "allforms",
+      "agency": "Nevada Secretary of State",
+      "title": "All Business Forms",
+      "url": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
+      "retrievedAt": "2026-12-19T14:31:36+00:00",
+      "quote": "Customer Service is available Monday thru Friday, 8:00 a.m. - 5:00 p.m. at 775-684-5708.",
+      "coversFields": [
+        "website",
+        "phone"
+      ],
+      "snapshot": "state_allforms.html",
+      "sha256": "3749ce35d76da0f15dc9c6668d2c2947d54342ca664cf465c528c5b9fd86baca",
+      "httpStatus": 200
+    },
+    {
+      "id": "allforms-mail",
+      "agency": "Nevada Secretary of State",
+      "title": "Paper filing",
+      "url": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
+      "retrievedAt": "2026-12-19T14:31:36+00:00",
+      "quote": "Customer Order Form</a> with your filing",
+      "coversFields": [
+        "filingChannel"
+      ],
+      "snapshot": "state_allforms.html",
+      "sha256": "3749ce35d76da0f15dc9c6668d2c2947d54342ca664cf465c528c5b9fd86baca",
+      "httpStatus": 200
+    },
+    {
+      "id": "feesheet",
+      "agency": "Nevada Secretary of State",
+      "title": "Customer order instructions",
+      "url": "https://www.nvsos.gov/home/showpublisheddocument/6541/638544719974270000",
+      "retrievedAt": "2026-12-19T14:30:43+00:00",
+      "quote": "All orders may be submitted via mail to the above address with all fees enclosed.",
+      "coversFields": [
+        "filingChannel"
+      ],
+      "snapshot": "state_feesheet.pdf",
+      "sha256": "a28a31967267d37e27e156a13070d81db201900aaae20eed47f0b239c8ca3b30",
+      "httpStatus": 200
+    },
+    {
+      "id": "changes",
+      "agency": "Nevada Secretary of State",
+      "title": "Project ORION",
+      "url": "https://www.nvsos.gov/businesses/project-orion",
+      "retrievedAt": "2026-12-19T14:30:43+00:00",
+      "quote": "This completes the replacement of SilverFlume.",
+      "coversFields": [
+        "filingChannel"
+      ],
+      "snapshot": "state_changes.html",
+      "sha256": "9983d0d91a5851a67a94570a35dffc51d4fa12a66a0cc09927adba22b773f9ef",
+      "httpStatus": 200
+    },
+    {
+      "id": "allforms-online",
+      "agency": "Nevada Secretary of State",
+      "title": "Online availability",
+      "url": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
+      "retrievedAt": "2026-12-19T14:31:36+00:00",
+      "quote": "via the online portal, ORION",
+      "coversFields": [
+        "filingChannel"
+      ],
+      "snapshot": "state_allforms.html",
+      "sha256": "3749ce35d76da0f15dc9c6668d2c2947d54342ca664cf465c528c5b9fd86baca",
+      "httpStatus": 200
+    },
+    {
+      "id": "changes-link",
+      "agency": "Nevada Secretary of State",
+      "title": "ORION launch",
+      "url": "https://www.nvsos.gov/businesses/project-orion",
+      "retrievedAt": "2026-12-19T14:30:43+00:00",
+      "quote": "ORION Business Portal",
+      "coversFields": [
+        "onlinePortal"
+      ],
+      "snapshot": "state_changes.html",
+      "sha256": "9983d0d91a5851a67a94570a35dffc51d4fa12a66a0cc09927adba22b773f9ef",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcact",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 86",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-086.html",
+      "retrievedAt": "2026-12-19T14:30:40+00:00",
+      "quote": "Filing the articles of dissolution of a\r\ndomestic or foreign company, $100",
+      "coversFields": [
+        "entities.llc.fee.amount"
+      ],
+      "snapshot": "state_llcact.html",
+      "sha256": "d619c4ac81a5a772bd4eb8df6807505bf66920fed2b188eca57d3de7fe81e5db",
+      "httpStatus": 200
+    },
+    {
+      "id": "profact",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 78",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-078.html",
+      "retrievedAt": "2026-12-19T14:30:39+00:00",
+      "quote": "fee for filing articles of dissolution, whether it occurs before or after\r\npayment of capital and beginning of business, is $100",
+      "coversFields": [
+        "entities.corporation.fee.amount"
+      ],
+      "snapshot": "state_profact.html",
+      "sha256": "b3d130dcb968cc886c8e4cbb742929cbdfd4ed0d7f89e1432dbdad95f4ccff08",
+      "httpStatus": 200
+    },
+    {
+      "id": "nfpact",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 82",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-082.html",
+      "retrievedAt": "2026-12-19T14:30:39+00:00",
+      "quote": "records for dissolution is $50\r\nfor each record",
+      "coversFields": [
+        "entities.nonprofit.fee.amount"
+      ],
+      "snapshot": "state_nfpact.html",
+      "sha256": "2090a8d9da8ff0482f0fc4192f2b3c76de3e474e99a156d9bf5d17e94cdaf7d6",
+      "httpStatus": 200
+    },
+    {
+      "id": "intact",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 80",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-080.html",
+      "retrievedAt": "2026-12-19T14:30:40+00:00",
+      "quote": "The fee for filing a notice of\r\nwithdrawal from the State of Nevada by a foreign corporation is $100",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount"
+      ],
+      "snapshot": "state_intact.html",
+      "sha256": "66659f0d4fa2faf2bfa5d9671e76c67167f5d962c3648850b2c44632ac3b3e60",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcact-v",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 86",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-086.html",
+      "retrievedAt": "2026-12-19T14:30:40+00:00",
+      "quote": "organization or operating agreement, upon the affirmative vote or written\r\nagreement of all the members",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_llcact.html",
+      "sha256": "d619c4ac81a5a772bd4eb8df6807505bf66920fed2b188eca57d3de7fe81e5db",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcact-s",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 86",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-086.html",
+      "retrievedAt": "2026-12-19T14:30:40+00:00",
+      "quote": "A member of the company, if management of the\r\ncompany is not vested in a manager",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_llcact.html",
+      "sha256": "d619c4ac81a5a772bd4eb8df6807505bf66920fed2b188eca57d3de7fe81e5db",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcact-d",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 86",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-086.html",
+      "retrievedAt": "2026-12-19T14:30:40+00:00",
+      "quote": "which date must not be more than 90\r\ndays after the date on which the articles of dissolution are filed",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_llcact.html",
+      "sha256": "d619c4ac81a5a772bd4eb8df6807505bf66920fed2b188eca57d3de7fe81e5db",
+      "httpStatus": 200
+    },
+    {
+      "id": "profact-v",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 78",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-078.html",
+      "retrievedAt": "2026-12-19T14:30:39+00:00",
+      "quote": "the directors must recommend the dissolution to the stockholders",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_profact.html",
+      "sha256": "b3d130dcb968cc886c8e4cbb742929cbdfd4ed0d7f89e1432dbdad95f4ccff08",
+      "httpStatus": 200
+    },
+    {
+      "id": "profact-d",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 78",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-078.html",
+      "retrievedAt": "2026-12-19T14:30:39+00:00",
+      "quote": "articles of dissolution signed by an officer of the corporation",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_profact.html",
+      "sha256": "b3d130dcb968cc886c8e4cbb742929cbdfd4ed0d7f89e1432dbdad95f4ccff08",
+      "httpStatus": 200
+    },
+    {
+      "id": "profact-w",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 78",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-078.html",
+      "retrievedAt": "2026-12-19T14:30:39+00:00",
+      "quote": "not later than 10 days after the\r\neffective date of the dissolution, each stockholder whose written consent was\r\nnot solicited",
+      "coversFields": [
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_profact.html",
+      "sha256": "b3d130dcb968cc886c8e4cbb742929cbdfd4ed0d7f89e1432dbdad95f4ccff08",
+      "httpStatus": 200
+    },
+    {
+      "id": "nfpact-v",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 82",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-082.html",
+      "retrievedAt": "2026-12-19T14:30:39+00:00",
+      "quote": "entitled to exercise a majority of all the voting power consent by resolution",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_nfpact.html",
+      "sha256": "2090a8d9da8ff0482f0fc4192f2b3c76de3e474e99a156d9bf5d17e94cdaf7d6",
+      "httpStatus": 200
+    },
+    {
+      "id": "nfpact-s",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 82",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-082.html",
+      "retrievedAt": "2026-12-19T14:30:39+00:00",
+      "quote": "a certificate signed by an officer of the corporation",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_nfpact.html",
+      "sha256": "2090a8d9da8ff0482f0fc4192f2b3c76de3e474e99a156d9bf5d17e94cdaf7d6",
+      "httpStatus": 200
+    },
+    {
+      "id": "intact-v",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 80",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-080.html",
+      "retrievedAt": "2026-12-19T14:30:40+00:00",
+      "quote": "duly authorized to be given by resolution of its board\r\nof directors and signed by the proper officers",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_intact.html",
+      "sha256": "66659f0d4fa2faf2bfa5d9671e76c67167f5d962c3648850b2c44632ac3b3e60",
+      "httpStatus": 200
+    },
+    {
+      "id": "intact-f",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 80",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-080.html",
+      "retrievedAt": "2026-12-19T14:30:40+00:00",
+      "quote": "notice is submitted for filing has not been forfeited",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_intact.html",
+      "sha256": "66659f0d4fa2faf2bfa5d9671e76c67167f5d962c3648850b2c44632ac3b3e60",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Nevada Department of Taxation",
+      "title": "Close a business",
+      "url": "https://tax.nv.gov/manage-a-business/close-a-business/",
+      "retrievedAt": "2026-12-19T14:20:42+00:00",
+      "quote": "Sales Tax, Use Tax, and/or Commerce Tax account",
+      "coversFields": [
+        "taxAccounts.incomeFranchise",
+        "taxAccounts.salesTax",
+        "tax.notes"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "d8f0da627eaca0cb338000fc516c6c71b28acdcac625d370e4f3ae4f1bafcd4e",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax-pay",
+      "agency": "Nevada Department of Taxation",
+      "title": "Payroll closure",
+      "url": "https://tax.nv.gov/manage-a-business/close-a-business/",
+      "retrievedAt": "2026-12-19T14:20:42+00:00",
+      "quote": "last payroll to close your Unemployment Insurance (UI) account.",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA",
+        "taxAccounts.payrollWithholding",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "d8f0da627eaca0cb338000fc516c6c71b28acdcac625d370e4f3ae4f1bafcd4e",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax-mbt",
+      "agency": "Nevada Department of Taxation",
+      "title": "Modified Business Tax",
+      "url": "https://tax.nv.gov/manage-a-business/close-a-business/",
+      "retrievedAt": "2026-12-19T14:20:42+00:00",
+      "quote": "Once your UI account is closed with ESD, your MBT account will be closed with the Department.",
+      "coversFields": [
+        "stateTraps.0.description",
+        "tax.notes"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "d8f0da627eaca0cb338000fc516c6c71b28acdcac625d370e4f3ae4f1bafcd4e",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax-r",
+      "agency": "Nevada Department of Taxation",
+      "title": "Payroll returns",
+      "url": "https://tax.nv.gov/manage-a-business/close-a-business/",
+      "retrievedAt": "2026-12-19T14:20:42+00:00",
+      "quote": "You are required to file all returns up to the date the business ceased payroll",
+      "coversFields": [
+        "tax.finalReturnRequired",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "d8f0da627eaca0cb338000fc516c6c71b28acdcac625d370e4f3ae4f1bafcd4e",
+      "httpStatus": 200
+    },
+    {
+      "id": "allforms-llc",
+      "agency": "Nevada Secretary of State",
+      "title": "Certificate of Dissolution/Cancellation Limited-Liability Company",
+      "url": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
+      "retrievedAt": "2026-12-19T14:31:36+00:00",
+      "quote": "Certificate of Dissolution/Cancellation Limited-Liability Company",
+      "coversFields": [
+        "entities.llc.portalUrl",
+        "entities.llc.formName"
+      ],
+      "snapshot": "state_allforms.html",
+      "sha256": "3749ce35d76da0f15dc9c6668d2c2947d54342ca664cf465c528c5b9fd86baca",
+      "httpStatus": 200
+    },
+    {
+      "id": "allforms-corporation",
+      "agency": "Nevada Secretary of State",
+      "title": "Profit Corporation Certificate of Dissolution/Withdrawal",
+      "url": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
+      "retrievedAt": "2026-12-19T14:31:36+00:00",
+      "quote": "Profit Corporation Certificate of Dissolution",
+      "coversFields": [
+        "entities.corporation.portalUrl",
+        "entities.corporation.formName"
+      ],
+      "snapshot": "state_allforms.html",
+      "sha256": "3749ce35d76da0f15dc9c6668d2c2947d54342ca664cf465c528c5b9fd86baca",
+      "httpStatus": 200
+    },
+    {
+      "id": "allforms-nonprofit",
+      "agency": "Nevada Secretary of State",
+      "title": "Nonprofit Corporation Certificate of Dissolution/Withdrawal",
+      "url": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
+      "retrievedAt": "2026-12-19T14:31:36+00:00",
+      "quote": "Nonprofit Corporation Certificate of Dissolution",
+      "coversFields": [
+        "entities.nonprofit.portalUrl",
+        "entities.nonprofit.formName"
+      ],
+      "snapshot": "state_allforms.html",
+      "sha256": "3749ce35d76da0f15dc9c6668d2c2947d54342ca664cf465c528c5b9fd86baca",
+      "httpStatus": 200
+    },
+    {
+      "id": "allforms-foreignEntity",
+      "agency": "Nevada Secretary of State",
+      "title": "Profit Corporation Certificate of Dissolution/Withdrawal",
+      "url": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
+      "retrievedAt": "2026-12-19T14:31:36+00:00",
+      "quote": "Profit Corporation Certificate of Dissolution",
+      "coversFields": [
+        "entities.foreignEntity.portalUrl",
+        "entities.foreignEntity.formName"
+      ],
+      "snapshot": "state_allforms.html",
+      "sha256": "3749ce35d76da0f15dc9c6668d2c2947d54342ca664cf465c528c5b9fd86baca",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Nevada Secretary of State",
+  "agencyAbbr": "NV SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
+  "phone": "775-684-5708",
+  "onlinePortal": "https://www.nvsos.gov/businesses/project-orion",
+  "officialHosts": [
+    "tax.nv.gov",
+    "www.leg.state.nv.us",
+    "www.nvsos.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Certificate of Dissolution/Cancellation Limited-Liability Company",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 100,
+        "basis": "Domestic LLC dissolution filing.",
+        "sourceId": "llcact"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Nevada Department of Taxation",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "notes": "A delayed effective date must fall within 90 days after filing.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llcact",
+        "llcact-v",
+        "llcact-s",
+        "llcact-d",
+        "allforms-llc",
+        "allforms-mail",
+        "allforms-online",
+        "changes",
+        "feesheet"
+      ],
+      "steps": [
+        "Unless the articles or operating agreement provide otherwise, obtain the affirmative vote or written agreement of all members.",
+        "Give the name, approval and effective date and time. Have a manager sign if manager-managed, otherwise a member. Submit the dissolution filing.",
+        "Check ORION for availability. For paper filing, include the Customer Order Form and payment."
+      ],
+      "portalUrl": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
+      "portalInstruction": "Certificate of Dissolution/Cancellation Limited-Liability Company"
+    },
+    "corporation": {
+      "formName": "Profit Corporation Certificate of Dissolution/Withdrawal",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 100,
+        "basis": "Domestic profit corporation after beginning business.",
+        "sourceId": "profact"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Nevada Department of Taxation",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "notes": "With written consent, give written notice to shareholders whose consent was not solicited within 10 days after dissolution takes effect.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "profact",
+        "profact-v",
+        "profact-d",
+        "profact-w",
+        "allforms-corporation",
+        "allforms-mail",
+        "allforms-online",
+        "changes",
+        "feesheet"
+      ],
+      "steps": [
+        "Adopt a board resolution. If stock was issued, recommend dissolution to shareholders and obtain approval. For a meeting, notify all shareholders, including nonvoters.",
+        "Have an officer sign and file the name, approvals, names and addresses of directors and principal officers, and effective date and time.",
+        "Check ORION for availability. For paper filing, include the Customer Order Form and payment."
+      ],
+      "portalUrl": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
+      "portalInstruction": "Profit Corporation Certificate of Dissolution"
+    },
+    "nonprofit": {
+      "formName": "Nonprofit Corporation Certificate of Dissolution/Withdrawal",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 50,
+        "basis": "Domestic nonprofit dissolution per record.",
+        "sourceId": "nfpact"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Nevada Department of Taxation",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "notes": "Choose domestic dissolution on the combined form.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "nfpact",
+        "nfpact-v",
+        "nfpact-s",
+        "allforms-nonprofit",
+        "allforms-mail",
+        "allforms-online",
+        "changes",
+        "feesheet"
+      ],
+      "steps": [
+        "Pass a board resolution and obtain any required outside approval. If voting members exist, call a duly noticed meeting and secure a majority of all voting power.",
+        "File an officer-signed certificate confirming approval with names and addresses of the president, secretary, treasurer or equivalents and all directors.",
+        "Check ORION for availability. For paper filing, include the Customer Order Form and payment."
+      ],
+      "portalUrl": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
+      "portalInstruction": "Nonprofit Corporation Certificate of Dissolution"
+    },
+    "foreignEntity": {
+      "formName": "Profit Corporation Certificate of Dissolution/Withdrawal",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 100,
+        "basis": "Foreign profit corporation withdrawal.",
+        "sourceId": "intact"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Nevada Department of Taxation",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "notes": "The ordinary withdrawal route excludes forfeited authority and leaves the home corporation intact.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "intact",
+        "intact-v",
+        "intact-f",
+        "allforms-foreignEntity",
+        "allforms-mail",
+        "allforms-online",
+        "changes",
+        "feesheet"
+      ],
+      "steps": [
+        "Confirm the Nevada authority is still active.",
+        "Authorize withdrawal by board resolution. Have the proper officers sign and file the notice of surrender.",
+        "Check ORION for availability. For paper filing, include the Customer Order Form and payment."
+      ],
+      "portalUrl": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
+      "portalInstruction": "Profit Corporation Certificate of Dissolution"
+    }
+  },
+  "tax": {
+    "taxAgency": "Nevada Department of Taxation",
+    "taxAgencyUrl": "https://tax.nv.gov/manage-a-business/close-a-business/",
+    "taxAgencyPhone": null,
+    "finalReturnRequired": true,
+    "notes": "Use My Nevada Tax to close sales, use and Commerce Tax accounts. The Close Account Form leaves other registrations open.",
+    "clearanceRequired": false
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current turnaround with the filing office.",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Confirm the member, director or shareholder approval applicable to your entity.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Close Commerce Tax in My Nevada Tax if registered.",
+    "salesTax": "Close sales and use tax accounts.",
+    "payrollWithholding": "File Modified Business Tax returns through payroll cessation, including periods without wages.",
+    "unemploymentSUTA": "Give the last payroll date to the Employment Security Division.",
+    "sourceIds": [
+      "tax",
+      "tax-pay",
+      "tax-mbt",
+      "tax-r"
     ]
+  },
+  "stateTraps": [
+    {
+      "title": "Payroll account closure",
+      "description": "The Close Account Form leaves Modified Business Tax open. Close unemployment insurance with the Employment Security Division to trigger payroll tax closure.",
+      "deadline": "When payroll ends",
+      "id": "filing",
+      "sourceIds": [
+        "tax-pay",
+        "tax-mbt"
+      ],
+      "amount": null,
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Nevada Secretary of State",
+    "expedite": [],
+    "standardProcessingDays": "Consulta el plazo actual con la oficina de registro.",
+    "llc_feeBasis": "Presentación de disolución de LLC local.",
+    "llc_notes": "La fecha de vigencia diferida debe quedar dentro de 90 días tras la presentación.",
+    "llc_steps": [
+      "Salvo disposición distinta del documento constitutivo o acuerdo operativo, obtén el voto afirmativo o acuerdo escrito de todos los socios.",
+      "Indica el nombre, la aprobación y la fecha y hora de vigencia. Firma un gerente si gestiona la LLC o, en caso contrario, un socio. Presenta la disolución.",
+      "Consulta la disponibilidad en ORION. Para presentar en papel, incluye Customer Order Form y el pago."
+    ],
+    "llc_fieldTraps": [],
+    "corp_feeBasis": "Corporación mercantil local que inició actividades.",
+    "corp_notes": "Si se usa consentimiento escrito, avisa por escrito a los accionistas cuyo consentimiento no se solicitó dentro de 10 días tras la entrada en vigor de la disolución.",
+    "corp_steps": [
+      "Adopta una resolución de la junta. Si se emitieron acciones, recomienda la disolución a los accionistas y obtén la aprobación. Para una reunión, avisa incluso a quienes no tengan voto.",
+      "Un directivo debe firmar y presentar el nombre, las aprobaciones, nombres y direcciones de consejeros y principales directivos, y la fecha y hora de vigencia.",
+      "Consulta la disponibilidad en ORION. Para presentar en papel, incluye Customer Order Form y el pago."
+    ],
+    "corp_fieldTraps": [],
+    "nonprofit_feeBasis": "Disolución de entidad local sin fines de lucro por documento.",
+    "nonprofit_notes": "Elige la disolución local en el formulario combinado.",
+    "nonprofit_steps": [
+      "Aprueba una resolución de la junta y obtén cualquier aprobación externa exigida. Si hay miembros con voto, convoca una reunión con aviso debido y consigue la mayoría del poder de voto total.",
+      "Presenta el certificado firmado por un directivo que confirme la aprobación e incluya nombres y direcciones de presidente, secretario, tesorero o equivalentes y todos los consejeros.",
+      "Consulta la disponibilidad en ORION. Para presentar en papel, incluye Customer Order Form y el pago."
+    ],
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_feeBasis": "Retiro de corporación mercantil externa.",
+    "foreignEntity_notes": "La vía ordinaria excluye autorizaciones perdidas por incumplimiento y mantiene la corporación en su jurisdicción de origen.",
+    "foreignEntity_steps": [
+      "Confirma que la autorización de Nevada siga vigente.",
+      "Autoriza el retiro por resolución de la junta. Los directivos correspondientes deben firmar y presentar el aviso de renuncia.",
+      "Consulta la disponibilidad en ORION. Para presentar en papel, incluye Customer Order Form y el pago."
+    ],
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Usa My Nevada Tax para cerrar las cuentas de ventas, uso y Commerce Tax. El Close Account Form deja abiertos los demás registros.",
+    "boardOrMemberApproval": "Confirma la aprobación de socios, consejeros o accionistas que corresponda.",
+    "taxAccounts": {
+      "incomeFranchise": "Cierra Commerce Tax en My Nevada Tax si tienes registro.",
+      "salesTax": "Cierra las cuentas de ventas y uso.",
+      "payrollWithholding": "Presenta las declaraciones de Modified Business Tax hasta el cese de nómina, incluso por períodos sin salarios.",
+      "unemploymentSUTA": "Comunica la última fecha de nómina a Employment Security Division.",
+      "sourceIds": [
+        "tax",
+        "tax-pay",
+        "tax-mbt",
+        "tax-r"
+      ]
+    },
+    "stateTraps": [
+      {
+        "title": "Cierre de la cuenta de nómina",
+        "description": "El Close Account Form deja abierto Modified Business Tax. Cierra el seguro de desempleo con Employment Security Division para que se cierre la cuenta del impuesto de nómina.",
+        "deadline": "Al cesar la nómina",
+        "id": "filing",
+        "sourceIds": [
+          "tax-pay",
+          "tax-mbt"
+        ],
+        "amount": null,
+        "inputs": [],
+        "formula": null
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave2",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

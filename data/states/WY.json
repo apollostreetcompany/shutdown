@@ -1,84 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "WY",
   "name": "Wyoming",
   "slug": "wyoming",
-  "agency": "Wyoming Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://sos.wyo.gov/",
-  "onlinePortal": "https://wyobiz.wyo.gov/",
-  "phone": "(307) 777-7311",
-  "address": "Herschler Building East, 122 W 25th Street, Suites 100 and 101, Cheyenne, WY 82002-0020",
-  "email": "Business@wyo.gov",
-  "entities": {
-    "llc": {
-      "formName": "LLC Articles of Dissolution",
-      "formNumber": null,
-      "formUrl": "https://sos.wyo.gov/forms/business/llc/llc-articlesdissolution.pdf",
-      "fee": 60,
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
-      "steps": [
-        "Vote to dissolve the LLC according to the operating agreement or by member consent",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final state tax returns if applicable (Wyoming has no state income tax)",
-        "Complete the LLC Articles of Dissolution form",
-        "Mail the form with a $60 check or money order payable to Wyoming Secretary of State",
-        "Wait up to 15 business days for processing",
-        "Cancel any licenses, permits, and registrations",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "Wyoming charges a $60 filing fee. Forms can only be submitted by mail or in person — they cannot be filed online or via email. Mail to: Wyoming Secretary of State, Herschler Building East, 122 W 25th St, Suites 100 and 101, Cheyenne, WY 82002-0020. Wyoming has no state income tax."
-    },
-    "corporation": {
-      "formName": "Profit Corporation Articles of Dissolution",
-      "formNumber": null,
-      "formUrl": "https://sos.wyo.gov/Forms/Business/PROF/P-ArticlesDissolutionShareholders.pdf",
-      "fee": 60,
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
-      "steps": [
-        "Hold a board of directors meeting to recommend dissolution",
-        "Obtain shareholder approval for the dissolution",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final state tax returns if applicable (Wyoming has no state income tax)",
-        "Complete the Profit Corporation Articles of Dissolution form (by shareholders or by incorporators/initial directors)",
-        "Submit in duplicate with a $60 check or money order payable to Wyoming Secretary of State",
-        "Mail or deliver in person to the Secretary of State's office",
-        "Wait up to 15 business days for processing",
-        "Cancel any licenses, permits, and registrations",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "Wyoming charges a $60 filing fee. There are two forms depending on who initiates dissolution: one by shareholders and one by incorporators or initial directors. Forms must be submitted in duplicate. Filing can only be done by mail or in person — not online or via email."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": false,
-    "taxAgency": "Wyoming Department of Revenue",
-    "taxAgencyUrl": "https://revenue.wyo.gov/",
-    "taxAgencyPhone": "(307) 777-5200",
-    "notes": "Wyoming has no state income tax, no corporate income tax, and no franchise tax. No tax clearance certificate is required for dissolution. However, businesses may still need to file final sales tax or other applicable tax returns if they collected sales tax."
-  },
-  "timeline": {
-    "standardProcessingDays": "10-15 business days",
-    "expeditedAvailable": false,
-    "expeditedProcessingDays": null,
-    "expeditedFee": null,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must provide WARN Act notice (60 days) if 100+ employees",
-    "creditorNotification": "Must notify known creditors of the dissolution and provide a reasonable deadline for claims",
-    "registeredAgentNotes": "Registered agent designation terminates upon dissolution",
-    "windingUpPeriod": null,
-    "boardOrMemberApproval": "LLC: Member vote as specified in operating agreement. Corporation: Board resolution followed by shareholder approval (majority of shares entitled to vote)."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -92,44 +16,672 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver la LLC de acuerdo con el acuerdo operativo o por consentimiento de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar las declaraciones de impuestos estatales finales si corresponde (Wyoming no tiene impuesto estatal sobre la renta)",
-      "Completar el formulario de Artículos de disolución de la LLC",
-      "Enviar por correo el formulario con un cheque o giro postal de $60 a nombre de la Secretaría de Estado de Wyoming",
-      "Esperar hasta 15 días hábiles para el procesamiento",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "llc_notes": "Wyoming cobra una tarifa de presentación de $60. Los formularios solo pueden enviarse por correo o en persona — no pueden presentarse en línea ni por correo electrónico. Envíe por correo a: Wyoming Secretary of State, Herschler Building East, 122 W 25th St, Suites 100 and 101, Cheyenne, WY 82002-0020. Wyoming no tiene impuesto estatal sobre la renta.",
-    "corp_steps": [
-      "Celebrar una reunión de la junta directiva para recomendar la disolución",
-      "Obtener la aprobación de los accionistas para la disolución",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar las declaraciones de impuestos estatales finales si corresponde (Wyoming no tiene impuesto estatal sobre la renta)",
-      "Completar el formulario de Artículos de disolución de Corporación con Fines de Lucro (por parte de los accionistas o por parte de los incorporadores/directores iniciales)",
-      "Presentar por duplicado con un cheque o giro postal de $60 a nombre de la Secretaría de Estado de Wyoming",
-      "Enviar por correo o entregar en persona en la oficina de la Secretaría de Estado",
-      "Esperar hasta 15 días hábiles para el procesamiento",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "corp_notes": "Wyoming cobra una tarifa de presentación de $60. Existen dos formularios según quién inicia la disolución: uno por parte de los accionistas y otro por parte de los incorporadores o directores iniciales. Los formularios deben presentarse por duplicado. La presentación solo puede hacerse por correo o en persona — no en línea ni por correo electrónico.",
-    "tax_notes": "Wyoming no tiene impuesto estatal sobre la renta, ni impuesto corporativo sobre la renta, ni impuesto de franquicia. No se requiere un certificado de liquidación fiscal para la disolución. Sin embargo, es posible que los negocios aún necesiten presentar declaraciones de impuestos sobre ventas finales u otras declaraciones de impuestos aplicables si recaudaron impuestos sobre ventas.",
-    "employeeNotification": "Debe proporcionar una notificación bajo la Ley WARN (60 días) si tiene 100 o más empleados",
-    "creditorNotification": "Debe notificar a los acreedores conocidos sobre la disolución y proporcionar un plazo razonable para presentar reclamaciones",
-    "registeredAgentNotes": "La designación del agente registrado termina al momento de la disolución",
-    "boardOrMemberApproval": "LLC: Voto de los miembros según lo especificado en el acuerdo operativo. Corporación: Resolución de la junta directiva seguida de la aprobación de los accionistas (mayoría de las acciones con derecho a voto).",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "business",
+      "agency": "Wyoming Secretary of State",
+      "title": "Business forms",
+      "url": "https://sos.wyo.gov/forms/default.aspx?root=business",
+      "retrievedAt": "2026-12-19T14:13:40+00:00",
+      "quote": "Dissolution of Articles by Shareholders",
+      "coversFields": [
+        "website"
+      ],
+      "snapshot": "state_business.html",
+      "sha256": "a7cfb860b0c83ae3267de136a458acb6e7ad4a9ee1c604b573516ff757ae6140",
+      "httpStatus": 200
+    },
+    {
+      "id": "time",
+      "agency": "Wyoming Secretary of State",
+      "title": "LLC checklist",
+      "url": "https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:13:58+00:00",
+      "quote": "Processing time is up to 15 business days following the date of receipt in our office.",
+      "coversFields": [
+        "timeline.standardProcessingDays"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "2773aff382a5a442ef74102f2fc31a272018dbcd79d89dcb4be8a9c624c6dc88",
+      "httpStatus": 200
+    },
+    {
+      "id": "mail",
+      "agency": "Wyoming Secretary of State",
+      "title": "LLC filing instructions",
+      "url": "https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:13:58+00:00",
+      "quote": "Please mail with payment to the address at the top of this form.",
+      "coversFields": [
+        "filingChannel",
+        "address"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "2773aff382a5a442ef74102f2fc31a272018dbcd79d89dcb4be8a9c624c6dc88",
+      "httpStatus": 200
+    },
+    {
+      "id": "contact",
+      "agency": "Wyoming Secretary of State",
+      "title": "Wyoming Business Division",
+      "url": "https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:13:58+00:00",
+      "quote": "Herschler Building East, Suite 101\n122 W 25th Street\nCheyenne, WY 82002-0020\nPh. 307.777.7311\nEmail: Business@wyo.gov",
+      "coversFields": [
+        "address",
+        "phone",
+        "email"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "2773aff382a5a442ef74102f2fc31a272018dbcd79d89dcb4be8a9c624c6dc88",
+      "httpStatus": 200
+    },
+    {
+      "id": "standing",
+      "agency": "Wyoming Secretary of State",
+      "title": "LLC status",
+      "url": "https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:13:58+00:00",
+      "quote": "The business entity is active and in good standing with this office.",
+      "coversFields": [
+        "entities.llc.steps.1",
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "2773aff382a5a442ef74102f2fc31a272018dbcd79d89dcb4be8a9c624c6dc88",
+      "httpStatus": 200
+    },
+    {
+      "id": "dor",
+      "agency": "Wyoming Department of Revenue",
+      "title": "Wyoming tax rules",
+      "url": "https://revenue.wyo.gov/rules-and-regulations",
+      "retrievedAt": "2026-12-19T14:10:03.129229+00:00",
+      "quote": "Chapter 2 - Sales and Use Tax",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "r3_dor.html",
+      "sha256": "42cfedaa8417a2974214558d298f3cd1901e7d5feaa110ee2258bf7d2feddfd4",
+      "httpStatus": 200
+    },
+    {
+      "id": "delay",
+      "agency": "Wyoming Secretary of State",
+      "title": "Public benefit and religious corporations",
+      "url": "https://sos.wyo.gov/Forms/Business/NP/NP-ArticlesDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:13:58+00:00",
+      "quote": "please expect a delayed processing time as the documents\nare additionally submitted to the Attorney General’s Office for approval.",
+      "coversFields": [
+        "timeline.standardProcessingDays",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "62241f2ed48a84ff3b3b24b2b6d26cc96db0200e0f4e3f9480d5b1eaccaa0bbc",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice",
+      "agency": "Wyoming Legislature",
+      "title": "Wyoming Statutes 17-19-1403",
+      "url": "https://wyoleg.gov/statutes/compress/title17.pdf",
+      "retrievedAt": "2026-12-19T14:13:21.358508+00:00",
+      "quote": "A public benefit or religious corporation shall give\nthe secretary of state written notice that it intends to\ndissolve",
+      "coversFields": [
+        "entities.nonprofit.notes",
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "r3_law.pdf",
+      "sha256": "f0fd7eb843b83bb60095bad496330f8dfd46ff7051dff8d1bec822650a3671f6",
+      "httpStatus": 200
+    },
+    {
+      "id": "plan",
+      "agency": "Wyoming Legislature",
+      "title": "Wyoming Statutes 17-19-1403, timing",
+      "url": "https://wyoleg.gov/statutes/compress/title17.pdf",
+      "retrievedAt": "2026-12-19T14:13:21.358508+00:00",
+      "quote": "at or before the time it delivers articles of\ndissolution to him. The notice shall include a copy or summary",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "r3_law.pdf",
+      "sha256": "f0fd7eb843b83bb60095bad496330f8dfd46ff7051dff8d1bec822650a3671f6",
+      "httpStatus": 200
+    },
+    {
+      "id": "members",
+      "agency": "Wyoming Legislature",
+      "title": "Wyoming Statutes 17-29-701",
+      "url": "https://wyoleg.gov/statutes/compress/title17.pdf",
+      "retrievedAt": "2026-12-19T14:13:21.358508+00:00",
+      "quote": "The consent of all the members",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "r3_law.pdf",
+      "sha256": "f0fd7eb843b83bb60095bad496330f8dfd46ff7051dff8d1bec822650a3671f6",
+      "httpStatus": 200
+    },
+    {
+      "id": "wind",
+      "agency": "Wyoming Legislature",
+      "title": "Wyoming Statutes 17-29-702",
+      "url": "https://wyoleg.gov/statutes/compress/title17.pdf",
+      "retrievedAt": "2026-12-19T14:13:21.358508+00:00",
+      "quote": "Shall discharge the company's debts, obligations,\nor other liabilities",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "r3_law.pdf",
+      "sha256": "f0fd7eb843b83bb60095bad496330f8dfd46ff7051dff8d1bec822650a3671f6",
+      "httpStatus": 200
+    },
+    {
+      "id": "share",
+      "agency": "Wyoming Secretary of State",
+      "title": "Shareholder approval",
+      "url": "https://sos.wyo.gov/Forms/Business/PROF/P-ArticlesDissolutionShareholders.pdf",
+      "retrievedAt": "2026-12-19T14:13:58+00:00",
+      "quote": "The proposal to dissolve was duly approved by the shareholders",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_prof.pdf",
+      "sha256": "1f3d968ff99a14ed9aca6b07d5265b19f12af1d03e2f4ace0b6e13718881d88e",
+      "httpStatus": 200
+    },
+    {
+      "id": "address",
+      "agency": "Wyoming Secretary of State",
+      "title": "Withdrawal contact details",
+      "url": "https://sos.wyo.gov/Forms/Business/FPROF/FP-CertificateWithdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:14:10.740170+00:00",
+      "quote": "It will notify the Wyoming Secretary of State in the future of any change in its mailing address.",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "r3_fp.pdf",
+      "sha256": "2560c69262c1f1e59c673e7c4a74c9a09a20f4b082341c87f3c96a368bf15209",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Wyoming Secretary of State",
+      "title": "Articles of Dissolution",
+      "url": "https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:13:58+00:00",
+      "quote": "Filing Fee: $60.00 Make check or money order payable to Wyoming Secretary of State.",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.formUrl"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "2773aff382a5a442ef74102f2fc31a272018dbcd79d89dcb4be8a9c624c6dc88",
+      "httpStatus": 200
+    },
+    {
+      "id": "prof",
+      "agency": "Wyoming Secretary of State",
+      "title": "Articles of Dissolution by Shareholders",
+      "url": "https://sos.wyo.gov/Forms/Business/PROF/P-ArticlesDissolutionShareholders.pdf",
+      "retrievedAt": "2026-12-19T14:13:58+00:00",
+      "quote": "Filing Fee: $60.00 Make check or money order payable to Wyoming Secretary of State.",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.formUrl"
+      ],
+      "snapshot": "state_prof.pdf",
+      "sha256": "1f3d968ff99a14ed9aca6b07d5265b19f12af1d03e2f4ace0b6e13718881d88e",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "Wyoming Secretary of State",
+      "title": "Articles of Dissolution",
+      "url": "https://sos.wyo.gov/Forms/Business/NP/NP-ArticlesDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:13:58+00:00",
+      "quote": "Filing Fee: $25.00 Make check or money order payable to Wyoming Secretary of State.",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.formUrl"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "62241f2ed48a84ff3b3b24b2b6d26cc96db0200e0f4e3f9480d5b1eaccaa0bbc",
+      "httpStatus": 200
+    },
+    {
+      "id": "fp",
+      "agency": "Wyoming Secretary of State",
+      "title": "Application for Certificate of Withdrawal",
+      "url": "https://sos.wyo.gov/Forms/Business/FPROF/FP-CertificateWithdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:14:10.740170+00:00",
+      "quote": "Filing Fee: $60.00 Make check or money order payable to Wyoming Secretary of State.",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.formUrl"
+      ],
+      "snapshot": "r3_fp.pdf",
+      "sha256": "2560c69262c1f1e59c673e7c4a74c9a09a20f4b082341c87f3c96a368bf15209",
+      "httpStatus": 200
+    },
+    {
+      "id": "rush0",
+      "agency": "Wyoming Secretary of State",
+      "title": "Expedited Filing Cover Sheet",
+      "url": "https://sos.wyo.gov/Forms/Business/General/ExpeditedFilingsCoverSheet.pdf",
+      "retrievedAt": "2026-12-19T14:14:38.584197+00:00",
+      "quote": "Next Business Day Service — $700\n(submit by 5pm Mountain Time)",
+      "coversFields": [
+        "expedite.0.fee",
+        "expedite.0.turnaround",
+        "timeline.expeditedFee"
+      ],
+      "snapshot": "r3_fast.pdf",
+      "sha256": "a4706e391dd4f38507b41ecc9443fb003d15c2244280a9ac88c253135c275232",
+      "httpStatus": 200
+    },
+    {
+      "id": "rush1",
+      "agency": "Wyoming Secretary of State",
+      "title": "Expedited Filing Cover Sheet",
+      "url": "https://sos.wyo.gov/Forms/Business/General/ExpeditedFilingsCoverSheet.pdf",
+      "retrievedAt": "2026-12-19T14:14:38.584197+00:00",
+      "quote": "Same Business Day Service — $1,400\n(submit by 12pm Mountain Time)",
+      "coversFields": [
+        "expedite.1.fee",
+        "expedite.1.turnaround"
+      ],
+      "snapshot": "r3_fast.pdf",
+      "sha256": "a4706e391dd4f38507b41ecc9443fb003d15c2244280a9ac88c253135c275232",
+      "httpStatus": 200
+    },
+    {
+      "id": "rushrules",
+      "agency": "Wyoming Secretary of State",
+      "title": "Expedited filing restrictions",
+      "url": "https://sos.wyo.gov/Forms/Business/General/ExpeditedFilingsCoverSheet.pdf",
+      "retrievedAt": "2026-12-19T14:14:38.584197+00:00",
+      "quote": "Requests are not accepted by mail. Payment by check is not accepted.",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "r3_fast.pdf",
+      "sha256": "a4706e391dd4f38507b41ecc9443fb003d15c2244280a9ac88c253135c275232",
+      "httpStatus": 200
+    },
+    {
+      "id": "work",
+      "agency": "Wyoming Legislature",
+      "title": "Wyoming Statutes 27-3-510",
+      "url": "https://wyoleg.gov/statutes/compress/title27.pdf",
+      "retrievedAt": "2026-12-19T14:16:17.520466+00:00",
+      "quote": "to submit reports and pay contributions or interest required by\nthis act, discontinues business at any of its places of business",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "r3_work.pdf",
+      "sha256": "c131a406d44bf2e556500c4ca8de7ccc3c6334cdc4d02c5e31ceabc25293b47a",
+      "httpStatus": 200
+    },
+    {
+      "id": "report",
+      "agency": "Wyoming Secretary of State",
+      "title": "Annual report license tax for LLCs and profit corporations",
+      "url": "https://sos.wyo.gov/Business/Docs/BusinessFees.pdf",
+      "retrievedAt": "2026-12-17T04:57:00Z",
+      "quote": "Annual Report License tax is $60 or two-tenths of one mill on the dollar",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "wy_sos_fees.pdf",
+      "sha256": "bbaefb74edfa885839a01317dfb79006e81d200e47b6d876ded223eadc97bc8b",
+      "httpStatus": 200
+    },
+    {
+      "id": "hold",
+      "agency": "Wyoming Legislature",
+      "title": "Wyoming Statutes 17-19-1403",
+      "url": "https://wyoleg.gov/statutes/compress/title17.pdf",
+      "retrievedAt": "2026-12-19T14:13:21.358508+00:00",
+      "quote": "process until twenty (20) days after it has given the written\nnotice required by subsection (a)",
+      "coversFields": [
+        "entities.nonprofit.steps.3"
+      ],
+      "snapshot": "r3_law.pdf",
+      "sha256": "f0fd7eb843b83bb60095bad496330f8dfd46ff7051dff8d1bec822650a3671f6",
+      "httpStatus": 200
+    },
+    {
+      "id": "early",
+      "agency": "Wyoming Legislature",
+      "title": "Wyoming Statutes 17-19-1403",
+      "url": "https://wyoleg.gov/statutes/compress/title17.pdf",
+      "retrievedAt": "2026-12-19T14:13:21.358508+00:00",
+      "quote": "until the attorney general has consented\nin writing to the dissolution, or indicated in writing that he\nwill take no action",
+      "coversFields": [
+        "entities.nonprofit.steps.3"
+      ],
+      "snapshot": "r3_law.pdf",
+      "sha256": "f0fd7eb843b83bb60095bad496330f8dfd46ff7051dff8d1bec822650a3671f6",
+      "httpStatus": 200
+    },
+    {
+      "id": "reporting",
+      "agency": "Wyoming Legislature",
+      "title": "Wyoming Statutes 17-19-1403",
+      "url": "https://wyoleg.gov/statutes/compress/title17.pdf",
+      "retrievedAt": "2026-12-19T14:13:21.358508+00:00",
+      "quote": "indicate the addresses of each person, other than creditors, who\nreceived assets and indicate what assets each received.",
+      "coversFields": [
+        "entities.nonprofit.steps.4"
+      ],
+      "snapshot": "r3_law.pdf",
+      "sha256": "f0fd7eb843b83bb60095bad496330f8dfd46ff7051dff8d1bec822650a3671f6",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Wyoming Secretary of State",
+  "agencyAbbr": "WY SOS",
+  "address": "Herschler Building East, Suite 101, 122 W 25th Street, Cheyenne, WY 82002-0020",
+  "email": "Business@wyo.gov",
+  "website": "https://sos.wyo.gov/forms/default.aspx?root=business",
+  "phone": "307.777.7311",
+  "onlinePortal": null,
+  "officialHosts": [
+    "revenue.wyo.gov",
+    "sos.wyo.gov",
+    "wyoleg.gov"
+  ],
+  "filingChannel": "mail_only",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": "https://sos.wyo.gov/Forms/Business/LLC/LLC-ArticlesDissolution.pdf",
+      "fee": {
+        "amount": 60,
+        "basis": "Domestic LLC base fee for standard processing",
+        "sourceId": "llc"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Wyoming Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "llc",
+        "mail",
+        "standing",
+        "members",
+        "wind"
+      ],
+      "steps": [
+        "Confirm the dissolution event, such as unanimous member consent.",
+        "Settle liabilities and complete winding up. Verify active status and good standing before signing.",
+        "To record dissolution, mail the signed articles with payment to the Secretary of State."
+      ],
+      "notes": "Match the LLC name exactly to the state record.",
+      "fieldTraps": []
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution by Shareholders",
+      "formNumber": null,
+      "formUrl": "https://sos.wyo.gov/Forms/Business/PROF/P-ArticlesDissolutionShareholders.pdf",
+      "fee": {
+        "amount": 60,
+        "basis": "Domestic profit corporation with shareholder approval base fee for standard processing",
+        "sourceId": "prof"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Wyoming Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "prof",
+        "mail",
+        "standing",
+        "share"
+      ],
+      "steps": [
+        "Document shareholder approval and the authorization date.",
+        "Verify active status and good standing. Complete the shareholder form.",
+        "Mail the signed articles and payment to the Secretary of State."
+      ],
+      "notes": "Use this route for shareholder-approved dissolution.",
+      "fieldTraps": []
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": "https://sos.wyo.gov/Forms/Business/NP/NP-ArticlesDissolution.pdf",
+      "fee": {
+        "amount": 25,
+        "basis": "Domestic nonprofit corporation base fee for standard processing",
+        "sourceId": "np"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Wyoming Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "np",
+        "mail",
+        "standing",
+        "notice",
+        "plan",
+        "delay",
+        "hold",
+        "early",
+        "reporting"
+      ],
+      "steps": [
+        "Record board approval and any required member or third-party consent.",
+        "Public benefit and religious corporations must send the Secretary of State written notice and a copy or summary of the plan before or with the articles.",
+        "Mail the signed articles and payment to the Secretary of State.",
+        "For either type, wait 20 days after notice before transferring assets unless the Attorney General gives earlier written consent or written notice of no action.",
+        "After all or substantially all assets transfer, the public benefit board must report noncreditor recipients, their addresses and assets received to the Secretary of State."
+      ],
+      "notes": "Allow extra time for Attorney General review of public benefit and religious corporations.",
+      "fieldTraps": []
+    },
+    "foreignEntity": {
+      "formName": "Application for Certificate of Withdrawal",
+      "formNumber": null,
+      "formUrl": "https://sos.wyo.gov/Forms/Business/FPROF/FP-CertificateWithdrawal.pdf",
+      "fee": {
+        "amount": 60,
+        "basis": "Foreign for-profit corporation base fee for standard processing",
+        "sourceId": "fp"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Wyoming Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "fp",
+        "mail",
+        "standing",
+        "address"
+      ],
+      "steps": [
+        "Confirm the corporation has stopped operating in Wyoming.",
+        "Provide a forwarding address for legal papers and mail the signed application with payment."
+      ],
+      "notes": "Keep the forwarding address current after withdrawal from Wyoming.",
+      "fieldTraps": []
+    }
+  },
+  "tax": {
+    "taxAgency": "Wyoming Department of Revenue",
+    "taxAgencyUrl": "https://revenue.wyo.gov/rules-and-regulations",
+    "taxAgencyPhone": null,
+    "notes": "These filing checklists do not list a tax clearance attachment. Review open tax accounts separately.",
+    "clearanceRequired": false,
+    "finalReturnRequired": null
+  },
+  "timeline": {
+    "standardProcessingDays": "Up to 15 business days after receipt. Allow extra time for public benefit and religious corporations.",
+    "expeditedAvailable": true,
+    "expeditedProcessingDays": null,
+    "expeditedFee": 700
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Record the LLC dissolution event or the corporate approvals that apply.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Check any outstanding annual report license tax.",
+    "salesTax": "Review sales and use tax obligations with the Department of Revenue.",
+    "payrollWithholding": "Check payroll accounts separately.",
+    "unemploymentSUTA": "Check for outstanding unemployment insurance reports and contributions before closing.",
+    "sourceIds": [
+      "dor",
+      "work",
+      "report"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "expedited",
+      "title": "Expedited review has separate instructions",
+      "description": "Use the expedited cover sheet in person. Mailed requests and checks are excluded. Expedited review does not guarantee approval.",
+      "deadline": "Check the Mountain time cutoff before delivery.",
+      "amount": null,
+      "inputs": [],
+      "formula": null,
+      "sourceIds": [
+        "rushrules",
+        "rush0",
+        "rush1"
+      ]
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Next business day review",
+      "turnaround": "Submit by 5 pm Mountain time",
+      "fee": 700,
+      "sourceId": "rush0"
+    },
+    {
+      "tier": "Same business day review",
+      "turnaround": "Submit by noon Mountain time",
+      "fee": 1400,
+      "sourceId": "rush1"
+    }
+  ],
+  "es": {
+    "agency": "Secretaría de Estado de Wyoming",
+    "expedite": [
+      {
+        "tier": "Revisión el siguiente día hábil",
+        "turnaround": "Presenta antes de las 5 de la tarde, hora de la montaña",
+        "fee": 700,
+        "sourceId": "rush0"
+      },
+      {
+        "tier": "Revisión el mismo día hábil",
+        "turnaround": "Presenta antes del mediodía, hora de la montaña",
+        "fee": 1400,
+        "sourceId": "rush1"
+      }
+    ],
+    "llc_steps": [
+      "Confirma la causa de disolución, como el consentimiento unánime de los miembros.",
+      "Liquida las deudas y concluye las operaciones. Verifica que la entidad esté activa y al día antes de firmar.",
+      "Para registrar la disolución, envía por correo el documento firmado y el pago a la Secretaría de Estado."
+    ],
+    "llc_notes": "Usa el nombre exacto de la LLC que figura en el registro estatal.",
+    "corp_steps": [
+      "Documenta la aprobación de los accionistas y la fecha de autorización.",
+      "Verifica que la entidad esté activa y al día. Completa el formulario de accionistas.",
+      "Envía por correo el documento firmado y el pago a la Secretaría de Estado."
+    ],
+    "corp_notes": "Usa esta vía para la disolución aprobada por los accionistas.",
+    "nonprofit_steps": [
+      "Documenta la aprobación de la junta y los consentimientos necesarios de miembros o terceros.",
+      "Las entidades de beneficio público y religiosas deben enviar a la Secretaría de Estado aviso escrito y una copia o resumen del plan antes de presentar el documento o junto con él.",
+      "Envía por correo el documento firmado y el pago a la Secretaría de Estado.",
+      "Para ambos tipos de entidad, espera 20 días tras el aviso antes de transferir bienes, salvo que el fiscal general antes autorice por escrito o indique por escrito que no intervendrá.",
+      "Una vez transferidos todos o casi todos los bienes, la junta de la entidad de beneficio público debe informar a la Secretaría de Estado de los destinatarios que no sean acreedores, sus direcciones y los bienes recibidos."
+    ],
+    "nonprofit_notes": "Prevé tiempo adicional para la revisión de la Fiscalía General de las entidades religiosas y de beneficio público.",
+    "foreignEntity_steps": [
+      "Confirma que la sociedad dejó de operar en Wyoming.",
+      "Indica una dirección para las notificaciones legales y envía la solicitud firmada con el pago por correo."
+    ],
+    "foreignEntity_notes": "Mantén actualizada la dirección de notificaciones después del retiro de Wyoming.",
+    "boardOrMemberApproval": "Documenta la causa de disolución de la LLC o las aprobaciones societarias correspondientes.",
+    "tax_notes": "Estas listas de requisitos no incluyen un certificado de cumplimiento fiscal. Revisa por separado las cuentas fiscales abiertas.",
+    "standardProcessingDays": "Hasta 15 días hábiles desde la recepción. Prevé más tiempo para entidades religiosas y de beneficio público.",
+    "stateTraps": [
+      {
+        "id": "expedited",
+        "title": "La revisión acelerada tiene instrucciones propias",
+        "description": "Presenta la portada de trámite acelerado en persona. No se aceptan solicitudes por correo ni cheques. La revisión acelerada no garantiza la aprobación.",
+        "deadline": "Verifica la hora límite de la montaña antes de entregar la solicitud.",
+        "amount": null,
+        "inputs": [],
+        "formula": null,
+        "sourceIds": [
+          "rushrules",
+          "rush0",
+          "rush1"
+        ]
+      }
+    ],
+    "taxAccounts": {
+      "incomeFranchise": "Revisa el impuesto de licencia pendiente del informe anual.",
+      "salesTax": "Revisa las obligaciones del impuesto sobre ventas y uso con el Departamento de Ingresos.",
+      "payrollWithholding": "Revisa por separado las cuentas de nómina.",
+      "unemploymentSUTA": "Revisa los informes y las contribuciones pendientes del seguro de desempleo antes del cierre.",
+      "sourceIds": [
+        "dor",
+        "work",
+        "report"
+      ]
+    },
+    "llc_feeBasis": "Tarifa base ordinaria de LLC de Wyoming",
+    "llc_fieldTraps": [],
+    "corp_feeBasis": "Tarifa base ordinaria de sociedad de Wyoming con fines de lucro y aprobación de los accionistas",
+    "corp_fieldTraps": [],
+    "nonprofit_feeBasis": "Tarifa base ordinaria de entidad sin fines de lucro de Wyoming",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_feeBasis": "Tarifa base ordinaria de retiro de sociedad extranjera con fines de lucro",
+    "foreignEntity_fieldTraps": []
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-17",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave1",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

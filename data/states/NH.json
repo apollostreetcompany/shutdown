@@ -1,78 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "NH",
   "name": "New Hampshire",
   "slug": "new-hampshire",
-  "agency": "New Hampshire Secretary of State, Corporation Division",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.nh.gov/corporations-0",
-  "onlinePortal": "https://www.sos.nh.gov/corporations-0/forms-and-fees",
-  "phone": "(603) 271-3246",
-  "address": "107 North Main Street, Concord, NH 03301-4989",
-  "email": "corporate@sos.nh.gov",
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Cancellation (Domestic LLC)",
-      "formNumber": "FND-5",
-      "formUrl": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/documents/2023-11/form_fnd-5_-12-2017.pdf",
-      "fee": 35,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File Certificate of Cancellation (Form FND-5) with Secretary of State ($35 fee)",
-        "File final New Hampshire state tax returns",
-        "Close all tax accounts with the New Hampshire Department of Revenue Administration",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "New Hampshire uses Form FND-5 for LLC cancellation. Filing fee is $35 whether filed online, by mail, or in person."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution (Domestic Business Corporation)",
-      "formNumber": "Form 19",
-      "formUrl": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/documents/2023-11/form_19_-04-2016.pdf",
-      "fee": 35,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.nh.gov/corporations-0/forms-and-fees",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File Articles of Dissolution (Form 19) with Secretary of State ($35 fee)",
-        "File final New Hampshire state tax returns",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "New Hampshire uses Form 19 for corporation dissolution. Filing fee is $35."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "New Hampshire Department of Revenue Administration",
-    "taxAgencyUrl": "https://www.revenue.nh.gov",
-    "taxAgencyPhone": "(603) 230-5000",
-    "notes": "New Hampshire has no general income tax or sales tax. However, businesses subject to the Business Profits Tax (BPT) and Business Enterprise Tax (BET) must file final returns and close tax accounts with the Department of Revenue Administration."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "1-2 business days",
-    "expeditedFee": 25,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing; unknown creditors may be notified by publication",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Corporation continues for winding up purposes after dissolution filing",
-    "boardOrMemberApproval": "LLCs require majority vote of members. Corporations require board resolution and majority shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -86,39 +16,588 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución según el acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar el certificado de cancelación (Formulario FND-5) ante la Secretaría de Estado (tarifa de $35)",
-      "Presentar las declaraciones de impuestos finales del estado de New Hampshire",
-      "Cerrar todas las cuentas tributarias con el New Hampshire Department of Revenue Administration",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "llc_notes": "New Hampshire usa el formulario FND-5 para la cancelación de LLC. La tarifa de presentación es de $35, ya sea que se presente en línea, por correo o en persona.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar deudas",
-      "Presentar los artículos de disolución (Formulario 19) ante la Secretaría de Estado (tarifa de $35)",
-      "Presentar las declaraciones de impuestos finales del estado de New Hampshire",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "corp_notes": "New Hampshire usa el formulario 19 para la disolución de Corporaciones. La tarifa de presentación es de $35.",
-    "tax_notes": "New Hampshire no tiene impuesto general sobre la renta ni impuesto sobre las ventas. Sin embargo, los negocios sujetos al Impuesto sobre Ganancias Empresariales (BPT) y al Impuesto Empresarial (BET) deben presentar declaraciones finales y cerrar las cuentas tributarias con el Department of Revenue Administration.",
-    "employeeNotification": "Seguir la Ley WARN federal si hay 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; los acreedores desconocidos pueden ser notificados mediante publicación",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "La Corporación continúa vigente para efectos del proceso de liquidación después de presentar la disolución",
-    "boardOrMemberApproval": "Las LLC requieren voto mayoritario de los miembros. Las Corporaciones requieren resolución de la junta directiva y aprobación mayoritaria de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "ll",
+      "agency": "New Hampshire Department of State, Corporation Division",
+      "title": "Forms and Fees",
+      "url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies",
+      "retrievedAt": "2026-12-19T14:28:55+00:00",
+      "quote": "File Online",
+      "coversFields": [
+        "entities.llc.onlineFilingUrl",
+        "filingChannel",
+        "website"
+      ],
+      "snapshot": "state_ll.html",
+      "sha256": "186529a99531cdabde6b7bee5b131186c025f91fea8fae4746508a8bf4d7817e",
+      "httpStatus": 200
+    },
+    {
+      "id": "bus",
+      "agency": "New Hampshire Department of State, Corporation Division",
+      "title": "Forms and Fees",
+      "url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/domestic-and-foreign-corporation",
+      "retrievedAt": "2026-12-19T14:29:30+00:00",
+      "quote": "File Online",
+      "coversFields": [
+        "entities.corporation.onlineFilingUrl",
+        "filingChannel",
+        "website"
+      ],
+      "snapshot": "state_bus.html",
+      "sha256": "86a931bf7835f7bb26d92fddd7e2ecdfc6a1038d21f601fb4d7a8afeed1077d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "non",
+      "agency": "New Hampshire Department of State, Corporation Division",
+      "title": "Forms and Fees",
+      "url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/nonprofit-corporations-and-associations",
+      "retrievedAt": "2026-12-19T14:29:29+00:00",
+      "quote": "File Online",
+      "coversFields": [
+        "entities.nonprofit.onlineFilingUrl",
+        "filingChannel",
+        "website"
+      ],
+      "snapshot": "state_non.html",
+      "sha256": "0071eff81e1c33553cb586dc3ff82505bdfa747d9158516a192bd9686add4a4b",
+      "httpStatus": 200
+    },
+    {
+      "id": "faq",
+      "agency": "New Hampshire Department of State, Corporation Division",
+      "title": "Business FAQs",
+      "url": "https://www.sos.nh.gov/corporations-0/business-faqs",
+      "retrievedAt": "2026-12-19T14:28:56+00:00",
+      "quote": "Processing times will vary by filing type and time of year.",
+      "coversFields": [
+        "timeline.standardProcessingDays"
+      ],
+      "snapshot": "state_faq.html",
+      "sha256": "f357d09e2015a85a809d7441e51463ee0bf1bf209fb0ab1217680383b38a62c7",
+      "httpStatus": 200
+    },
+    {
+      "id": "votes",
+      "agency": "New Hampshire General Court",
+      "title": "LLC dissolution",
+      "url": "https://gc.nh.gov/rsa/html/XXVIII/304-C/304-C-129.htm",
+      "retrievedAt": "2026-12-19T14:30:24+00:00",
+      "quote": "Unless the operating agreement provides otherwise, a limited liability company shall be dissolved by majority vote of the members.",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_votes.html",
+      "sha256": "4a7ea3e1a0acfa0692269e7a69d289829582ccfbc875025d2ddb7b07ae2e1cd7",
+      "httpStatus": 200
+    },
+    {
+      "id": "distribution",
+      "agency": "New Hampshire General Court",
+      "title": "Corporate winding up",
+      "url": "https://gc.nh.gov/rsa/html/XXVII/293-A/293-A-1405.htm",
+      "retrievedAt": "2026-12-19T14:30:07+00:00",
+      "quote": "the corporation shall first obtain a certificate of dissolution from the department of revenue administration",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_distribution.html",
+      "sha256": "228d78d316db64e19f96b64d8bbabf7723c45ae33969a251721a89b508fe34db",
+      "httpStatus": 200
+    },
+    {
+      "id": "dom",
+      "agency": "New Hampshire Department of State, Corporation Division",
+      "title": "Certificate of Cancellation",
+      "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/documents/2023-12/form_llc-7_-09-2015.pdf",
+      "retrievedAt": "2026-12-19T14:29:28+00:00",
+      "quote": "Filing fee: $35.00",
+      "coversFields": [
+        "entities.llc.formUrl",
+        "entities.llc.formName",
+        "entities.llc.formNumber",
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.steps",
+        "entities.llc.notes",
+        "entities.llc.fieldTraps",
+        "entities.llc.taxGate.type",
+        "entities.llc.onlineFiling"
+      ],
+      "snapshot": "state_dom.pdf",
+      "sha256": "d52cf829b586cd86663ccb89a6408a235b4ee8eb6e2a48769779826ecdc0ed1b",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "New Hampshire Department of State, Corporation Division",
+      "title": "Articles of Dissolution",
+      "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/documents/2023-11/form_19_-04-2016.pdf",
+      "retrievedAt": "2026-12-19T14:28:51+00:00",
+      "quote": "Filing fee: $35.00",
+      "coversFields": [
+        "entities.corporation.formUrl",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.steps",
+        "entities.corporation.notes",
+        "entities.corporation.fieldTraps",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.onlineFiling"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "c25014a52ca195a0d65f93ab59171070848b60bd01c07c640efbded7e808771a",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "New Hampshire Department of State, Corporation Division",
+      "title": "Statement of Dissolution",
+      "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/documents/2023-12/form_np-5_-09-2015.pdf",
+      "retrievedAt": "2026-12-19T14:28:52+00:00",
+      "quote": "No filing fee.",
+      "coversFields": [
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.steps",
+        "entities.nonprofit.notes",
+        "entities.nonprofit.fieldTraps",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.onlineFiling"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "5b415e0b8ed943f5532512d92e634539f5192886b917520a22818fb74c1717d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "fo",
+      "agency": "New Hampshire Department of State, Corporation Division",
+      "title": "Application for Certificate of Cancellation",
+      "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/documents/2023-11/form_fllc-3_-09-2015.pdf",
+      "retrievedAt": "2026-12-19T14:29:28+00:00",
+      "quote": "Filing fee: $35.00",
+      "coversFields": [
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.steps",
+        "entities.foreignEntity.notes",
+        "entities.foreignEntity.fieldTraps",
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.onlineFiling"
+      ],
+      "snapshot": "state_fo.pdf",
+      "sha256": "b353699b0168c8de95cc19087befa16881577e90b1f99393c01c5cadad472fdd",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "New Hampshire Department of Revenue Administration",
+      "title": "Certification statements",
+      "url": "https://www.revenue.nh.gov/licenses-certifications/certificate-statements-withdrawal-dissolution-and-good-standing",
+      "retrievedAt": "2026-12-19T14:28:52+00:00",
+      "quote": "Certificate Statements of Withdrawal, Dissolution, and Good Standing",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "tax.notes"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "26b273502f8dd961c45ad3a2a39ae6ee11eac4a15246ebfb8b1f9f96c06aa4ff",
+      "httpStatus": 200
+    },
+    {
+      "id": "au",
+      "agency": "New Hampshire Department of Revenue Administration",
+      "title": "AU-22 instructions",
+      "url": "https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/au-22-instructions.pdf",
+      "retrievedAt": "2026-12-19T14:28:54+00:00",
+      "quote": "A completed Form AU-22 and the $30.00 fee should be filed at least 60 days prior to application",
+      "coversFields": [
+        "stateTraps.0.amount",
+        "stateTraps.0.deadline",
+        "entities.llc.taxGate.form",
+        "entities.corporation.taxGate.form",
+        "entities.foreignEntity.taxGate.form"
+      ],
+      "snapshot": "state_au.pdf",
+      "sha256": "bbda065a5f81aae47354add37d1194816108c023a0a30bca074c457e15adf1ac",
+      "httpStatus": 200
+    },
+    {
+      "id": "returns",
+      "agency": "New Hampshire Department of Revenue Administration",
+      "title": "Final returns",
+      "url": "https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/au-22-instructions.pdf",
+      "retrievedAt": "2026-12-19T14:28:54+00:00",
+      "quote": "attach a final NH Business Enterprise and/or Business Profits Tax return",
+      "coversFields": [
+        "taxAccounts.incomeFranchise",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "state_au.pdf",
+      "sha256": "bbda065a5f81aae47354add37d1194816108c023a0a30bca074c457e15adf1ac",
+      "httpStatus": 200
+    },
+    {
+      "id": "gate",
+      "agency": "New Hampshire Department of Revenue Administration",
+      "title": "Certification requirements",
+      "url": "https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/au-22-instructions.pdf",
+      "retrievedAt": "2026-12-19T14:28:54+00:00",
+      "quote": "Businesses are required to obtain a Certificate/Statement from the NH Department of Revenue Administration",
+      "coversFields": [
+        "entities.llc.taxGate.type",
+        "entities.corporation.taxGate.type",
+        "entities.foreignEntity.taxGate.type"
+      ],
+      "snapshot": "state_au.pdf",
+      "sha256": "bbda065a5f81aae47354add37d1194816108c023a0a30bca074c457e15adf1ac",
+      "httpStatus": 200
+    },
+    {
+      "id": "llchandling",
+      "agency": "New Hampshire Department of State, Corporation Division",
+      "title": "Forms and Fees",
+      "url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies",
+      "retrievedAt": "2026-12-19T14:28:55+00:00",
+      "quote": "all fees received electronically by the State of New Hampshire will be charged an additional $2.00 handling charge.",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_ll.html",
+      "sha256": "186529a99531cdabde6b7bee5b131186c025f91fea8fae4746508a8bf4d7817e",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporationhandling",
+      "agency": "New Hampshire Department of State, Corporation Division",
+      "title": "Forms and Fees",
+      "url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/domestic-and-foreign-corporation",
+      "retrievedAt": "2026-12-19T14:29:30+00:00",
+      "quote": "all fees received electronically by the State of New Hampshire will be charged an additional $2.00 handling charge.",
+      "coversFields": [
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_bus.html",
+      "sha256": "86a931bf7835f7bb26d92fddd7e2ecdfc6a1038d21f601fb4d7a8afeed1077d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntityhandling",
+      "agency": "New Hampshire Department of State, Corporation Division",
+      "title": "Forms and Fees",
+      "url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies",
+      "retrievedAt": "2026-12-19T14:28:55+00:00",
+      "quote": "all fees received electronically by the State of New Hampshire will be charged an additional $2.00 handling charge.",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_ll.html",
+      "sha256": "186529a99531cdabde6b7bee5b131186c025f91fea8fae4746508a8bf4d7817e",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "New Hampshire Department of State, Corporation Division",
+      "title": "Business FAQs",
+      "url": "https://www.sos.nh.gov/corporations-0/business-faqs",
+      "retrievedAt": "2026-12-19T14:28:56+00:00",
+      "quote": "call our Corporate Information Line at 603-271-3246",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_faq.html",
+      "sha256": "f357d09e2015a85a809d7441e51463ee0bf1bf209fb0ab1217680383b38a62c7",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "New Hampshire Department of State, Corporation Division",
+  "agencyAbbr": "SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies",
+  "phone": "603-271-3246",
+  "onlinePortal": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies",
+  "officialHosts": [
+    "gc.nh.gov",
+    "www.revenue.nh.gov",
+    "www.sos.nh.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Certificate of Cancellation",
+      "formNumber": "LLC-7",
+      "formUrl": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/documents/2023-12/form_llc-7_-09-2015.pdf",
+      "fee": {
+        "amount": 35,
+        "basis": "State filing only, excluding the revenue request",
+        "sourceId": "dom"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "New Hampshire Department of Revenue Administration",
+        "form": "Certificate of Dissolution",
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies",
+      "steps": [
+        "Unless the agreement changes the rule, document a majority member vote in writing with its effective date.",
+        "Obtain the DRA dissolution certificate before member or manager distributions. Provide for creditors first.",
+        "State the cancellation reason and submit through the LLC index or by mail."
+      ],
+      "notes": "A manager signs if there is one, otherwise a member signs. Check fiduciary exceptions. Electronic payment of the state filing fee adds $2.",
+      "fieldTraps": [
+        "A manager signs if there is one, otherwise a member signs. Check fiduciary exceptions."
+      ],
+      "sourceIds": [
+        "dom",
+        "votes",
+        "ll",
+        "gate",
+        "au",
+        "llchandling"
+      ]
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "Form 19",
+      "formUrl": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/documents/2023-11/form_19_-04-2016.pdf",
+      "fee": {
+        "amount": 35,
+        "basis": "State filing only, excluding the revenue request",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "New Hampshire Department of Revenue Administration",
+        "form": "Certificate of Dissolution",
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.nh.gov/corporations-0/forms-and-fees/domestic-and-foreign-corporation",
+      "steps": [
+        "Document director and shareholder approval for this route. Obtain DRA certification before shareholder distributions.",
+        "Pay debts and distribute remaining assets. Mail a copy of the articles to DRA and enter the mailing date.",
+        "Submit the signed articles from the corporation index or by mail."
+      ],
+      "notes": "The incorporator route has separate eligibility boxes. Electronic payment of the state filing fee adds $2.",
+      "fieldTraps": [
+        "The incorporator route has separate eligibility boxes."
+      ],
+      "sourceIds": [
+        "corp",
+        "distribution",
+        "bus",
+        "gate",
+        "au",
+        "corporationhandling"
+      ]
+    },
+    "nonprofit": {
+      "formName": "Statement of Dissolution",
+      "formNumber": "NP-5",
+      "formUrl": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/documents/2023-12/form_np-5_-09-2015.pdf",
+      "fee": {
+        "amount": 0,
+        "basis": "Standard filing without optional services",
+        "sourceId": "np"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "New Hampshire Department of Revenue Administration",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.nh.gov/corporations-0/forms-and-fees/nonprofit-corporations-and-associations",
+      "steps": [
+        "Record a two-thirds vote of all members or stockholders for a nonchurch nonprofit.",
+        "Copy the vote and explain asset distribution and debt payment. Obtain the treasurer’s signature and signatures from a majority of directors or trustees.",
+        "Submit from the nonprofit index or by mail."
+      ],
+      "notes": "Churches must state that all eligible members voted for dissolution.",
+      "fieldTraps": [
+        "Churches must state that all eligible members voted for dissolution."
+      ],
+      "sourceIds": [
+        "np",
+        "non"
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Application for Certificate of Cancellation of Registration of Foreign Limited Liability Company",
+      "formNumber": "FLLC-3",
+      "formUrl": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/documents/2023-11/form_fllc-3_-09-2015.pdf",
+      "fee": {
+        "amount": 35,
+        "basis": "State filing only, excluding the revenue request",
+        "sourceId": "fo"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "New Hampshire Department of Revenue Administration",
+        "form": "Statement for Withdrawal",
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies",
+      "steps": [
+        "Stop doing business in New Hampshire and obtain the DRA Statement for Withdrawal.",
+        "Use a signer authorized under formation law. Mail the signed application with the original tax document to the Corporation Division."
+      ],
+      "notes": "Only the registration ends. The online index also lists this filing. Confirm original delivery if using it. Electronic payment of the state filing fee adds $2.",
+      "fieldTraps": [
+        "Only the registration ends. The online index also lists this filing. Confirm original delivery if using it."
+      ],
+      "sourceIds": [
+        "fo",
+        "ll",
+        "gate",
+        "au",
+        "foreignEntityhandling"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "New Hampshire Department of Revenue Administration",
+    "taxAgencyUrl": "https://www.revenue.nh.gov/licenses-certifications/certificate-statements-withdrawal-dissolution-and-good-standing",
+    "taxAgencyPhone": null,
+    "clearanceRequired": true,
+    "finalReturnRequired": null,
+    "notes": "Domestic business corporations and LLCs request dissolution certification. Foreign LLCs request a withdrawal statement."
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current processing dates in the announcements. Timing varies by filing and season.",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Attach any outstanding final Business Enterprise and Business Profits returns with federal pages. If no state filing is required, provide the federal return covering the last business day. Document noncash asset disposition for either route. For dissolution include applicable board minutes, liquidation plan and corporate Form 966. For withdrawal include Form 966 if a liquidation plan was adopted.",
+    "salesTax": "Check applicable Meals and Rentals license details on AU-22.",
+    "payrollWithholding": "Check payroll obligations separately.",
+    "unemploymentSUTA": "Confirm employer account status separately.",
+    "sourceIds": [
+      "tax",
+      "au",
+      "returns"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "filing",
+      "title": "Separate DRA request",
+      "description": "AU-22 requests the tax document for business corporations and LLCs. The request fee is separate from the filing fee.",
+      "deadline": "Apply at least 60 days before filing",
+      "amount": 30,
+      "sourceIds": [
+        "au",
+        "gate"
+      ],
+      "formula": null,
+      "inputs": []
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "New Hampshire Department of State, Corporation Division",
+    "standardProcessingDays": "Consulta las fechas de trámite en los anuncios. El plazo depende del trámite y la temporada.",
+    "expedite": [],
+    "taxAccounts": {
+      "incomeFranchise": "Adjunta declaraciones finales pendientes de Business Enterprise y Business Profits con las páginas federales. Si no debes declarar en el estado, aporta la declaración federal que cubra el último día de actividad. En ambas vías documenta el destino de bienes no monetarios. Para disolución incluye actas de la junta si corresponden, plan de liquidación y Form 966 para sociedades. Para retiro incluye Form 966 si se adoptó un plan de liquidación.",
+      "salesTax": "Revisa en AU-22 la licencia de Meals and Rentals si corresponde.",
+      "payrollWithholding": "Revisa las obligaciones de nómina por separado.",
+      "unemploymentSUTA": "Confirma por separado el estado de la cuenta patronal.",
+      "sourceIds": [
+        "tax",
+        "au",
+        "returns"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "filing",
+        "title": "Solicitud separada ante DRA",
+        "description": "AU-22 solicita el documento fiscal para sociedades mercantiles y LLC. La tarifa de solicitud es independiente de la de presentación.",
+        "deadline": "Solicita al menos 60 días antes de presentar",
+        "amount": 30,
+        "sourceIds": [
+          "au",
+          "gate"
+        ],
+        "formula": null,
+        "inputs": []
+      }
+    ],
+    "llc_steps": [
+      "Salvo pacto distinto, documenta por escrito el voto mayoritario de socios y su fecha de efecto.",
+      "Obtén el certificado de disolución de DRA antes de distribuir a socios o administradores. Cubre primero a los acreedores.",
+      "Indica el motivo de cancelación y presenta desde el índice de LLC o por correo."
+    ],
+    "llc_notes": "Firma un administrador si lo hay. En su ausencia firma un socio. Revisa las excepciones fiduciarias. El pago electrónico de la tarifa estatal de presentación añade $2.",
+    "llc_fieldTraps": [
+      "Firma un administrador si lo hay. En su ausencia firma un socio. Revisa las excepciones fiduciarias."
+    ],
+    "llc_feeBasis": "Solo presentación estatal, sin la solicitud fiscal",
+    "corp_steps": [
+      "Documenta la aprobación de directores y accionistas para esta vía. Obtén la certificación de DRA antes de distribuir a los accionistas.",
+      "Paga las deudas y distribuye los activos restantes. Envía copia de los artículos por correo a DRA y anota la fecha de envío.",
+      "Presenta los artículos firmados desde el índice de sociedades o por correo."
+    ],
+    "corp_notes": "La vía de los fundadores tiene casillas de elegibilidad propias. El pago electrónico de la tarifa estatal de presentación añade $2.",
+    "corp_fieldTraps": [
+      "La vía de los fundadores tiene casillas de elegibilidad propias."
+    ],
+    "corp_feeBasis": "Solo presentación estatal, sin la solicitud fiscal",
+    "nonprofit_steps": [
+      "Registra el voto de dos tercios de todos los miembros o accionistas si la entidad no es una iglesia.",
+      "Copia el acuerdo y explica la distribución de bienes y el pago de deudas. Recaba la firma del tesorero y las de la mayoría de directores o fiduciarios.",
+      "Presenta desde el índice de entidades sin fines de lucro o por correo."
+    ],
+    "nonprofit_notes": "Las iglesias deben declarar que todos los miembros con voto aprobaron la disolución.",
+    "nonprofit_fieldTraps": [
+      "Las iglesias deben declarar que todos los miembros con voto aprobaron la disolución."
+    ],
+    "nonprofit_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "foreignEntity_steps": [
+      "Deja de operar en New Hampshire y obtén de DRA el Statement for Withdrawal.",
+      "Usa un firmante autorizado por la ley de constitución. Envía la solicitud firmada y el documento fiscal original por correo a la Corporation Division."
+    ],
+    "foreignEntity_notes": "Solo termina la inscripción. El índice también ofrece el trámite en línea. Confirma cómo entregar el original si usas esa vía. El pago electrónico de la tarifa estatal de presentación añade $2.",
+    "foreignEntity_fieldTraps": [
+      "Solo termina la inscripción. El índice también ofrece el trámite en línea. Confirma cómo entregar el original si usas esa vía."
+    ],
+    "foreignEntity_feeBasis": "Solo presentación estatal, sin la solicitud fiscal",
+    "tax_notes": "Las sociedades mercantiles y LLC locales solicitan certificación de disolución. Las LLC extranjeras solicitan una declaración de retiro."
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

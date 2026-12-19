@@ -1,38 +1,74 @@
 ---
 import type { StateView } from '../lib/data/state-view';
 import { money } from '../lib/data/money';
+import FilingLinks from './FilingLinks.astro';
 
 interface Props { state: StateView }
 const { state } = Astro.props;
 const es = state.locale === 'es';
-const { llc, corporation } = state.filings!;
+const { llc, corporation, nonprofit, foreignEntity } = state.filings!;
 const forms = [llc, corporation].filter(form => form.shortFormUrl && form.shortFormFee);
 const clearance = corporation.taxGate.formUrl;
+const otherFilings = [
+  { label: es ? 'Corporación sin fines de lucro' : 'Nonprofit corporation', filing: nonprofit },
+  { label: es ? 'Retiro de otra jurisdicción' : 'Withdrawal of a foreign entity', filing: foreignEntity },
+];
+const accounts = state.taxAccounts!;
+const sources = state.sources.filter((source, index, all) =>
+  all.findIndex(item => item.url === source.url && item.agency === source.agency) === index);
 ---
 
 <section class="mb-8 space-y-4 rounded-xl border border-slate-200 bg-white p-6 text-sm text-slate-700">
   <h2 class="text-xl font-bold text-slate-900">{es ? 'Antes de presentar' : 'Before you file'}</h2>
   {state.stateTraps.map(item => (
     <div>
-      <h3 class="font-semibold">{item.title}</h3>
-      <p>{item.description} {item.deadline && <strong>{item.deadline}.</strong>}</p>
+      <h3 class="font-semibold">{item.title}
+        {item.amount != null && !(item.title + item.description).includes('$') && <> · {money(item.amount, state.locale)}</>}
+      </h3>
+      <p>{item.description} {item.deadline && <strong>{item.deadline}</strong>}</p>
     </div>
   ))}
-  <ul class="list-disc space-y-1 pl-5">
-    {state.expedite.map(tier => <li>{tier.tier} · +{money(tier.fee, state.locale)} · {tier.turnaround}</li>)}
-  </ul>
+  {state.expedite.length > 0 && <div>
+    <h3 class="font-semibold">{es ? 'Tramitación acelerada opcional' : 'Optional expedited service'}</h3>
+    <ul class="list-disc space-y-1 pl-5">
+      {state.expedite.map(tier => <li>{tier.tier} · {tier.fee != null && '+'}{money(tier.fee, state.locale)} · {tier.turnaround}</li>)}
+    </ul>
+  </div>}
   {forms.map(form => (
     <p>
       <a class="text-red-700 underline" href={form.shortFormUrl}>
         {form === llc ? 'LLC' : es ? 'Sociedad anónima' : 'Corporation'}
         {es ? ' · Formulario corto' : ' · Short form'} ({money(form.shortFormFee!.amount, state.locale)})
       </a>
-      {form === corporation && (es
-        ? ' Solo si cesó la actividad, no quedan activos, siempre correspondió el impuesto mínimo y se han pagado los impuestos y cargos hasta fin de año.'
-        : ' Only for a corporation with no assets or ongoing business that always qualified for minimum franchise tax and has paid taxes and fees through year-end.')}
+      {form.fieldTraps.map(text => <> {text}</>)}
     </p>
   ))}
   {clearance && <a class="block text-red-700 underline" href={clearance}>{corporation.taxGate.form}</a>}
+  {otherFilings.map(({ label, filing }) => (
+    <details class="border-t border-slate-200 pt-3">
+      <summary class="cursor-pointer font-semibold">{label} · {money(filing.fee.amount, state.locale)}</summary>
+      <h3 class="mb-1 mt-3 font-medium">{filing.formName}</h3>
+      <FilingLinks filing={filing} locale={state.locale} />
+      <ol class="mt-3 list-decimal space-y-2 pl-5">
+        {filing.steps.map(step => <li>{step}</li>)}
+      </ol>
+      {filing.notes && <p class="mt-3">{filing.notes}</p>}
+    </details>
+  ))}
+  <details class="border-t border-slate-200 pt-3">
+    <summary class="cursor-pointer font-semibold">{es ? 'Cuentas fiscales y de empleo' : 'Tax and employment accounts'}</summary>
+    <ul class="mt-3 list-disc space-y-2 pl-5">
+      {[accounts.incomeFranchise, accounts.salesTax, accounts.payrollWithholding, accounts.unemploymentSUTA].map(text => <li>{text}</li>)}
+    </ul>
+  </details>
+  <details class="border-t border-slate-200 pt-3">
+    <summary class="cursor-pointer font-semibold">{es ? 'Fuentes oficiales' : 'Official sources'}</summary>
+    <ul class="mt-3 space-y-2">
+      {sources.map(source => (
+        <li>{source.agency} · <a href={source.url} class="break-words text-red-700 underline">{source.title}</a></li>
+      ))}
+    </ul>
+  </details>
   <a class="block font-semibold text-red-700 underline" href={`${es ? '/es' : ''}/print/${state.slug}/`}>
     {es ? 'Lista para imprimir' : 'Printable checklist'}
   </a>

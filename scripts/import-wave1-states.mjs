@@ -12,9 +12,10 @@ process.chdir(fileURLToPath(new URL('../', import.meta.url)));
 const args = process.argv.slice(2);
 const write = args.includes('--write');
 const wave = resolve('var/research/wave1');
-const allowed = ['DE', 'CA', 'TX', 'NY', 'FL', 'IL', 'NJ', 'WA', 'GA', 'WY'];
+// Keep the original batch as the default. Later batches must be named explicitly.
+const firstWave = ['DE', 'CA', 'TX', 'NY', 'FL', 'IL', 'NJ', 'WA', 'GA', 'WY'];
 const requested = args.filter(x => x !== '--write' && x !== '--dry-run');
-const codes = requested.length ? [...new Set(requested)] : allowed;
+const codes = requested.length ? [...new Set(requested)] : firstWave;
 assert.ok(!write || !args.includes('--dry-run'), 'Conflicting import options');
 const load = path => JSON.parse(readFileSync(path, 'utf8'));
 const index = 'data/states/index.json';
@@ -23,7 +24,7 @@ const outputs = new Map();
 let failures = 0;
 for (const code of codes) {
   try {
-    assert.ok(allowed.includes(code), 'Not a Wave 1 state');
+    assert.ok(/^[A-Z]{2}$/.test(code) && Object.hasOwn(registry, code), 'Unknown state code');
     const dir = join(wave, code);
     const original = readFileSync(join(dir, 'packet.json'));
     let packet = JSON.parse(original);

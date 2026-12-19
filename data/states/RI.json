@@ -1,83 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "RI",
   "name": "Rhode Island",
   "slug": "rhode-island",
-  "agency": "Rhode Island Secretary of State, Business Services Division",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.ri.gov/divisions/business-services",
-  "onlinePortal": "https://business.sos.ri.gov/",
-  "phone": "(401) 222-3040",
-  "address": "148 W. River Street, Providence, RI 02904-2615",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Articles of Dissolution",
-      "formNumber": "Form 404",
-      "formUrl": "https://docs.sos.ri.gov/documents/BusinessServices/404-articles-of-dissolution.pdf",
-      "fee": 50,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://business.sos.ri.gov/",
-      "steps": [
-        "Vote to dissolve according to your operating agreement or by majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "Notify all known creditors in writing",
-        "File final tax returns with the RI Division of Taxation",
-        "Obtain a Letter of Good Standing from the RI Division of Taxation ($50 fee)",
-        "File Articles of Dissolution (Form 404) with the Secretary of State ($50 fee)",
-        "Include the Letter of Good Standing with your dissolution filing",
-        "Cancel any business licenses, permits, and trade names"
-      ],
-      "notes": "Rhode Island requires a Letter of Good Standing from the Division of Taxation before dissolution can be processed. The letter confirms all tax obligations are current. Allow several weeks for the Division of Taxation to process the request."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution",
-      "formNumber": "Form 404",
-      "formUrl": "https://docs.sos.ri.gov/documents/BusinessServices/404-articles-of-dissolution.pdf",
-      "fee": 50,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://business.sos.ri.gov/",
-      "steps": [
-        "Board of directors adopts a resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Notify all known creditors and claimants in writing",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final tax returns with the RI Division of Taxation",
-        "Obtain a Letter of Good Standing from the RI Division of Taxation ($50 fee)",
-        "File Articles of Dissolution (Form 404) with the Secretary of State ($50 fee)",
-        "Include the Letter of Good Standing with your dissolution filing",
-        "Cancel all business licenses and permits"
-      ],
-      "notes": "Corporations use the same Form 404 as LLCs. A Letter of Good Standing from the Division of Taxation is required. In-person filings submitted before 4 PM are processed the same day."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Rhode Island Division of Taxation",
-    "taxAgencyUrl": "https://tax.ri.gov/",
-    "taxAgencyPhone": "(401) 574-8829",
-    "notes": "A Letter of Good Standing (LOGS) from the Division of Taxation is required before dissolution. Submit the LOGS request form with a $50 fee to: Letter of Good Standing, Compliance & Collections, Rhode Island Division of Taxation, One Capitol Hill, Providence, RI 02908. Processing takes several weeks depending on taxpayer history. Contact (401) 574-8941 or Tax.Collections@tax.ri.gov for LOGS-specific questions."
-  },
-  "timeline": {
-    "standardProcessingDays": "7-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "Same day (in-person before 4 PM)",
-    "expeditedFee": 0,
-    "waitingPeriods": "Letter of Good Standing from Division of Taxation can take several weeks to obtain"
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must comply with federal WARN Act for layoffs of 100+ employees. Provide final paychecks by next regular payday.",
-    "creditorNotification": "Must notify all known creditors and claimants in writing with a deadline to submit claims",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete and all pending matters are resolved",
-    "windingUpPeriod": "Entity continues to exist for purposes of winding up after dissolution per RI General Laws 7-16-47",
-    "boardOrMemberApproval": "LLCs require member vote per operating agreement. Corporations require board resolution and shareholder majority approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -91,45 +16,556 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver según su Acuerdo Operativo o por voto mayoritario de los miembros",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Notificar por escrito a todos los acreedores conocidos",
-      "Presentar las declaraciones de impuestos finales ante el RI Division of Taxation",
-      "Obtener una Carta de Buena Posición del RI Division of Taxation (tarifa de $50)",
-      "Presentar los artículos de disolución (Formulario 404) ante la Secretaría de Estado (tarifa de presentación de $50)",
-      "Incluya la Carta de Buena Posición con su Presentación de disolución",
-      "Cancelar cualquier licencia comercial, permiso y nombre comercial"
-    ],
-    "llc_notes": "Rhode Island requiere una Carta de Buena Posición del Division of Taxation antes de que se pueda procesar la disolución. La carta confirma que todas las obligaciones fiscales están al día. Permita varias semanas para que el Division of Taxation procese la solicitud.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución que recomienda la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Notificar por escrito a todos los acreedores y reclamantes conocidos",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Presentar las declaraciones de impuestos finales ante el RI Division of Taxation",
-      "Obtener una Carta de Buena Posición del RI Division of Taxation (tarifa de $50)",
-      "Presentar los artículos de disolución (Formulario 404) ante la Secretaría de Estado (tarifa de presentación de $50)",
-      "Incluya la Carta de Buena Posición con su Presentación de disolución",
-      "Cancelar todas las licencias y permisos comerciales"
-    ],
-    "corp_notes": "Las Corporaciones utilizan el mismo Formulario 404 que las LLC. Se requiere una Carta de Buena Posición del Division of Taxation. Las presentaciones en persona realizadas antes de las 4 PM se procesan el mismo día.",
-    "tax_notes": "Se requiere una Carta de Buena Posición (LOGS, por sus siglas en inglés) del Division of Taxation antes de la disolución. Presente el formulario de solicitud de LOGS con una tarifa de $50 a: Letter of Good Standing, Compliance & Collections, Rhode Island Division of Taxation, One Capitol Hill, Providence, RI 02908. El procesamiento toma varias semanas dependiendo del historial del contribuyente. Comuníquese al (401) 574-8941 o a Tax.Collections@tax.ri.gov para preguntas específicas sobre la LOGS.",
-    "timeline_waitingPeriods": "La Carta de Buena Posición del Division of Taxation puede tardar varias semanas en obtenerse",
-    "employeeNotification": "Debe cumplir con la ley federal WARN Act para despidos masivos de 100 o más empleados. Entregue los cheques finales en la próxima fecha regular de pago.",
-    "creditorNotification": "Debe notificar por escrito a todos los acreedores y reclamantes conocidos con un plazo para presentar reclamaciones",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa y todos los asuntos pendientes sean resueltos",
-    "windingUpPeriod": "La entidad continúa existiendo para los propósitos del proceso de liquidación después de la disolución conforme a RI General Laws 7-16-47",
-    "boardOrMemberApproval": "Las LLC requieren el voto de los miembros según el acuerdo operativo. Las Corporaciones requieren resolución de la junta directiva y aprobación por voto mayoritario de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "closing",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Close your Rhode Island business",
+      "url": "https://www.sos.ri.gov/divisions/business-services/ri-business/close-your-rhode-island-business",
+      "retrievedAt": "2026-12-19T14:25:39+00:00",
+      "quote": "A final RI tax return must be filed through the date of dissolution",
+      "coversFields": [
+        "website",
+        "onlinePortal",
+        "filingChannel",
+        "tax.finalReturnRequired",
+        "taxAccounts.incomeFranchise",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_rit.html",
+      "sha256": "6ed62d8756f563d259f2ef531e39a355ed774b8d77023a280a09ad31c79c9b72",
+      "httpStatus": 200
+    },
+    {
+      "id": "short",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Tax period at dissolution",
+      "url": "https://www.sos.ri.gov/divisions/business-services/ri-business/close-your-rhode-island-business",
+      "retrievedAt": "2026-12-19T14:25:39+00:00",
+      "quote": "you may be responsible for a short year return",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_rit.html",
+      "sha256": "6ed62d8756f563d259f2ef531e39a355ed774b8d77023a280a09ad31c79c9b72",
+      "httpStatus": 200
+    },
+    {
+      "id": "accounts",
+      "agency": "Rhode Island Division of Taxation",
+      "title": "RI-2625 account cancellation",
+      "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2023-08/RI-2625_082023_b_1.pdf",
+      "retrievedAt": "2026-12-19T14:26:12+00:00",
+      "quote": "Record to be canceled (check all that apply)",
+      "coversFields": [
+        "tax.notes",
+        "tax.taxAgencyUrl",
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_ria.pdf",
+      "sha256": "6c028401c22b29a908c9c5049e7f5ebf8ed6f829cd70644b34905e70a56257e7",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Rhode Island Division of Taxation",
+      "title": "Employer Tax Help",
+      "url": "https://tax.ri.gov/about-us/contact-us",
+      "retrievedAt": "2026-12-19T14:26:50+00:00",
+      "quote": "Employer Taxes (Unemployment or TDI ONLY, not Withholding)",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_riu.html",
+      "sha256": "be7cbef9c79ad02a0243c23b3334b0ac83bcbde4a4b5cfecab5fcfad435aa9a6",
+      "httpStatus": 200
+    },
+    {
+      "id": "llctax",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "LLC certification",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/404-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:25:37+00:00",
+      "quote": "The limited liability company certifies that it has no outstanding tax obligations.",
+      "coversFields": [
+        "entities.llc.taxGate.type",
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_ril.pdf",
+      "sha256": "805e8938eafebd254d4282933204ab6d4c6f35ecbaf2194d2422d290b25925fc",
+      "httpStatus": 200
+    },
+    {
+      "id": "ctax",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Corporation tax certification",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/111-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:25:37+00:00",
+      "quote": "The corporation certifies that it has no outstanding tax",
+      "coversFields": [
+        "entities.corporation.taxGate.type"
+      ],
+      "snapshot": "state_ric.pdf",
+      "sha256": "435c78fe44fb8df5bacf19451736da7cafcf8f329dc477c5d3bea7ee033a7417",
+      "httpStatus": 200
+    },
+    {
+      "id": "ftax",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Withdrawal tax certification",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/154-certificate-of-withdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:25:37+00:00",
+      "quote": "The corporation certifies that it has no outstanding tax obligations.",
+      "coversFields": [
+        "entities.foreignEntity.taxGate.type"
+      ],
+      "snapshot": "state_rif.pdf",
+      "sha256": "a903a104207f7a7dc7ae13397daad5cb82c653e1b955c0f3e57c5301979f3667",
+      "httpStatus": 200
+    },
+    {
+      "id": "suits",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Pending litigation",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/203-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:25:38+00:00",
+      "quote": "You may not file this form if there are suits",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_rin.pdf",
+      "sha256": "86d9600094929045f3144565b79f53895e5937b55fdcf48fc3881dae300a3fb1",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcfee",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Articles of Dissolution — Domestic LLC",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/404-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:25:37+00:00",
+      "quote": "Filing Fee: $50.00",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.formUrl",
+        "entities.llc.formName",
+        "entities.llc.formNumber"
+      ],
+      "snapshot": "state_ril.pdf",
+      "sha256": "805e8938eafebd254d4282933204ab6d4c6f35ecbaf2194d2422d290b25925fc",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpfee",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Articles of Dissolution — Domestic business corporation",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/111-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:25:37+00:00",
+      "quote": "Filing Fee: $50.00",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.formUrl",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber"
+      ],
+      "snapshot": "state_ric.pdf",
+      "sha256": "435c78fe44fb8df5bacf19451736da7cafcf8f329dc477c5d3bea7ee033a7417",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitfee",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Articles of Dissolution — Domestic nonprofit corporation",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/203-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:25:38+00:00",
+      "quote": "Filing Fee: $10.00",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber"
+      ],
+      "snapshot": "state_rin.pdf",
+      "sha256": "86d9600094929045f3144565b79f53895e5937b55fdcf48fc3881dae300a3fb1",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntityfee",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Application for Certificate of Withdrawal — Foreign business corporation",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/154-certificate-of-withdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:25:37+00:00",
+      "quote": "Filing Fee: $50.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber"
+      ],
+      "snapshot": "state_rif.pdf",
+      "sha256": "a903a104207f7a7dc7ae13397daad5cb82c653e1b955c0f3e57c5301979f3667",
+      "httpStatus": 200
+    },
+    {
+      "id": "bankruptcy",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Corporation tax certification",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/111-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:25:37+00:00",
+      "quote": "All debts of the corporation must be paid and/or\nbankruptcy proceedings must be complete",
+      "coversFields": [
+        "entities.corporation.steps.2"
+      ],
+      "snapshot": "state_ric.pdf",
+      "sha256": "435c78fe44fb8df5bacf19451736da7cafcf8f329dc477c5d3bea7ee033a7417",
+      "httpStatus": 200
+    },
+    {
+      "id": "lawsuit",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Corporation tax certification",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/111-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:25:37+00:00",
+      "quote": "There may not be any legal suits pending against the\nentity when you file this form.",
+      "coversFields": [
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_ric.pdf",
+      "sha256": "435c78fe44fb8df5bacf19451736da7cafcf8f329dc477c5d3bea7ee033a7417",
+      "httpStatus": 200
+    },
+    {
+      "id": "provision",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Corporation tax certification",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/111-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:25:37+00:00",
+      "quote": "There are no suits pending against the corporation in any\ncourt, or that adequate provision has been made",
+      "coversFields": [
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_ric.pdf",
+      "sha256": "435c78fe44fb8df5bacf19451736da7cafcf8f329dc477c5d3bea7ee033a7417",
+      "httpStatus": 200
+    },
+    {
+      "id": "suitreserve",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Pending litigation",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/203-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:25:38+00:00",
+      "quote": "which adequate provision has not been made for the satisfaction of any judgment, order or decree",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_rin.pdf",
+      "sha256": "86d9600094929045f3144565b79f53895e5937b55fdcf48fc3881dae300a3fb1",
+      "httpStatus": 200
+    },
+    {
+      "id": "stopped",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Withdrawal tax certification",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/154-certificate-of-withdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:25:37+00:00",
+      "quote": "the entity is not\ntransacting business in this state and surrenders its",
+      "coversFields": [
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_rif.pdf",
+      "sha256": "a903a104207f7a7dc7ae13397daad5cb82c653e1b955c0f3e57c5301979f3667",
+      "httpStatus": 200
+    },
+    {
+      "id": "forward",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Withdrawal tax certification",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/154-certificate-of-withdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:25:37+00:00",
+      "quote": "The post office address to which the Department of State may mail a copy of any service of process",
+      "coversFields": [
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_rif.pdf",
+      "sha256": "a903a104207f7a7dc7ae13397daad5cb82c653e1b955c0f3e57c5301979f3667",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Rhode Island Department of State, Business Services Division",
+      "title": "Form 404 Articles of Dissolution — filing instructions",
+      "url": "https://docs.sos.ri.gov/documents/BusinessServices/404-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:25:37+00:00",
+      "quote": "Contact our\noffice at (401) 222-3040 for further information.",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_ril.pdf",
+      "sha256": "805e8938eafebd254d4282933204ab6d4c6f35ecbaf2194d2422d290b25925fc",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Rhode Island Department of State, Business Services Division",
+  "agencyAbbr": "RI DOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.sos.ri.gov/divisions/business-services/ri-business/close-your-rhode-island-business",
+  "phone": "(401) 222-3040",
+  "onlinePortal": "https://www.sos.ri.gov/divisions/business-services/ri-business/close-your-rhode-island-business",
+  "officialHosts": [
+    "docs.sos.ri.gov",
+    "tax.ri.gov",
+    "www.sos.ri.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "404",
+      "formUrl": "https://docs.sos.ri.gov/documents/BusinessServices/404-articles-of-dissolution.pdf",
+      "fee": {
+        "amount": 50,
+        "basis": "Domestic LLC",
+        "sourceId": "llcfee"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Rhode Island Division of Taxation",
+        "form": "Tax certification on Form 404",
+        "typicalWait": null
+      },
+      "steps": [
+        "File the final state return and confirm tax standing.",
+        "Give the reason for dissolution and certify payment of fees and taxes."
+      ],
+      "notes": "Use the LLC identification number from the corporate database.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llcfee",
+        "llctax",
+        "closing"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.ri.gov/divisions/business-services/ri-business/close-your-rhode-island-business"
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "111",
+      "formUrl": "https://docs.sos.ri.gov/documents/BusinessServices/111-articles-of-dissolution.pdf",
+      "fee": {
+        "amount": 50,
+        "basis": "Domestic business corporation",
+        "sourceId": "corpfee"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Rhode Island Division of Taxation",
+        "form": "Tax certification on Form 111",
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm final tax filing and payment before submitting the articles.",
+        "Identify the authorization method and certify that taxes and fees are paid.",
+        "Before filing, settle all liabilities or complete applicable bankruptcy proceedings. Distribute remaining assets according to shareholder rights."
+      ],
+      "notes": "The instructions bar pending suits, but the certification mentions adequate provision for judgments. If a suit is pending, confirm eligibility with the Department of State before filing.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corpfee",
+        "ctax",
+        "closing",
+        "bankruptcy",
+        "lawsuit",
+        "provision"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sos.ri.gov/divisions/business-services/ri-business/close-your-rhode-island-business"
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "203",
+      "formUrl": "https://docs.sos.ri.gov/documents/BusinessServices/203-articles-of-dissolution.pdf",
+      "fee": {
+        "amount": 10,
+        "basis": "Domestic nonprofit corporation",
+        "sourceId": "nonprofitfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Rhode Island Division of Taxation",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Record how and when the resolution passed. Pay all debts and distribute remaining property.",
+        "Obtain signatures from the president or vice president and the secretary or assistant secretary."
+      ],
+      "notes": "The instructions bar pending suits, but the certification mentions adequate provision for judgments. If a suit is pending, confirm eligibility with the Department of State before filing.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "nonprofitfee",
+        "suits",
+        "suitreserve"
+      ],
+      "onlineFiling": false,
+      "onlineFilingUrl": null
+    },
+    "foreignEntity": {
+      "formName": "Application for Certificate of Withdrawal",
+      "formNumber": "154",
+      "formUrl": "https://docs.sos.ri.gov/documents/BusinessServices/154-certificate-of-withdrawal.pdf",
+      "fee": {
+        "amount": 50,
+        "basis": "Foreign business corporation",
+        "sourceId": "foreignEntityfee"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Rhode Island Division of Taxation",
+        "form": "Tax certification on Form 154",
+        "typicalWait": null
+      },
+      "steps": [
+        "File the final Rhode Island return and confirm good standing with the tax division.",
+        "Certify payment of all outstanding fees and taxes on the withdrawal application.",
+        "Confirm that Rhode Island operations have ceased and provide a forwarding address for service of process."
+      ],
+      "notes": "Withdrawal ends Rhode Island authority for the foreign corporation.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "foreignEntityfee",
+        "ftax",
+        "stopped",
+        "forward"
+      ],
+      "onlineFiling": false,
+      "onlineFilingUrl": null
+    }
+  },
+  "tax": {
+    "taxAgency": "Rhode Island Division of Taxation",
+    "taxAgencyUrl": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2023-08/RI-2625_082023_b_1.pdf",
+    "taxAgencyPhone": null,
+    "finalReturnRequired": true,
+    "notes": "On RI-2625 select the accounts to cancel and provide the effective date. File all required returns and pay outstanding balances.",
+    "clearanceRequired": false
+  },
+  "timeline": {
+    "standardProcessingDays": "Processing time varies by filing",
+    "expeditedAvailable": null,
+    "expeditedFee": null,
+    "expeditedProcessingDays": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File through dissolution.",
+    "salesTax": "Mark Sales and Use Tax on RI-2625.",
+    "payrollWithholding": "Mark Withholding Tax separately on RI-2625.",
+    "unemploymentSUTA": "Use Employer Tax Help for unemployment accounts.",
+    "sourceIds": [
+      "closing",
+      "accounts",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "short_period",
+      "sourceIds": [
+        "closing",
+        "short"
+      ],
+      "title": "Closing midyear",
+      "description": "The final state tax return runs through dissolution. Closing before the tax year ends may require a short-year return.",
+      "deadline": null,
+      "amount": null,
+      "formula": null,
+      "inputs": []
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Rhode Island Department of State, Business Services Division",
+    "standardProcessingDays": "El plazo depende del trámite",
+    "expedite": [],
+    "llc_steps": [
+      "Presenta la declaración estatal final y confirma la situación fiscal.",
+      "Indica el motivo de la disolución y certifica el pago de las tarifas y los impuestos."
+    ],
+    "llc_notes": "Usa el identificador de la LLC que figura en la base de datos de sociedades.",
+    "llc_feeBasis": "LLC local",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Confirma la presentación y el pago final de impuestos antes de enviar el documento.",
+      "Identifica el método de autorización y certifica el pago de impuestos y tarifas.",
+      "Antes de presentar el documento, liquida todas las obligaciones o concluye la quiebra aplicable. Distribuye los activos restantes según los derechos de los accionistas."
+    ],
+    "corp_notes": "Las instrucciones excluyen demandas pendientes, pero la certificación contempla provisiones suficientes para cumplir sentencias. Si hay una demanda pendiente, confirma con el Department of State si puedes presentar el documento.",
+    "corp_feeBasis": "Sociedad mercantil local",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Indica cómo y cuándo se aprobó la resolución. Paga las deudas y distribuye los bienes restantes.",
+      "Obtén las firmas del presidente o vicepresidente y del secretario o subsecretario."
+    ],
+    "nonprofit_notes": "Las instrucciones excluyen demandas pendientes, pero la certificación contempla provisiones suficientes para cumplir sentencias. Si hay una demanda pendiente, confirma con el Department of State si puedes presentar el documento.",
+    "nonprofit_feeBasis": "Corporación local sin fines de lucro",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Presenta la última declaración de Rhode Island y confirma el cumplimiento fiscal.",
+      "Certifica el pago de todas las tarifas e impuestos pendientes en la solicitud de retiro.",
+      "Confirma que las actividades en Rhode Island han cesado e indica una dirección para recibir notificaciones judiciales."
+    ],
+    "foreignEntity_notes": "El retiro pone fin a la autorización de la sociedad foránea en Rhode Island.",
+    "foreignEntity_feeBasis": "Sociedad mercantil foránea",
+    "foreignEntity_fieldTraps": [],
+    "taxAccounts": {
+      "incomeFranchise": "Declara hasta la disolución.",
+      "salesTax": "Marca Sales and Use Tax en RI-2625.",
+      "payrollWithholding": "Marca Withholding Tax por separado en RI-2625.",
+      "unemploymentSUTA": "Consulta Employer Tax Help sobre las cuentas de desempleo.",
+      "sourceIds": [
+        "closing",
+        "accounts",
+        "ui"
+      ]
+    },
+    "tax_notes": "En RI-2625 señala las cuentas que deseas cancelar y la fecha de vigencia. Presenta todas las declaraciones exigidas y paga los saldos.",
+    "stateTraps": [
+      {
+        "id": "short_period",
+        "sourceIds": [
+          "closing",
+          "short"
+        ],
+        "title": "Cierre durante el ejercicio",
+        "description": "La declaración estatal final abarca hasta la disolución. El cierre antes del fin del ejercicio puede exigir una declaración de período corto.",
+        "deadline": null,
+        "amount": null,
+        "formula": null,
+        "inputs": []
+      }
+    ]
+  },
+  "provenance": {
+    "waveId": "wave3",
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

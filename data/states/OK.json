@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "OK",
   "name": "Oklahoma",
   "slug": "oklahoma",
-  "agency": "Oklahoma Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.ok.gov/",
-  "onlinePortal": "https://www.sos.ok.gov/business/forms.aspx",
-  "phone": "(405) 521-3912",
-  "address": "421 NW 13th Street, Suite 210, Oklahoma City, OK 73103",
-  "email": "support@sos.ok.gov",
-  "entities": {
-    "llc": {
-      "formName": "Articles of Dissolution of an Oklahoma Limited Liability Company",
-      "formNumber": "Form 0080",
-      "formUrl": "https://sos.ok.gov/forms/Fm0080.PDF",
-      "fee": 50,
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
-      "steps": [
-        "Vote to dissolve according to your operating agreement or by majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "Notify all known creditors in writing",
-        "File final tax returns with the Oklahoma Tax Commission",
-        "Complete and sign Articles of Dissolution (Form 0080)",
-        "Mail the signed form with $50 filing fee to the Secretary of State",
-        "Cancel any business licenses, permits, and trade names"
-      ],
-      "notes": "Oklahoma does not currently offer online filing for LLC dissolution. The signed Articles of Dissolution must be mailed to the Secretary of State. Allow time for processing after mailing."
-    },
-    "corporation": {
-      "formName": "Certificate of Dissolution",
-      "formNumber": "Form 0019",
-      "formUrl": "https://www.sos.ok.gov/forms/Fm0019.PDF",
-      "fee": 50,
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
-      "steps": [
-        "Board of directors adopts a resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Notify all known creditors and claimants in writing",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final tax returns with the Oklahoma Tax Commission",
-        "Complete and sign Certificate of Dissolution (Form 0019)",
-        "Mail the signed form with $50 filing fee to the Secretary of State",
-        "Cancel all business licenses and permits"
-      ],
-      "notes": "Certificate of Dissolution must be signed and mailed to the Secretary of State. Online filing is not available for corporation dissolution."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Oklahoma Tax Commission",
-    "taxAgencyUrl": "https://oklahoma.gov/tax.html",
-    "taxAgencyPhone": "(405) 521-3160",
-    "notes": "Oklahoma does not require formal tax clearance for voluntary dissolution. However, you must file all final corporate income tax returns by the 15th day of the fourth month following complete liquidation. Close your business tax accounts through the OkTAP portal at oktap.tax.ok.gov."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": false,
-    "expeditedProcessingDays": null,
-    "expeditedFee": null,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must comply with federal WARN Act for layoffs of 100+ employees. Provide final paychecks by next regular payday.",
-    "creditorNotification": "Must notify all known creditors in writing with information about how to submit claims",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete and all affairs are wound up",
-    "windingUpPeriod": "Entity continues to exist for purposes of winding up after dissolution is filed",
-    "boardOrMemberApproval": "LLCs require member vote per operating agreement. Corporations require board resolution and shareholder majority approval per Oklahoma statutes Title 18 Section 2041."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,42 +16,497 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver según su Acuerdo Operativo o por voto mayoritario de los miembros",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Notificar por escrito a todos los acreedores conocidos",
-      "Presentar las declaraciones de impuestos finales ante el Oklahoma Tax Commission",
-      "Completar y firme los artículos de disolución (Formulario 0080)",
-      "Enviar por correo postal el formulario firmado con la tarifa de presentación de $50 a la Secretaría de Estado",
-      "Cancelar cualquier licencia comercial, permiso y nombre comercial"
-    ],
-    "llc_notes": "Oklahoma actualmente no ofrece Presentación en línea para la disolución de LLC. Los Artículos de disolución firmados deben enviarse por correo postal a la Secretaría de Estado. Permita tiempo de procesamiento después del envío.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución que recomienda la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Notificar por escrito a todos los acreedores y reclamantes conocidos",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Presentar las declaraciones de impuestos finales ante el Oklahoma Tax Commission",
-      "Completar y firme el certificado de disolución (Formulario 0019)",
-      "Enviar por correo postal el formulario firmado con la tarifa de presentación de $50 a la Secretaría de Estado",
-      "Cancelar todas las licencias y permisos comerciales"
-    ],
-    "corp_notes": "El Certificado de disolución debe ser firmado y enviado por correo postal a la Secretaría de Estado. La Presentación en línea no está disponible para la disolución de Corporaciones.",
-    "tax_notes": "Oklahoma no requiere Liquidación Fiscal formal para la disolución voluntaria. Sin embargo, debe presentar todas las declaraciones de impuestos corporativos sobre ingresos finales antes del día 15 del cuarto mes posterior a la liquidación completa. Cierre sus cuentas de impuestos comerciales a través del portal OkTAP en oktap.tax.ok.gov.",
-    "employeeNotification": "Debe cumplir con la ley federal WARN Act para despidos masivos de 100 o más empleados. Entregue los cheques finales en la próxima fecha regular de pago.",
-    "creditorNotification": "Debe notificar por escrito a todos los acreedores conocidos con información sobre cómo presentar reclamaciones",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa y todos los asuntos hayan sido liquidados",
-    "windingUpPeriod": "La entidad continúa existiendo para los propósitos del proceso de liquidación después de que se presenta la disolución",
-    "boardOrMemberApproval": "Las LLC requieren el voto de los miembros según el acuerdo operativo. Las Corporaciones requieren resolución de la junta directiva y aprobación por voto mayoritario de los accionistas según los estatutos de Oklahoma Título 18 Sección 2041.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "lookup",
+      "agency": "Oklahoma Secretary of State",
+      "title": "Entity search",
+      "url": "https://business.sos.ok.gov/corp/corpInquiryFind.aspx",
+      "retrievedAt": "2026-12-19T14:29:38+00:00",
+      "quote": "Search Corporation Entities",
+      "coversFields": [
+        "onlinePortal"
+      ],
+      "snapshot": "state_lookup.html",
+      "sha256": "cde1e472444a13eedb339e1d4b2400d54b9dee92a938cd1bb3949aa1191cc61e",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms",
+      "agency": "Oklahoma Secretary of State",
+      "title": "Business forms",
+      "url": "https://oklahoma.gov/sos/businesses/business-services/forms.html",
+      "retrievedAt": "2026-12-19T14:27:34+00:00",
+      "quote": "Articles of Dissolution (Registered Series)",
+      "coversFields": [
+        "website",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "80ec695384f4ecf140a349640595d0a2bde9387f96675161575ce915a582f92a",
+      "httpStatus": 200
+    },
+    {
+      "id": "f80",
+      "agency": "Oklahoma Secretary of State",
+      "title": "SOS FORM 0080",
+      "url": "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/Fm0080.pdf",
+      "retrievedAt": "2026-12-19T14:28:05+00:00",
+      "quote": "Filing Fee: $50.00",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.formUrl"
+      ],
+      "snapshot": "state_f80.pdf",
+      "sha256": "539d2b8154fda562ba3ae335232ea88a42c6ebb3d0a6d4da6724f08c416ce95d",
+      "httpStatus": 200
+    },
+    {
+      "id": "f19",
+      "agency": "Oklahoma Secretary of State",
+      "title": "SOS FORM 0019",
+      "url": "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/Fm0019.pdf",
+      "retrievedAt": "2026-12-19T14:28:05+00:00",
+      "quote": "Filing Fee: $50.00",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.formUrl"
+      ],
+      "snapshot": "state_f19.pdf",
+      "sha256": "991c1f4950261502debecd16f364744552dea776075036d1c70a6fafb0bf3b3e",
+      "httpStatus": 200
+    },
+    {
+      "id": "f07",
+      "agency": "Oklahoma Secretary of State",
+      "title": "SOS FORM 0007",
+      "url": "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/Fm0007.pdf",
+      "retrievedAt": "2026-12-19T14:28:05+00:00",
+      "quote": "Filing Fee: $25.00",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.formUrl"
+      ],
+      "snapshot": "state_f07.pdf",
+      "sha256": "a8a1534b6867ce66dc03e980eabd33ee374428490a88b2cc7b68fb10d9d43cad",
+      "httpStatus": 200
+    },
+    {
+      "id": "f84",
+      "agency": "Oklahoma Secretary of State",
+      "title": "SOS FORM 0084",
+      "url": "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/Fm0084.pdf",
+      "retrievedAt": "2026-12-19T14:28:05+00:00",
+      "quote": "Filing Fee: $100.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.formUrl"
+      ],
+      "snapshot": "state_f84.pdf",
+      "sha256": "aa79cf749231d7469239bf0b9481d6662dd94c0cce3618508a3fcbcaea489783",
+      "httpStatus": 200
+    },
+    {
+      "id": "law",
+      "agency": "Oklahoma Senate",
+      "title": "Title 18, section 2037",
+      "url": "https://oksenate.gov/sites/default/files/2019-12/os18.pdf",
+      "retrievedAt": "2026-12-19T14:29:21+00:00",
+      "quote": "The written consent of all of the members",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_law.pdf",
+      "sha256": "1943a0613468ce3652ca92ed93f3b997b68e889cdcfabc3ee07d9bee1832559c",
+      "httpStatus": 200
+    },
+    {
+      "id": "f80-s",
+      "agency": "Oklahoma Secretary of State",
+      "title": "Manager signature",
+      "url": "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/Fm0080.pdf",
+      "retrievedAt": "2026-12-19T14:28:05+00:00",
+      "quote": "The articles of dissolution must be signed by a manager of the limited liability company.",
+      "coversFields": [
+        "entities.llc.steps.1",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_f80.pdf",
+      "sha256": "539d2b8154fda562ba3ae335232ea88a42c6ebb3d0a6d4da6724f08c416ce95d",
+      "httpStatus": 200
+    },
+    {
+      "id": "f19-a",
+      "agency": "Oklahoma Secretary of State",
+      "title": "Shareholder approval",
+      "url": "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/Fm0019.pdf",
+      "retrievedAt": "2026-12-19T14:28:05+00:00",
+      "quote": "The dissolution has been authorized by the board of directors and shareholders of the corporation",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_f19.pdf",
+      "sha256": "991c1f4950261502debecd16f364744552dea776075036d1c70a6fafb0bf3b3e",
+      "httpStatus": 200
+    },
+    {
+      "id": "f07-a",
+      "agency": "Oklahoma Secretary of State",
+      "title": "Nonprofit resolution",
+      "url": "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/Fm0007.pdf",
+      "retrievedAt": "2026-12-19T14:28:05+00:00",
+      "quote": "vote of a majority of members of its governing body then in office",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_f07.pdf",
+      "sha256": "a8a1534b6867ce66dc03e980eabd33ee374428490a88b2cc7b68fb10d9d43cad",
+      "httpStatus": 200
+    },
+    {
+      "id": "f84-a",
+      "agency": "Oklahoma Secretary of State",
+      "title": "Withdrawal signature",
+      "url": "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/Fm0084.pdf",
+      "retrievedAt": "2026-12-19T14:28:05+00:00",
+      "quote": "The application for withdrawal shall be executed by a manager, member, or other person.",
+      "coversFields": [
+        "entities.foreignEntity.steps.1",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_f84.pdf",
+      "sha256": "aa79cf749231d7469239bf0b9481d6662dd94c0cce3618508a3fcbcaea489783",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "Oklahoma Tax Commission",
+      "title": "Sales return STS-20002-A",
+      "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/businesses/general/STS-20002-A.pdf",
+      "retrievedAt": "2026-12-19T14:29:20+00:00",
+      "quote": "If out of business and this will be your last sales tax return, check box F and give the Date Out of Business.",
+      "coversFields": [
+        "taxAccounts.salesTax",
+        "tax.notes"
+      ],
+      "snapshot": "state_sales.pdf",
+      "sha256": "014c5b5416bf0457b43621d06752bad8ff79db070edc4b35a8090d63236d170c",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Oklahoma Tax Commission",
+      "title": "Business help",
+      "url": "https://oklahoma.gov/tax/helpcenter/businesses.html",
+      "retrievedAt": "2026-12-19T14:27:34+00:00",
+      "quote": "Oklahoma income tax return",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "be91b1246f991364172f21585ae13f02e884c067e70e89bf9b3f7a25d6240287",
+      "httpStatus": 200
+    },
+    {
+      "id": "wh",
+      "agency": "Oklahoma Tax Commission",
+      "title": "Employer withholding",
+      "url": "https://oklahoma.gov/tax/businesses/withholding.html",
+      "retrievedAt": "2026-12-19T14:29:19+00:00",
+      "quote": "Withholding Tax",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_wh.html",
+      "sha256": "d6082d23fcb544dc21f39d3fa5c14069942c966b6be307a765324047f54b11c5",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Oklahoma Employment Security Commission",
+      "title": "Employer unemployment tax",
+      "url": "https://oklahoma.gov/oesc/employers/tax.html",
+      "retrievedAt": "2026-12-19T14:27:34+00:00",
+      "quote": "Paying Unemployment Tax",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui.html",
+      "sha256": "82b924a6dcc03e39fef29e31382c79bfd717a37ad547dfa470e7cf3cd4d8df31",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Oklahoma Secretary of State",
+      "title": "Articles of Dissolution SOS FORM 0080",
+      "url": "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/Fm0080.pdf",
+      "retrievedAt": "2026-12-19T14:28:05+00:00",
+      "quote": "Oklahoma City, Oklahoma 73103\n(405) 522-2520",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_f80.pdf",
+      "sha256": "539d2b8154fda562ba3ae335232ea88a42c6ebb3d0a6d4da6724f08c416ce95d",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Oklahoma Secretary of State",
+  "agencyAbbr": "OK SOS",
+  "address": "421 NW 13th St, Suite 210, Oklahoma City, OK 73103",
+  "email": null,
+  "website": "https://oklahoma.gov/sos/businesses/business-services/forms.html",
+  "phone": "(405) 522-2520",
+  "onlinePortal": "https://business.sos.ok.gov/corp/corpInquiryFind.aspx",
+  "officialHosts": [
+    "business.sos.ok.gov",
+    "oklahoma.gov",
+    "oksenate.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "SOS FORM 0080",
+      "formUrl": "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/Fm0080.pdf",
+      "fee": {
+        "amount": 50,
+        "basis": "Domestic LLC, excluding registered series.",
+        "sourceId": "f80"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Oklahoma Tax Commission",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://business.sos.ok.gov/corp/corpInquiryFind.aspx",
+      "notes": "A registered series has a separate form.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "f80",
+        "f80-s",
+        "law",
+        "forms",
+        "lookup"
+      ],
+      "steps": [
+        "For the consent route, document written consent from every member of each class.",
+        "Enter the formation filing date and reason for dissolution. Have a manager sign and submit the articles."
+      ]
+    },
+    "corporation": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": "SOS FORM 0019",
+      "formUrl": "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/Fm0019.pdf",
+      "fee": {
+        "amount": 50,
+        "basis": "Oklahoma profit corporation after starting business.",
+        "sourceId": "f19"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Oklahoma Tax Commission",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://business.sos.ok.gov/corp/corpInquiryFind.aspx",
+      "notes": "Use the street address for the registered agent. PO boxes are excluded.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "f19",
+        "f19-a",
+        "forms",
+        "lookup"
+      ],
+      "steps": [
+        "Document board and shareholder approval or approval by all shareholders entitled to vote.",
+        "List the authorization date, registered agent, officers and directors. File the certificate signed by an authorized officer."
+      ]
+    },
+    "nonprofit": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": "SOS FORM 0007",
+      "formUrl": "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/Fm0007.pdf",
+      "fee": {
+        "amount": 25,
+        "basis": "Oklahoma nonprofit after starting operations.",
+        "sourceId": "f07"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Oklahoma Tax Commission",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://business.sos.ok.gov/corp/corpInquiryFind.aspx",
+      "notes": "Use the nonprofit version of the certificate.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "f07",
+        "f07-a",
+        "forms",
+        "lookup"
+      ],
+      "steps": [
+        "Select the applicable member approval route. Without voting members, adopt a resolution at a meeting by a majority of the governing body then in office.",
+        "Record authorization and file the certificate signed by an authorized officer."
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Application for Withdrawal",
+      "formNumber": "SOS FORM 0084",
+      "formUrl": "https://oklahoma.gov/content/dam/ok/en/sos/documents/businesses/forms/Fm0084.pdf",
+      "fee": {
+        "amount": 100,
+        "basis": "Foreign LLC only.",
+        "sourceId": "f84"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Oklahoma Tax Commission",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://business.sos.ok.gov/corp/corpInquiryFind.aspx",
+      "notes": "Withdrawal surrenders Oklahoma registration and revokes local agent authority.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "f84",
+        "f84-a",
+        "forms",
+        "lookup"
+      ],
+      "steps": [
+        "Confirm business in Oklahoma has ended and identify the formation jurisdiction and any local fictitious name.",
+        "Provide a forwarding address for service. Have a manager or member sign and submit the application."
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Oklahoma Tax Commission",
+    "taxAgencyUrl": "https://oklahoma.gov/tax/helpcenter/businesses.html",
+    "taxAgencyPhone": null,
+    "finalReturnRequired": null,
+    "notes": "On the last sales tax return using STS-20002-A, check box F and enter the date business ended.",
+    "clearanceRequired": false
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current turnaround with the filing office.",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Document applicable member, board or shareholder authorization before signing.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Check Oklahoma income return obligations for the entity.",
+    "salesTax": "Report the closing date on the applicable sales return.",
+    "payrollWithholding": "Check the employer withholding account separately.",
+    "unemploymentSUTA": "Check the unemployment account with Oklahoma Employment Security Commission.",
+    "sourceIds": [
+      "sales",
+      "tax",
+      "wh",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "title": "LLC signer",
+      "description": "The domestic LLC form calls for a manager signature. The foreign LLC withdrawal also allows a member to sign.",
+      "deadline": "Before submitting",
+      "id": "filing",
+      "sourceIds": [
+        "f80-s",
+        "f84-a"
+      ],
+      "amount": null,
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Oklahoma Secretary of State",
+    "expedite": [],
+    "standardProcessingDays": "Consulta el plazo actual con la oficina de registro.",
+    "llc_feeBasis": "LLC local, sin series registradas.",
+    "llc_notes": "Una serie registrada tiene un formulario distinto.",
+    "llc_steps": [
+      "Para la vía por consentimiento, documenta el consentimiento escrito de todos los socios de cada clase.",
+      "Indica la fecha de presentación del documento constitutivo y la causa de disolución. Obtén la firma de un gerente y presenta el documento."
+    ],
+    "llc_fieldTraps": [],
+    "corp_feeBasis": "Corporación mercantil de Oklahoma que inició actividades.",
+    "corp_notes": "Usa la dirección física del agente registrado. Se excluyen los apartados postales.",
+    "corp_steps": [
+      "Documenta la aprobación de la junta y los accionistas o de todos los accionistas con voto.",
+      "Indica la fecha de autorización, agente registrado, directivos y consejeros. Presenta el certificado firmado por un directivo autorizado."
+    ],
+    "corp_fieldTraps": [],
+    "nonprofit_feeBasis": "Entidad sin fines de lucro de Oklahoma que inició actividades.",
+    "nonprofit_notes": "Usa la versión del certificado para entidades sin fines de lucro.",
+    "nonprofit_steps": [
+      "Elige la vía de aprobación aplicable. Si no hay miembros con voto, adopta una resolución en reunión por mayoría del órgano de gobierno en funciones.",
+      "Registra la autorización y presenta el certificado firmado por un directivo autorizado."
+    ],
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_feeBasis": "Solo LLC externa.",
+    "foreignEntity_notes": "El retiro cancela el registro en Oklahoma y revoca la autoridad del agente local.",
+    "foreignEntity_steps": [
+      "Confirma el cese de actividad en Oklahoma e indica la jurisdicción de origen y el nombre ficticio local si existe.",
+      "Indica una dirección para recibir notificaciones. Obtén la firma de un gerente o socio y presenta la solicitud."
+    ],
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "En la última declaración de ventas con STS-20002-A, marca la casilla F e indica la fecha del cese.",
+    "boardOrMemberApproval": "Documenta la autorización de socios, junta o accionistas que corresponda antes de firmar.",
+    "taxAccounts": {
+      "incomeFranchise": "Revisa las obligaciones de renta de la entidad en Oklahoma.",
+      "salesTax": "Indica la fecha de cierre en la declaración de ventas aplicable.",
+      "payrollWithholding": "Revisa por separado la cuenta de retenciones patronales.",
+      "unemploymentSUTA": "Revisa la cuenta de desempleo con Oklahoma Employment Security Commission.",
+      "sourceIds": [
+        "sales",
+        "tax",
+        "wh",
+        "ui"
+      ]
+    },
+    "stateTraps": [
+      {
+        "title": "Firma de la LLC",
+        "description": "El formulario de la LLC local exige la firma de un gerente. El retiro de una LLC externa permite también la firma de un socio.",
+        "deadline": "Antes de presentar",
+        "id": "filing",
+        "sourceIds": [
+          "f80-s",
+          "f84-a"
+        ],
+        "amount": null,
+        "inputs": [],
+        "formula": null
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

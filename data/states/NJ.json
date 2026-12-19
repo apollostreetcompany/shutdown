@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "NJ",
   "name": "New Jersey",
   "slug": "new-jersey",
-  "agency": "New Jersey Division of Revenue and Enterprise Services",
-  "agencyAbbr": "DORES",
-  "website": "https://www.nj.gov/treasury/revenue/",
-  "onlinePortal": "https://www.njportal.com/DOR/AnnualReports",
-  "phone": "(609) 292-9292",
-  "address": "33 West State Street, 5th Floor, Trenton, NJ 08608",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Cancellation (Domestic LLC)",
-      "formNumber": "L-109",
-      "formUrl": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c159d.pdf",
-      "fee": 100,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.njportal.com/DOR/AnnualReports",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File all final New Jersey tax returns (gross income tax, sales tax, etc.)",
-        "Apply for Tax Clearance Certificate from the New Jersey Division of Taxation (REQUIRED)",
-        "Wait for Tax Clearance Certificate to be issued",
-        "File Certificate of Cancellation (Form L-109) with Division of Revenue ($100 fee)",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "Tax clearance from the New Jersey Division of Taxation is REQUIRED before the Division of Revenue will process the dissolution. The business must be in good legal standing (not revoked or voided). Online filing available through njportal.com -- select 'Close a Business.'"
-    },
-    "corporation": {
-      "formName": "Certificate of Dissolution (Domestic Corporation)",
-      "formNumber": "C-159-D",
-      "formUrl": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c159d.pdf",
-      "fee": 95,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.njportal.com/DOR/AnnualReports",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File all final New Jersey tax returns (CBT, gross income tax, sales tax)",
-        "Apply for Tax Clearance Certificate from the Division of Taxation ($25 fee)",
-        "Wait for Tax Clearance Certificate to be issued",
-        "File Certificate of Dissolution (Form C-159-D) with Division of Revenue ($95 dissolution fee + $25 tax clearance fee = $120 total)",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "Tax clearance from the New Jersey Division of Taxation is MANDATORY. Total cost for corporation dissolution is $120 ($95 dissolution fee + $25 tax clearance certificate fee). If the corporation does not resolve prior tax liabilities, a Tax Clearance Certificate will not be issued and the business may be reactivated. The business must be in good legal standing to file."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "New Jersey Division of Taxation",
-    "taxAgencyUrl": "https://www.nj.gov/treasury/taxation/",
-    "taxAgencyPhone": "(609) 292-6400",
-    "notes": "Tax clearance from the Division of Taxation is MANDATORY for all business dissolutions in New Jersey. The Tax Clearance Certificate confirms all state taxes have been paid or that the entity is exempt. Application fee is $25. All final CBT (Corporation Business Tax) returns must be filed and all liabilities settled before clearance is issued. Without tax clearance, the dissolution filing will not be processed. Mail tax clearance requests to: Division of Taxation, Tax Clearance Unit, P.O. Box 277, Trenton, NJ 08695-0277."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "1-2 business days",
-    "expeditedFee": 50,
-    "waitingPeriods": "Tax clearance process can take several weeks depending on filing history and outstanding liabilities"
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "New Jersey WARN Act (Millville Dallas Airmotive Plant Job Loss Notification Act) requires 90 days notice for mass layoffs of 50+ employees",
-    "creditorNotification": "Must notify known creditors in writing; unknown creditors may be notified by publication",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Entity continues for winding up purposes after dissolution filing",
-    "boardOrMemberApproval": "LLCs require majority vote of members. Corporations require board resolution and majority shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,43 +16,720 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución según el acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar todas las declaraciones de impuestos finales de New Jersey (impuesto sobre ingresos brutos, impuesto sobre ventas, etc.)",
-      "Solicitar el certificado de liquidación fiscal a la New Jersey Division of Taxation (OBLIGATORIO)",
-      "Esperar a que se emita el certificado de liquidación fiscal",
-      "Presentar el certificado de cancelación (Formulario L-109) ante la Division of Revenue (tarifa de $100)",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "llc_notes": "La Liquidación Fiscal de la New Jersey Division of Taxation es OBLIGATORIA antes de que la Division of Revenue procese la disolución. El negocio debe estar en regla (no revocado ni anulado). La presentación en línea está disponible a través de njportal.com -- seleccione 'Cerrar un Negocio'.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar deudas",
-      "Presentar todas las declaraciones de impuestos finales de New Jersey (CBT, impuesto sobre ingresos brutos, impuesto sobre ventas)",
-      "Solicitar el certificado de liquidación fiscal a la Division of Taxation (tarifa de $25)",
-      "Esperar a que se emita el certificado de liquidación fiscal",
-      "Presentar el certificado de disolución (Formulario C-159-D) ante la Division of Revenue (tarifa de disolución de $95 + tarifa del certificado de liquidación fiscal de $25 = $120 en total)",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "corp_notes": "La Liquidación Fiscal de la New Jersey Division of Taxation es OBLIGATORIA. El costo total para la disolución de una corporación es de $120 (tarifa de disolución de $95 + tarifa del certificado de liquidación fiscal de $25). Si la corporación no resuelve sus pasivos tributarios previos, no se emitirá el certificado de liquidación fiscal y el negocio podría ser reactivado. El negocio debe estar en regla para presentar la solicitud.",
-    "tax_notes": "La Liquidación Fiscal de la Division of Taxation es OBLIGATORIA para todas las disoluciones de negocios en New Jersey. El Certificado de liquidación fiscal confirma que todos los impuestos estatales han sido pagados o que la entidad está exenta. La tarifa de solicitud es de $25. Todas las declaraciones finales del CBT (Impuesto Comercial Corporativo) deben presentarse y todos los pasivos pendientes deben saldarse antes de que se emita la autorización. Sin Liquidación Fiscal, la presentación de la disolución no será procesada. Envíe por correo las solicitudes de liquidación fiscal a: Division of Taxation, Tax Clearance Unit, P.O. Box 277, Trenton, NJ 08695-0277.",
-    "timeline_waitingPeriods": "El proceso de liquidación fiscal puede tardar varias semanas según el historial de presentaciones y los pasivos pendientes",
-    "employeeNotification": "La Ley WARN de New Jersey (Ley de Notificación de Pérdida de Empleos de la Planta Millville Dallas Airmotive) exige 90 días de aviso para despidos masivos de 50 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; los acreedores desconocidos pueden ser notificados mediante publicación",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "La entidad continúa vigente para efectos del proceso de liquidación después de presentar la disolución",
-    "boardOrMemberApproval": "Las LLC requieren voto mayoritario de los miembros. Las Corporaciones requieren resolución de la junta directiva y aprobación mayoritaria de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "guide",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Closing a business",
+      "url": "https://www.nj.gov/treasury/revenue/business-end.shtml",
+      "retrievedAt": "2026-12-19T14:10:10.766108+00:00",
+      "quote": "be prepared to enter your filing credentials: 10 digit identification number",
+      "coversFields": [
+        "website",
+        "agency",
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "dec19_guide.html",
+      "sha256": "df5bd508b76c9ccba11830d89c22032324e003972dd86b58470a3e8ff3ac5a80",
+      "httpStatus": 200
+    },
+    {
+      "id": "portal",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Annual Reports and Change Services",
+      "url": "https://www.njportal.com/dor/annualreports",
+      "retrievedAt": "2026-12-19T14:11:13.885943+00:00",
+      "quote": "Close a Business",
+      "coversFields": [
+        "onlinePortal",
+        "filingChannel",
+        "entities.llc.portalInstruction",
+        "entities.llc.onlineFilingUrl",
+        "entities.corporation.onlineFilingUrl",
+        "entities.nonprofit.onlineFilingUrl",
+        "entities.foreignEntity.onlineFilingUrl"
+      ],
+      "snapshot": "dec19_portal.html",
+      "sha256": "2015e6ff04c6bacf10744cca1f3c6270251ac9043619c7638c0985857a3e6b83",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcroute",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "LLC dissolution or termination",
+      "url": "https://www.nj.gov/treasury/revenue/business-end.shtml",
+      "retrievedAt": "2026-12-19T14:10:10.766108+00:00",
+      "quote": "Dissolve/Terminate</td>\r\n          <td>No</td>\r\n          <td>No</td>\r\n          <td>NJSA 42:2C",
+      "coversFields": [
+        "entities.llc.taxGate.type",
+        "entities.llc.steps.1",
+        "entities.llc.formName"
+      ],
+      "snapshot": "dec19_guide.html",
+      "sha256": "df5bd508b76c9ccba11830d89c22032324e003972dd86b58470a3e8ff3ac5a80",
+      "httpStatus": 200
+    },
+    {
+      "id": "npclear",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Member consent route for domestic nonprofits",
+      "url": "https://www.nj.gov/treasury/revenue/business-end.shtml",
+      "retrievedAt": "2026-12-19T14:10:10.766108+00:00",
+      "quote": "Dissolve With the Consent of the Members</td>\r\n            <td>No</td>",
+      "coversFields": [
+        "entities.nonprofit.taxGate.type"
+      ],
+      "snapshot": "dec19_guide.html",
+      "sha256": "df5bd508b76c9ccba11830d89c22032324e003972dd86b58470a3e8ff3ac5a80",
+      "httpStatus": 200
+    },
+    {
+      "id": "package",
+      "agency": "New Jersey Division of Taxation",
+      "title": "A-5033-TC corporate paper package",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/current/cbt/5033tc.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
+      "quote": "Payment of $120 ($95 dissolution fee and $25 tax clearance certificate application fee)",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "entities.corporation.fee.amount",
+        "entities.foreignEntity.fee.amount",
+        "entities.corporation.notes",
+        "entities.foreignEntity.notes",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "dec19_tax.pdf",
+      "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
+      "httpStatus": 200
+    },
+    {
+      "id": "request",
+      "agency": "New Jersey Division of Taxation",
+      "title": "Tax clearance application",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/current/cbt/5033tc.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
+      "quote": "Application for Tax Clearance Certificate (Form A-5088-TC)",
+      "coversFields": [
+        "entities.corporation.taxGate.form",
+        "entities.foreignEntity.taxGate.form",
+        "tax.notes"
+      ],
+      "snapshot": "dec19_tax.pdf",
+      "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
+      "httpStatus": 200
+    },
+    {
+      "id": "returns",
+      "agency": "New Jersey Division of Taxation",
+      "title": "Estimated tax filing",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/current/cbt/5033tc.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
+      "quote": "Estimated Summary Tax Return (Form A-5052-TC)",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "dec19_tax.pdf",
+      "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpgate",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Corporate clearance condition",
+      "url": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c159d.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.324104+00:00",
+      "quote": "Certificate\" must also be issued for domestic profit corporations.",
+      "coversFields": [
+        "entities.corporation.taxGate.type"
+      ],
+      "snapshot": "dec19_corp.pdf",
+      "sha256": "bcb8141b076ac1d1c4883bec23cb5abf23231a4defc6603c4238b46391b4fb23",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreigngate",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Withdrawal clearance condition",
+      "url": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c124p.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.835099+00:00",
+      "quote": "A \"Tax Clearance Certificate\" must also be issued for foreign",
+      "coversFields": [
+        "entities.foreignEntity.taxGate.type"
+      ],
+      "snapshot": "dec19_foreign.pdf",
+      "sha256": "854412b546a5b67629999f3f1bd949db6c948b4fb179e6668d59855c5b20aa7f",
+      "httpStatus": 200
+    },
+    {
+      "id": "npdocs",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Nonprofit dissolution attachments",
+      "url": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c159b.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.713200+00:00",
+      "quote": "Nonprofit corporations must also include a Plan of Dissolution, Statement of Liabilities",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "dec19_np.pdf",
+      "sha256": "5eed40bc087e7d598930e9d14685be564f87fbf162fe8dcf2fe0cd00859e2840",
+      "httpStatus": 200
+    },
+    {
+      "id": "taxend",
+      "agency": "New Jersey Division of Taxation",
+      "title": "Ending your tax registration",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/pubs/sales/anj13.pdf",
+      "retrievedAt": "2026-12-19T14:10:13.777363+00:00",
+      "quote": "must formally end their registration if they:",
+      "coversFields": [
+        "tax.notes",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "dec19_accounts.pdf",
+      "sha256": "c20e4ab62157b48d03e6ac4289f051594e5e2bfb3bd87b320bf571e3604ee8c1",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "New Jersey Division of Taxation",
+      "title": "Final quarterly sales return",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/pubs/sales/anj13.pdf",
+      "retrievedAt": "2026-12-19T14:10:13.777363+00:00",
+      "quote": "File an ending quarterly Sales and Use Tax return",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "dec19_accounts.pdf",
+      "sha256": "c20e4ab62157b48d03e6ac4289f051594e5e2bfb3bd87b320bf571e3604ee8c1",
+      "httpStatus": 200
+    },
+    {
+      "id": "withholding",
+      "agency": "New Jersey Division of Taxation",
+      "title": "Final withholding return",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/pubs/sales/anj13.pdf",
+      "retrievedAt": "2026-12-19T14:10:13.777363+00:00",
+      "quote": "File an ending quarterly return (Form NJ-927 or NJ-927-W) or annual return (Form NJ-927-H)",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "dec19_accounts.pdf",
+      "sha256": "c20e4ab62157b48d03e6ac4289f051594e5e2bfb3bd87b320bf571e3604ee8c1",
+      "httpStatus": 200
+    },
+    {
+      "id": "unemployment",
+      "agency": "New Jersey Division of Employer Accounts",
+      "title": "Employer wage reporting",
+      "url": "https://www.nj.gov/labor/ea/employer-services/who-qualifies/",
+      "retrievedAt": "2026-12-19T14:12:26.491050+00:00",
+      "quote": "pay applicable Unemployment (UI), Workforce Development (WF), Temporary Disability (DI) and Family Leave Insurance (FLI) contributions quarterly",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "dec19_wages.html",
+      "sha256": "19852e180cb1100253ac0d740f3f484831bc044cb7360ad41cd8ddd963b20703",
+      "httpStatus": 200
+    },
+    {
+      "id": "finalcbt",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Corporation business tax return",
+      "url": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c159d.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.324104+00:00",
+      "quote": "Estimated final return (Form A-5052-TC) or final CBT return",
+      "coversFields": [
+        "taxAccounts.incomeFranchise",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "dec19_corp.pdf",
+      "sha256": "bcb8141b076ac1d1c4883bec23cb5abf23231a4defc6603c4238b46391b4fb23",
+      "httpStatus": 200
+    },
+    {
+      "id": "ratesfee",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Domestic and foreign LLC cancellation fee schedule",
+      "url": "https://www.nj.gov/treasury/revenue/fees.shtml",
+      "retrievedAt": "2026-12-19T14:10:11.145176+00:00",
+      "quote": "Certificate of Cancellation:\r\n        <ul>\r\n          <li>Domestic</li>\r\n          <li>Foreign LLCs</li>\r\n        </ul></td>\r\n      <td><p></p>\r\n        <p>$100.00<br>\r\n          $125.00",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "dec19_rates.html",
+      "sha256": "7f38f00973d1dc4857f43b1ff99b1596459c8433b2bffc58999c0ec5f7752fc0",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpfee",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Application for Dissolution Without a Meeting of Shareholders",
+      "url": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c159d.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.324104+00:00",
+      "quote": "Payment for all fees - $120.00",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.formUrl",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "dec19_corp.pdf",
+      "sha256": "bcb8141b076ac1d1c4883bec23cb5abf23231a4defc6603c4238b46391b4fb23",
+      "httpStatus": 200
+    },
+    {
+      "id": "npfee",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Certificate of Dissolution by Member Consent",
+      "url": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c159b.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.713200+00:00",
+      "quote": "STATUTORY FEE: $75 for NON-PROFITS",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "dec19_np.pdf",
+      "sha256": "5eed40bc087e7d598930e9d14685be564f87fbf162fe8dcf2fe0cd00859e2840",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignfee",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Certificate of Withdrawal",
+      "url": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c124p.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.835099+00:00",
+      "quote": "Payment for all fees - $120",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "dec19_foreign.pdf",
+      "sha256": "854412b546a5b67629999f3f1bd949db6c948b4fb179e6668d59855c5b20aa7f",
+      "httpStatus": 200
+    },
+    {
+      "id": "affidavit",
+      "agency": "New Jersey Division of Taxation",
+      "title": "A-5033-TC corporate paper package",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/current/cbt/5033tc.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
+      "quote": "along with the required affidavit and a separate payment for any taxes due",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "dec19_tax.pdf",
+      "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
+      "httpStatus": 200
+    },
+    {
+      "id": "combined",
+      "agency": "New Jersey Division of Taxation",
+      "title": "A-5033-TC corporate paper package",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/current/cbt/5033tc.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
+      "quote": "members on a combined Corporation Business Tax (CBT) return are not required to report\nand/or remit an estimated CBT liability.",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "dec19_tax.pdf",
+      "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
+      "httpStatus": 200
+    },
+    {
+      "id": "effective",
+      "agency": "New Jersey Division of Taxation",
+      "title": "A-5033-TC corporate paper package",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/current/cbt/5033tc.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
+      "quote": "The effective date of the dissolution is the date the Division of Revenue and Enterprise Services\nreceives the Tax Clearance Certificate.",
+      "coversFields": [
+        "entities.corporation.steps.2"
+      ],
+      "snapshot": "dec19_tax.pdf",
+      "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
+      "httpStatus": 200
+    },
+    {
+      "id": "service",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Certificate of Withdrawal",
+      "url": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c124p.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.835099+00:00",
+      "quote": "The address to which the Treasurer, State of New Jersey may mail a copy of any process",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "dec19_foreign.pdf",
+      "sha256": "854412b546a5b67629999f3f1bd949db6c948b4fb179e6668d59855c5b20aa7f",
+      "httpStatus": 200
+    },
+    {
+      "id": "signer",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Certificate of Withdrawal",
+      "url": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c124p.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.835099+00:00",
+      "quote": "Must be Chairman of the Board, President or Vice President",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "dec19_foreign.pdf",
+      "sha256": "854412b546a5b67629999f3f1bd949db6c948b4fb179e6668d59855c5b20aa7f",
+      "httpStatus": 200
+    },
+    {
+      "id": "withdrawn",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Certificate of Withdrawal",
+      "url": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c124p.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.835099+00:00",
+      "quote": "payment for all fees, and notice of Tax Clearance\nfrom the Division of Taxation.",
+      "coversFields": [
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "dec19_foreign.pdf",
+      "sha256": "854412b546a5b67629999f3f1bd949db6c948b4fb179e6668d59855c5b20aa7f",
+      "httpStatus": 200
+    },
+    {
+      "id": "deadline",
+      "agency": "New Jersey Division of Taxation",
+      "title": "A-5033-TC corporate paper package",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/current/cbt/5033tc.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
+      "quote": "within 30 days of the date\nof dissolution or withdrawal or within 30 days of the Division’s online filing system becoming available for the final period.",
+      "coversFields": [
+        "tax.notes",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "dec19_tax.pdf",
+      "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
+      "httpStatus": 200
+    },
+    {
+      "id": "group",
+      "agency": "New Jersey Division of Taxation",
+      "title": "A-5033-TC corporate paper package",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/current/cbt/5033tc.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
+      "quote": "No\nseparate entity CBT return is required for members included in a combined CBT group filing.",
+      "coversFields": [
+        "tax.notes",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "dec19_tax.pdf",
+      "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Closing a business in New Jersey",
+      "url": "https://www.nj.gov/treasury/revenue/business-end.shtml",
+      "retrievedAt": "2026-12-19T14:10:10.766108+00:00",
+      "quote": "609.292.9292",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "dec19_guide.html",
+      "sha256": "df5bd508b76c9ccba11830d89c22032324e003972dd86b58470a3e8ff3ac5a80",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "New Jersey Division of Revenue and Enterprise Services",
+  "agencyAbbr": "NJ DORES",
+  "address": null,
+  "email": null,
+  "website": "https://www.nj.gov/treasury/revenue/business-end.shtml",
+  "phone": "609.292.9292",
+  "onlinePortal": "https://www.njportal.com/dor/annualreports",
+  "officialHosts": [
+    "www.nj.gov",
+    "www.njportal.com"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Dissolve/Terminate a Domestic LLC",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 100,
+        "basis": "Domestic LLC cancellation under the state fee schedule",
+        "sourceId": "ratesfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "New Jersey Division of Taxation",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Gather the business ID, entity type and month and year of formation.",
+        "Select Close a Business and follow the LLC dissolution and termination route."
+      ],
+      "notes": "No tax clearance certificate is required. End active tax registrations separately.",
+      "sourceIds": [
+        "ratesfee",
+        "guide",
+        "portal",
+        "llcroute",
+        "taxend"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.njportal.com/dor/annualreports",
+      "fieldTraps": [],
+      "portalUrl": "https://www.njportal.com/dor/annualreports",
+      "portalInstruction": "Close a Business"
+    },
+    "corporation": {
+      "formName": "Application for Dissolution Without a Meeting of Shareholders",
+      "formNumber": "C-159D",
+      "formUrl": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c159d.pdf",
+      "fee": {
+        "amount": 95,
+        "basis": "Domestic for-profit corporation filing on paper by unanimous shareholder consent, excluding the clearance application",
+        "sourceId": "package"
+      },
+      "taxGate": {
+        "type": "consent_with_filing",
+        "agency": "New Jersey Division of Taxation",
+        "form": "A-5088-TC application for tax clearance",
+        "typicalWait": null
+      },
+      "steps": [
+        "Obtain written consent and signatures from all shareholders entitled to vote.",
+        "Include A-5088-TC and the applicable final CBT return or estimated A-5052-TC with schedules, affidavit and separate tax payment. Combined CBT members certify group filing instead of estimating separate CBT.",
+        "Dissolution takes effect when the Division of Revenue and Enterprise Services receives tax clearance for the completed, paid filing."
+      ],
+      "notes": "The $120 paper package includes the $95 filing charge and $25 clearance application. Clearance must be issued before dissolution takes effect.",
+      "sourceIds": [
+        "corpfee",
+        "portal",
+        "package",
+        "request",
+        "returns",
+        "corpgate",
+        "finalcbt",
+        "affidavit",
+        "combined",
+        "effective"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.njportal.com/dor/annualreports",
+      "fieldTraps": []
+    },
+    "nonprofit": {
+      "formName": "Certificate of Dissolution by Member Consent",
+      "formNumber": "C-159B",
+      "formUrl": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c159b.pdf",
+      "fee": {
+        "amount": 75,
+        "basis": "Domestic nonprofit corporation with unanimous consent of voting members",
+        "sourceId": "npfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "New Jersey Division of Taxation",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Obtain signatures from all voting members.",
+        "File in triplicate with the dissolution plan, statement of liabilities, authorization date and vote."
+      ],
+      "notes": "The member consent route for a domestic nonprofit does not require tax clearance.",
+      "sourceIds": [
+        "npfee",
+        "portal",
+        "npclear",
+        "npdocs"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.njportal.com/dor/annualreports",
+      "fieldTraps": []
+    },
+    "foreignEntity": {
+      "formName": "Certificate of Withdrawal",
+      "formNumber": "C-124P",
+      "formUrl": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c124p.pdf",
+      "fee": {
+        "amount": 95,
+        "basis": "Foreign for-profit corporation withdrawal on paper, excluding the clearance application",
+        "sourceId": "package"
+      },
+      "taxGate": {
+        "type": "consent_with_filing",
+        "agency": "New Jersey Division of Taxation",
+        "form": "A-5088-TC application for tax clearance",
+        "typicalWait": null
+      },
+      "steps": [
+        "After ceasing New Jersey activity, give a current address for legal notices. Have the board chair, president or vice president sign and date the application. Include A-5088-TC and the applicable final CBT return or estimated A-5052-TC with schedules, affidavit and separate tax payment. Combined CBT members certify group filing instead of estimating separate CBT.",
+        "Resolve outstanding obligations so the state can issue clearance.",
+        "Withdrawal takes effect when Revenue receives the completed filing, fees and clearance notice."
+      ],
+      "notes": "The $120 paper package includes the $95 filing charge and $25 clearance application. Withdrawal ends only the New Jersey registration.",
+      "sourceIds": [
+        "foreignfee",
+        "portal",
+        "package",
+        "request",
+        "returns",
+        "foreigngate",
+        "affidavit",
+        "combined",
+        "service",
+        "signer",
+        "withdrawn"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.njportal.com/dor/annualreports",
+      "fieldTraps": []
+    }
+  },
+  "tax": {
+    "taxAgency": "New Jersey Division of Taxation",
+    "taxAgencyUrl": "https://www.nj.gov/treasury/taxation/pdf/current/cbt/5033tc.pdf",
+    "taxAgencyPhone": null,
+    "notes": "End state tax registrations separately. A-5088-TC requests corporate tax clearance. It does not close a sales tax account. For these corporate routes, file final returns within 30 days of dissolution or withdrawal, or within 30 days after the filing system opens for the final period. Combined group members need no separate CBT return.",
+    "clearanceRequired": null,
+    "finalReturnRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Timing depends on the filing",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Final corporate returns within 30 days of dissolution or withdrawal, or within 30 days of system availability for the final period. No separate CBT return for combined filers.",
+    "salesTax": "File the ending quarterly sales and use tax return.",
+    "payrollWithholding": "File the final quarterly or annual withholding return.",
+    "unemploymentSUTA": "Check quarterly unemployment contributions and wage reports.",
+    "sourceIds": [
+      "sales",
+      "withholding",
+      "unemployment",
+      "finalcbt",
+      "deadline",
+      "group"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "clearance_package",
+      "sourceIds": [
+        "package",
+        "request",
+        "corpgate",
+        "foreigngate"
+      ],
+      "title": "Clearance application and approval",
+      "description": "For standard corporate dissolution or withdrawal on paper, the $120 total includes the application. The state must still issue clearance.",
+      "deadline": null,
+      "amount": null,
+      "formula": null,
+      "inputs": []
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "División de Ingresos y Servicios Empresariales de Nueva Jersey",
+    "llc_steps": [
+      "Reúne el identificador, el tipo de entidad y el mes y año de constitución.",
+      "Selecciona Close a Business y sigue la vía de disolución y terminación de la LLC."
+    ],
+    "llc_notes": "No se requiere certificado de cumplimiento fiscal. Cierra por separado los registros fiscales activos.",
+    "corp_steps": [
+      "Obtén el consentimiento escrito y la firma de todos los accionistas con derecho a voto.",
+      "Incluye A-5088-TC y la declaración final de CBT aplicable o la estimación A-5052-TC con anexos, declaración jurada y pago de impuestos por separado. Los miembros de un grupo de CBT certifican la presentación conjunta en vez de estimar el CBT individual.",
+      "La disolución surte efecto cuando la Division of Revenue and Enterprise Services recibe la autorización fiscal del trámite completo y pagado."
+    ],
+    "corp_notes": "Los $120 del trámite en papel incluyen $95 por la presentación y $25 por la solicitud de autorización fiscal. La disolución requiere que se emita la autorización.",
+    "nonprofit_steps": [
+      "Obtén las firmas de todos los miembros con derecho a voto.",
+      "Presenta tres ejemplares con el plan de disolución, la declaración de pasivos, la fecha de autorización y la votación."
+    ],
+    "nonprofit_notes": "Esta vía de consentimiento de los miembros de una entidad local sin fines de lucro no exige autorización fiscal.",
+    "foreignEntity_steps": [
+      "Cuando cesen las operaciones en Nueva Jersey, indica una dirección vigente para notificaciones judiciales. Pide al presidente de la junta, al presidente o al vicepresidente que firme y feche la solicitud. Incluye A-5088-TC y la declaración final de CBT aplicable o la estimación A-5052-TC con anexos, declaración jurada y pago de impuestos por separado. Los miembros de un grupo de CBT certifican la presentación conjunta en vez de estimar el CBT individual.",
+      "Resuelve las obligaciones pendientes para que el estado pueda emitir la autorización.",
+      "El retiro surte efecto cuando la División de Ingresos recibe el trámite completo, las tarifas y el aviso de autorización fiscal."
+    ],
+    "foreignEntity_notes": "Los $120 del trámite en papel incluyen $95 por la presentación y $25 por la solicitud de autorización fiscal. El retiro solo cancela el registro de Nueva Jersey.",
+    "taxAccounts": {
+      "incomeFranchise": "Declaraciones finales dentro de 30 días de la disolución o el retiro, o dentro de 30 días desde la apertura del sistema para el período final. Sin declaración separada de CBT en grupos combinados.",
+      "salesTax": "Presenta la última declaración trimestral de ventas y uso.",
+      "payrollWithholding": "Presenta la última declaración trimestral o anual de retenciones.",
+      "unemploymentSUTA": "Revisa las contribuciones trimestrales por desempleo y los informes salariales.",
+      "sourceIds": [
+        "sales",
+        "withholding",
+        "unemployment",
+        "finalcbt"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "clearance_package",
+        "sourceIds": [
+          "package",
+          "request",
+          "corpgate",
+          "foreigngate"
+        ],
+        "title": "Solicitud y autorización fiscal",
+        "description": "Para la disolución o el retiro ordinario de una sociedad en papel, el total de $120 incluye la solicitud. El estado aún debe emitir la autorización.",
+        "deadline": null,
+        "amount": null,
+        "formula": null,
+        "inputs": []
+      }
+    ],
+    "tax_notes": "Cierra los registros fiscales estatales por separado. El formulario A-5088-TC solicita la autorización fiscal de la sociedad. No cierra la cuenta del impuesto sobre ventas. Para estas sociedades, presenta las declaraciones finales dentro de 30 días de la disolución o el retiro, o dentro de 30 días desde la apertura del sistema para el período final. Los miembros del grupo combinado no presentan CBT por separado.",
+    "standardProcessingDays": "El plazo depende del trámite",
+    "expedite": [],
+    "llc_feeBasis": "Cancelación de una LLC local según la tabla estatal de tarifas",
+    "llc_fieldTraps": [],
+    "corp_feeBasis": "Presentación en papel de una sociedad local con fines de lucro por consentimiento unánime de los accionistas, sin la solicitud de autorización fiscal",
+    "corp_fieldTraps": [],
+    "nonprofit_feeBasis": "Corporación local sin fines de lucro con consentimiento unánime de los miembros con derecho a voto",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_feeBasis": "Retiro en papel de una sociedad foránea con fines de lucro, sin la solicitud de autorización fiscal",
+    "foreignEntity_fieldTraps": []
+  },
+  "provenance": {
+    "waveId": "wave1",
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

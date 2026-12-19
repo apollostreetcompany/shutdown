@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "NY",
   "name": "New York",
   "slug": "new-york",
-  "agency": "New York Department of State, Division of Corporations",
-  "agencyAbbr": "DOS",
-  "website": "https://dos.ny.gov/existing-corporations-and-businesses",
-  "onlinePortal": "https://apps.dos.ny.gov/publicInquiry/",
-  "phone": "(518) 473-2492",
-  "address": "One Commerce Plaza, 99 Washington Avenue, Albany, NY 12231-0001",
-  "email": "corporations@dos.ny.gov",
-  "entities": {
-    "llc": {
-      "formName": "Articles of Dissolution of Domestic Limited Liability Companies",
-      "formNumber": "DOS-1366-f",
-      "formUrl": "https://dos.ny.gov/articles-dissolution-domestic-limited-liability-companies-0",
-      "fee": 60,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://dos.ny.gov/articles-dissolution-domestic-limited-liability-companies-2",
-      "steps": [
-        "Vote to dissolve according to your operating agreement or by majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final federal and New York State tax returns",
-        "Obtain Consent to Dissolution from the NYS Department of Taxation and Finance (required)",
-        "File Articles of Dissolution (Form DOS-1366-f) with the Department of State ($60 fee)",
-        "Include the Consent to Dissolution from the Department of Taxation and Finance with your filing",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "New York requires a Consent to Dissolution from the Department of Taxation and Finance before the Department of State will accept your Articles of Dissolution. This consent will not be issued until all tax returns have been filed and all tax liabilities paid."
-    },
-    "corporation": {
-      "formName": "Certificate of Dissolution of Domestic Business Corporations",
-      "formNumber": null,
-      "formUrl": "https://dos.ny.gov/certificate-dissolution-domestic-business-corporations",
-      "fee": 60,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://dos.ny.gov/certificate-dissolution-domestic-business-corporations",
-      "steps": [
-        "Board of directors adopts a plan of dissolution",
-        "Shareholders approve the dissolution (two-thirds of outstanding shares required)",
-        "Wind up business affairs, notify creditors, and settle all obligations",
-        "File final federal and New York State tax returns (Form CT-3)",
-        "Obtain Consent to Dissolution (Form TR-960) from the NYS Department of Taxation and Finance",
-        "File Certificate of Dissolution with the Department of State ($60 fee)",
-        "Attach the Consent to Dissolution from the Department of Taxation and Finance",
-        "Distribute remaining assets to shareholders after all debts are paid"
-      ],
-      "notes": "Tax consent is mandatory. The Department of Taxation and Finance will not issue consent until all franchise tax returns are filed and all taxes paid. Follow instructions at tax.ny.gov/bus/doingbus/tr125.htm for the voluntary dissolution process."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "New York State Department of Taxation and Finance",
-    "taxAgencyUrl": "https://www.tax.ny.gov/",
-    "taxAgencyPhone": "(518) 485-6027",
-    "notes": "Tax consent to dissolution is mandatory. Corporations must file a final CT-3 franchise tax return and mark the 'Final return' box. The Department of Taxation and Finance issues a Consent to Dissolution (Form TR-960) only after all returns are filed and taxes paid. This consent must be attached to the dissolution filing with the Department of State. Instructions available at tax.ny.gov/bus/doingbus/tr125.htm."
-  },
-  "timeline": {
-    "standardProcessingDays": "7-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "Same day to 24 hours",
-    "expeditedFee": 25,
-    "waitingPeriods": "Tax consent process can take several weeks depending on filing history"
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must comply with New York WARN Act (requires 90 days notice for mass layoffs of 25+ employees). Provide final paychecks by regular payday.",
-    "creditorNotification": "Must notify all known creditors and claimants in writing. Publish notice for unknown claimants.",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is finalized and all pending matters are resolved",
-    "windingUpPeriod": "Corporation continues to exist for purpose of winding up after dissolution is filed",
-    "boardOrMemberApproval": "LLCs require majority vote of members unless operating agreement specifies otherwise. Corporations require board resolution and two-thirds shareholder approval of outstanding shares."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,43 +16,792 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución según el acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio, saldar las deudas y distribuir los activos restantes",
-      "Presentar las declaraciones de impuestos finales federales y del estado de New York",
-      "Obtener el Consentimiento para la disolución del NYS Department of Taxation and Finance (obligatorio)",
-      "Presentar los artículos de disolución (Formulario DOS-1366-f) ante el Department of State (tarifa de $60)",
-      "Incluir el Consentimiento para la disolución del Department of Taxation and Finance con la presentación",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "llc_notes": "New York requiere un Consentimiento para la disolución del Department of Taxation and Finance antes de que el Department of State acepte sus Artículos de disolución. Este consentimiento no se emitirá hasta que todas las declaraciones de impuestos hayan sido presentadas y todos los pasivos fiscales hayan sido pagados.",
-    "corp_steps": [
-      "La junta directiva adopta un plan de disolución",
-      "Los accionistas aprueban la disolución (se requieren dos tercios de las acciones en circulación)",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar todas las obligaciones",
-      "Presentar las declaraciones de impuestos finales federales y del estado de New York (Formulario CT-3)",
-      "Obtener el Consentimiento para la disolución (Formulario TR-960) del NYS Department of Taxation and Finance",
-      "Presentar el certificado de disolución ante el Department of State (tarifa de $60)",
-      "Adjuntar el Consentimiento para la disolución del Department of Taxation and Finance",
-      "Distribuir los activos restantes a los accionistas después de que todas las deudas hayan sido pagadas"
-    ],
-    "corp_notes": "El consentimiento fiscal es obligatorio. El Department of Taxation and Finance no emitirá el consentimiento hasta que todas las declaraciones del impuesto de franquicia hayan sido presentadas y todos los impuestos pagados. Siga las instrucciones en tax.ny.gov/bus/doingbus/tr125.htm para el proceso de disolución voluntaria.",
-    "tax_notes": "El consentimiento fiscal para la disolución es obligatorio. Las corporaciones deben presentar una declaración final del impuesto de franquicia CT-3 y marcar la casilla 'Declaración final'. El Department of Taxation and Finance emite un Consentimiento para la disolución (Formulario TR-960) solo después de que todas las declaraciones hayan sido presentadas y los impuestos pagados. Este consentimiento debe adjuntarse a la presentación de disolución ante el Department of State. Instrucciones disponibles en tax.ny.gov/bus/doingbus/tr125.htm.",
-    "timeline_waitingPeriods": "El proceso de consentimiento fiscal puede tardar varias semanas dependiendo del historial de presentaciones",
-    "employeeNotification": "Debe cumplir con la ley New York WARN Act (requiere 90 días de aviso para despidos masivos de 25 o más empleados). Entregue los cheques finales en la fecha regular de pago.",
-    "creditorNotification": "Debe notificar por escrito a todos los acreedores y reclamantes conocidos. Publicar aviso para reclamantes desconocidos.",
-    "registeredAgentNotes": "El agente registrado debe mantenerse hasta que la disolución sea definitiva y todos los asuntos pendientes sean resueltos",
-    "windingUpPeriod": "La corporación continúa existiendo para efectos del proceso de liquidación después de presentar la disolución",
-    "boardOrMemberApproval": "Las LLC requieren voto mayoritario de los miembros a menos que el acuerdo operativo especifique lo contrario. Las corporaciones requieren resolución de la junta directiva y aprobación de dos tercios de los accionistas sobre las acciones en circulación.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "guide",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Domestic business corporation dissolution",
+      "url": "https://dos.ny.gov/certificate-dissolution-domestic-business-corporations",
+      "retrievedAt": "2026-12-19T14:10:10.506943+00:00",
+      "quote": "One Commerce Plaza, 99 Washington Avenue, Albany, NY 12231",
+      "coversFields": [
+        "website",
+        "agency",
+        "address",
+        "filingChannel"
+      ],
+      "snapshot": "dec19_guide.html",
+      "sha256": "e2a99e048e0143f97425df32ea2e45248a3c90bf10d2083e1a74282147430a85",
+      "httpStatus": 200
+    },
+    {
+      "id": "consent",
+      "agency": "New York State Department of Taxation and Finance",
+      "title": "Voluntary dissolution instructions",
+      "url": "https://www.tax.ny.gov/bus/doingbus/tr125.htm",
+      "retrievedAt": "2026-12-19T14:10:10.996619+00:00",
+      "quote": "written consent from the Tax Department (Form TR-960",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "entities.corporation.taxGate.form",
+        "entities.corporation.taxGate.type"
+      ],
+      "snapshot": "dec19_tax.html",
+      "sha256": "685fb4a95256f0268fe1b844256c4e2f8b96a72dfe382caf7f99d3d1a6df3dd1",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcgate",
+      "agency": "New York State Department of Taxation and Finance",
+      "title": "LLC consent exception",
+      "url": "https://www.tax.ny.gov/bus/doingbus/tr125.htm",
+      "retrievedAt": "2026-12-19T14:10:10.996619+00:00",
+      "quote": "Written consent from the NYS Tax Department is not required for Limited Liability Companies.",
+      "coversFields": [
+        "entities.llc.taxGate.type",
+        "tax.notes"
+      ],
+      "snapshot": "dec19_tax.html",
+      "sha256": "685fb4a95256f0268fe1b844256c4e2f8b96a72dfe382caf7f99d3d1a6df3dd1",
+      "httpStatus": 200
+    },
+    {
+      "id": "city",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "City finance consent",
+      "url": "https://dos.ny.gov/certificate-dissolution-domestic-business-corporations",
+      "retrievedAt": "2026-12-19T14:10:10.506943+00:00",
+      "quote": "if the corporation has done business in and incurred tax liability to the City of New York",
+      "coversFields": [
+        "entities.corporation.notes"
+      ],
+      "snapshot": "dec19_guide.html",
+      "sha256": "e2a99e048e0143f97425df32ea2e45248a3c90bf10d2083e1a74282147430a85",
+      "httpStatus": 200
+    },
+    {
+      "id": "npstate",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Nonprofit tax consent",
+      "url": "https://dos.ny.gov/system/files/documents/2018/12/1561-f.pdf",
+      "retrievedAt": "2026-12-19T14:10:10.220788+00:00",
+      "quote": "Attach the consent of the New York State Department of Taxation and Finance.",
+      "coversFields": [
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.taxGate.form"
+      ],
+      "snapshot": "dec19_np.pdf",
+      "sha256": "9929e5f4665be020c6354b39f6c0bf70a32c9970d7bdb8f71882891087048d10",
+      "httpStatus": 200
+    },
+    {
+      "id": "approvals",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Nonprofit dissolution approvals",
+      "url": "https://dos.ny.gov/system/files/documents/2018/12/1561-f.pdf",
+      "retrievedAt": "2026-12-19T14:10:10.220788+00:00",
+      "quote": "approval of the Attorney General or Order of the Supreme Court, if required",
+      "coversFields": [
+        "entities.nonprofit.steps.2",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "dec19_np.pdf",
+      "sha256": "9929e5f4665be020c6354b39f6c0bf70a32c9970d7bdb8f71882891087048d10",
+      "httpStatus": 200
+    },
+    {
+      "id": "surrender",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Tax consent for foreign business corporations",
+      "url": "https://dos.ny.gov/system/files/documents/2023/01/1563-f.pdf",
+      "retrievedAt": "2026-12-19T14:10:09.570417+00:00",
+      "quote": "Attach the consent of the New York State Tax Commission.",
+      "coversFields": [
+        "entities.foreignEntity.taxGate.form",
+        "entities.foreignEntity.taxGate.type"
+      ],
+      "snapshot": "dec19_foreign.pdf",
+      "sha256": "a08a33c377bead682adba22d0b337faaae089663b5ed44996c444ff23961dd55",
+      "httpStatus": 200
+    },
+    {
+      "id": "final",
+      "agency": "New York State Department of Taxation and Finance",
+      "title": "Close or end a business",
+      "url": "https://www.tax.ny.gov/bus/doingbus/ending-business.htm",
+      "retrievedAt": "2026-12-19T14:10:11.222344+00:00",
+      "quote": "File all final business tax returns appropriate for your type of business and pay all outstanding taxes and fees.",
+      "coversFields": [
+        "taxAccounts.incomeFranchise",
+        "tax.finalReturnRequired",
+        "tax.notes"
+      ],
+      "snapshot": "dec19_accounts.html",
+      "sha256": "089c9e1adfef23bbe7fd33a74e12add75b1e2faee0f9cef0019d017e20d76cf3",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "New York State Department of Taxation and Finance",
+      "title": "Final sales tax return",
+      "url": "https://www.tax.ny.gov/bus/doingbus/ending-business.htm",
+      "retrievedAt": "2026-12-19T14:10:11.222344+00:00",
+      "quote": "File a final sales tax return if you're registered for sales tax, and destroy your Certificate of Authority.",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "dec19_accounts.html",
+      "sha256": "089c9e1adfef23bbe7fd33a74e12add75b1e2faee0f9cef0019d017e20d76cf3",
+      "httpStatus": 200
+    },
+    {
+      "id": "wages",
+      "agency": "New York State Department of Taxation and Finance",
+      "title": "Final payroll deadline",
+      "url": "https://www.tax.ny.gov/bus/doingbus/ending-business.htm",
+      "retrievedAt": "2026-12-19T14:10:11.222344+00:00",
+      "quote": "Your final Form NYS-45 return is due within 30 days of the date you ceased paying wages.",
+      "coversFields": [
+        "taxAccounts.payrollWithholding",
+        "stateTraps.0.deadline",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "dec19_accounts.html",
+      "sha256": "089c9e1adfef23bbe7fd33a74e12add75b1e2faee0f9cef0019d017e20d76cf3",
+      "httpStatus": 200
+    },
+    {
+      "id": "insurance",
+      "agency": "New York State Department of Taxation and Finance",
+      "title": "Combined payroll reporting",
+      "url": "https://www.tax.ny.gov/bus/doingbus/ending-business.htm",
+      "retrievedAt": "2026-12-19T14:10:11.222344+00:00",
+      "quote": "Quarterly Combined Withholding, Wage Reporting and Unemployment Insurance",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "dec19_accounts.html",
+      "sha256": "089c9e1adfef23bbe7fd33a74e12add75b1e2faee0f9cef0019d017e20d76cf3",
+      "httpStatus": 200
+    },
+    {
+      "id": "exp0",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Optional expedited handling",
+      "url": "https://dos.ny.gov/certificate-dissolution-domestic-business-corporations",
+      "retrievedAt": "2026-12-19T14:10:10.506943+00:00",
+      "quote": "$25.00 per document for processing within 24 hours",
+      "coversFields": [
+        "expedite.0.fee",
+        "expedite.0.turnaround",
+        "timeline.expeditedFee"
+      ],
+      "snapshot": "dec19_guide.html",
+      "sha256": "e2a99e048e0143f97425df32ea2e45248a3c90bf10d2083e1a74282147430a85",
+      "httpStatus": 200
+    },
+    {
+      "id": "exp1",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Optional expedited handling",
+      "url": "https://dos.ny.gov/certificate-dissolution-domestic-business-corporations",
+      "retrievedAt": "2026-12-19T14:10:10.506943+00:00",
+      "quote": "$75.00 per document for processing within the same day",
+      "coversFields": [
+        "expedite.1.fee",
+        "expedite.1.turnaround",
+        "timeline.expeditedFee"
+      ],
+      "snapshot": "dec19_guide.html",
+      "sha256": "e2a99e048e0143f97425df32ea2e45248a3c90bf10d2083e1a74282147430a85",
+      "httpStatus": 200
+    },
+    {
+      "id": "exp2",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Optional expedited handling",
+      "url": "https://dos.ny.gov/certificate-dissolution-domestic-business-corporations",
+      "retrievedAt": "2026-12-19T14:10:10.506943+00:00",
+      "quote": "$150.00 per document for processing within 2 hours",
+      "coversFields": [
+        "expedite.2.fee",
+        "expedite.2.turnaround",
+        "timeline.expeditedFee"
+      ],
+      "snapshot": "dec19_guide.html",
+      "sha256": "e2a99e048e0143f97425df32ea2e45248a3c90bf10d2083e1a74282147430a85",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcfee",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Articles of Dissolution",
+      "url": "https://dos.ny.gov/system/files/documents/2019/01/1366-f.pdf",
+      "retrievedAt": "2026-12-19T14:10:10.143322+00:00",
+      "quote": "The certificate must be submitted with a $60 filing fee",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.formUrl",
+        "entities.llc.formName",
+        "entities.llc.formNumber",
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "dec19_llc.pdf",
+      "sha256": "8f4ac28a7e6b99faa587e20b09cbaab5e8ce058f79afbcb256298e74763a7904",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpfee",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Certificate of Dissolution",
+      "url": "https://dos.ny.gov/system/files/documents/2023/08/1337-f.pdf",
+      "retrievedAt": "2026-12-19T14:10:10.248946+00:00",
+      "quote": "The fee for filing this certificate is $60",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.formUrl",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "dec19_corp.pdf",
+      "sha256": "77d2f239245d9c6eb7792c19724e2a3dd7ca3db232a799259d3f3e2e2b07531f",
+      "httpStatus": 200
+    },
+    {
+      "id": "npfee",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Certificate of Dissolution (Not-for-Profit)",
+      "url": "https://dos.ny.gov/system/files/documents/2018/12/1561-f.pdf",
+      "retrievedAt": "2026-12-19T14:10:10.220788+00:00",
+      "quote": "The fee for filing this certificate is $30",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "dec19_np.pdf",
+      "sha256": "9929e5f4665be020c6354b39f6c0bf70a32c9970d7bdb8f71882891087048d10",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignfee",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Certificate of Surrender of Authority",
+      "url": "https://dos.ny.gov/system/files/documents/2023/01/1563-f.pdf",
+      "retrievedAt": "2026-12-19T14:10:09.570417+00:00",
+      "quote": "The fee for filing this certificate is $60",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "dec19_foreign.pdf",
+      "sha256": "a08a33c377bead682adba22d0b337faaae089663b5ed44996c444ff23961dd55",
+      "httpStatus": 200
+    },
+    {
+      "id": "channel",
+      "agency": "New York State Department of Taxation and Finance",
+      "title": "In-person and mail filing",
+      "url": "https://www.tax.ny.gov/bus/doingbus/tr125.htm",
+      "retrievedAt": "2026-12-19T14:10:10.996619+00:00",
+      "quote": "You may file in person or by mailing to:",
+      "coversFields": [
+        "filingChannel"
+      ],
+      "snapshot": "dec19_tax.html",
+      "sha256": "685fb4a95256f0268fe1b844256c4e2f8b96a72dfe382caf7f99d3d1a6df3dd1",
+      "httpStatus": 200
+    },
+    {
+      "id": "active",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Surrender by a continuing corporation",
+      "url": "https://dos.ny.gov/certificate-surrender-authority-foreign-business-corporations",
+      "retrievedAt": "2026-12-19T14:10:09.954722+00:00",
+      "quote": "which will remain in existence in its home state",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "dec19_rates.html",
+      "sha256": "42a90dac352c4a7809789d4866d36bc2b4218151e7a4db030ff3efd66537a5cc",
+      "httpStatus": 200
+    },
+    {
+      "id": "clock",
+      "agency": "New York State Senate",
+      "title": "LLC Law § 705(a) — filing period",
+      "url": "https://www.nysenate.gov/legislation/laws/LLC/705",
+      "retrievedAt": "2026-12-19T14:31:44+00:00",
+      "quote": "Within ninety days following the<br />dissolution and the commencement of winding up",
+      "coversFields": [
+        "entities.llc.steps.2",
+        "stateTraps.1.deadline"
+      ],
+      "snapshot": "state_ny705.html",
+      "sha256": "fd48f1148b58660525ae254f23408adcbb02481eecd1ef4a3a29f84cf3569744",
+      "httpStatus": 200
+    },
+    {
+      "id": "exception",
+      "agency": "New York State Senate",
+      "title": "LLC Law § 705(a) — continuation exception",
+      "url": "https://www.nysenate.gov/legislation/laws/LLC/705",
+      "retrievedAt": "2026-12-19T14:31:44+00:00",
+      "quote": "at any other time after the expiration of the time period<br />for continuation of the limited liability company without the agreement",
+      "coversFields": [
+        "entities.llc.steps.2",
+        "stateTraps.1.description"
+      ],
+      "snapshot": "state_ny705.html",
+      "sha256": "fd48f1148b58660525ae254f23408adcbb02481eecd1ef4a3a29f84cf3569744",
+      "httpStatus": 200
+    },
+    {
+      "id": "lastmember",
+      "agency": "New York State Senate",
+      "title": "LLC Law § 701(a)(4) — last member",
+      "url": "https://www.nysenate.gov/legislation/laws/LLC/701",
+      "retrievedAt": "2026-12-19T14:31:44+00:00",
+      "quote": "representative of the last remaining member agrees in writing to<br />continue the limited liability company",
+      "coversFields": [
+        "stateTraps.1.description"
+      ],
+      "snapshot": "state_ny701.html",
+      "sha256": "7b638e78f370cc6f3a5a2aa5038dbdec57474006a02c3cb7ff53208c96290e32",
+      "httpStatus": 200
+    },
+    {
+      "id": "continuation",
+      "agency": "New York State Senate",
+      "title": "LLC Law § 701(a)(4) — operating agreement",
+      "url": "https://www.nysenate.gov/legislation/laws/LLC/701",
+      "retrievedAt": "2026-12-19T14:31:44+00:00",
+      "quote": "within one hundred<br />eighty days or such other period as is provided for in the operating<br />agreement",
+      "coversFields": [
+        "stateTraps.1.description"
+      ],
+      "snapshot": "state_ny701.html",
+      "sha256": "7b638e78f370cc6f3a5a2aa5038dbdec57474006a02c3cb7ff53208c96290e32",
+      "httpStatus": 200
+    },
+    {
+      "id": "vote",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Certificate of Dissolution",
+      "url": "https://dos.ny.gov/system/files/documents/2023/08/1337-f.pdf",
+      "retrievedAt": "2026-12-19T14:10:10.248946+00:00",
+      "quote": "at a meeting of shareholders by two-thirds of the votes\nof all outstanding shares entitled to vote.",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "dec19_corp.pdf",
+      "sha256": "77d2f239245d9c6eb7792c19724e2a3dd7ca3db232a799259d3f3e2e2b07531f",
+      "httpStatus": 200
+    },
+    {
+      "id": "written",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Certificate of Dissolution",
+      "url": "https://dos.ny.gov/system/files/documents/2023/08/1337-f.pdf",
+      "retrievedAt": "2026-12-19T14:10:10.248946+00:00",
+      "quote": "The dissolution was authorized by the unanimous written consent of the holders of all",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "dec19_corp.pdf",
+      "sha256": "77d2f239245d9c6eb7792c19724e2a3dd7ca3db232a799259d3f3e2e2b07531f",
+      "httpStatus": 200
+    },
+    {
+      "id": "plan",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Certificate of Dissolution (Not-for-Profit)",
+      "url": "https://dos.ny.gov/system/files/documents/2018/12/1561-f.pdf",
+      "retrievedAt": "2026-12-19T14:10:10.220788+00:00",
+      "quote": "authorization of the corporation’s Plan of Dissolution and\nDistribution of Assets",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "dec19_np.pdf",
+      "sha256": "9929e5f4665be020c6354b39f6c0bf70a32c9970d7bdb8f71882891087048d10",
+      "httpStatus": 200
+    },
+    {
+      "id": "approvalroute",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Certificate of Dissolution (Not-for-Profit)",
+      "url": "https://dos.ny.gov/system/files/documents/2018/12/1561-f.pdf",
+      "retrievedAt": "2026-12-19T14:10:10.220788+00:00",
+      "quote": "the Plan of Dissolution and Distribution of Assets was approved by the Attorney General.",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "dec19_np.pdf",
+      "sha256": "9929e5f4665be020c6354b39f6c0bf70a32c9970d7bdb8f71882891087048d10",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "New York Department of State, Division of Corporations",
+      "title": "Certificate of Dissolution for Domestic Business Corporations",
+      "url": "https://dos.ny.gov/certificate-dissolution-domestic-business-corporations",
+      "retrievedAt": "2026-12-19T14:10:10.506943+00:00",
+      "quote": "calling the New York Department of State at (518) 473-2492",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "dec19_guide.html",
+      "sha256": "e2a99e048e0143f97425df32ea2e45248a3c90bf10d2083e1a74282147430a85",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "New York Department of State, Division of Corporations",
+  "agencyAbbr": "NY DOS",
+  "address": "One Commerce Plaza, 99 Washington Avenue, Albany, NY 12231",
+  "email": null,
+  "website": "https://dos.ny.gov/certificate-dissolution-domestic-business-corporations",
+  "phone": "(518) 473-2492",
+  "onlinePortal": null,
+  "officialHosts": [
+    "dos.ny.gov",
+    "www.tax.ny.gov",
+    "www.nysenate.gov"
+  ],
+  "filingChannel": "mail_or_in_person",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "DOS-1366-f",
+      "formUrl": "https://dos.ny.gov/system/files/documents/2019/01/1366-f.pdf",
+      "fee": {
+        "amount": 60,
+        "basis": "Domestic LLC dissolution",
+        "sourceId": "llcfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "New York State Department of Taxation and Finance",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Enter the legal name and original filing date.",
+        "Select the event that triggered dissolution and file the signed articles with the Department of State.",
+        "Normally file within ninety days after dissolution and the start of winding up. Check the separate continuation rule if no members remain."
+      ],
+      "notes": "The state tax department does not require written consent for an LLC.",
+      "sourceIds": [
+        "llcfee",
+        "llcgate",
+        "guide",
+        "clock",
+        "exception",
+        "lastmember",
+        "continuation"
+      ],
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "fieldTraps": []
+    },
+    "corporation": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": "DOS-1337-f",
+      "formUrl": "https://dos.ny.gov/system/files/documents/2023/08/1337-f.pdf",
+      "fee": {
+        "amount": 60,
+        "basis": "Domestic business corporation dissolution",
+        "sourceId": "corpfee"
+      },
+      "taxGate": {
+        "type": "consent_with_filing",
+        "agency": "New York State Department of Taxation and Finance",
+        "form": "TR-960",
+        "typicalWait": null
+      },
+      "steps": [
+        "Before signing, record the applicable majority or two-thirds vote of outstanding shares entitled to vote, or obtain unanimous written consent of their holders.",
+        "File final returns and settle taxes to obtain Form TR-960.",
+        "Submit the signed certificate with the written consent and fee."
+      ],
+      "notes": "Attach city consent too if the corporation did business in New York City and incurred city tax liability.",
+      "sourceIds": [
+        "corpfee",
+        "consent",
+        "final",
+        "city",
+        "guide",
+        "vote",
+        "written"
+      ],
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "fieldTraps": []
+    },
+    "nonprofit": {
+      "formName": "Certificate of Dissolution (Not-for-Profit)",
+      "formNumber": "DOS-1561-f",
+      "formUrl": "https://dos.ny.gov/system/files/documents/2018/12/1561-f.pdf",
+      "fee": {
+        "amount": 30,
+        "basis": "Domestic not-for-profit corporation dissolution",
+        "sourceId": "npfee"
+      },
+      "taxGate": {
+        "type": "consent_with_filing",
+        "agency": "New York State Department of Taxation and Finance",
+        "form": "State tax consent",
+        "typicalWait": null
+      },
+      "steps": [
+        "Authorize the dissolution and asset distribution plan. Based on assets and charitable status, select the applicable approval or filing route with the Attorney General or Supreme Court, or the exemption if eligible.",
+        "Obtain state tax consent and city consent if required.",
+        "Attach any required Attorney General approval or Supreme Court order before filing."
+      ],
+      "notes": "Check the approval rules for charities and assets restricted to charitable purposes.",
+      "sourceIds": [
+        "npfee",
+        "npstate",
+        "approvals",
+        "guide",
+        "plan",
+        "approvalroute"
+      ],
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "fieldTraps": []
+    },
+    "foreignEntity": {
+      "formName": "Certificate of Surrender of Authority",
+      "formNumber": "DOS-1563-f",
+      "formUrl": "https://dos.ny.gov/system/files/documents/2023/01/1563-f.pdf",
+      "fee": {
+        "amount": 60,
+        "basis": "Surrender by a foreign business corporation continuing in its home jurisdiction",
+        "sourceId": "foreignfee"
+      },
+      "taxGate": {
+        "type": "consent_with_filing",
+        "agency": "New York State Department of Taxation and Finance",
+        "form": "New York State Tax Commission consent",
+        "typicalWait": null
+      },
+      "steps": [
+        "Request state tax consent.",
+        "Attach consent to the signed surrender certificate and file with the Department of State."
+      ],
+      "notes": "Use this route if the corporation continues to exist in its home jurisdiction.",
+      "sourceIds": [
+        "foreignfee",
+        "surrender",
+        "guide",
+        "active"
+      ],
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "fieldTraps": []
+    }
+  },
+  "tax": {
+    "taxAgency": "New York State Department of Taxation and Finance",
+    "taxAgencyUrl": "https://www.tax.ny.gov/bus/doingbus/tr125.htm",
+    "taxAgencyPhone": null,
+    "notes": "File applicable final returns and pay balances. Written consent applies to business corporations. LLCs are exempt from this consent requirement.",
+    "clearanceRequired": null,
+    "finalReturnRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Timing depends on the filing",
+    "expeditedAvailable": true,
+    "expeditedProcessingDays": null,
+    "expeditedFee": 25
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File applicable final returns and pay balances.",
+    "salesTax": "File the final sales tax return and destroy the sales tax certificate.",
+    "payrollWithholding": "Report final withholding on NYS-45.",
+    "unemploymentSUTA": "Include unemployment insurance on NYS-45.",
+    "sourceIds": [
+      "final",
+      "sales",
+      "wages",
+      "insurance"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "last_wages",
+      "sourceIds": [
+        "wages",
+        "insurance"
+      ],
+      "title": "Final payroll return",
+      "description": "Employers must file the final NYS-45 based on the last wage payment date.",
+      "deadline": "Within 30 days after wage payments cease",
+      "amount": null,
+      "formula": null,
+      "inputs": []
+    },
+    {
+      "id": "continuation_window",
+      "sourceIds": [
+        "clock",
+        "exception",
+        "lastmember",
+        "continuation"
+      ],
+      "title": "When the last LLC member leaves",
+      "description": "Check the operating agreement. The default continuation period is one hundred eighty days after the last membership ends. If the last member’s legal representative does not agree in writing to continue and admit the representative or its assignee as a member, filing is permitted any time after the applicable period expires.",
+      "deadline": "Ordinarily within ninety days following dissolution and the start of winding up",
+      "amount": null,
+      "formula": null,
+      "inputs": []
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Expedited handling per document",
+      "fee": 25,
+      "turnaround": "24 hours",
+      "sourceId": "exp0"
+    },
+    {
+      "tier": "Expedited handling per document",
+      "fee": 75,
+      "turnaround": "the same day",
+      "sourceId": "exp1"
+    },
+    {
+      "tier": "Expedited handling per document",
+      "fee": 150,
+      "turnaround": "2 hours",
+      "sourceId": "exp2"
+    }
+  ],
+  "es": {
+    "agency": "Departamento de Estado de Nueva York, División de Corporaciones",
+    "llc_steps": [
+      "Indica el nombre legal y la fecha de inscripción original.",
+      "Marca el motivo de disolución y presenta el documento firmado ante el Departamento de Estado.",
+      "Normalmente debes presentar el documento dentro de los noventa días siguientes a la disolución y al inicio de la liquidación. Si no quedan miembros, revisa la regla especial de continuidad."
+    ],
+    "llc_notes": "Una LLC no necesita consentimiento escrito del departamento estatal de impuestos.",
+    "corp_steps": [
+      "Antes de firmar, registra la mayoría o los dos tercios exigidos, según corresponda, de las acciones en circulación con derecho a voto, u obtén el consentimiento escrito unánime de sus titulares.",
+      "Presenta las declaraciones finales y paga los impuestos para obtener el formulario TR-960.",
+      "Presenta el certificado firmado con el consentimiento escrito y la tarifa."
+    ],
+    "corp_notes": "Adjunta también el consentimiento municipal si la sociedad operó en la ciudad de Nueva York y contrajo obligaciones fiscales municipales.",
+    "nonprofit_steps": [
+      "Autoriza el plan de disolución y distribución de activos. Según el patrimonio y el carácter benéfico de la entidad, elige el trámite de aprobación o presentación ante la Fiscalía General o el Tribunal Supremo, o la exención si corresponde.",
+      "Obtén el consentimiento fiscal estatal y el municipal si corresponde.",
+      "Adjunta la aprobación de la Fiscalía General o la orden del Tribunal Supremo cuando se exija."
+    ],
+    "nonprofit_notes": "Revisa las reglas para entidades benéficas y bienes destinados a fines benéficos.",
+    "foreignEntity_steps": [
+      "Solicita el consentimiento fiscal estatal.",
+      "Adjunta el consentimiento al certificado firmado y preséntalo ante el Departamento de Estado."
+    ],
+    "foreignEntity_notes": "Usa esta vía si la sociedad sigue existiendo en su jurisdicción de origen.",
+    "taxAccounts": {
+      "incomeFranchise": "Presenta las declaraciones finales y paga los saldos.",
+      "salesTax": "Presenta la declaración final de ventas y destruye el certificado fiscal de ventas.",
+      "payrollWithholding": "Declara las retenciones finales en NYS-45.",
+      "unemploymentSUTA": "Incluye el seguro de desempleo en NYS-45.",
+      "sourceIds": [
+        "final",
+        "sales",
+        "wages",
+        "insurance"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "last_wages",
+        "sourceIds": [
+          "wages",
+          "insurance"
+        ],
+        "title": "Declaración final de nómina",
+        "description": "Los empleadores deben presentar el último NYS-45 según la fecha del último pago de salarios.",
+        "deadline": "Dentro de 30 días desde el cese de los pagos salariales",
+        "amount": null,
+        "formula": null,
+        "inputs": []
+      },
+      {
+        "id": "continuation_window",
+        "sourceIds": [
+          "clock",
+          "exception",
+          "lastmember",
+          "continuation"
+        ],
+        "title": "Cuando se retira el último miembro de la LLC",
+        "description": "Revisa el acuerdo operativo. El plazo de continuidad predeterminado es de ciento ochenta días desde que cesa la última membresía. Si el representante legal del último miembro no acepta por escrito continuar y admitir como miembro al propio representante o a su cesionario, puedes presentar el documento en cualquier momento después de vencer el plazo aplicable.",
+        "deadline": "Por regla general, dentro de los noventa días siguientes a la disolución y al inicio de la liquidación",
+        "amount": null,
+        "formula": null,
+        "inputs": []
+      }
+    ],
+    "tax_notes": "Presenta las declaraciones finales aplicables y paga los saldos. Las sociedades mercantiles necesitan consentimiento escrito. Las LLC están exentas de este requisito.",
+    "standardProcessingDays": "El plazo depende del trámite",
+    "expedite": [
+      {
+        "tier": "Tramitación urgente por documento",
+        "fee": 25,
+        "turnaround": "24 horas",
+        "sourceId": "exp0"
+      },
+      {
+        "tier": "Tramitación urgente por documento",
+        "fee": 75,
+        "turnaround": "el mismo día",
+        "sourceId": "exp1"
+      },
+      {
+        "tier": "Tramitación urgente por documento",
+        "fee": 150,
+        "turnaround": "2 horas",
+        "sourceId": "exp2"
+      }
+    ],
+    "llc_feeBasis": "Disolución de una LLC local",
+    "llc_fieldTraps": [],
+    "corp_feeBasis": "Disolución de una sociedad mercantil local",
+    "corp_fieldTraps": [],
+    "nonprofit_feeBasis": "Disolución de una corporación local sin fines de lucro",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_feeBasis": "Renuncia a la autorización de una sociedad mercantil foránea que sigue existiendo en su jurisdicción de origen",
+    "foreignEntity_fieldTraps": []
+  },
+  "provenance": {
+    "waveId": "wave1",
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

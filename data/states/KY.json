@@ -1,83 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "KY",
   "name": "Kentucky",
   "slug": "kentucky",
-  "agency": "Kentucky Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.ky.gov/",
-  "onlinePortal": "https://web.sos.ky.gov/ftsearch/",
-  "phone": "(502) 564-3490",
-  "address": "700 Capital Avenue, Suite 152, State Capitol Building, Frankfort, KY 40601",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Articles of Dissolution - Limited Liability Company",
-      "formNumber": "ADLLC",
-      "formUrl": "https://www.sos.ky.gov/bus/Forms/Pages/default.aspx",
-      "fee": 40,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://web.sos.ky.gov/ftsearch/",
-      "steps": [
-        "Vote to dissolve the LLC per your operating agreement",
-        "Wind up business affairs and settle all debts and obligations",
-        "File final tax returns with Kentucky Department of Revenue",
-        "Contact the Kentucky Department of Revenue to close tax accounts",
-        "Complete Form ADLLC (Articles of Dissolution - LLC)",
-        "File with Secretary of State with $40 filing fee (check payable to Kentucky State Treasurer)",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and assumed names"
-      ],
-      "notes": "Filing fee of $40 by check payable to Kentucky State Treasurer. Also file a certificate of withdrawal with the county clerk if you registered a DBA."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution - Profit Corporation",
-      "formNumber": "DIS",
-      "formUrl": "https://web.sos.ky.gov/forms/corp/DIS-Articles%20of%20Dissolution-Profit%20Corporation.pdf",
-      "fee": 40,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://web.sos.ky.gov/ftsearch/",
-      "steps": [
-        "Obtain board of directors resolution authorizing dissolution",
-        "Obtain shareholder approval of dissolution",
-        "Wind up business affairs and settle all obligations",
-        "File final tax returns with Kentucky Department of Revenue",
-        "Contact the Kentucky Department of Revenue to close tax accounts",
-        "Complete Form DIS (Articles of Dissolution - Profit Corporation)",
-        "File with Secretary of State with $40 filing fee (check payable to Kentucky State Treasurer)",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and assumed names"
-      ],
-      "notes": "For dissolution by incorporators or initial directors before shares are issued, use Form IPD instead."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Kentucky Department of Revenue",
-    "taxAgencyUrl": "https://revenue.ky.gov/",
-    "taxAgencyPhone": "(502) 564-4581",
-    "notes": "File final Kentucky corporate income/LLET tax return (Form 720 or 765). File final sales tax return and withholding tax returns if applicable. Contact the Department of Revenue to close all state tax accounts before filing dissolution."
-  },
-  "timeline": {
-    "standardProcessingDays": "7-10 business days",
-    "expeditedAvailable": false,
-    "expeditedProcessingDays": null,
-    "expeditedFee": null,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Provide WARN Act notice if applicable (60 days for 100+ employees)",
-    "creditorNotification": "Must notify known creditors in writing with deadline for submitting claims after dissolution is filed",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is finalized",
-    "windingUpPeriod": "Entity continues to exist for purpose of winding up after dissolution is filed",
-    "boardOrMemberApproval": "LLC: Majority vote of members or per operating agreement. Corporation: Board resolution followed by majority shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -91,44 +16,531 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución de la LLC según su Acuerdo Operativo",
-      "Liquidar los asuntos comerciales y saldar todas las deudas y obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Kentucky Department of Revenue",
-      "Comunicarse con el Kentucky Department of Revenue para cerrar las cuentas fiscales",
-      "Completar el formulario ADLLC (Artículos de disolución - LLC)",
-      "Presentar ante la Secretaría de Estado con tarifa de presentación de $40 (cheque a nombre de Kentucky State Treasurer)",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial asumido"
-    ],
-    "llc_notes": "Tarifa de presentación de $40 mediante cheque a nombre de Kentucky State Treasurer. También presente un certificado de retiro ante el secretario del condado si registró un nombre comercial (DBA).",
-    "corp_steps": [
-      "Obtener la resolución de la junta directiva que autoriza la disolución",
-      "Obtener la aprobación de los accionistas para la disolución",
-      "Liquidar los asuntos comerciales y saldar todas las obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Kentucky Department of Revenue",
-      "Comunicarse con el Kentucky Department of Revenue para cerrar las cuentas fiscales",
-      "Completar el formulario DIS (Artículos de disolución - Corporación con Fines de Lucro)",
-      "Presentar ante la Secretaría de Estado con tarifa de presentación de $40 (cheque a nombre de Kentucky State Treasurer)",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial asumido"
-    ],
-    "corp_notes": "Para la disolución por parte de los incorporadores o directores iniciales antes de la emisión de acciones, use el formulario IPD en su lugar.",
-    "tax_notes": "Presente la declaración final de impuestos sobre la renta corporativos/LLET de Kentucky (Formulario 720 o 765). Presente la declaración final de impuestos sobre ventas y las declaraciones de retención de impuestos si corresponde. Comuníquese con el Department of Revenue para cerrar todas las cuentas fiscales estatales antes de presentar la disolución.",
-    "employeeNotification": "Proporcionar aviso de la Ley WARN si corresponde (60 días para 100 o más empleados)",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos con fecha límite para presentar reclamaciones después de que se presente la disolución",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución sea finalizada",
-    "windingUpPeriod": "La entidad continúa existiendo con el propósito de llevar a cabo el proceso de liquidación después de presentar la disolución",
-    "boardOrMemberApproval": "LLC: Voto mayoritario de los miembros o según el acuerdo operativo. Corporación: Resolución de la junta directiva seguida de la aprobación mayoritaria de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "forms",
+      "agency": "Kentucky Secretary of State",
+      "title": "Business Forms Library",
+      "url": "https://www.sos.ky.gov/bus/Forms/Pages/default.aspx",
+      "retrievedAt": "2026-12-19T14:22:05+00:00",
+      "quote": "Articles of Dissolution",
+      "coversFields": [
+        "website"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "dfeef8c87650b121ec448ef4101207b2579a95a9cee042109b5cc0ea7d972610",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Kentucky Secretary of State",
+      "title": "Kentucky Form LLD",
+      "url": "https://web.sos.ky.gov/forms/corp/LLD-Articles%20of%20Dissolution_Limited%20Liability%20Company.pdf",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "The filing fee for Articles of Dissolution is $40.00",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.formNumber",
+        "entities.llc.formName",
+        "entities.llc.formUrl"
+      ],
+      "snapshot": "state_lld.pdf",
+      "sha256": "ef48ddb374d9d06b4747af8b684ead8fe543f36598a66c39c34eee04edb64e3a",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporation",
+      "agency": "Kentucky Secretary of State",
+      "title": "Kentucky Form DIS",
+      "url": "https://web.sos.ky.gov/forms/corp/DIS-Articles%20of%20Dissolution-Profit%20Corporation.pdf",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "The filing fee for Articles of Dissolution is $40.00",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.formNumber",
+        "entities.corporation.formName",
+        "entities.corporation.formUrl"
+      ],
+      "snapshot": "state_dis.pdf",
+      "sha256": "61dc8e1a045e3f73cbfc48926eb5b7df18e5a9c04c847d78627266ff046ec279",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofit",
+      "agency": "Kentucky Secretary of State",
+      "title": "Kentucky Form NPD",
+      "url": "https://web.sos.ky.gov/forms/corp/NPD-Articles%20of%20Dissolution_Non-Profit%20Corporation.pdf",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "The filing fee for Articles of Dissolution is $5.00",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formUrl"
+      ],
+      "snapshot": "state_npd.pdf",
+      "sha256": "e15461cefe94bcb14d77bc58a40945696d43f8efc12dcc3254547dcfcf768382",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntity",
+      "agency": "Kentucky Secretary of State",
+      "title": "Kentucky Form WFE",
+      "url": "https://web.sos.ky.gov/forms/corp/WFE-Certificate%20of%20Withdrawl%20of%20Foreign%20Business%20Entity.pdf",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "The filing fee for this document is $40.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formUrl"
+      ],
+      "snapshot": "state_wfe.pdf",
+      "sha256": "74ead0fbc108c3073c2cfd21ffb9ef0fc02bbe125e67c95507a24df425a5a2e4",
+      "httpStatus": 200
+    },
+    {
+      "id": "paper",
+      "agency": "Kentucky Secretary of State",
+      "title": "Paper delivery",
+      "url": "https://web.sos.ky.gov/forms/corp/LLD-Articles%20of%20Dissolution_Limited%20Liability%20Company.pdf",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "If filing via mail or in person",
+      "coversFields": [
+        "filingChannel"
+      ],
+      "snapshot": "state_lld.pdf",
+      "sha256": "ef48ddb374d9d06b4747af8b684ead8fe543f36598a66c39c34eee04edb64e3a",
+      "httpStatus": 200
+    },
+    {
+      "id": "date",
+      "agency": "Kentucky Secretary of State",
+      "title": "LLC event date",
+      "url": "https://web.sos.ky.gov/forms/corp/LLD-Articles%20of%20Dissolution_Limited%20Liability%20Company.pdf",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "dissolution date that is in the future will not be accepted for filing.",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_lld.pdf",
+      "sha256": "ef48ddb374d9d06b4747af8b684ead8fe543f36598a66c39c34eee04edb64e3a",
+      "httpStatus": 200
+    },
+    {
+      "id": "vote",
+      "agency": "Kentucky Secretary of State",
+      "title": "Member approval",
+      "url": "https://web.sos.ky.gov/forms/corp/LLD-Articles%20of%20Dissolution_Limited%20Liability%20Company.pdf",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "Upon the written consent of all the members",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_lld.pdf",
+      "sha256": "ef48ddb374d9d06b4747af8b684ead8fe543f36598a66c39c34eee04edb64e3a",
+      "httpStatus": 200
+    },
+    {
+      "id": "stock",
+      "agency": "Kentucky Secretary of State",
+      "title": "Corporate approval",
+      "url": "https://web.sos.ky.gov/forms/corp/DIS-Articles%20of%20Dissolution-Profit%20Corporation.pdf",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "dissolution by the Board of Directors or Shareholders",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_dis.pdf",
+      "sha256": "61dc8e1a045e3f73cbfc48926eb5b7df18e5a9c04c847d78627266ff046ec279",
+      "httpStatus": 200
+    },
+    {
+      "id": "assets",
+      "agency": "Kentucky Secretary of State",
+      "title": "Plan of distribution",
+      "url": "https://web.sos.ky.gov/forms/corp/NPD-Articles%20of%20Dissolution_Non-Profit%20Corporation.pdf",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "All liabilities and obligations of the corporation shall be paid and discharged",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npd.pdf",
+      "sha256": "e15461cefe94bcb14d77bc58a40945696d43f8efc12dcc3254547dcfcf768382",
+      "httpStatus": 200
+    },
+    {
+      "id": "service",
+      "agency": "Kentucky Secretary of State",
+      "title": "Forwarding address",
+      "url": "https://web.sos.ky.gov/forms/corp/WFE-Certificate%20of%20Withdrawl%20of%20Foreign%20Business%20Entity.pdf",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "Street Address (No Post Office Box Numbers)",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_wfe.pdf",
+      "sha256": "74ead0fbc108c3073c2cfd21ffb9ef0fc02bbe125e67c95507a24df425a5a2e4",
+      "httpStatus": 200
+    },
+    {
+      "id": "guide",
+      "agency": "Kentucky Department of Revenue",
+      "title": "Close a Tax Account or Business",
+      "url": "https://revenue.ky.gov/Documents/User%20Guide%20-%20Close%20Account.pdf",
+      "retrievedAt": "2026-12-19T14:26:50+00:00",
+      "quote": "final return before it is officially dissolved pursuant to the provisions",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "tax.notes",
+        "stateTraps.0.description",
+        "tax.finalReturnRequired",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_guide.pdf",
+      "sha256": "6e6b1c10c2a3a0c20b53f6c04827bd941c10d410729a58196442055e7afc0716",
+      "httpStatus": 200
+    },
+    {
+      "id": "close",
+      "agency": "Kentucky Business One Stop",
+      "title": "Exiting/Changing Over",
+      "url": "https://onestop.ky.gov/manage/Pages/leaving.aspx",
+      "retrievedAt": "2026-12-19T14:23:44+00:00",
+      "quote": "Sales Tax Permit must be returned to the Kentucky Department of Revenue",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "3de02e6c5cc9a30f8213dce593b69ee1f64ee294f1cadccefc2f22b4643af278",
+      "httpStatus": 200
+    },
+    {
+      "id": "other",
+      "agency": "Kentucky Business One Stop",
+      "title": "Other tax accounts",
+      "url": "https://onestop.ky.gov/manage/Pages/leaving.aspx",
+      "retrievedAt": "2026-12-19T14:23:44+00:00",
+      "quote": "other business tax accounts may be cancelled",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "3de02e6c5cc9a30f8213dce593b69ee1f64ee294f1cadccefc2f22b4643af278",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Kentucky Office of Unemployment Insurance",
+      "title": "Employer Guide",
+      "url": "https://ui.ky.gov/Documents/KY-OUI_Employer%20Guide_2026.pdf",
+      "retrievedAt": "2026-12-19T14:27:35+00:00",
+      "quote": "If you close your business, you’ll need to inactivate your account.",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_employer.pdf",
+      "sha256": "948364e5b02f266a13b46598059f5d2bf1849084059862cd37fac2c137480cb1",
+      "httpStatus": 200
+    },
+    {
+      "id": "creditors",
+      "agency": "Kentucky Business One Stop",
+      "title": "Exiting/Changing Over",
+      "url": "https://onestop.ky.gov/manage/Pages/leaving.aspx",
+      "retrievedAt": "2026-12-19T14:23:44+00:00",
+      "quote": "notify all creditors and lenders if you have outstanding debt",
+      "coversFields": [
+        "requirements.creditorNotification"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "3de02e6c5cc9a30f8213dce593b69ee1f64ee294f1cadccefc2f22b4643af278",
+      "httpStatus": 200
+    },
+    {
+      "id": "signer",
+      "agency": "Kentucky Secretary of State",
+      "title": "Kentucky Form NPD",
+      "url": "https://web.sos.ky.gov/forms/corp/NPD-Articles%20of%20Dissolution_Non-Profit%20Corporation.pdf",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "an officer or chairman of the board",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npd.pdf",
+      "sha256": "e15461cefe94bcb14d77bc58a40945696d43f8efc12dcc3254547dcfcf768382",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Kentucky Secretary of State",
+      "title": "Form LLD contact information",
+      "url": "https://web.sos.ky.gov/forms/corp/LLD-Articles%20of%20Dissolution_Limited%20Liability%20Company.pdf",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "or call (502) 564-3490.",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_lld.pdf",
+      "sha256": "ef48ddb374d9d06b4747af8b684ead8fe543f36598a66c39c34eee04edb64e3a",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Kentucky Secretary of State",
+  "agencyAbbr": "Kentucky SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.sos.ky.gov/bus/Forms/Pages/default.aspx",
+  "phone": "(502) 564-3490",
+  "onlinePortal": null,
+  "officialHosts": [
+    "onestop.ky.gov",
+    "revenue.ky.gov",
+    "ui.ky.gov",
+    "web.sos.ky.gov",
+    "www.sos.ky.gov"
+  ],
+  "filingChannel": "mail_or_in_person",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "LLD",
+      "fee": {
+        "amount": 40,
+        "basis": "Articles submitted by mail or in person",
+        "sourceId": "llc"
+      },
+      "formUrl": "https://web.sos.ky.gov/forms/corp/LLD-Articles%20of%20Dissolution_Limited%20Liability%20Company.pdf",
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "llc",
+        "vote",
+        "date",
+        "paper"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Kentucky Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Identify the event that dissolved the LLC. For the consent option, get written agreement from every member.",
+        "Enter the event date and have an authorized representative sign and deliver the articles."
+      ],
+      "notes": "Kentucky rejects future dissolution dates. A delayed filing effective date is a separate choice."
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "DIS",
+      "fee": {
+        "amount": 40,
+        "basis": "Articles submitted by mail or in person",
+        "sourceId": "corporation"
+      },
+      "formUrl": "https://web.sos.ky.gov/forms/corp/DIS-Articles%20of%20Dissolution-Profit%20Corporation.pdf",
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "corporation",
+        "stock",
+        "paper"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Kentucky Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Record the approval date and identify whether shareholders or the board authorized dissolution.",
+        "Supply shareholder voting details when applicable. Have an officer or board chair sign before submission."
+      ],
+      "notes": "Check the board’s statutory authority before selecting the board option."
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "NPD",
+      "fee": {
+        "amount": 5,
+        "basis": "Nonprofit corporation paper filing",
+        "sourceId": "nonprofit"
+      },
+      "formUrl": "https://web.sos.ky.gov/forms/corp/NPD-Articles%20of%20Dissolution_Non-Profit%20Corporation.pdf",
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "nonprofit",
+        "assets",
+        "paper",
+        "signer"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Kentucky Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Report the member vote. If no members can vote, document approval by a majority of directors in office.",
+        "Review the distribution plan and provide for liabilities. Obtain the signature of an officer or the board chair before filing."
+      ],
+      "notes": "Record the meeting date for a board resolution."
+    },
+    "foreignEntity": {
+      "formName": "Certificate of Withdrawal",
+      "formNumber": "WFE",
+      "fee": {
+        "amount": 40,
+        "basis": "Paper withdrawal for a foreign LLC",
+        "sourceId": "foreignEntity"
+      },
+      "formUrl": "https://web.sos.ky.gov/forms/corp/WFE-Certificate%20of%20Withdrawl%20of%20Foreign%20Business%20Entity.pdf",
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "foreignEntity",
+        "service",
+        "paper"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Kentucky Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm the LLC has stopped Kentucky business and authorize a member or manager to sign.",
+        "File the withdrawal and keep the forwarding address current for legal process."
+      ],
+      "notes": "Use a street address for process. The withdrawal only covers Kentucky authority."
+    }
+  },
+  "tax": {
+    "taxAgency": "Kentucky Department of Revenue",
+    "taxAgencyUrl": "https://revenue.ky.gov/Documents/User%20Guide%20-%20Close%20Account.pdf",
+    "taxAgencyPhone": null,
+    "notes": "Coordinate the final corporate or limited liability entity tax return with formal dissolution.",
+    "clearanceRequired": false,
+    "finalReturnRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Confirm current timing with the Division of Business Filings",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": "Kentucky’s closure guide advises notifying all creditors and lenders and arranging settlement if debts remain.",
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Document the Kentucky LLC dissolution event or record corporate authorization and applicable votes.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File the final corporate income or LLET return as applicable.",
+    "salesTax": "Return the sales tax permit to Revenue if filing sales and use returns.",
+    "payrollWithholding": "Review cancellation of any separate withholding account with Revenue.",
+    "unemploymentSUTA": "Inactivate the KUIP account and report through the last quarter with covered payroll.",
+    "sourceIds": [
+      "guide",
+      "close",
+      "other",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "title": "Final return sequence",
+      "description": "Kentucky corporations and limited liability pass-through entities formed here must wait for official dissolution before filing the final income or LLET return.",
+      "deadline": "After formal dissolution",
+      "id": "ky-filing",
+      "amount": null,
+      "inputs": [],
+      "formula": null,
+      "sourceIds": [
+        "guide"
+      ]
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Kentucky Secretary of State",
+    "expedite": [],
+    "llc_steps": [
+      "Identifica la causa de disolución. Si eliges la vía de consentimiento, obtén el acuerdo escrito de todos los socios.",
+      "Indica la fecha del hecho y pide a un representante autorizado que firme y entregue el documento."
+    ],
+    "llc_notes": "Kentucky rechaza las fechas futuras de disolución. La vigencia diferida del documento se elige por separado.",
+    "llc_feeBasis": "Documento presentado por correo o en persona",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Registra la fecha de aprobación e indica si autorizaron la disolución los accionistas o la junta.",
+      "Detalla los votos de los accionistas si corresponde. Pide la firma de un directivo o del presidente de la junta antes de presentar."
+    ],
+    "corp_notes": "Comprueba las facultades legales de la junta antes de seleccionar esa opción.",
+    "corp_feeBasis": "Documento presentado por correo o en persona",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Informa el voto de los miembros. Si ninguno tiene voto, documenta la aprobación de la mayoría de los directores en funciones.",
+      "Revisa el plan de distribución y cubre las obligaciones o reserva fondos. Obtén la firma de un directivo o del presidente de la junta antes de presentar el documento."
+    ],
+    "nonprofit_notes": "Anota la fecha de la reunión si hubo resolución de la junta.",
+    "nonprofit_feeBasis": "Presentación en papel de una corporación sin fines de lucro",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Confirma el cese de operaciones en Kentucky y autoriza a un socio o gerente a firmar.",
+      "Presenta el retiro y mantén actualizada la dirección para notificaciones judiciales."
+    ],
+    "foreignEntity_notes": "Indica una dirección física para notificaciones. El retiro solo afecta la autorización en Kentucky.",
+    "foreignEntity_feeBasis": "Retiro en papel de una LLC extranjera",
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Coordina la declaración final del impuesto corporativo o de entidades de responsabilidad limitada con la disolución formal.",
+    "standardProcessingDays": "Confirma el plazo con la Division of Business Filings",
+    "boardOrMemberApproval": "Documenta la causa de disolución de la LLC de Kentucky o registra la autorización corporativa y los votos aplicables.",
+    "taxAccounts": {
+      "incomeFranchise": "Presenta la declaración final del impuesto corporativo o LLET según corresponda.",
+      "salesTax": "Devuelve el permiso al fisco si declaras impuestos sobre ventas y uso.",
+      "payrollWithholding": "Consulta al fisco la cancelación de toda cuenta separada de retenciones.",
+      "unemploymentSUTA": "Desactiva la cuenta KUIP y declara hasta el último trimestre con nómina cubierta.",
+      "sourceIds": [
+        "guide",
+        "close",
+        "other",
+        "ui"
+      ]
+    },
+    "stateTraps": [
+      {
+        "title": "Orden de la declaración final",
+        "description": "Las corporaciones y entidades de responsabilidad limitada con atribución de rentas constituidas en Kentucky deben esperar a la disolución oficial para presentar la declaración final de renta o LLET.",
+        "deadline": "Después de la disolución formal",
+        "id": "ky-filing",
+        "amount": null,
+        "inputs": [],
+        "formula": null,
+        "sourceIds": [
+          "guide"
+        ]
+      }
+    ],
+    "creditorNotification": "La guía de cierre de Kentucky recomienda avisar a todos los acreedores y prestamistas y negociar el pago si quedan deudas."
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

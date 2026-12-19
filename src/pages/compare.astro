@@ -1,9 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import StateComparisonTable from '../components/StateComparisonTable';
-import { stateData } from '../lib/data/state-view';
+import { comparisonView } from '../lib/data/state-view';
 
-const states = Object.values(stateData).sort((a: any, b: any) => a.name.localeCompare(b.name));
+const states = comparisonView();
 ---
 
 <BaseLayout

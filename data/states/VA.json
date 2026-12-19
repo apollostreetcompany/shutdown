@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "VA",
   "name": "Virginia",
   "slug": "virginia",
-  "agency": "Virginia State Corporation Commission",
-  "agencyAbbr": "SCC",
-  "website": "https://www.scc.virginia.gov/businesses/",
-  "onlinePortal": "https://cis.scc.virginia.gov/",
-  "phone": "(804) 371-9733",
-  "address": "1300 East Main Street, 1st Floor, Richmond, VA 23219",
-  "email": "sccinfo@scc.virginia.gov",
-  "entities": {
-    "llc": {
-      "formName": "Articles of Cancellation of a Virginia Limited Liability Company",
-      "formNumber": "LLC-1050",
-      "formUrl": "https://www.scc.virginia.gov/media/sccvirginiagov-home/business-home/forms-and-fees/virginia-limited-liability-companies/llc1050.pdf",
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://cis.scc.virginia.gov/",
-      "steps": [
-        "Vote to dissolve the LLC according to the operating agreement or by member consent",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final state tax returns with the Virginia Department of Taxation",
-        "Complete Form LLC-1050 — Articles of Cancellation",
-        "File Form LLC-1050 with the State Corporation Commission with $25 filing fee",
-        "Cancel any licenses, permits, and registrations",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "Virginia uses the State Corporation Commission (SCC), not a Secretary of State, for business filings. The filing fee is $25. You can file online at cis.scc.virginia.gov and pay with credit card or eCheck. By mail, send to P.O. Box 1197, Richmond, VA 23218."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution of a Virginia Stock Corporation",
-      "formNumber": "SCC-743",
-      "formUrl": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-stock-corporations/",
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://cis.scc.virginia.gov/",
-      "steps": [
-        "Hold a board of directors meeting to recommend dissolution",
-        "Obtain shareholder approval for the dissolution",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final state tax returns with the Virginia Department of Taxation",
-        "Complete Form SCC-743 — Articles of Dissolution",
-        "File Form SCC-743 with the State Corporation Commission with $25 filing fee",
-        "Cancel any licenses, permits, and registrations",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "Virginia uses the State Corporation Commission (SCC), not a Secretary of State. The filing fee is $25. You can file online through the Clerk's Information System (CIS) at cis.scc.virginia.gov. For termination after dissolution, use Form SCC-750 (Articles of Termination)."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Virginia Department of Taxation",
-    "taxAgencyUrl": "https://www.tax.virginia.gov/",
-    "taxAgencyPhone": "(804) 367-8031",
-    "notes": "Virginia does not require a formal tax clearance certificate for dissolution. However, you must file final income tax returns and settle any outstanding tax obligations. You should also complete the winding-up process and pay any outstanding debts and taxes before filing for dissolution."
-  },
-  "timeline": {
-    "standardProcessingDays": "7-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "1-2 business days",
-    "expeditedFee": 100,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": true,
-    "publicationDetails": "Corporations must publish notice of dissolution one time in a newspaper of general circulation in the city or county of the principal/registered office, or post conspicuously for at least 30 days on the dissolved corporation's website.",
-    "employeeNotification": "Must provide WARN Act notice (60 days) if 100+ employees",
-    "creditorNotification": "Must notify known creditors of the dissolution and provide a reasonable deadline for claims (minimum 120 days)",
-    "registeredAgentNotes": "Registered agent designation terminates upon dissolution",
-    "windingUpPeriod": "Must complete winding up of all business affairs before filing articles of cancellation or dissolution",
-    "boardOrMemberApproval": "LLC: Member vote as specified in operating agreement. Corporation: Board resolution followed by shareholder approval (more than two-thirds of shares entitled to vote)."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,42 +16,786 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver la LLC de acuerdo con el acuerdo operativo o por consentimiento de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar las declaraciones de impuestos estatales finales ante el Virginia Department of Taxation",
-      "Completar el formulario LLC-1050 — Artículos de cancelación",
-      "Presentar el formulario LLC-1050 ante la State Corporation Commission con una tarifa de presentación de $25",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "llc_notes": "Virginia utiliza la State Corporation Commission (SCC), no una Secretaría de Estado, para las presentaciones de negocios. La tarifa de presentación es de $25. Puede presentar en línea en cis.scc.virginia.gov y pagar con tarjeta de crédito o eCheck. Por correo, envíe a P.O. Box 1197, Richmond, VA 23218.",
-    "corp_steps": [
-      "Celebrar una reunión de la junta directiva para recomendar la disolución",
-      "Obtener la aprobación de los accionistas para la disolución",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar las declaraciones de impuestos estatales finales ante el Virginia Department of Taxation",
-      "Completar el formulario SCC-743 — Artículos de disolución",
-      "Presentar el formulario SCC-743 ante la State Corporation Commission con una tarifa de presentación de $25",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "corp_notes": "Virginia utiliza la State Corporation Commission (SCC), no una Secretaría de Estado. La tarifa de presentación es de $25. Puede presentar en línea a través del Sistema de Información del Secretario (CIS) en cis.scc.virginia.gov. Para la terminación posterior a la disolución, utilice el formulario SCC-750 (Artículos de Terminación).",
-    "tax_notes": "Virginia no requiere un certificado formal de liquidación fiscal para la disolución. Sin embargo, debe presentar las declaraciones de impuestos sobre la renta finales y liquidar cualquier obligación tributaria pendiente. También debe completar el proceso de liquidación y pagar cualquier deuda e impuesto pendiente antes de solicitar la disolución.",
-    "employeeNotification": "Debe proporcionar una notificación bajo la Ley WARN (60 días) si tiene 100 o más empleados",
-    "creditorNotification": "Debe notificar a los acreedores conocidos sobre la disolución y proporcionar un plazo razonable para presentar reclamaciones (mínimo 120 días)",
-    "registeredAgentNotes": "La designación del agente registrado termina al momento de la disolución",
-    "windingUpPeriod": "Debe completar el proceso de liquidación de todos los asuntos del negocio antes de presentar los artículos de cancelación o disolución",
-    "boardOrMemberApproval": "LLC: Voto de los miembros según lo especificado en el acuerdo operativo. Corporación: Resolución de la junta directiva seguida de la aprobación de los accionistas (más de dos tercios de las acciones con derecho a voto).",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "cis",
+      "agency": "Virginia State Corporation Commission",
+      "title": "Clerk’s Information System",
+      "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-limited-liability-companies/",
+      "retrievedAt": "2026-12-19T14:20:50+00:00",
+      "quote": "https://cis.scc.virginia.gov/",
+      "coversFields": [
+        "onlinePortal",
+        "filingChannel",
+        "website"
+      ],
+      "snapshot": "state_llcindex.html",
+      "sha256": "52404c8a189967a995aa43613261c47356f8642d5ec6abac944622a222cf656c",
+      "httpStatus": 200
+    },
+    {
+      "id": "wound",
+      "agency": "Virginia General Assembly",
+      "title": "Code of Virginia 13.1-1050",
+      "url": "https://law.lis.virginia.gov/vacode/title13.1/chapter12/section13.1-1050/",
+      "retrievedAt": "2026-12-19T14:21:24+00:00",
+      "quote": "A statement that the limited liability company has completed the winding up of its affairs",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.windingUpPeriod"
+      ],
+      "snapshot": "state_llclaw.html",
+      "sha256": "e4565505c77f27a798c890d143d58e8cd575f43f5dc6a510baef98973b04353e",
+      "httpStatus": 200
+    },
+    {
+      "id": "org",
+      "agency": "Virginia General Assembly",
+      "title": "LLC organization date",
+      "url": "https://law.lis.virginia.gov/vacode/title13.1/chapter12/section13.1-1050/",
+      "retrievedAt": "2026-12-19T14:21:24+00:00",
+      "quote": "The effective date of its certificate of organization",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_llclaw.html",
+      "sha256": "e4565505c77f27a798c890d143d58e8cd575f43f5dc6a510baef98973b04353e",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_fee",
+      "agency": "Virginia State Corporation Commission",
+      "title": "LLC1050 — Articles of Cancellation",
+      "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-limited-liability-companies/",
+      "retrievedAt": "2026-12-19T14:20:50+00:00",
+      "quote": "Cancel your LLC (LLC1050)</td>\n<td>$25",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_llcindex.html",
+      "sha256": "52404c8a189967a995aa43613261c47356f8642d5ec6abac944622a222cf656c",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_detail0",
+      "agency": "Virginia State Corporation Commission",
+      "title": "LLC1050 — filing instructions",
+      "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-limited-liability-companies/",
+      "retrievedAt": "2026-12-19T14:20:50+00:00",
+      "quote": "Cancel your LLC (LLC1050)",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "entities.llc.formName",
+        "entities.llc.formNumber",
+        "entities.llc.formUrl",
+        "entities.llc.taxGate.type",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_llcindex.html",
+      "sha256": "52404c8a189967a995aa43613261c47356f8642d5ec6abac944622a222cf656c",
+      "httpStatus": 200
+    },
+    {
+      "id": "stock_vote",
+      "agency": "Virginia General Assembly",
+      "title": "Code of Virginia 13.1-743",
+      "url": "https://law.lis.virginia.gov/vacode/title13.1/chapter9/section13.1-743/",
+      "retrievedAt": "2026-12-19T14:21:24+00:00",
+      "quote": "a statement that dissolution was authorized by unanimous consent of the shareholders",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_capprove.html",
+      "sha256": "4be368f79ec00f934ecce6d0f83f610ba6d0d72dd8b00fe433157c8fe31f07fc",
+      "httpStatus": 200
+    },
+    {
+      "id": "member_vote",
+      "agency": "Virginia General Assembly",
+      "title": "Code of Virginia 13.1-904",
+      "url": "https://law.lis.virginia.gov/vacode/title13.1/chapter10/section13.1-904/",
+      "retrievedAt": "2026-12-19T14:21:25+00:00",
+      "quote": "a statement that dissolution was authorized by unanimous consent of the members",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_napprove.html",
+      "sha256": "1259a882d85a0ba6aacb815854f289331a8c60e67812bf437108d59f8f9f9762",
+      "httpStatus": 200
+    },
+    {
+      "id": "directors",
+      "agency": "Virginia General Assembly",
+      "title": "Nonstock corporation without voting members",
+      "url": "https://law.lis.virginia.gov/vacode/title13.1/chapter10/section13.1-904/",
+      "retrievedAt": "2026-12-19T14:21:25+00:00",
+      "quote": "dissolution was authorized by the vote of a majority of the directors in office",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_napprove.html",
+      "sha256": "1259a882d85a0ba6aacb815854f289331a8c60e67812bf437108d59f8f9f9762",
+      "httpStatus": 200
+    },
+    {
+      "id": "stock_end",
+      "agency": "Virginia General Assembly",
+      "title": "Code of Virginia 13.1-750",
+      "url": "https://law.lis.virginia.gov/vacode/title13.1/chapter9/section13.1-750/",
+      "retrievedAt": "2026-12-19T14:21:24+00:00",
+      "quote": "When a corporation has distributed all of its assets to its creditors and shareholders and voluntary dissolution proceedings have not been revoked",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corplaw.html",
+      "sha256": "143ee6c1cef199ecfdaabacd873768ddfabf632adafa3493201776accdaf4004",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonstock_end",
+      "agency": "Virginia General Assembly",
+      "title": "Code of Virginia 13.1-912",
+      "url": "https://law.lis.virginia.gov/vacode/title13.1/chapter10/section13.1-912/",
+      "retrievedAt": "2026-12-19T14:21:24+00:00",
+      "quote": "When a corporation has distributed all of its assets and voluntary dissolution proceedings have not been revoked",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_nplaw.html",
+      "sha256": "822d771b50bb2b3d547b680c0b24bb61a0e0905e842ad39b0afd36226cd75759",
+      "httpStatus": 200
+    },
+    {
+      "id": "certify",
+      "agency": "Virginia General Assembly",
+      "title": "Stock corporation state tax statement",
+      "url": "https://law.lis.virginia.gov/vacode/title13.1/chapter9/section13.1-750/",
+      "retrievedAt": "2026-12-19T14:21:24+00:00",
+      "quote": "a statement certifying that the corporation has filed returns and has paid all state taxes to the time of the statement",
+      "coversFields": [
+        "entities.corporation.steps.2",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.taxGate.form",
+        "tax.notes",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_corplaw.html",
+      "sha256": "143ee6c1cef199ecfdaabacd873768ddfabf632adafa3493201776accdaf4004",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpstart",
+      "agency": "Virginia State Corporation Commission",
+      "title": "SCC743 filing",
+      "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-stock-corporations/",
+      "retrievedAt": "2026-12-19T14:20:51+00:00",
+      "quote": "Dissolve your corporation while the business winds up its affairs (SCC743)",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corpindex.html",
+      "sha256": "8cb181cb6f891709a7532436431ece2988434e7c83a9f81b8ded155a1d50432c",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpcharge",
+      "agency": "Virginia State Corporation Commission",
+      "title": "SCC743 dissolution fee",
+      "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-stock-corporations/",
+      "retrievedAt": "2026-12-19T14:20:51+00:00",
+      "quote": "Dissolve your corporation while the business winds up its affairs (SCC743)</td>\n<td style=\"width: 15.2574%; height: 44px;\">$10",
+      "coversFields": [
+        "entities.corporation.fee.basis",
+        "stateTraps.0.description",
+        "stateTraps.0.amount"
+      ],
+      "snapshot": "state_corpindex.html",
+      "sha256": "8cb181cb6f891709a7532436431ece2988434e7c83a9f81b8ded155a1d50432c",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_fee",
+      "agency": "Virginia State Corporation Commission",
+      "title": "SCC750 — Articles of Termination of Corporate Existence",
+      "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-stock-corporations/",
+      "retrievedAt": "2026-12-19T14:20:51+00:00",
+      "quote": "Terminate your corporation after it has ceased conducting business (SCC750)</td>\n<td style=\"width: 15.2574%; height: 44px;\">$10",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_corpindex.html",
+      "sha256": "8cb181cb6f891709a7532436431ece2988434e7c83a9f81b8ded155a1d50432c",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_detail0",
+      "agency": "Virginia State Corporation Commission",
+      "title": "SCC750 — filing instructions",
+      "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-stock-corporations/",
+      "retrievedAt": "2026-12-19T14:20:51+00:00",
+      "quote": "Terminate your corporation after it has ceased conducting business (SCC750)",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.formUrl",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_corpindex.html",
+      "sha256": "8cb181cb6f891709a7532436431ece2988434e7c83a9f81b8ded155a1d50432c",
+      "httpStatus": 200
+    },
+    {
+      "id": "npstart",
+      "agency": "Virginia State Corporation Commission",
+      "title": "SCC904 filing",
+      "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-nonstock-corporations/",
+      "retrievedAt": "2026-12-19T14:20:50+00:00",
+      "quote": "Dissolve your corporation while the business winds up its affairs (SCC904)",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_npindex.html",
+      "sha256": "1eda9e70dccd48836d01833a2f7b49f06925931751ec010b46c804832b9ebb16",
+      "httpStatus": 200
+    },
+    {
+      "id": "npcharge",
+      "agency": "Virginia State Corporation Commission",
+      "title": "SCC904 dissolution fee",
+      "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-nonstock-corporations/",
+      "retrievedAt": "2026-12-19T14:20:50+00:00",
+      "quote": "Dissolve your corporation while the business winds up its affairs (SCC904)</td>\n<td>$10",
+      "coversFields": [
+        "entities.nonprofit.fee.basis",
+        "stateTraps.0.description",
+        "stateTraps.0.amount"
+      ],
+      "snapshot": "state_npindex.html",
+      "sha256": "1eda9e70dccd48836d01833a2f7b49f06925931751ec010b46c804832b9ebb16",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_fee",
+      "agency": "Virginia State Corporation Commission",
+      "title": "SCC912 — Articles of Termination of Corporate Existence",
+      "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-nonstock-corporations/",
+      "retrievedAt": "2026-12-19T14:20:50+00:00",
+      "quote": "Terminate your corporation after it has ceased to conduct business (SCC912)</td>\n<td>$10",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_npindex.html",
+      "sha256": "1eda9e70dccd48836d01833a2f7b49f06925931751ec010b46c804832b9ebb16",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_detail0",
+      "agency": "Virginia State Corporation Commission",
+      "title": "SCC912 — filing instructions",
+      "url": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-nonstock-corporations/",
+      "retrievedAt": "2026-12-19T14:20:50+00:00",
+      "quote": "Terminate your corporation after it has ceased to conduct business (SCC912)",
+      "coversFields": [
+        "entities.nonprofit.steps.0",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_npindex.html",
+      "sha256": "1eda9e70dccd48836d01833a2f7b49f06925931751ec010b46c804832b9ebb16",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_tax",
+      "agency": "Virginia State Corporation Commission",
+      "title": "Foreign stock corporation tax statement",
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/business-home/forms-and-fees/foreign-corporations/scc767.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "It has filed returns and has paid all state taxes to the time of this application",
+      "coversFields": [
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.taxGate.form",
+        "entities.foreignEntity.steps.1",
+        "tax.notes"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "811665982cd693026615dfd9175702d5ddcc8e1cab3b901f680f64ee6b048fd2",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_fee",
+      "agency": "Virginia State Corporation Commission",
+      "title": "SCC767/929 — Application for a Certificate of Withdrawal",
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/business-home/forms-and-fees/foreign-corporations/scc767.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "Filing Fee: $10.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "811665982cd693026615dfd9175702d5ddcc8e1cab3b901f680f64ee6b048fd2",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_detail0",
+      "agency": "Virginia State Corporation Commission",
+      "title": "SCC767/929 — filing instructions",
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/business-home/forms-and-fees/foreign-corporations/scc767.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "Pay all fees and penalties before submitting this application to the Commission.",
+      "coversFields": [
+        "entities.foreignEntity.steps.0",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "811665982cd693026615dfd9175702d5ddcc8e1cab3b901f680f64ee6b048fd2",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_detail1",
+      "agency": "Virginia State Corporation Commission",
+      "title": "SCC767/929 — filing instructions",
+      "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/business-home/forms-and-fees/foreign-corporations/scc767.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "It is not required to file any return or pay any state taxes.",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "811665982cd693026615dfd9175702d5ddcc8e1cab3b901f680f64ee6b048fd2",
+      "httpStatus": 200
+    },
+    {
+      "id": "close",
+      "agency": "Virginia Department of Taxation",
+      "title": "Closing Your Business",
+      "url": "https://www.tax.virginia.gov/closing-your-business",
+      "retrievedAt": "2026-12-19T14:20:40+00:00",
+      "quote": "we will mark your account inactive and not expect future tax return filings for you",
+      "coversFields": [
+        "tax.notes",
+        "tax.taxAgencyUrl"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "4e7e8f5253bc736aebf354798d8ad48b7a5783197ab1bb782317ea483914fdde",
+      "httpStatus": 200
+    },
+    {
+      "id": "rthree",
+      "agency": "Virginia Department of Taxation",
+      "title": "Form R-3",
+      "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/r-3-registration-information-change-request-instructions.pdf",
+      "retrievedAt": "2026-12-19T14:21:00+00:00",
+      "quote": "Close a business in its entirety, which includes all\ntax accounts and locations.",
+      "coversFields": [
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_taxform.pdf",
+      "sha256": "662665f8ef213deaa659945b359a5f601ec4d33910d0c637ff9d20b14f25c0ab",
+      "httpStatus": 200
+    },
+    {
+      "id": "specific",
+      "agency": "Virginia Department of Taxation",
+      "title": "R-3 account selection",
+      "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/r-3-registration-information-change-request-instructions.pdf",
+      "retrievedAt": "2026-12-19T14:21:00+00:00",
+      "quote": "a specific tax account such as withholding, sales",
+      "coversFields": [
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_taxform.pdf",
+      "sha256": "662665f8ef213deaa659945b359a5f601ec4d33910d0c637ff9d20b14f25c0ab",
+      "httpStatus": 200
+    },
+    {
+      "id": "vec",
+      "agency": "Virginia Employment Commission",
+      "title": "VEC contact directory",
+      "url": "https://vec.virginia.gov/contact-us",
+      "retrievedAt": "2026-12-19T14:20:51+00:00",
+      "quote": "Employer Self Service",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui.html",
+      "sha256": "98988365fd3bc6ec46556b7756f04b871cae081da367ae8f6813e04ec0a6f12a",
+      "httpStatus": 200
+    },
+    {
+      "id": "future0",
+      "agency": "Virginia General Assembly",
+      "title": "Virginia nonstock termination effective January 2027",
+      "url": "https://law.lis.virginia.gov/vacode/title13.1/chapter10/section13.1-912/",
+      "retrievedAt": "2026-12-19T14:21:24+00:00",
+      "quote": "Effective January 1, 2027) Articles of termination of corporate existence.",
+      "coversFields": [
+        "entities.nonprofit.notes",
+        "entities.nonprofit.steps.1",
+        "entities.nonprofit.taxGate.type"
+      ],
+      "snapshot": "state_nplaw.html",
+      "sha256": "822d771b50bb2b3d547b680c0b24bb61a0e0905e842ad39b0afd36226cd75759",
+      "httpStatus": 200
+    },
+    {
+      "id": "future1",
+      "agency": "Virginia General Assembly",
+      "title": "Virginia nonstock termination effective January 2027",
+      "url": "https://law.lis.virginia.gov/vacode/title13.1/chapter10/section13.1-912/",
+      "retrievedAt": "2026-12-19T14:21:24+00:00",
+      "quote": "The date of its incorporation.",
+      "coversFields": [
+        "entities.nonprofit.notes",
+        "entities.nonprofit.steps.1",
+        "entities.nonprofit.taxGate.type"
+      ],
+      "snapshot": "state_nplaw.html",
+      "sha256": "822d771b50bb2b3d547b680c0b24bb61a0e0905e842ad39b0afd36226cd75759",
+      "httpStatus": 200
+    },
+    {
+      "id": "future2",
+      "agency": "Virginia General Assembly",
+      "title": "Virginia nonstock termination effective January 2027",
+      "url": "https://law.lis.virginia.gov/vacode/title13.1/chapter10/section13.1-912/",
+      "retrievedAt": "2026-12-19T14:21:24+00:00",
+      "quote": "certifying that the corporation has filed required returns and has paid all required state taxes to the time of the statement",
+      "coversFields": [
+        "entities.nonprofit.notes",
+        "entities.nonprofit.steps.1",
+        "entities.nonprofit.taxGate.type"
+      ],
+      "snapshot": "state_nplaw.html",
+      "sha256": "822d771b50bb2b3d547b680c0b24bb61a0e0905e842ad39b0afd36226cd75759",
+      "httpStatus": 200
+    },
+    {
+      "id": "future3",
+      "agency": "Virginia General Assembly",
+      "title": "Virginia nonstock termination effective January 2027",
+      "url": "https://law.lis.virginia.gov/vacode/title13.1/chapter10/section13.1-912/",
+      "retrievedAt": "2026-12-19T14:21:24+00:00",
+      "quote": "That all the assets of the corporation have been distributed to its creditors and, unless otherwise provided in the articles of incorporation or bylaws, to its members",
+      "coversFields": [
+        "entities.nonprofit.notes",
+        "entities.nonprofit.steps.1",
+        "entities.nonprofit.taxGate.type"
+      ],
+      "snapshot": "state_nplaw.html",
+      "sha256": "822d771b50bb2b3d547b680c0b24bb61a0e0905e842ad39b0afd36226cd75759",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Virginia State Corporation Commission",
+      "title": "Office of the Clerk — main contact center",
+      "url": "https://www.scc.virginia.gov/about-the-scc/contact-us/",
+      "retrievedAt": "2026-12-19T14:36:49+00:00",
+      "quote": "Main Office - Contact Center\n<ul>\n<li>804-371-9733",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_advisor.html",
+      "sha256": "85870697cac5361706568488248691da15586627f7b1e60e90f8ae6c0de8a061",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Virginia State Corporation Commission",
+  "agencyAbbr": "VA SCC",
+  "address": null,
+  "email": null,
+  "website": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-limited-liability-companies/",
+  "phone": "804-371-9733",
+  "onlinePortal": "https://cis.scc.virginia.gov/",
+  "officialHosts": [
+    "cis.scc.virginia.gov",
+    "law.lis.virginia.gov",
+    "vec.virginia.gov",
+    "www.scc.virginia.gov",
+    "www.tax.virginia.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Cancellation",
+      "formNumber": "LLC1050",
+      "formUrl": null,
+      "fee": {
+        "amount": 25,
+        "basis": "Base filing fee",
+        "sourceId": "llc_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Virginia State Corporation Commission",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Complete winding up before filing for cancellation.",
+        "Report the organization certificate’s effective date and confirm winding up on LLC1050."
+      ],
+      "notes": "Use the Virginia LLC forms page.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "llc_detail0",
+        "llc_fee",
+        "wound",
+        "org",
+        "cis"
+      ],
+      "portalUrl": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-limited-liability-companies/",
+      "portalInstruction": "Cancel your LLC (LLC1050)"
+    },
+    "corporation": {
+      "formName": "Articles of Termination of Corporate Existence",
+      "formNumber": "SCC750",
+      "formUrl": null,
+      "fee": {
+        "amount": 10,
+        "basis": "Termination only. Separate dissolution filing costs $10.",
+        "sourceId": "corp_fee"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Virginia State Corporation Commission",
+        "form": "Corporate tax certification",
+        "typicalWait": null
+      },
+      "steps": [
+        "For unanimous shareholder consent, record it in the dissolution articles and file SCC743.",
+        "After distributing all assets, confirm dissolution has not been revoked and file SCC750.",
+        "Include the statement certifying all state returns and taxes are current through the statement date."
+      ],
+      "notes": "For an operating Virginia stock corporation.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "corp_detail0",
+        "corp_fee",
+        "stock_vote",
+        "stock_end",
+        "certify",
+        "corpstart",
+        "corpcharge"
+      ],
+      "portalUrl": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-stock-corporations/",
+      "portalInstruction": "Terminate your corporation after it has ceased conducting business (SCC750)"
+    },
+    "nonprofit": {
+      "formName": "Articles of Termination of Corporate Existence",
+      "formNumber": "SCC912",
+      "formUrl": null,
+      "fee": {
+        "amount": 10,
+        "basis": "Termination only. Separate dissolution filing costs $10.",
+        "sourceId": "np_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Virginia State Corporation Commission",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Document unanimous voting-member consent or, without voting members, majority board approval for this route. File SCC904.",
+        "After distributing all assets, confirm dissolution has not been revoked and file SCC912."
+      ],
+      "notes": "For an operating nonstock corporation, the current rule runs through December 31, 2026. From January 1, 2027, include the incorporation date, confirm distribution to creditors and to members if any unless the articles or bylaws provide otherwise, and attach a statement certifying all required returns and state taxes are current through the statement date.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "np_detail0",
+        "np_fee",
+        "member_vote",
+        "directors",
+        "nonstock_end",
+        "npstart",
+        "npcharge",
+        "future0",
+        "future1",
+        "future2",
+        "future3"
+      ],
+      "portalUrl": "https://www.scc.virginia.gov/businesses/forms-and-fees/virginia-nonstock-corporations/",
+      "portalInstruction": "Terminate your corporation after it has ceased to conduct business (SCC912)"
+    },
+    "foreignEntity": {
+      "formName": "Application for a Certificate of Withdrawal",
+      "formNumber": "SCC767/929",
+      "formUrl": "https://www.scc.virginia.gov/media/sccvirginiagov-home/business-home/forms-and-fees/foreign-corporations/scc767.pdf",
+      "fee": {
+        "amount": 10,
+        "basis": "Base filing fee",
+        "sourceId": "foreign_fee"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Virginia State Corporation Commission",
+        "form": "Corporate tax certification",
+        "typicalWait": null
+      },
+      "steps": [
+        "After ending Virginia business, settle outstanding Commission fees and penalties.",
+        "Certify current state returns and payment or that neither is required, then file SCC767/929."
+      ],
+      "notes": "For a foreign stock corporation leaving Virginia.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "foreign_detail0",
+        "foreign_fee",
+        "foreign_tax",
+        "foreign_detail1"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Virginia Department of Taxation",
+    "taxAgencyUrl": "https://www.tax.virginia.gov/closing-your-business",
+    "taxAgencyPhone": null,
+    "clearanceRequired": false,
+    "finalReturnRequired": null,
+    "notes": "Notify Virginia Tax of closure. Stock corporations must certify state filings and payments for termination. Foreign stock corporations must address tax status on withdrawal."
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current turnaround before filing.",
+    "expeditedAvailable": null,
+    "expeditedFee": null,
+    "expeditedProcessingDays": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Check state return and payment status before corporate certification.",
+    "salesTax": "Use R-3 for sales account changes.",
+    "payrollWithholding": "Include withholding when closing the entire business on R-3.",
+    "unemploymentSUTA": "Review unemployment through VEC Employer Self Service.",
+    "sourceIds": [
+      "certify",
+      "foreign_tax",
+      "close",
+      "rthree",
+      "specific",
+      "vec"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "two_steps",
+      "sourceIds": [
+        "corpcharge",
+        "npcharge"
+      ],
+      "amount": 10,
+      "title": "Separate dissolution filing",
+      "description": "For the operating corporations shown, allow another $10 for dissolution before termination.",
+      "deadline": "Before filing the termination articles",
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Virginia State Corporation Commission",
+    "standardProcessingDays": "Consulta el plazo vigente antes de presentar la solicitud.",
+    "expedite": [],
+    "stateTraps": [
+      {
+        "id": "two_steps",
+        "sourceIds": [
+          "corpcharge",
+          "npcharge"
+        ],
+        "amount": 10,
+        "title": "Presentación separada de la disolución",
+        "description": "Para las sociedades indicadas que ya operaban, reserva otros $10 para la disolución antes de la terminación.",
+        "deadline": "Antes de presentar los artículos de terminación",
+        "inputs": [],
+        "formula": null
+      }
+    ],
+    "llc_steps": [
+      "Concluye la liquidación antes de solicitar la cancelación.",
+      "Indica la fecha efectiva del certificado de organización y confirma la liquidación en LLC1050."
+    ],
+    "llc_notes": "Usa la página de formularios de LLC de Virginia.",
+    "llc_feeBasis": "Tarifa básica de presentación",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "En la vía de consentimiento unánime de los accionistas, decláralo en los artículos de disolución y presenta SCC743.",
+      "Tras distribuir todos los bienes, confirma que no se haya revocado la disolución y presenta SCC750.",
+      "Adjunta la certificación de que todas las declaraciones e impuestos estatales están al día a la fecha de la declaración."
+    ],
+    "corp_notes": "Para una sociedad por acciones de Virginia que ya operaba.",
+    "corp_feeBasis": "Solo terminación. La presentación separada de la disolución cuesta $10.",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Documenta el consentimiento unánime de los miembros con voto o, si no los hay, la aprobación mayoritaria de la junta para esta vía. Presenta SCC904.",
+      "Tras distribuir todos los bienes, confirma que no se haya revocado la disolución y presenta SCC912."
+    ],
+    "nonprofit_notes": "Para una sociedad sin acciones que ya operaba, la regla vigente rige hasta el 31 de diciembre de 2026. Desde el 1 de enero de 2027, indica la fecha de constitución, confirma el reparto a los acreedores y a los miembros si los hay salvo disposición distinta del acta constitutiva o los estatutos, y adjunta una declaración que certifique que las declaraciones y los impuestos estatales exigidos están al día a la fecha de la certificación.",
+    "nonprofit_feeBasis": "Solo terminación. La presentación separada de la disolución cuesta $10.",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Tras cesar las actividades en Virginia, paga las tarifas y sanciones pendientes de la Comisión.",
+      "Certifica que las declaraciones y los pagos estatales están al día o que ninguno es obligatorio y presenta SCC767/929."
+    ],
+    "foreignEntity_notes": "Para una sociedad por acciones de otra jurisdicción que se retira de Virginia.",
+    "foreignEntity_feeBasis": "Tarifa básica de presentación",
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Notifica el cierre a Virginia Tax. Las sociedades por acciones deben certificar las declaraciones y pagos estatales para terminar. Las de otra jurisdicción deben indicar su situación fiscal al retirarse.",
+    "taxAccounts": {
+      "incomeFranchise": "Comprueba las declaraciones y pagos estatales antes de la certificación societaria.",
+      "salesTax": "Usa R-3 para cambios en la cuenta de ventas.",
+      "payrollWithholding": "Incluye las retenciones al cerrar todo el negocio en R-3.",
+      "unemploymentSUTA": "Revisa el desempleo en VEC Employer Self Service.",
+      "sourceIds": [
+        "certify",
+        "foreign_tax",
+        "close",
+        "rthree",
+        "specific",
+        "vec"
+      ]
+    }
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review.",
+    "waveId": "wave2"
   }
 }

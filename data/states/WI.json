@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "WI",
   "name": "Wisconsin",
   "slug": "wisconsin",
-  "agency": "Wisconsin Department of Financial Institutions",
-  "agencyAbbr": "DFI",
-  "website": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/",
-  "onlinePortal": "https://www.wdfi.org/apps/CorpSearch/Search.aspx",
-  "phone": "(608) 261-7577",
-  "address": "4822 Madison Yards Way, North Tower, 4th Floor, Madison, WI 53705",
-  "email": "DFICorporations@dfi.wisconsin.gov",
-  "entities": {
-    "llc": {
-      "formName": "Articles of Dissolution — Limited Liability Company",
-      "formNumber": "Form 510",
-      "formUrl": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP510.pdf",
-      "fee": 20,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/DissolutionWithdrawal.aspx",
-      "steps": [
-        "Vote to dissolve the LLC according to the operating agreement or by member consent",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final state tax returns with the Wisconsin Department of Revenue",
-        "File Articles of Dissolution (Form 510) online through the DFI portal — $20 fee online",
-        "Pay any delinquent annual report fees owed to the DFI at time of dissolution",
-        "Cancel any licenses, permits, and registrations",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "Online filing fee is $20; paper filing fee is $35 (includes $15 paper surcharge effective March 2024). If the LLC is in delinquent status, all back fees must be paid at the time of dissolution in addition to the filing fee. Expedited next-business-day service is available for an additional $25."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution — Business Corporation",
-      "formNumber": "Form 10",
-      "formUrl": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP10.pdf",
-      "fee": 20,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/DissolutionWithdrawal.aspx",
-      "steps": [
-        "Hold a board of directors meeting to recommend dissolution",
-        "Obtain shareholder approval for the dissolution",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final state tax returns with the Wisconsin Department of Revenue",
-        "File Articles of Dissolution (Form 10) online through the DFI portal — $20 fee online",
-        "Pay any delinquent annual report fees owed to the DFI at time of dissolution",
-        "Cancel any licenses, permits, and registrations",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "Online filing fee is $20; paper filing fee is $35 (includes $15 paper surcharge effective March 2024). If the corporation is in delinquent status, all back fees must be paid at the time of dissolution. Expedited next-business-day service is available for an additional $25."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Wisconsin Department of Revenue",
-    "taxAgencyUrl": "https://www.revenue.wi.gov/",
-    "taxAgencyPhone": "(608) 266-2776",
-    "notes": "Wisconsin does not require a formal tax clearance certificate for dissolution. However, you must file final income and franchise tax returns and settle all outstanding tax obligations with the Wisconsin Department of Revenue."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "1 business day",
-    "expeditedFee": 25,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must provide WARN Act notice (60 days) if 100+ employees. Wisconsin also has a state Business Closing and Mass Layoff law requiring 60-day notice for 25+ employees.",
-    "creditorNotification": "Must notify known creditors of the dissolution and provide a reasonable deadline for claims",
-    "registeredAgentNotes": "Registered agent designation terminates upon dissolution",
-    "windingUpPeriod": null,
-    "boardOrMemberApproval": "LLC: Member vote as specified in operating agreement. Corporation: Board resolution followed by majority shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,41 +16,549 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver la LLC de acuerdo con el acuerdo operativo o por consentimiento de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar las declaraciones de impuestos estatales finales ante el Wisconsin Department of Revenue",
-      "Presentar los artículos de disolución (Formulario 510) en línea a través del portal del DFI — tarifa de $20 en línea",
-      "Pagar cualquier tarifa de informe anual atrasada adeudada al DFI al momento de la disolución",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "llc_notes": "La tarifa de presentación en línea es de $20; la tarifa de presentación en papel es de $35 (incluye un recargo de $15 por papel vigente desde marzo de 2024). Si la LLC está en estado de morosidad, todas las tarifas atrasadas deben pagarse al momento de la disolución además de la tarifa de presentación. El servicio acelerado para el siguiente día hábil está disponible por un costo adicional de $25.",
-    "corp_steps": [
-      "Celebrar una reunión de la junta directiva para recomendar la disolución",
-      "Obtener la aprobación de los accionistas para la disolución",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar las declaraciones de impuestos estatales finales ante el Wisconsin Department of Revenue",
-      "Presentar los artículos de disolución (Formulario 10) en línea a través del portal del DFI — tarifa de $20 en línea",
-      "Pagar cualquier tarifa de informe anual atrasada adeudada al DFI al momento de la disolución",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "corp_notes": "La tarifa de presentación en línea es de $20; la tarifa de presentación en papel es de $35 (incluye un recargo de $15 por papel vigente desde marzo de 2024). Si la corporación está en estado de morosidad, todas las tarifas atrasadas deben pagarse al momento de la disolución. El servicio acelerado para el siguiente día hábil está disponible por un costo adicional de $25.",
-    "tax_notes": "Wisconsin no requiere un certificado formal de liquidación fiscal para la disolución. Sin embargo, debe presentar las declaraciones de impuestos sobre la renta y de franquicia finales y liquidar todas las obligaciones tributarias pendientes con el Wisconsin Department of Revenue.",
-    "employeeNotification": "Debe proporcionar una notificación bajo la Ley WARN (60 días) si tiene 100 o más empleados. Wisconsin también tiene una ley estatal de Cierre de Negocios y Despidos Masivos que requiere una notificación de 60 días para 25 o más empleados.",
-    "creditorNotification": "Debe notificar a los acreedores conocidos sobre la disolución y proporcionar un plazo razonable para presentar reclamaciones",
-    "registeredAgentNotes": "La designación del agente registrado termina al momento de la disolución",
-    "boardOrMemberApproval": "LLC: Voto de los miembros según lo especificado en el acuerdo operativo. Corporación: Resolución de la junta directiva seguida de la aprobación mayoritaria de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "llc",
+      "agency": "Wisconsin Department of Financial Institutions",
+      "title": "DFI Form 510",
+      "url": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP510.pdf",
+      "retrievedAt": "2026-12-19T14:24:05+00:00",
+      "quote": "FILING FEE $35.00",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.formNumber",
+        "entities.llc.formName",
+        "entities.llc.formUrl"
+      ],
+      "snapshot": "state_f236.pdf",
+      "sha256": "0cfdf5a9d477cc1cca4795aee2cbdcf806818d108ea9e15c18b18a892ae27f2b",
+      "httpStatus": 200
+    },
+    {
+      "id": "llconline",
+      "agency": "Wisconsin Department of Financial Institutions",
+      "title": "Business Entity Forms",
+      "url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Forms.aspx",
+      "retrievedAt": "2026-12-19T14:21:59+00:00",
+      "quote": "510 Online",
+      "coversFields": [
+        "entities.llc.onlineFiling",
+        "website",
+        "filingChannel"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "2a743d240b0c65f31c3bd5a5644cc13f97d22d003db82621e578dc83f5398df7",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporation",
+      "agency": "Wisconsin Department of Financial Institutions",
+      "title": "DFI Form 10",
+      "url": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP10.pdf",
+      "retrievedAt": "2026-12-19T14:24:01+00:00",
+      "quote": "FILING FEE $35.00",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.formNumber",
+        "entities.corporation.formName",
+        "entities.corporation.formUrl"
+      ],
+      "snapshot": "state_f183.pdf",
+      "sha256": "4e2918e9892e3edfbb7f8d5f74d4a239f1a4d493b22ab2613b75d640a2f2ce61",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporationonline",
+      "agency": "Wisconsin Department of Financial Institutions",
+      "title": "Business Entity Forms",
+      "url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Forms.aspx",
+      "retrievedAt": "2026-12-19T14:21:59+00:00",
+      "quote": "10 Online",
+      "coversFields": [
+        "entities.corporation.onlineFiling",
+        "website",
+        "filingChannel"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "2a743d240b0c65f31c3bd5a5644cc13f97d22d003db82621e578dc83f5398df7",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofit",
+      "agency": "Wisconsin Department of Financial Institutions",
+      "title": "DFI Form 110",
+      "url": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP110.pdf",
+      "retrievedAt": "2026-12-19T14:24:05+00:00",
+      "quote": "FILING FEE $35.00",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formUrl"
+      ],
+      "snapshot": "state_f206.pdf",
+      "sha256": "e6f027f3a79eac516fbdca7167e8c88161ca10ed7cfcfbe0c3504f18951c3e9b",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitonline",
+      "agency": "Wisconsin Department of Financial Institutions",
+      "title": "Business Entity Forms",
+      "url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Forms.aspx",
+      "retrievedAt": "2026-12-19T14:21:59+00:00",
+      "quote": "110 Online",
+      "coversFields": [
+        "entities.nonprofit.onlineFiling",
+        "website",
+        "filingChannel"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "2a743d240b0c65f31c3bd5a5644cc13f97d22d003db82621e578dc83f5398df7",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntity",
+      "agency": "Wisconsin Department of Financial Institutions",
+      "title": "DFI Form 524",
+      "url": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP524.pdf",
+      "retrievedAt": "2026-12-19T14:24:05+00:00",
+      "quote": "FILING FEE $40.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formUrl"
+      ],
+      "snapshot": "state_f241.pdf",
+      "sha256": "cccebe41c337ebbdc6e90584bd83d8a2aa4f25240e9515113369d6617b2a9f1d",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntityonline",
+      "agency": "Wisconsin Department of Financial Institutions",
+      "title": "Business Entity Forms",
+      "url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Forms.aspx",
+      "retrievedAt": "2026-12-19T14:21:59+00:00",
+      "quote": "524 Online",
+      "coversFields": [
+        "entities.foreignEntity.onlineFiling",
+        "website",
+        "filingChannel"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "2a743d240b0c65f31c3bd5a5644cc13f97d22d003db82621e578dc83f5398df7",
+      "httpStatus": 200
+    },
+    {
+      "id": "law",
+      "agency": "Wisconsin Legislature",
+      "title": "Wisconsin Statutes 183.0701",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/183/vii/0701",
+      "retrievedAt": "2026-12-19T14:26:49+00:00",
+      "quote": "The affirmative vote or consent of all the members",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_law.html",
+      "sha256": "b45b54141244accd0fdf42e539549d14982360c0209910724985f3dcbe5ac9e3",
+      "httpStatus": 200
+    },
+    {
+      "id": "choice",
+      "agency": "Wisconsin Department of Financial Institutions",
+      "title": "LLC status",
+      "url": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP510.pdf",
+      "retrievedAt": "2026-12-19T14:24:05+00:00",
+      "quote": "Select whether the entity is being dissolved or terminated",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_f236.pdf",
+      "sha256": "0cfdf5a9d477cc1cca4795aee2cbdcf806818d108ea9e15c18b18a892ae27f2b",
+      "httpStatus": 200
+    },
+    {
+      "id": "name",
+      "agency": "Wisconsin Department of Financial Institutions",
+      "title": "Corporate name protection",
+      "url": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP10.pdf",
+      "retrievedAt": "2026-12-19T14:24:01+00:00",
+      "quote": "exclusive use of its corporate name for 120 days after the effective date",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_f183.pdf",
+      "sha256": "4e2918e9892e3edfbb7f8d5f74d4a239f1a4d493b22ab2613b75d640a2f2ce61",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonstock",
+      "agency": "Wisconsin Department of Financial Institutions",
+      "title": "Outside approval",
+      "url": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP110.pdf",
+      "retrievedAt": "2026-12-19T14:24:05+00:00",
+      "quote": "Approval of dissolution by a third person",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_f206.pdf",
+      "sha256": "e6f027f3a79eac516fbdca7167e8c88161ca10ed7cfcfbe0c3504f18951c3e9b",
+      "httpStatus": 200
+    },
+    {
+      "id": "close",
+      "agency": "Wisconsin Department of Revenue",
+      "title": "Closing a Business",
+      "url": "https://www.revenue.wi.gov/Pages/FAQS/ise-closebus.aspx",
+      "retrievedAt": "2026-12-19T14:23:41+00:00",
+      "quote": "File final income or franchise tax return",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "taxAccounts.incomeFranchise",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "e84d4b0b2aaca4e84565e4fc9de3628329b6d85697e22e616128c10c61af6976",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "Wisconsin Department of Revenue",
+      "title": "Sales and use tax",
+      "url": "https://www.revenue.wi.gov/Pages/FAQS/ise-closebus.aspx",
+      "retrievedAt": "2026-12-19T14:23:41+00:00",
+      "quote": "File final sales and use tax returns within 30 days of the closure date",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "e84d4b0b2aaca4e84565e4fc9de3628329b6d85697e22e616128c10c61af6976",
+      "httpStatus": 200
+    },
+    {
+      "id": "pay",
+      "agency": "Wisconsin Department of Revenue",
+      "title": "Withholding",
+      "url": "https://www.revenue.wi.gov/Pages/FAQS/ise-closebus.aspx",
+      "retrievedAt": "2026-12-19T14:23:41+00:00",
+      "quote": "Close your withholding tax account",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "e84d4b0b2aaca4e84565e4fc9de3628329b6d85697e22e616128c10c61af6976",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Wisconsin Department of Workforce Development",
+      "title": "UI Account Functions",
+      "url": "https://unemployment.wisconsin.gov/SUITESPortal/Help/AccountFunctionsHelp.htm",
+      "retrievedAt": "2026-12-19T14:26:55+00:00",
+      "quote": "Close/Open My UI Account",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui.html",
+      "sha256": "5d06976c0f6f5c2acaed30dcff0c423b77a5b4b74317fa8567c9262e7db209f4",
+      "httpStatus": 200
+    },
+    {
+      "id": "surcharge",
+      "agency": "Wisconsin Department of Financial Institutions",
+      "title": "DFI Form 510",
+      "url": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP510.pdf",
+      "retrievedAt": "2026-12-19T14:24:05+00:00",
+      "quote": "include an additional $100.00",
+      "coversFields": [
+        "timeline.expeditedFee",
+        "expedite.0.fee"
+      ],
+      "snapshot": "state_f236.pdf",
+      "sha256": "0cfdf5a9d477cc1cca4795aee2cbdcf806818d108ea9e15c18b18a892ae27f2b",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Wisconsin Department of Financial Institutions",
+      "title": "Form 510 instructions",
+      "url": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP510.pdf",
+      "retrievedAt": "2026-12-19T14:24:05+00:00",
+      "quote": "please contact the Division of Corporate & Consumer Services at 608-261-7577",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_f236.pdf",
+      "sha256": "0cfdf5a9d477cc1cca4795aee2cbdcf806818d108ea9e15c18b18a892ae27f2b",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Wisconsin Department of Financial Institutions",
+  "agencyAbbr": "DFI",
+  "address": null,
+  "email": null,
+  "website": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Forms.aspx",
+  "phone": "608-261-7577",
+  "onlinePortal": null,
+  "officialHosts": [
+    "dfi.wi.gov",
+    "docs.legis.wisconsin.gov",
+    "unemployment.wisconsin.gov",
+    "www.revenue.wi.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Statement of Dissolution or Termination",
+      "formNumber": "510",
+      "fee": {
+        "amount": 35,
+        "basis": "Paper submission without optional expedited processing",
+        "sourceId": "llc"
+      },
+      "formUrl": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP510.pdf",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "llc",
+        "llconline",
+        "law",
+        "choice"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Wisconsin Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Record unanimous member consent or the dissolution event in the operating agreement.",
+        "Choose Dissolved or Terminated according to the company’s status and file the signed statement with DFI."
+      ],
+      "notes": "If no members remain, check who is authorized to wind up and sign."
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "10",
+      "fee": {
+        "amount": 35,
+        "basis": "Paper submission without optional expedited processing",
+        "sourceId": "corporation"
+      },
+      "formUrl": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP10.pdf",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "corporation",
+        "corporationonline",
+        "name"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Wisconsin Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "For an operating corporation, document the board proposal and shareholder approval.",
+        "Enter the adoption date and submit the articles to DFI."
+      ],
+      "notes": "Review the optional waiver of exclusive name rights."
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "110",
+      "fee": {
+        "amount": 35,
+        "basis": "Wisconsin nonstock corporation on paper",
+        "sourceId": "nonprofit"
+      },
+      "formUrl": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP110.pdf",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "nonprofit",
+        "nonprofitonline",
+        "nonstock"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Wisconsin Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Determine whether voting classes or an outside party must approve. Obtain the required votes and consent.",
+        "Record the authorization date and approval selections and submit the signed articles."
+      ],
+      "notes": "Use the nonstock corporation route."
+    },
+    "foreignEntity": {
+      "formName": "Withdrawal of Registration of Foreign Limited Liability Company",
+      "formNumber": "524",
+      "fee": {
+        "amount": 40,
+        "basis": "Foreign LLC paper withdrawal",
+        "sourceId": "foreignEntity"
+      },
+      "formUrl": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP524.pdf",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "foreignEntity",
+        "foreignEntityonline"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Wisconsin Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm who can sign for the foreign LLC and enter the jurisdiction of organization.",
+        "Supply the principal mailing address and file the withdrawal with DFI."
+      ],
+      "notes": "Withdrawal affects registered agent authority in Wisconsin. Keep a working address for service."
+    }
+  },
+  "tax": {
+    "taxAgency": "Wisconsin Department of Revenue",
+    "taxAgencyUrl": "https://www.revenue.wi.gov/Pages/FAQS/ise-closebus.aspx",
+    "taxAgencyPhone": null,
+    "notes": "Use My Tax Account to request closure of sales and withholding accounts separately from DFI filings.",
+    "clearanceRequired": false,
+    "finalReturnRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Check the current DFI processing queue",
+    "expeditedAvailable": true,
+    "expeditedProcessingDays": null,
+    "expeditedFee": 100
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Document the LLC consent or the corporate authorization date.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File the final income or franchise return and report asset gains or losses.",
+    "salesTax": "File final sales and use returns within 30 days of closure.",
+    "payrollWithholding": "Reconcile annual withholding and close the account.",
+    "unemploymentSUTA": "Use Close/Open My UI Account to update unemployment registration.",
+    "sourceIds": [
+      "close",
+      "sales",
+      "pay",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "title": "Corporate name protection",
+      "description": "A Wisconsin business corporation keeps exclusive use of its name for 120 days after dissolution takes effect unless it shortens or waives that period.",
+      "deadline": "Choose when filing the articles",
+      "id": "wi-filing",
+      "amount": null,
+      "inputs": [],
+      "formula": null,
+      "sourceIds": [
+        "name"
+      ]
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Optional expedited service per paper filing",
+      "turnaround": "Confirm turnaround with DFI",
+      "fee": 100,
+      "sourceId": "surcharge"
+    }
+  ],
+  "es": {
+    "agency": "Wisconsin Department of Financial Institutions",
+    "expedite": [
+      {
+        "tier": "Servicio urgente opcional por documento en papel",
+        "turnaround": "Confirma el plazo con DFI",
+        "fee": 100,
+        "sourceId": "surcharge"
+      }
+    ],
+    "llc_steps": [
+      "Documenta el consentimiento unánime de los socios o la causa de disolución prevista en el acuerdo operativo.",
+      "Marca Dissolved o Terminated según la situación de la empresa y presenta la declaración firmada ante DFI."
+    ],
+    "llc_notes": "Si no quedan socios, verifica quién puede liquidar y firmar.",
+    "llc_feeBasis": "Presentación en papel sin trámite urgente opcional",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Para una corporación en actividad, documenta la propuesta de la junta y la aprobación de los accionistas.",
+      "Indica la fecha de aprobación y presenta el documento ante DFI."
+    ],
+    "corp_notes": "Revisa la renuncia opcional al uso exclusivo del nombre.",
+    "corp_feeBasis": "Presentación en papel sin trámite urgente opcional",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Determina si deben aprobar las clases con voto o un tercero. Obtén los votos y el consentimiento exigidos.",
+      "Indica la fecha de autorización y las aprobaciones aplicables y presenta el documento firmado."
+    ],
+    "nonprofit_notes": "Usa la vía de corporación sin acciones.",
+    "nonprofit_feeBasis": "Corporación de Wisconsin sin acciones en papel",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Confirma quién puede firmar por la LLC extranjera e indica la jurisdicción de origen.",
+      "Indica la dirección postal principal y presenta el retiro ante DFI."
+    ],
+    "foreignEntity_notes": "El retiro afecta la autoridad del agente registrado en Wisconsin. Mantén una dirección válida para notificaciones.",
+    "foreignEntity_feeBasis": "Retiro en papel de una LLC extranjera",
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Usa My Tax Account para solicitar el cierre de cuentas de ventas y retenciones por separado del trámite ante DFI.",
+    "standardProcessingDays": "Consulta el plazo actual de DFI",
+    "boardOrMemberApproval": "Documenta el consentimiento de la LLC o la fecha de autorización corporativa.",
+    "taxAccounts": {
+      "incomeFranchise": "Presenta la declaración final de renta o franquicia e informa las ganancias o pérdidas de activos.",
+      "salesTax": "Presenta las declaraciones finales de ventas y uso dentro de los 30 días del cierre.",
+      "payrollWithholding": "Concilia las retenciones anuales y cierra la cuenta.",
+      "unemploymentSUTA": "Usa Close/Open My UI Account para actualizar el registro del seguro de desempleo.",
+      "sourceIds": [
+        "close",
+        "sales",
+        "pay",
+        "ui"
+      ]
+    },
+    "stateTraps": [
+      {
+        "title": "Protección del nombre corporativo",
+        "description": "Una corporación mercantil de Wisconsin conserva el uso exclusivo del nombre durante 120 días tras hacerse efectiva la disolución, salvo que reduzca el plazo o renuncie a él.",
+        "deadline": "Elige al presentar el documento",
+        "id": "wi-filing",
+        "amount": null,
+        "inputs": [],
+        "formula": null,
+        "sourceIds": [
+          "name"
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave2",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

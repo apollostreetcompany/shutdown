@@ -1,79 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "MI",
   "name": "Michigan",
   "slug": "michigan",
-  "agency": "Michigan Department of Licensing and Regulatory Affairs (LARA), Corporations Division",
-  "agencyAbbr": "LARA",
-  "website": "https://www.michigan.gov/lara/bureau-list/cscl/corps",
-  "onlinePortal": "https://cofs.lara.state.mi.us/corpweb/LoginSystem/ExternalLogin.aspx",
-  "phone": "(517) 241-6470",
-  "address": "P.O. Box 30054, Lansing, MI 48909",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Dissolution (Domestic LLC)",
-      "formNumber": "CSCL/CD-731",
-      "formUrl": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/730-0725.pdf",
-      "fee": 10,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://cofs.lara.state.mi.us/corpweb/LoginSystem/ExternalLogin.aspx",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File Certificate of Dissolution (Form CSCL/CD-731) with LARA ($10 fee)",
-        "Request tax clearance from Michigan Department of Treasury (Form 5156) within 60 days of dissolution filing",
-        "File final Michigan tax returns",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "Michigan charges only $10 to dissolve an LLC, one of the lowest fees in the country. Expedited processing is available: $100 for 24-hour service, $1,000 for 1-hour service."
-    },
-    "corporation": {
-      "formName": "Certificate of Dissolution (Domestic Profit Corporation)",
-      "formNumber": "CSCL/CD-531",
-      "formUrl": "https://www.michigan.gov/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf",
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://cofs.lara.state.mi.us/corpweb/LoginSystem/ExternalLogin.aspx",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File Certificate of Dissolution (Form CSCL/CD-531) with LARA ($25 fee)",
-        "Request tax clearance from Michigan Department of Treasury (Form 5156) within 60 days",
-        "File final Michigan tax returns including final CIT return",
-        "File IRS Form 966 within 30 days of adoption of dissolution plan"
-      ],
-      "notes": "Within 60 days after filing the Certificate of Dissolution, request tax clearance from the Michigan Department of Treasury using Form 5156. Also attach Form 163 (Notice of Change or Discontinuance)."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Michigan Department of Treasury",
-    "taxAgencyUrl": "https://www.michigan.gov/taxes",
-    "taxAgencyPhone": "(517) 636-4486",
-    "notes": "Tax clearance is not required before filing dissolution but is strongly recommended. Request tax clearance using Form 5156 within 60 days of dissolution filing. File final business tax returns within 15 days of quitting business. Attach Form 163 (Notice of Change or Discontinuance) to your clearance request."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-7 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "24 hours ($100) or 1 hour ($1,000)",
-    "expeditedFee": 100,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing; provide at least 120 days for claims",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Corporation continues for winding up purposes after dissolution",
-    "boardOrMemberApproval": "LLCs require majority vote of members. Corporations require board resolution and majority shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -87,40 +16,678 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución según el acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar el certificado de disolución (Formulario CSCL/CD-731) ante LARA (tarifa de $10)",
-      "Solicitar la liquidación fiscal al Michigan Department of Treasury (Formulario 5156) dentro de los 60 días posteriores a la presentación de la disolución",
-      "Presentar las declaraciones de impuestos finales de Michigan",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "llc_notes": "Michigan cobra solo $10 para disolver una LLC, una de las tarifas más bajas del país. El procesamiento acelerado está disponible: $100 por servicio en 24 horas, $1,000 por servicio en 1 hora.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar deudas",
-      "Presentar el certificado de disolución (Formulario CSCL/CD-531) ante LARA (tarifa de $25)",
-      "Solicitar la liquidación fiscal al Michigan Department of Treasury (Formulario 5156) dentro de los 60 días",
-      "Presentar las declaraciones de impuestos finales de Michigan, incluyendo la declaración final del CIT",
-      "Presentar el formulario 966 del IRS dentro de los 30 días posteriores a la adopción del plan de disolución"
-    ],
-    "corp_notes": "Dentro de los 60 días después de presentar el certificado de disolución, solicite la liquidación fiscal al Michigan Department of Treasury usando el formulario 5156. Adjunte también el formulario 163 (Aviso de Cambio o Discontinuación).",
-    "tax_notes": "La Liquidación Fiscal no es obligatoria antes de presentar la disolución, pero se recomienda ampliamente. Solicite la liquidación fiscal usando el formulario 5156 dentro de los 60 días posteriores a la presentación de la disolución. Presente las declaraciones de impuestos comerciales finales dentro de los 15 días de cesar operaciones. Adjunte el formulario 163 (Aviso de Cambio o Discontinuación) a su solicitud de autorización.",
-    "employeeNotification": "Seguir la Ley WARN federal si hay 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; otorgar al menos 120 días para la presentación de reclamaciones",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "La Corporación continúa vigente para efectos del proceso de liquidación después de la disolución",
-    "boardOrMemberApproval": "Las LLC requieren voto mayoritario de los miembros. Las Corporaciones requieren resolución de la junta directiva y aprobación mayoritaria de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "faq",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "Corporations Division FAQ",
+      "url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/frequently-asked-questions/",
+      "retrievedAt": "2026-12-19T14:19:47+00:00",
+      "quote": "File a Certificate of Dissolution with the Corporations Division",
+      "coversFields": [
+        "website",
+        "filingChannel"
+      ],
+      "snapshot": "state_faq.html",
+      "sha256": "afd7e80b8d7b5f976d2ce3c78ba89622b94d02627a9edb2f52659b62f3903be5",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "CSCL/CD 731 filing fee",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/731-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "$10.00",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.formNumber",
+        "entities.llc.formName",
+        "entities.llc.formUrl"
+      ],
+      "snapshot": "state_f731.pdf",
+      "sha256": "b34a4e82ce069ea7688411b63e6d4236f12675774a008033730ded97efd95630",
+      "httpStatus": 200
+    },
+    {
+      "id": "llctime",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "CSCL/CD 731 clearance instructions",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/731-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "within 60 days after submitting this certificate",
+      "coversFields": [
+        "entities.llc.steps.2",
+        "entities.llc.taxGate.type",
+        "tax.notes"
+      ],
+      "snapshot": "state_f731.pdf",
+      "sha256": "b34a4e82ce069ea7688411b63e6d4236f12675774a008033730ded97efd95630",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporation",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "CSCL/CD 531 filing fee",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/corporation/531-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:46+00:00",
+      "quote": "$10.00",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.formNumber",
+        "entities.corporation.formName",
+        "entities.corporation.formUrl"
+      ],
+      "snapshot": "state_f531.pdf",
+      "sha256": "edf802f1e0efa3f076814a92f10fda491a35d01b231ec592c1de36d62520c720",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporationtime",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "CSCL/CD 531 clearance instructions",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/corporation/531-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:46+00:00",
+      "quote": "Within 60 days after submitting the Certificate of Dissolution",
+      "coversFields": [
+        "entities.corporation.steps.2",
+        "entities.corporation.taxGate.type",
+        "tax.notes"
+      ],
+      "snapshot": "state_f531.pdf",
+      "sha256": "edf802f1e0efa3f076814a92f10fda491a35d01b231ec592c1de36d62520c720",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofit",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "CSCL/CD 531 filing fee",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/corporation/531-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:46+00:00",
+      "quote": "$10.00",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formUrl"
+      ],
+      "snapshot": "state_f531.pdf",
+      "sha256": "edf802f1e0efa3f076814a92f10fda491a35d01b231ec592c1de36d62520c720",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofittime",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "CSCL/CD 531 clearance instructions",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/corporation/531-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:46+00:00",
+      "quote": "Within 60 days after submitting the Certificate of Dissolution",
+      "coversFields": [
+        "entities.nonprofit.steps.2",
+        "entities.nonprofit.taxGate.type",
+        "tax.notes"
+      ],
+      "snapshot": "state_f531.pdf",
+      "sha256": "edf802f1e0efa3f076814a92f10fda491a35d01b231ec592c1de36d62520c720",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntity",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "CSCL/CD 761 filing fee",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/761-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:46+00:00",
+      "quote": "$10.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formUrl"
+      ],
+      "snapshot": "state_f761.pdf",
+      "sha256": "d4469902f0792184b4fdd005732e3eaacffab32ad666fb7e63097f80d32fc12e",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntitytime",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "CSCL/CD 761 clearance instructions",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/761-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:46+00:00",
+      "quote": "within 60 days after submitting this certificate",
+      "coversFields": [
+        "entities.foreignEntity.steps.2",
+        "entities.foreignEntity.taxGate.type",
+        "tax.notes"
+      ],
+      "snapshot": "state_f761.pdf",
+      "sha256": "d4469902f0792184b4fdd005732e3eaacffab32ad666fb7e63097f80d32fc12e",
+      "httpStatus": 200
+    },
+    {
+      "id": "vote",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "Member approval",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/731-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "upon unanimous vote",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_f731.pdf",
+      "sha256": "b34a4e82ce069ea7688411b63e6d4236f12675774a008033730ded97efd95630",
+      "httpStatus": 200
+    },
+    {
+      "id": "restore",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "Restoring good standing",
+      "url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/frequently-asked-questions/",
+      "retrievedAt": "2026-12-19T14:19:47+00:00",
+      "quote": "it must restore to good standing before it can file a Certificate of Dissolution",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_faq.html",
+      "sha256": "afd7e80b8d7b5f976d2ce3c78ba89622b94d02627a9edb2f52659b62f3903be5",
+      "httpStatus": 200
+    },
+    {
+      "id": "consent",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "Nonprofit consent",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/corporation/531-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:46+00:00",
+      "quote": "at least 120 days before the desired effective date of the dissolution",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_f531.pdf",
+      "sha256": "edf802f1e0efa3f076814a92f10fda491a35d01b231ec592c1de36d62520c720",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "Authority to sign",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/761-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:46+00:00",
+      "quote": "a person with authority to sign as provided in the laws of the jurisdiction of its organization",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_f761.pdf",
+      "sha256": "d4469902f0792184b4fdd005732e3eaacffab32ad666fb7e63097f80d32fc12e",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Michigan Department of Treasury",
+      "title": "Tax Clearance",
+      "url": "https://www.michigan.gov/en/taxes/business-taxes/clearance",
+      "retrievedAt": "2026-12-19T14:20:49+00:00",
+      "quote": "When discontinuing your business",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "tax.notes"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "22037703db99ea2f26135a1a1873196a08cc2fafe9ac36529698a79a8e039efd",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice",
+      "agency": "Michigan Department of Treasury",
+      "title": "Notice of Change or Discontinuance",
+      "url": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/CIT/163.pdf",
+      "retrievedAt": "2026-12-19T14:22:05+00:00",
+      "quote": "timely file all final returns for the year",
+      "coversFields": [
+        "tax.finalReturnRequired",
+        "taxAccounts.incomeFranchise",
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_notice.pdf",
+      "sha256": "23d1a61316792c2faaa590c5ed6405875bca9c1d7a2d9c1617e1b1dad404b0a0",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Michigan Unemployment Insurance Agency",
+      "title": "Register Your Business",
+      "url": "https://www.michigan.gov/leo/bureaus-agencies/uia/tools/employer-help-center/register-your-business",
+      "retrievedAt": "2026-12-19T14:23:45+00:00",
+      "quote": "unemployment employer account",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui.html",
+      "sha256": "8c53c2715ef689df0ad43fba214b26e015d6fa731118c5163821112ae95b4d39",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed0",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "MI optional expedited service",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/731-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "24-hour service - $100 for any document concerning an existing entity.",
+      "coversFields": [
+        "expedite.0.fee",
+        "expedite.0.turnaround"
+      ],
+      "snapshot": "state_f731.pdf",
+      "sha256": "b34a4e82ce069ea7688411b63e6d4236f12675774a008033730ded97efd95630",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed1",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "MI optional expedited service",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/731-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "Same day - $200 for any document concerning an existing entity.",
+      "coversFields": [
+        "expedite.1.fee",
+        "expedite.1.turnaround"
+      ],
+      "snapshot": "state_f731.pdf",
+      "sha256": "b34a4e82ce069ea7688411b63e6d4236f12675774a008033730ded97efd95630",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed2",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "MI optional expedited service",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/731-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "Two hour - $500",
+      "coversFields": [
+        "expedite.2.fee",
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "state_f731.pdf",
+      "sha256": "b34a4e82ce069ea7688411b63e6d4236f12675774a008033730ded97efd95630",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed3",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "MI optional expedited service",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/731-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "One hour - $1000",
+      "coversFields": [
+        "expedite.3.fee",
+        "expedite.3.turnaround"
+      ],
+      "snapshot": "state_f731.pdf",
+      "sha256": "b34a4e82ce069ea7688411b63e6d4236f12675774a008033730ded97efd95630",
+      "httpStatus": 200
+    },
+    {
+      "id": "limit1",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "MI optional expedited service",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/731-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "expedited service must be received by 1 p.m. EST OR EDT.",
+      "coversFields": [
+        "expedite.1.turnaround"
+      ],
+      "snapshot": "state_f731.pdf",
+      "sha256": "b34a4e82ce069ea7688411b63e6d4236f12675774a008033730ded97efd95630",
+      "httpStatus": 200
+    },
+    {
+      "id": "limit2",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "MI optional expedited service",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/731-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "expedited service must be received by 3 p.m. EST OR EDT.",
+      "coversFields": [
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "state_f731.pdf",
+      "sha256": "b34a4e82ce069ea7688411b63e6d4236f12675774a008033730ded97efd95630",
+      "httpStatus": 200
+    },
+    {
+      "id": "limit3",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "MI optional expedited service",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/731-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "expedited service must be received by 4 p.m. EST OR EDT.",
+      "coversFields": [
+        "expedite.3.turnaround"
+      ],
+      "snapshot": "state_f731.pdf",
+      "sha256": "b34a4e82ce069ea7688411b63e6d4236f12675774a008033730ded97efd95630",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Michigan Department of Licensing and Regulatory Affairs",
+      "title": "CSCL/CD 731 submission instructions",
+      "url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/731-0725.pdf",
+      "retrievedAt": "2026-12-19T14:20:52+00:00",
+      "quote": "Telephone: (517) 241-6470",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_f731.pdf",
+      "sha256": "b34a4e82ce069ea7688411b63e6d4236f12675774a008033730ded97efd95630",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Michigan Department of Licensing and Regulatory Affairs",
+  "agencyAbbr": "LARA",
+  "address": null,
+  "email": null,
+  "website": "https://www.michigan.gov/lara/bureau-list/cscl/corps/frequently-asked-questions/",
+  "phone": "(517) 241-6470",
+  "onlinePortal": null,
+  "officialHosts": [
+    "www.michigan.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": "CSCL/CD 731",
+      "fee": {
+        "amount": 10,
+        "basis": "Regular filing before any eligible waiver or rush charge",
+        "sourceId": "llc"
+      },
+      "formUrl": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/731-0725.pdf",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "llc",
+        "llctime",
+        "vote",
+        "restore",
+        "faq"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Michigan Department of Treasury",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Record a unanimous vote or identify the triggering event in the articles or operating agreement.",
+        "Select one reason and submit the signed certificate to LARA.",
+        "Request Treasury clearance within 60 days after submission."
+      ],
+      "notes": "Use this route for an LLC that has conducted business."
+    },
+    "corporation": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": "CSCL/CD 531",
+      "fee": {
+        "amount": 10,
+        "basis": "Regular filing before any eligible waiver or rush charge",
+        "sourceId": "corporation"
+      },
+      "formUrl": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/corporation/531-0725.pdf",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "corporation",
+        "corporationtime",
+        "faq"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Michigan Department of Treasury",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Document shareholder approval at a meeting or by valid written consent.",
+        "Identify the approval method and file the certificate with LARA.",
+        "Request Treasury clearance within 60 days after submission."
+      ],
+      "notes": "Check notice duties if fewer than all shareholders consented in writing."
+    },
+    "nonprofit": {
+      "formName": "Certificate of Dissolution",
+      "formNumber": "CSCL/CD 531",
+      "fee": {
+        "amount": 10,
+        "basis": "Regular filing before any eligible waiver or rush charge",
+        "sourceId": "nonprofit"
+      },
+      "formUrl": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/corporation/531-0725.pdf",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "nonprofit",
+        "nonprofittime",
+        "consent",
+        "faq"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Michigan Department of Treasury",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "For a secular nonprofit, apply for Attorney General consent at least 120 days before the planned dissolution date.",
+        "Document member approval or the applicable director vote and attach consent or an accepted alternative to the filing.",
+        "Request Treasury clearance within 60 days after submission."
+      ],
+      "notes": "Religious organizations should confirm their exemption directly with the Attorney General."
+    },
+    "foreignEntity": {
+      "formName": "Application for Certificate of Withdrawal",
+      "formNumber": "CSCL/CD 761",
+      "fee": {
+        "amount": 10,
+        "basis": "Foreign LLC withdrawal before any waiver",
+        "sourceId": "foreignEntity"
+      },
+      "formUrl": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/761-0725.pdf",
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "foreignEntity",
+        "foreignEntitytime",
+        "foreign"
+      ],
+      "fieldTraps": [],
+      "taxGate": {
+        "type": "none",
+        "agency": "Michigan Department of Treasury",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm Michigan operations have stopped and check signer authority under home law.",
+        "Supply a forwarding address for legal process and file the signed application.",
+        "Request Treasury clearance within 60 days after submission."
+      ],
+      "notes": "This surrenders Michigan authority only."
+    }
+  },
+  "tax": {
+    "taxAgency": "Michigan Department of Treasury",
+    "taxAgencyUrl": "https://www.michigan.gov/en/taxes/business-taxes/clearance",
+    "taxAgencyPhone": null,
+    "notes": "Request clearance after filing. Attach a copy of Form 163 when discontinuing business.",
+    "clearanceRequired": false,
+    "finalReturnRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Confirm current processing time with LARA",
+    "expeditedAvailable": true,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Record the vote or other dissolution event identified on the Michigan certificate.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File final corporate income returns if liable.",
+    "salesTax": "Report discontinued sales tax activity to Treasury.",
+    "payrollWithholding": "File final withholding returns and update the payroll account.",
+    "unemploymentSUTA": "Check the employer account separately with the Unemployment Insurance Agency.",
+    "sourceIds": [
+      "notice",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "title": "LLC standing can block filing",
+      "description": "Restore good standing if the Michigan LLC record shows Not Good before attempting dissolution.",
+      "deadline": "Before filing with LARA",
+      "id": "mi-filing",
+      "amount": null,
+      "inputs": [],
+      "formula": null,
+      "sourceIds": [
+        "restore"
+      ]
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Optional surcharge",
+      "turnaround": "24-hour review for existing entities",
+      "fee": 100,
+      "sourceId": "speed0"
+    },
+    {
+      "tier": "Optional surcharge",
+      "turnaround": "Same-day review if received by 1 p.m. Eastern",
+      "fee": 200,
+      "sourceId": "speed1"
+    },
+    {
+      "tier": "Optional surcharge",
+      "turnaround": "Two-hour review if received by 3 p.m. Eastern",
+      "fee": 500,
+      "sourceId": "speed2"
+    },
+    {
+      "tier": "Optional surcharge",
+      "turnaround": "One-hour review if received by 4 p.m. Eastern",
+      "fee": 1000,
+      "sourceId": "speed3"
+    }
+  ],
+  "es": {
+    "agency": "Michigan Department of Licensing and Regulatory Affairs",
+    "expedite": [
+      {
+        "tier": "Recargo opcional",
+        "turnaround": "Revisión en 24 horas para entidades existentes",
+        "fee": 100,
+        "sourceId": "speed0"
+      },
+      {
+        "tier": "Recargo opcional",
+        "turnaround": "Revisión el mismo día si se recibe hasta la 1 p.m. del este",
+        "fee": 200,
+        "sourceId": "speed1"
+      },
+      {
+        "tier": "Recargo opcional",
+        "turnaround": "Revisión en dos horas si se recibe hasta las 3 p.m. del este",
+        "fee": 500,
+        "sourceId": "speed2"
+      },
+      {
+        "tier": "Recargo opcional",
+        "turnaround": "Revisión en una hora si se recibe hasta las 4 p.m. del este",
+        "fee": 1000,
+        "sourceId": "speed3"
+      }
+    ],
+    "llc_steps": [
+      "Documenta el voto unánime o identifica la causa prevista en los estatutos o acuerdo operativo.",
+      "Marca una causa y entrega el certificado firmado a LARA.",
+      "Solicita la constancia fiscal al Tesoro dentro de los 60 días siguientes a la presentación."
+    ],
+    "llc_notes": "Usa esta vía para una LLC que ya inició actividades.",
+    "llc_feeBasis": "Tarifa ordinaria antes de posibles exenciones o recargos por urgencia",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Documenta la aprobación de los accionistas en reunión o mediante consentimiento escrito válido.",
+      "Indica cómo se aprobó y presenta el certificado ante LARA.",
+      "Solicita la constancia fiscal al Tesoro dentro de los 60 días siguientes a la presentación."
+    ],
+    "corp_notes": "Revisa las obligaciones de aviso si solo parte de los accionistas dio su consentimiento escrito.",
+    "corp_feeBasis": "Tarifa ordinaria antes de posibles exenciones o recargos por urgencia",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Si la entidad es laica, solicita el consentimiento del fiscal general al menos 120 días antes de la fecha de disolución prevista.",
+      "Documenta la aprobación de los miembros o el voto aplicable de los directores y adjunta el consentimiento o una alternativa admitida.",
+      "Solicita la constancia fiscal al Tesoro dentro de los 60 días siguientes a la presentación."
+    ],
+    "nonprofit_notes": "Las entidades religiosas deben confirmar su exención con el fiscal general.",
+    "nonprofit_feeBasis": "Tarifa ordinaria antes de posibles exenciones o recargos por urgencia",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Confirma el cese de operaciones en Michigan y la autoridad del firmante conforme a la ley de origen.",
+      "Indica una dirección para recibir notificaciones judiciales y presenta la solicitud firmada.",
+      "Solicita la constancia fiscal al Tesoro dentro de los 60 días siguientes a la presentación."
+    ],
+    "foreignEntity_notes": "El retiro solo extingue la autorización de Michigan.",
+    "foreignEntity_feeBasis": "Retiro de una LLC extranjera antes de cualquier exención",
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Solicita la constancia fiscal después de presentar el documento. Adjunta copia del formulario 163 al cesar actividades.",
+    "standardProcessingDays": "Confirma el plazo vigente con LARA",
+    "boardOrMemberApproval": "Documenta el voto u otra causa de disolución indicada en el certificado de Michigan.",
+    "taxAccounts": {
+      "incomeFranchise": "Presenta las declaraciones finales del impuesto corporativo si corresponde.",
+      "salesTax": "Comunica al Tesoro el cese de actividades sujetas al impuesto sobre ventas.",
+      "payrollWithholding": "Presenta las declaraciones finales de retenciones y actualiza la cuenta de nómina.",
+      "unemploymentSUTA": "Revisa por separado la cuenta patronal con la Unemployment Insurance Agency.",
+      "sourceIds": [
+        "notice",
+        "ui"
+      ]
+    },
+    "stateTraps": [
+      {
+        "title": "El estado registral puede impedir la presentación",
+        "description": "Si el registro de la LLC indica Not Good, regulariza su situación antes de intentar la disolución.",
+        "deadline": "Antes de presentar ante LARA",
+        "id": "mi-filing",
+        "amount": null,
+        "inputs": [],
+        "formula": null,
+        "sourceIds": [
+          "restore"
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave2",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "WV",
   "name": "West Virginia",
   "slug": "west-virginia",
-  "agency": "West Virginia Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://sos.wv.gov/business/",
-  "onlinePortal": "https://business4.wv.gov/",
-  "phone": "(304) 558-8000",
-  "address": "1900 Kanawha Boulevard East, State Capitol Complex, Building 1, Suite 157-K, Charleston, WV 25305",
-  "email": "Business@wvsos.gov",
-  "entities": {
-    "llc": {
-      "formName": "Articles of Termination of West Virginia Limited Liability Company",
-      "formNumber": "LLD-9",
-      "formUrl": "https://sos.wv.gov/FormSearch/Business/Limited-Liability-Company/lld-9.pdf",
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://business4.wv.gov/",
-      "steps": [
-        "Vote to dissolve the LLC according to the operating agreement or by member consent",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final state tax returns with the West Virginia State Tax Department",
-        "File Articles of Termination (Form LLD-9) with the Secretary of State — $25 fee",
-        "File online through the WV One Stop Business Portal or by mail",
-        "Cancel any licenses, permits, and registrations",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "The fastest way to dissolve is through the WV One Stop Business Portal at business4.wv.gov. The filing fee is $25 payable to the WV Secretary of State. If requesting a certified copy, include an additional $15 per copy. Expedited service is not available for dissolution filings."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution — West Virginia Corporation",
-      "formNumber": "CD-7",
-      "formUrl": "https://sos.wv.gov/FormSearch/Business/Corporation/cd-7.pdf",
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://business4.wv.gov/",
-      "steps": [
-        "Hold a board of directors meeting to recommend dissolution",
-        "Obtain shareholder approval for the dissolution",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final state tax returns with the West Virginia State Tax Department",
-        "File Articles of Dissolution (Form CD-7) with the Secretary of State — $25 fee",
-        "File online through the WV One Stop Business Portal or by mail",
-        "Cancel any licenses, permits, and registrations",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "The filing fee is $25 payable to the WV Secretary of State. If requesting a certified copy, include an additional $15 per copy. Expedited service is not available for dissolution filings. The online portal at business4.wv.gov is the fastest filing method."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "West Virginia State Tax Department",
-    "taxAgencyUrl": "https://tax.wv.gov/",
-    "taxAgencyPhone": "(304) 558-3333",
-    "notes": "West Virginia does not require a formal tax clearance certificate for dissolution. However, you must file final corporate net income tax and business franchise tax returns and settle all outstanding tax obligations before dissolving."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": false,
-    "expeditedProcessingDays": null,
-    "expeditedFee": null,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must provide WARN Act notice (60 days) if 100+ employees",
-    "creditorNotification": "Must notify known creditors of the dissolution and provide a reasonable deadline for claims",
-    "registeredAgentNotes": "Registered agent designation terminates upon dissolution",
-    "windingUpPeriod": "Must complete winding up of all business affairs before filing articles of termination or dissolution",
-    "boardOrMemberApproval": "LLC: Member vote as specified in operating agreement. Corporation: Board resolution followed by shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,42 +16,979 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver la LLC de acuerdo con el acuerdo operativo o por consentimiento de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar las declaraciones de impuestos estatales finales ante el West Virginia State Tax Department",
-      "Presentar los artículos de Terminación (Formulario LLD-9) ante la Secretaría de Estado — tarifa de $25",
-      "Presentar en línea a través del WV One Stop Business Portal o por correo",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "llc_notes": "La forma más rápida de disolver es a través del WV One Stop Business Portal en business4.wv.gov. La tarifa de presentación es de $25 pagaderos a la Secretaría de Estado de WV. Si solicita una copia certificada, incluya $15 adicionales por copia. El servicio acelerado no está disponible para las presentaciones de disolución.",
-    "corp_steps": [
-      "Celebrar una reunión de la junta directiva para recomendar la disolución",
-      "Obtener la aprobación de los accionistas para la disolución",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar las declaraciones de impuestos estatales finales ante el West Virginia State Tax Department",
-      "Presentar los artículos de disolución (Formulario CD-7) ante la Secretaría de Estado — tarifa de $25",
-      "Presentar en línea a través del WV One Stop Business Portal o por correo",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "corp_notes": "La tarifa de presentación es de $25 pagaderos a la Secretaría de Estado de WV. Si solicita una copia certificada, incluya $15 adicionales por copia. El servicio acelerado no está disponible para las presentaciones de disolución. El portal en línea en business4.wv.gov es el método de presentación más rápido.",
-    "tax_notes": "West Virginia no requiere un certificado formal de liquidación fiscal para la disolución. Sin embargo, debe presentar las declaraciones de impuestos finales sobre la renta corporativa neta e impuestos de franquicia empresarial y liquidar todas las obligaciones tributarias pendientes antes de disolverse.",
-    "employeeNotification": "Debe proporcionar una notificación bajo la Ley WARN (60 días) si tiene 100 o más empleados",
-    "creditorNotification": "Debe notificar a los acreedores conocidos sobre la disolución y proporcionar un plazo razonable para presentar reclamaciones",
-    "registeredAgentNotes": "La designación del agente registrado termina al momento de la disolución",
-    "windingUpPeriod": "Debe completar el proceso de liquidación de todos los asuntos del negocio antes de presentar los artículos de terminación o disolución",
-    "boardOrMemberApproval": "LLC: Voto de los miembros según lo especificado en el acuerdo operativo. Corporación: Resolución de la junta directiva seguida de la aprobación de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "portal",
+      "agency": "West Virginia Secretary of State",
+      "title": "Exiting or changing over",
+      "url": "https://sos.wv.gov/business-4-west-virginia/exiting-changing-over",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "File a dissolution, termination, withdrawal, or cancellation online",
+      "coversFields": [
+        "website",
+        "onlinePortal",
+        "filingChannel"
+      ],
+      "snapshot": "state_index.html",
+      "sha256": "d87dc97f75923e2088f6b0b2886f3a340708d902702672e69d81473327417eb4",
+      "httpStatus": 200
+    },
+    {
+      "id": "consent",
+      "agency": "West Virginia Secretary of State",
+      "title": "Member consent",
+      "url": "https://sos.wv.gov/media/284/download?inline=",
+      "retrievedAt": "2026-12-19T14:32:00+00:00",
+      "quote": "The required number or percentage of members consents to dissolution",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_term.pdf",
+      "sha256": "8376c7bb147491ec87358f26b71911b20d272c12ee22a7895f702e727aa445e7",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_fee",
+      "agency": "West Virginia Secretary of State",
+      "title": "LLD-9 — Articles of Termination of a West Virginia Limited Liability Company",
+      "url": "https://sos.wv.gov/media/284/download?inline=",
+      "retrievedAt": "2026-12-19T14:32:00+00:00",
+      "quote": "FEE: $25.00",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_term.pdf",
+      "sha256": "8376c7bb147491ec87358f26b71911b20d272c12ee22a7895f702e727aa445e7",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_detail0",
+      "agency": "West Virginia Secretary of State",
+      "title": "LLD-9 — filing instructions",
+      "url": "https://sos.wv.gov/media/284/download?inline=",
+      "retrievedAt": "2026-12-19T14:32:00+00:00",
+      "quote": "A limited liability company may file articles of termination only after the company has been dissolved",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "entities.llc.formName",
+        "entities.llc.formNumber",
+        "entities.llc.formUrl",
+        "entities.llc.taxGate.type",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_term.pdf",
+      "sha256": "8376c7bb147491ec87358f26b71911b20d272c12ee22a7895f702e727aa445e7",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_detail1",
+      "agency": "West Virginia Secretary of State",
+      "title": "LLD-9 — filing instructions",
+      "url": "https://sos.wv.gov/media/284/download?inline=",
+      "retrievedAt": "2026-12-19T14:32:00+00:00",
+      "quote": "Department of Tax and Revenue and any other State agencies have been completed",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_term.pdf",
+      "sha256": "8376c7bb147491ec87358f26b71911b20d272c12ee22a7895f702e727aa445e7",
+      "httpStatus": 200
+    },
+    {
+      "id": "agencies",
+      "agency": "West Virginia Secretary of State",
+      "title": "Corporate clearances requested by the state",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "The Secretary of State will request, in writing, clearances from the following state agencies:",
+      "coversFields": [
+        "tax.notes",
+        "entities.corporation.taxGate.type",
+        "entities.nonprofit.taxGate.type",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "releases",
+      "agency": "West Virginia Secretary of State",
+      "title": "Tax, workers’ compensation and employment clearances",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "West Virginia State Tax Department,\n               Employer Coverage Unit (Workers\n               Compensation) and Department of Employment\n               Security",
+      "coversFields": [
+        "tax.notes",
+        "taxAccounts.unemploymentSUTA",
+        "entities.corporation.steps.1",
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "debts",
+      "agency": "West Virginia Secretary of State",
+      "title": "Reports and outstanding taxes",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "filing any tax or employment reports and paying any outstanding taxes",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA",
+        "entities.corporation.steps.0",
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_fee",
+      "agency": "West Virginia Secretary of State",
+      "title": "CD-6 — Articles of Dissolution of a West Virginia Corporation",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "FILING FEE: $25 - Expedited service not available for this type of filing.",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_detail0",
+      "agency": "West Virginia Secretary of State",
+      "title": "CD-6 — filing instructions",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "The proposal to dissolve was duly approved by the shareholders",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.formUrl",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_detail1",
+      "agency": "West Virginia Secretary of State",
+      "title": "CD-6 — filing instructions",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "The date the dissolution was authorized",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_fee",
+      "agency": "West Virginia Secretary of State",
+      "title": "CD-6 — Articles of Dissolution of a West Virginia Corporation",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "FILING FEE: $25 - Expedited service not available for this type of filing.",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_detail0",
+      "agency": "West Virginia Secretary of State",
+      "title": "CD-6 — filing instructions",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "The proposal to dissolve was duly approved by the members",
+      "coversFields": [
+        "entities.nonprofit.steps.0",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_detail1",
+      "agency": "West Virginia Secretary of State",
+      "title": "CD-6 — filing instructions",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "The date the dissolution was authorized",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "extra",
+      "agency": "West Virginia Secretary of State",
+      "title": "Online withdrawal charge",
+      "url": "https://sos.wv.gov/business/updates-and-changes/cancelwithdraw-out-state-foreign-business",
+      "retrievedAt": "2026-12-19T14:31:33+00:00",
+      "quote": "An additional $1.00 online processing fee will apply to all online filings.",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_leave.html",
+      "sha256": "ac9a44a24dfbf13710f3fb3bc0e12fecd53bad5a3394633271d80f8ecb6f3c2a",
+      "httpStatus": 200
+    },
+    {
+      "id": "wait",
+      "agency": "West Virginia Secretary of State",
+      "title": "Liability during withdrawal",
+      "url": "https://sos.wv.gov/media/254/download",
+      "retrievedAt": "2026-12-19T14:32:36+00:00",
+      "quote": "You will be held liable for all taxes, fees, penalties, interest, etc. until clearances are obtained",
+      "coversFields": [
+        "entities.foreignEntity.steps.1",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "f075b3cf783f473ede1dd96ad2a79c6da49ad47119c9ef9f7d18d4915c44daa4",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_fee",
+      "agency": "West Virginia Secretary of State",
+      "title": "CF-5 — Application for Certificate of Withdrawal from Certificate of Authority",
+      "url": "https://sos.wv.gov/media/254/download",
+      "retrievedAt": "2026-12-19T14:32:36+00:00",
+      "quote": "FILING FEE: $25 - Expedited service not available for this type of filing.",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "f075b3cf783f473ede1dd96ad2a79c6da49ad47119c9ef9f7d18d4915c44daa4",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_detail0",
+      "agency": "West Virginia Secretary of State",
+      "title": "CF-5 — filing instructions",
+      "url": "https://sos.wv.gov/media/254/download",
+      "retrievedAt": "2026-12-19T14:32:36+00:00",
+      "quote": "it is not transacting business in West Virginia",
+      "coversFields": [
+        "entities.foreignEntity.steps.0",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "f075b3cf783f473ede1dd96ad2a79c6da49ad47119c9ef9f7d18d4915c44daa4",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_detail1",
+      "agency": "West Virginia Secretary of State",
+      "title": "CF-5 — filing instructions",
+      "url": "https://sos.wv.gov/media/254/download",
+      "retrievedAt": "2026-12-19T14:32:36+00:00",
+      "quote": "The Secretary of State will request, in writing, clearances from the following state agencies:",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "f075b3cf783f473ede1dd96ad2a79c6da49ad47119c9ef9f7d18d4915c44daa4",
+      "httpStatus": 200
+    },
+    {
+      "id": "returns",
+      "agency": "West Virginia Tax Division",
+      "title": "Business registration instructions",
+      "url": "https://tax.wv.gov/Documents/Business/BusinessRegistrationInformationAndInstructions.pdf",
+      "retrievedAt": "2026-12-19T14:31:16+00:00",
+      "quote": "file final tax returns\nfor each tax you are required to file with the West Virginia Tax Division.",
+      "coversFields": [
+        "tax.finalReturnRequired",
+        "taxAccounts.incomeFranchise",
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding",
+        "tax.notes"
+      ],
+      "snapshot": "state_tax.pdf",
+      "sha256": "5a36daf99d4159a0dd1b9e105ecf3ed96939b446f7f19aff9f1e9f9d49616eec",
+      "httpStatus": 200
+    },
+    {
+      "id": "bus",
+      "agency": "West Virginia Tax Division",
+      "title": "Notice of final business activity",
+      "url": "https://tax.wv.gov/Documents/Business/BusinessRegistrationInformationAndInstructions.pdf",
+      "retrievedAt": "2026-12-19T14:31:16+00:00",
+      "quote": "File the BUS-FIN to notify the Tax Division that you have sold\nor discontinued your business.",
+      "coversFields": [
+        "tax.notes",
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_tax.pdf",
+      "sha256": "5a36daf99d4159a0dd1b9e105ecf3ed96939b446f7f19aff9f1e9f9d49616eec",
+      "httpStatus": 200
+    },
+    {
+      "id": "form",
+      "agency": "West Virginia Tax Division",
+      "title": "BUS-FIN",
+      "url": "https://tax.wv.gov/Documents/Business/bus-fin.pdf",
+      "retrievedAt": "2026-12-19T14:32:37+00:00",
+      "quote": "DECLARATION OF FINAL BUSINESS ACTIVITY",
+      "coversFields": [
+        "tax.taxAgencyUrl"
+      ],
+      "snapshot": "state_fin.pdf",
+      "sha256": "df1627e407855b80a3124f465f260e7e81ff517105210e1324b1361aef2864ab",
+      "httpStatus": 200
+    },
+    {
+      "id": "corptiming",
+      "agency": "West Virginia Secretary of State",
+      "title": "Written release and filing instructions",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "which may take as long as two (2)\n     years",
+      "coversFields": [
+        "entities.corporation.taxGate.typicalWait",
+        "timeline.standardProcessingDays",
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpspeed",
+      "agency": "West Virginia Secretary of State",
+      "title": "Written release and filing instructions",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "Expedited service not available for this type of filing.",
+      "coversFields": [
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpagent",
+      "agency": "West Virginia Secretary of State",
+      "title": "Written release and filing instructions",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "Current name and\n             address of agent",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpsign",
+      "agency": "West Virginia Secretary of State",
+      "title": "Written release and filing instructions",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "The application needs to be signed by an officer of the corporation or by the chairman of the board",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofittiming",
+      "agency": "West Virginia Secretary of State",
+      "title": "Written release and filing instructions",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "which may take as long as two (2)\n     years",
+      "coversFields": [
+        "entities.nonprofit.taxGate.typicalWait",
+        "timeline.standardProcessingDays",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitspeed",
+      "agency": "West Virginia Secretary of State",
+      "title": "Written release and filing instructions",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "Expedited service not available for this type of filing.",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitagent",
+      "agency": "West Virginia Secretary of State",
+      "title": "Written release and filing instructions",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "Current name and\n             address of agent",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitsign",
+      "agency": "West Virginia Secretary of State",
+      "title": "Written release and filing instructions",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "The application needs to be signed by an officer of the corporation or by the chairman of the board",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntitytiming",
+      "agency": "West Virginia Secretary of State",
+      "title": "Written release and filing instructions",
+      "url": "https://sos.wv.gov/media/254/download",
+      "retrievedAt": "2026-12-19T14:32:36+00:00",
+      "quote": "which may take as long as two (2) years",
+      "coversFields": [
+        "entities.foreignEntity.taxGate.typicalWait",
+        "timeline.standardProcessingDays",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "f075b3cf783f473ede1dd96ad2a79c6da49ad47119c9ef9f7d18d4915c44daa4",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntityspeed",
+      "agency": "West Virginia Secretary of State",
+      "title": "Written release and filing instructions",
+      "url": "https://sos.wv.gov/media/254/download",
+      "retrievedAt": "2026-12-19T14:32:36+00:00",
+      "quote": "Expedited service not available for this type of filing.",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "f075b3cf783f473ede1dd96ad2a79c6da49ad47119c9ef9f7d18d4915c44daa4",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntityagent",
+      "agency": "West Virginia Secretary of State",
+      "title": "Written release and filing instructions",
+      "url": "https://sos.wv.gov/media/254/download",
+      "retrievedAt": "2026-12-19T14:32:36+00:00",
+      "quote": "Current name and\n   address of agent",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "f075b3cf783f473ede1dd96ad2a79c6da49ad47119c9ef9f7d18d4915c44daa4",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntityinsurer",
+      "agency": "West Virginia Secretary of State",
+      "title": "Written release and filing instructions",
+      "url": "https://sos.wv.gov/media/254/download",
+      "retrievedAt": "2026-12-19T14:32:36+00:00",
+      "quote": "insurance companies who are registered and will\n   continue to be registered with the West Virginia Insurance Commission",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "f075b3cf783f473ede1dd96ad2a79c6da49ad47119c9ef9f7d18d4915c44daa4",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntitychanges",
+      "agency": "West Virginia Secretary of State",
+      "title": "Written release and filing instructions",
+      "url": "https://sos.wv.gov/media/254/download",
+      "retrievedAt": "2026-12-19T14:32:36+00:00",
+      "quote": "commits to notify the Secretary of State of any changes of the corporations\n   mailing address",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "f075b3cf783f473ede1dd96ad2a79c6da49ad47119c9ef9f7d18d4915c44daa4",
+      "httpStatus": 200
+    },
+    {
+      "id": "actual",
+      "agency": "West Virginia Secretary of State",
+      "title": "LLD-9 dates",
+      "url": "https://sos.wv.gov/media/284/download?inline=",
+      "retrievedAt": "2026-12-19T14:32:00+00:00",
+      "quote": "The date on which the company was\nactually terminated",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_term.pdf",
+      "sha256": "8376c7bb147491ec87358f26b71911b20d272c12ee22a7895f702e727aa445e7",
+      "httpStatus": 200
+    },
+    {
+      "id": "effective",
+      "agency": "West Virginia Secretary of State",
+      "title": "LLD-9 dates",
+      "url": "https://sos.wv.gov/media/284/download?inline=",
+      "retrievedAt": "2026-12-19T14:32:00+00:00",
+      "quote": "The effective date of the\ntermination of the above named\nlimited liability company is:",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_term.pdf",
+      "sha256": "8376c7bb147491ec87358f26b71911b20d272c12ee22a7895f702e727aa445e7",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcrush0",
+      "agency": "West Virginia Secretary of State",
+      "title": "LLD-9 optional expedited processing",
+      "url": "https://sos.wv.gov/media/284/download?inline=",
+      "retrievedAt": "2026-12-19T14:32:00+00:00",
+      "quote": "In-Person Same Day -$25 in addition to filing fee",
+      "coversFields": [
+        "expedite.0.fee",
+        "expedite.0.turnaround",
+        "timeline.expeditedFee",
+        "timeline.expeditedAvailable"
+      ],
+      "snapshot": "state_term.pdf",
+      "sha256": "8376c7bb147491ec87358f26b71911b20d272c12ee22a7895f702e727aa445e7",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcrush1",
+      "agency": "West Virginia Secretary of State",
+      "title": "LLD-9 optional expedited processing",
+      "url": "https://sos.wv.gov/media/284/download?inline=",
+      "retrievedAt": "2026-12-19T14:32:00+00:00",
+      "quote": "Next Business Day - $25 in addition to filing fee",
+      "coversFields": [
+        "expedite.1.fee",
+        "expedite.1.turnaround"
+      ],
+      "snapshot": "state_term.pdf",
+      "sha256": "8376c7bb147491ec87358f26b71911b20d272c12ee22a7895f702e727aa445e7",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcrush2",
+      "agency": "West Virginia Secretary of State",
+      "title": "LLD-9 optional expedited processing",
+      "url": "https://sos.wv.gov/media/284/download?inline=",
+      "retrievedAt": "2026-12-19T14:32:00+00:00",
+      "quote": "2 Hour - $250 in addition to filing fee",
+      "coversFields": [
+        "expedite.2.fee",
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "state_term.pdf",
+      "sha256": "8376c7bb147491ec87358f26b71911b20d272c12ee22a7895f702e727aa445e7",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcrush3",
+      "agency": "West Virginia Secretary of State",
+      "title": "LLD-9 optional expedited processing",
+      "url": "https://sos.wv.gov/media/284/download?inline=",
+      "retrievedAt": "2026-12-19T14:32:00+00:00",
+      "quote": "1 Hour - $500 in addition to filing fee",
+      "coversFields": [
+        "expedite.3.fee",
+        "expedite.3.turnaround"
+      ],
+      "snapshot": "state_term.pdf",
+      "sha256": "8376c7bb147491ec87358f26b71911b20d272c12ee22a7895f702e727aa445e7",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "West Virginia Secretary of State",
+      "title": "Form CD-6 filing instructions",
+      "url": "https://sos.wv.gov/media/247/download",
+      "retrievedAt": "2026-12-19T14:31:12+00:00",
+      "quote": "OFFICE AT 304-558-8000.",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_alt.pdf",
+      "sha256": "30ec30628fbce68588fbb4b2b5e2ee295de74262a19e1952e3fe976e15410b87",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "West Virginia Secretary of State",
+  "agencyAbbr": "WV SOS",
+  "address": null,
+  "email": null,
+  "website": "https://sos.wv.gov/business-4-west-virginia/exiting-changing-over",
+  "phone": "304-558-8000",
+  "onlinePortal": "https://onestop.wv.gov/",
+  "officialHosts": [
+    "onestop.wv.gov",
+    "sos.wv.gov",
+    "tax.wv.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Termination of a West Virginia Limited Liability Company",
+      "formNumber": "LLD-9",
+      "formUrl": "https://sos.wv.gov/media/284/download?inline=",
+      "fee": {
+        "amount": 25,
+        "basis": "Base filing fee",
+        "sourceId": "llc_fee"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "West Virginia Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "For a member vote, obtain the required consent and finish winding up.",
+        "Complete all required state filings. Report the actual termination date separately from the requested effective date on LLD-9 and sign the certification."
+      ],
+      "notes": "For a dissolved West Virginia LLC after winding up.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "llc_detail0",
+        "llc_fee",
+        "consent",
+        "llc_detail1",
+        "actual",
+        "effective"
+      ]
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution of a West Virginia Corporation",
+      "formNumber": "CD-6",
+      "formUrl": "https://sos.wv.gov/media/247/download",
+      "fee": {
+        "amount": 25,
+        "basis": "Base filing fee",
+        "sourceId": "corp_fee"
+      },
+      "taxGate": {
+        "type": "agency_release_after_application",
+        "agency": "West Virginia State Tax Department, Employer Coverage Unit and WorkForce WV",
+        "form": "Agency releases requested by the Secretary of State after submission",
+        "typicalWait": "Up to two years for written releases"
+      },
+      "steps": [
+        "Document approval by shareholders and settle tax and employment obligations.",
+        "Enter the approval date and address for service on CD-6. Have an officer or board chair sign and file it. The Secretary of State then requests the releases."
+      ],
+      "notes": "For a domestic profit corporation using shareholder approval. Written releases can take up to two years. Expedited service is unavailable.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "corp_detail0",
+        "corp_fee",
+        "agencies",
+        "releases",
+        "debts",
+        "corp_detail1",
+        "corptiming",
+        "corpspeed",
+        "corpagent",
+        "corpsign"
+      ]
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution of a West Virginia Corporation",
+      "formNumber": "CD-6",
+      "formUrl": "https://sos.wv.gov/media/247/download",
+      "fee": {
+        "amount": 25,
+        "basis": "Base filing fee",
+        "sourceId": "np_fee"
+      },
+      "taxGate": {
+        "type": "agency_release_after_application",
+        "agency": "West Virginia State Tax Department, Employer Coverage Unit and WorkForce WV",
+        "form": "Agency releases requested by the Secretary of State after submission",
+        "typicalWait": "Up to two years for written releases"
+      },
+      "steps": [
+        "Document approval by members and settle tax and employment obligations.",
+        "Enter the approval date and address for service on CD-6. Have an officer or board chair sign and file it. The Secretary of State then requests the releases."
+      ],
+      "notes": "For an incorporated nonprofit using member approval. Written releases can take up to two years. Expedited service is unavailable.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "np_detail0",
+        "np_fee",
+        "agencies",
+        "releases",
+        "debts",
+        "np_detail1",
+        "nonprofittiming",
+        "nonprofitspeed",
+        "nonprofitagent",
+        "nonprofitsign"
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Application for Certificate of Withdrawal from Certificate of Authority",
+      "formNumber": "CF-5",
+      "formUrl": "https://sos.wv.gov/media/254/download",
+      "fee": {
+        "amount": 25,
+        "basis": "Base withdrawal fee excluding online processing.",
+        "sourceId": "foreign_fee"
+      },
+      "taxGate": {
+        "type": "agency_release_after_application",
+        "agency": "West Virginia State Tax Department, Employer Coverage Unit and WorkForce WV",
+        "form": "Agency releases requested by the Secretary of State after submission",
+        "typicalWait": "Up to two years for written releases"
+      },
+      "steps": [
+        "For an ordinary foreign corporation, stop West Virginia operations and submit CF-5 with the service contact and mailing address. Item 4 excludes insurers that remain registered with the West Virginia Insurance Commission.",
+        "Notify the Secretary of State of address changes. The office requests agency releases after filing. Track liabilities until all releases arrive."
+      ],
+      "notes": "Foreign business corporation withdrawal. Online processing adds $1. Written releases can take up to two years. Expedited service is unavailable.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "foreign_detail0",
+        "foreign_fee",
+        "extra",
+        "wait",
+        "foreign_detail1",
+        "foreignEntitytiming",
+        "foreignEntityspeed",
+        "foreignEntityagent",
+        "foreignEntityinsurer",
+        "foreignEntitychanges"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "West Virginia Tax Division",
+    "taxAgencyUrl": "https://tax.wv.gov/Documents/Business/bus-fin.pdf",
+    "taxAgencyPhone": null,
+    "clearanceRequired": null,
+    "finalReturnRequired": true,
+    "notes": "File final returns and BUS-FIN. For corporate dissolution or withdrawal, the Secretary of State requests the tax, workers’ compensation and employment releases after application. LLCs certify completed filings on LLD-9."
+  },
+  "timeline": {
+    "standardProcessingDays": "Corporate releases can take up to two years. Expedited options below apply only to LLC termination.",
+    "expeditedAvailable": true,
+    "expeditedFee": 25,
+    "expeditedProcessingDays": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File the final income return if subject to it.",
+    "salesTax": "Include required final sales returns and notify the division with BUS-FIN.",
+    "payrollWithholding": "Complete any required final withholding returns.",
+    "unemploymentSUTA": "Finish employment reports and check corporate WorkForce WV clearance.",
+    "sourceIds": [
+      "returns",
+      "bus",
+      "form",
+      "releases",
+      "debts"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "withdrawal",
+      "sourceIds": [
+        "agencies",
+        "wait",
+        "foreign_detail1"
+      ],
+      "amount": null,
+      "title": "Foreign corporation withdrawal",
+      "description": "Filing the application leaves liabilities in place until the Secretary of State obtains all releases.",
+      "deadline": "Until the agencies grant clearance",
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "LLC only — Same day in person",
+      "turnaround": "Same day in person",
+      "fee": 25,
+      "sourceId": "llcrush0"
+    },
+    {
+      "tier": "LLC only — Next business day",
+      "turnaround": "Next business day",
+      "fee": 25,
+      "sourceId": "llcrush1"
+    },
+    {
+      "tier": "LLC only — Two hours",
+      "turnaround": "Two hours",
+      "fee": 250,
+      "sourceId": "llcrush2"
+    },
+    {
+      "tier": "LLC only — One hour",
+      "turnaround": "One hour",
+      "fee": 500,
+      "sourceId": "llcrush3"
+    }
+  ],
+  "es": {
+    "agency": "West Virginia Secretary of State",
+    "standardProcessingDays": "Las autorizaciones societarias pueden tardar hasta dos años. Las opciones aceleradas solo corresponden a la terminación de LLC.",
+    "expedite": [
+      {
+        "tier": "Solo LLC — Mismo día en persona",
+        "turnaround": "Mismo día en persona",
+        "fee": 25,
+        "sourceId": "llcrush0"
+      },
+      {
+        "tier": "Solo LLC — Siguiente día hábil",
+        "turnaround": "Siguiente día hábil",
+        "fee": 25,
+        "sourceId": "llcrush1"
+      },
+      {
+        "tier": "Solo LLC — Dos horas",
+        "turnaround": "Dos horas",
+        "fee": 250,
+        "sourceId": "llcrush2"
+      },
+      {
+        "tier": "Solo LLC — Una hora",
+        "turnaround": "Una hora",
+        "fee": 500,
+        "sourceId": "llcrush3"
+      }
+    ],
+    "stateTraps": [
+      {
+        "id": "withdrawal",
+        "sourceIds": [
+          "agencies",
+          "wait",
+          "foreign_detail1"
+        ],
+        "amount": null,
+        "title": "Retiro de sociedad de otra jurisdicción",
+        "description": "Tras presentar la solicitud continúan las obligaciones hasta que la Secretaría de Estado obtiene todas las autorizaciones.",
+        "deadline": "Hasta que las agencias otorguen las autorizaciones",
+        "inputs": [],
+        "formula": null
+      }
+    ],
+    "llc_steps": [
+      "Si se vota, consigue el consentimiento exigido de los miembros y concluye la liquidación.",
+      "Completa los trámites estatales exigidos. Indica por separado la fecha real de terminación y la fecha de efecto solicitada en LLD-9 y firma la certificación."
+    ],
+    "llc_notes": "Para una LLC de Virginia Occidental disuelta y liquidada.",
+    "llc_feeBasis": "Tarifa básica de presentación",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Documenta la aprobación de los accionistas y liquida las obligaciones fiscales y laborales.",
+      "Indica la fecha de aprobación y la dirección para notificaciones en CD-6. Solicita la firma de un directivo o del presidente de la junta y presenta el formulario. La Secretaría de Estado solicita después las autorizaciones."
+    ],
+    "corp_notes": "Para una sociedad mercantil local con aprobación de accionistas. Las autorizaciones escritas pueden tardar hasta dos años. No se ofrece trámite acelerado.",
+    "corp_feeBasis": "Tarifa básica de presentación",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Documenta la aprobación de los miembros y liquida las obligaciones fiscales y laborales.",
+      "Indica la fecha de aprobación y la dirección para notificaciones en CD-6. Solicita la firma de un directivo o del presidente de la junta y presenta el formulario. La Secretaría de Estado solicita después las autorizaciones."
+    ],
+    "nonprofit_notes": "Para una sociedad sin fines de lucro con aprobación de miembros. Las autorizaciones escritas pueden tardar hasta dos años. No se ofrece trámite acelerado.",
+    "nonprofit_feeBasis": "Tarifa básica de presentación",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Para una sociedad ordinaria de otra jurisdicción, cesa las operaciones en Virginia Occidental y presenta CF-5 con los datos de contacto y la dirección para notificaciones. El punto 4 excluye a las aseguradoras que siguen inscritas ante la West Virginia Insurance Commission.",
+      "Comunica los cambios de dirección a la Secretaría de Estado, que solicita las autorizaciones después de la presentación. Controla las obligaciones hasta recibirlas todas."
+    ],
+    "foreignEntity_notes": "Retiro de una sociedad mercantil de otra jurisdicción. El trámite en línea añade $1. Las autorizaciones escritas pueden tardar hasta dos años. No se ofrece trámite acelerado.",
+    "foreignEntity_feeBasis": "Tarifa básica de retiro sin el trámite en línea.",
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Presenta las declaraciones finales y BUS-FIN. Para la disolución o el retiro de sociedades, la Secretaría de Estado solicita las autorizaciones fiscales, de compensación laboral y de empleo tras recibir la solicitud. Las LLC certifican las presentaciones en LLD-9.",
+    "taxAccounts": {
+      "incomeFranchise": "Presenta la declaración final de renta si corresponde.",
+      "salesTax": "Incluye las declaraciones finales de ventas exigidas y avisa con BUS-FIN.",
+      "payrollWithholding": "Completa las declaraciones finales de retenciones exigidas.",
+      "unemploymentSUTA": "Completa los informes laborales y comprueba la autorización societaria de WorkForce WV.",
+      "sourceIds": [
+        "returns",
+        "bus",
+        "form",
+        "releases",
+        "debts"
+      ]
+    }
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review.",
+    "waveId": "wave3"
   }
 }

@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "MA",
   "name": "Massachusetts",
   "slug": "massachusetts",
-  "agency": "Massachusetts Secretary of the Commonwealth, Corporations Division",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sec.state.ma.us/divisions/corporations/corporations.htm",
-  "onlinePortal": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/limited-liability/corporations-limited-liability-company.htm",
-  "phone": "(617) 727-9640",
-  "address": "One Ashburton Place, Room 1717, Boston, MA 02108-1512",
-  "email": "corpinfo@sec.state.ma.us",
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Cancellation (Domestic LLC)",
-      "formNumber": null,
-      "formUrl": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/limited-liability/corporations-limited-liability-company.htm",
-      "fee": 100,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/limited-liability/corporations-limited-liability-company.htm",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final federal and Massachusetts state tax returns",
-        "Close all tax accounts with the Massachusetts Department of Revenue",
-        "Obtain tax clearance from the Massachusetts Department of Revenue",
-        "File Certificate of Cancellation with the Corporations Division ($100 fee)",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "Massachusetts does not provide a standard form for LLC cancellation. The Certificate of Cancellation must be drafted to meet statutory requirements under MGL Chapter 156C. It must be signed by any manager or authorized person."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution (Domestic Business Corporation)",
-      "formNumber": null,
-      "formUrl": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/corporations/corporations-domestic.htm",
-      "fee": 100,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/corporations/corporations-domestic.htm",
-      "steps": [
-        "Board of directors adopts a resolution recommending dissolution",
-        "Shareholders approve dissolution by two-thirds vote",
-        "File IRS Form 966 (Corporate Dissolution or Liquidation) with the IRS",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File final federal and Massachusetts state tax returns",
-        "Obtain tax clearance from the Massachusetts Department of Revenue",
-        "File Articles of Dissolution with the Corporations Division ($100 fee)",
-        "Must have filed all annual reports for the last 10 fiscal years"
-      ],
-      "notes": "A corporation must have filed all annual reports owed for the last ten fiscal years before the Corporations Division will accept the Articles of Dissolution. Tax clearance from the DOR is required."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Massachusetts Department of Revenue",
-    "taxAgencyUrl": "https://www.mass.gov/orgs/massachusetts-department-of-revenue",
-    "taxAgencyPhone": "(617) 887-6367",
-    "notes": "Tax clearance from the DOR is required before dissolution. File final corporate excise tax returns and close all tax accounts. Corporations must notify the DOR of dissolution. All outstanding tax liabilities must be satisfied before clearance is issued."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "1-2 business days",
-    "expeditedFee": 100,
-    "waitingPeriods": "Tax clearance process may take several weeks depending on filing history"
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees; Massachusetts requires advance notice for plant closings",
-    "creditorNotification": "Must notify known creditors in writing; publish notice for unknown creditors",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Entity continues for purposes of winding up after dissolution filing",
-    "boardOrMemberApproval": "LLCs require majority vote of members unless operating agreement specifies otherwise. Corporations require board resolution and two-thirds shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,43 +16,655 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución según el acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar las declaraciones de impuestos finales federales y del estado de Massachusetts",
-      "Cerrar todas las cuentas tributarias con el Massachusetts Department of Revenue",
-      "Obtener la liquidación fiscal del Massachusetts Department of Revenue",
-      "Presentar el certificado de cancelación ante la Corporations Division (tarifa de $100)",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "llc_notes": "Massachusetts no provee un formulario estándar para la cancelación de LLC. El Certificado de cancelación debe redactarse conforme a los requisitos estatutarios del Capítulo 156C del MGL. Debe ser firmado por cualquier gerente o persona autorizada.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto de dos tercios",
-      "Presentar el formulario 966 del IRS (Disolución o Liquidación Corporativa) ante el IRS",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar deudas",
-      "Presentar las declaraciones de impuestos finales federales y del estado de Massachusetts",
-      "Obtener la liquidación fiscal del Massachusetts Department of Revenue",
-      "Presentar los artículos de disolución ante la Corporations Division (tarifa de $100)",
-      "Se deben haber presentado todos los informes anuales de los últimos 10 años fiscales"
-    ],
-    "corp_notes": "Una Corporación debe haber presentado todos los informes anuales adeudados de los últimos diez años fiscales antes de que la Corporations Division acepte los artículos de disolución. Se requiere Liquidación Fiscal del DOR.",
-    "tax_notes": "Se requiere Liquidación Fiscal del DOR antes de la disolución. Presentar las declaraciones finales del impuesto corporativo y cerrar todas las cuentas tributarias. Las Corporaciones deben notificar al DOR sobre la disolución. Todos los pasivos pendientes deben ser saldados antes de que se emita la autorización.",
-    "timeline_waitingPeriods": "El proceso de liquidación fiscal puede tardar varias semanas según el historial de presentaciones",
-    "employeeNotification": "Seguir la Ley WARN federal si hay 100 o más empleados; Massachusetts requiere aviso previo para el cierre de plantas",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; publicar aviso para los acreedores desconocidos",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "La entidad continúa vigente para efectos del proceso de liquidación después de presentar la disolución",
-    "boardOrMemberApproval": "Las LLC requieren voto mayoritario de los miembros, salvo que el acuerdo operativo indique lo contrario. Las Corporaciones requieren resolución de la junta directiva y aprobación de dos tercios de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "reports",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Domestic corporation filing requirements",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/corporations/corporations-domestic.htm",
+      "retrievedAt": "2026-12-19T14:19:56+00:00",
+      "quote": "a corporation must file all annual reports owed by it for the last ten (10) fiscal years",
+      "coversFields": [
+        "website",
+        "onlinePortal",
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_mad.html",
+      "sha256": "7740296e520e47f401727527377f3c50669a90604eb58d42fcc500a3bb22f03d",
+      "httpStatus": 200
+    },
+    {
+      "id": "current",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Current fiscal year annual report",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/corporations/corporations-domestic.htm",
+      "retrievedAt": "2026-12-19T14:19:56+00:00",
+      "quote": "if more than six months have passed since the close of its prior fiscal year",
+      "coversFields": [
+        "entities.corporation.notes",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_mad.html",
+      "sha256": "7740296e520e47f401727527377f3c50669a90604eb58d42fcc500a3bb22f03d",
+      "httpStatus": 200
+    },
+    {
+      "id": "shares",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Additional shares",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/corporations/corporations-domestic.htm",
+      "retrievedAt": "2026-12-19T14:19:56+00:00",
+      "quote": "if the corporation has issued additional shares during the prior fiscal year",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_mad.html",
+      "sha256": "7740296e520e47f401727527377f3c50669a90604eb58d42fcc500a3bb22f03d",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Foreign corporate withdrawal",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/corporations/corporations-domestic-foreign.htm",
+      "retrievedAt": "2026-12-19T14:20:27+00:00",
+      "quote": "A corporation shall file all annual reports owed by it for the last ten (10) fiscal years.",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_maforeign.html",
+      "sha256": "2c2317467df16955d748fc6cf3156cd9277f896249c97bafc6ced54160cf8357",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcstatus",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "LLC fee schedule, domestic cancellation",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
+      "retrievedAt": "2026-12-19T14:20:00+00:00",
+      "quote": "Must be in Good Standing prior to Cancellation.",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_maf.pdf",
+      "sha256": "bdc3aedeee9fb57f55664f080fd7a72413707f1b38aa0395d561035628412680",
+      "httpStatus": 200
+    },
+    {
+      "id": "notify",
+      "agency": "Massachusetts Department of Revenue",
+      "title": "Corporate dissolution notice",
+      "url": "https://www.mass.gov/info-details/closing-your-business-registration",
+      "retrievedAt": "2026-12-19T14:19:25+00:00",
+      "quote": "Sending a letter on corporate letterhead, signed by an officer of the corporation",
+      "coversFields": [
+        "entities.corporation.steps.2",
+        "tax.notes"
+      ],
+      "snapshot": "state_mat.html",
+      "sha256": "99cfcf2acb03b34e26d6cb061bd62210a7fdb623bc0788ef5342fc268a1aec72",
+      "httpStatus": 200
+    },
+    {
+      "id": "consent",
+      "agency": "Massachusetts Department of Revenue",
+      "title": "Tax certificate rule",
+      "url": "https://www.mass.gov/info-details/closing-your-business-registration",
+      "retrievedAt": "2026-12-19T14:19:25+00:00",
+      "quote": "Corporations are no longer required to get a",
+      "coversFields": [
+        "entities.corporation.taxGate.type"
+      ],
+      "snapshot": "state_mat.html",
+      "sha256": "99cfcf2acb03b34e26d6cb061bd62210a7fdb623bc0788ef5342fc268a1aec72",
+      "httpStatus": 200
+    },
+    {
+      "id": "accounts",
+      "agency": "Massachusetts Department of Revenue",
+      "title": "Closing your business registration",
+      "url": "https://www.mass.gov/info-details/closing-your-business-registration",
+      "retrievedAt": "2026-12-19T14:19:25+00:00",
+      "quote": "you must file returns through the closing period",
+      "coversFields": [
+        "taxAccounts.incomeFranchise",
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding",
+        "tax.notes",
+        "tax.taxAgencyUrl",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "state_mat.html",
+      "sha256": "99cfcf2acb03b34e26d6cb061bd62210a7fdb623bc0788ef5342fc268a1aec72",
+      "httpStatus": 200
+    },
+    {
+      "id": "dua",
+      "agency": "Massachusetts Department of Revenue",
+      "title": "Unemployment account suspension",
+      "url": "https://www.mass.gov/info-details/closing-your-business-registration",
+      "retrievedAt": "2026-12-19T14:19:25+00:00",
+      "quote": "Suspend Employer Account",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_mat.html",
+      "sha256": "99cfcf2acb03b34e26d6cb061bd62210a7fdb623bc0788ef5342fc268a1aec72",
+      "httpStatus": 200
+    },
+    {
+      "id": "assets",
+      "agency": "Massachusetts Attorney General’s Office",
+      "title": "Judicial dissolution for charities",
+      "url": "https://www.mass.gov/guides/dissolving-a-charity",
+      "retrievedAt": "2026-12-19T14:19:53+00:00",
+      "quote": "those organizations must still obtain the approval of the SJC",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_map.html",
+      "sha256": "1eb7671bd0ce3bc3454b2e493b4b868c3af75bf6ec85311786dd44da30953485",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcfee",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Certificate of Cancellation — Domestic LLC paper filing",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/limited-liability/corporations-limited-liability-company.htm",
+      "retrievedAt": "2026-12-19T14:19:55+00:00",
+      "quote": "of cancellation is one hundred dollars ($100.00).",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.formUrl",
+        "entities.llc.formName",
+        "entities.llc.formNumber"
+      ],
+      "snapshot": "state_mal.html",
+      "sha256": "822227f73364eb41fa15a9a9e2b93b21b6f62b1e55daa07df9310f57ba9fd2fd",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpfee",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Articles of Voluntary Dissolution — Domestic business corporation paper filing",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/download/c156ds1403950c11341.pdf",
+      "retrievedAt": "2026-12-19T14:21:04+00:00",
+      "quote": "Filing fee: $100",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.formUrl",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber"
+      ],
+      "snapshot": "state_mab.pdf",
+      "sha256": "b7d1e5d0d7014f5353c874179e40afd86cf7ce53259bb116bcb52ee39fb44142",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitfee",
+      "agency": "Massachusetts Attorney General’s Office",
+      "title": "Dissolving a charity · Administrative petition eligibility",
+      "url": "https://www.mass.gov/guides/dissolving-a-charity",
+      "retrievedAt": "2026-12-19T14:19:53+00:00",
+      "quote": "no remaining net assets to dissolve through an administrative dissolution petition filed with the AGO",
+      "coversFields": [
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber"
+      ],
+      "snapshot": "state_map.html",
+      "sha256": "1eb7671bd0ce3bc3454b2e493b4b868c3af75bf6ec85311786dd44da30953485",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntityfee",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Foreign Certificate of Withdrawal — Foreign business corporation paper filing",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/download/c156ds1520950c11351.pdf",
+      "retrievedAt": "2026-12-19T14:21:06+00:00",
+      "quote": "Filing fee: $100",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber"
+      ],
+      "snapshot": "state_maw.pdf",
+      "sha256": "6616e6e8f50086b82dcad9476b3c9d7b5759bf51cf49ca78121436c44e0f14d3",
+      "httpStatus": 200
+    },
+    {
+      "id": "shareholder",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Articles of Voluntary Dissolution — Domestic business corporation paper filing",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/download/c156ds1403950c11341.pdf",
+      "retrievedAt": "2026-12-19T14:21:04+00:00",
+      "quote": "The total number of votes entitled to be cast on the proposal to dissolve",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_mab.pdf",
+      "sha256": "b7d1e5d0d7014f5353c874179e40afd86cf7ce53259bb116bcb52ee39fb44142",
+      "httpStatus": 200
+    },
+    {
+      "id": "alternative",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Articles of Voluntary Dissolution — Domestic business corporation paper filing",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/download/c156ds1403950c11341.pdf",
+      "retrievedAt": "2026-12-19T14:21:04+00:00",
+      "quote": "a method or procedure speciﬁed in the articles of organization",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_mab.pdf",
+      "sha256": "b7d1e5d0d7014f5353c874179e40afd86cf7ce53259bb116bcb52ee39fb44142",
+      "httpStatus": 200
+    },
+    {
+      "id": "early",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Domestic corporation filing requirements",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/corporations/corporations-domestic.htm",
+      "retrievedAt": "2026-12-19T14:19:56+00:00",
+      "quote": "A corporation that has not issued shares or has not commenced business may dissolve by majority vote",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_mad.html",
+      "sha256": "7740296e520e47f401727527377f3c50669a90604eb58d42fcc500a3bb22f03d",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcchannel",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Corporations Division fee schedule — Certificate of Cancellation",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
+      "retrievedAt": "2026-12-19T14:20:00+00:00",
+      "quote": "Certificate of Cancellation                  $100.00                                        $100.00 plus $10.00 expedite fee   $100.00 plus $10.00 expedite fee",
+      "coversFields": [
+        "expedite.0.fee",
+        "timeline.expeditedFee",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_maf.pdf",
+      "sha256": "bdc3aedeee9fb57f55664f080fd7a72413707f1b38aa0395d561035628412680",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpchannel",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Corporations Division fee schedule — Articles of Voluntary Dissolution",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
+      "retrievedAt": "2026-12-19T14:20:00+00:00",
+      "quote": "Articles of Voluntary Dissolution             $100.00                                  $100.00 plus $10.00 expedite fee         $100.00 plus $10.00 expedite fee",
+      "coversFields": [
+        "expedite.1.fee",
+        "timeline.expeditedFee",
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_maf.pdf",
+      "sha256": "bdc3aedeee9fb57f55664f080fd7a72413707f1b38aa0395d561035628412680",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntitychannel",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Corporations Division fee schedule — Foreign Certificate of Withdrawal",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
+      "retrievedAt": "2026-12-19T14:20:00+00:00",
+      "quote": "Foreign Certificate of Withdrawal             $100.00                                  $100.00 plus $10.00 expedite fee            Cannot file electronically",
+      "coversFields": [
+        "expedite.2.fee",
+        "timeline.expeditedFee",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_maf.pdf",
+      "sha256": "bdc3aedeee9fb57f55664f080fd7a72413707f1b38aa0395d561035628412680",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "title": "Corporations Division Fee Schedule",
+      "url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
+      "retrievedAt": "2026-12-19T14:20:00+00:00",
+      "quote": "If you have questions, please feel free to contact\nus at (617) 727-9640",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_maf.pdf",
+      "sha256": "bdc3aedeee9fb57f55664f080fd7a72413707f1b38aa0395d561035628412680",
+      "httpStatus": 200
+    },
+    {
+      "id": "administrative_fee",
+      "agency": "Massachusetts Attorney General’s Office",
+      "title": "Dissolving a charity · Administrative dissolution fee",
+      "url": "https://www.mass.gov/guides/dissolving-a-charity",
+      "retrievedAt": "2026-12-19T14:19:53+00:00",
+      "quote": "Organizations that file an administrative petition and which are dissolved by the AGO do not pay a fee.",
+      "coversFields": [
+        "entities.nonprofit.fee.amount"
+      ],
+      "snapshot": "state_map.html",
+      "sha256": "1eb7671bd0ce3bc3454b2e493b4b868c3af75bf6ec85311786dd44da30953485",
+      "httpStatus": 200
+    },
+    {
+      "id": "court_fee",
+      "agency": "Massachusetts Attorney General’s Office",
+      "title": "Judicial dissolution filing fee",
+      "url": "https://www.mass.gov/guides/dissolving-a-charity",
+      "retrievedAt": "2026-12-19T14:19:53+00:00",
+      "quote": "A $315 filing fee is only required for a judicial dissolution complaint filed with the Supreme Judicial Court.",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_map.html",
+      "sha256": "1eb7671bd0ce3bc3454b2e493b4b868c3af75bf6ec85311786dd44da30953485",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+  "agencyAbbr": "MA Corporations Division",
+  "address": null,
+  "email": null,
+  "website": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/corporations/corporations-domestic.htm",
+  "phone": "(617) 727-9640",
+  "onlinePortal": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/corporations/corporations-domestic.htm",
+  "officialHosts": [
+    "www.mass.gov",
+    "www.sec.state.ma.us"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Certificate of Cancellation",
+      "formNumber": null,
+      "formUrl": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/limited-liability/corporations-limited-liability-company.htm",
+      "fee": {
+        "amount": 100,
+        "basis": "Domestic LLC paper filing",
+        "sourceId": "llcfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Massachusetts Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Finish winding up and state the reason for cancellation.",
+        "Have an authorized signer execute the certificate and file it with the Corporations Division."
+      ],
+      "notes": "Confirm good standing before cancellation. Fax or online filing adds $10.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llcfee",
+        "llcstatus",
+        "llcchannel"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/limited-liability/corporations-limited-liability-company.htm"
+    },
+    "corporation": {
+      "formName": "Articles of Voluntary Dissolution",
+      "formNumber": null,
+      "formUrl": "https://www.sec.state.ma.us/divisions/corporations/download/c156ds1403950c11341.pdf",
+      "fee": {
+        "amount": 100,
+        "basis": "Domestic business corporation paper filing",
+        "sourceId": "corpfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Massachusetts Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "If no shares were issued or business never began, check the separate early dissolution instructions. Otherwise record the shareholder vote or document the alternative procedure authorized by the articles of organization.",
+        "File reports owed for the last 10 fiscal years and submit the typed articles.",
+        "Mail DOR an officer-signed letter on company letterhead with a copy of the dissolution vote."
+      ],
+      "notes": "Check whether a current-year report is due. DOR no longer requires a good standing certificate for voluntary dissolution. Fax or online filing adds $10.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corpfee",
+        "reports",
+        "current",
+        "notify",
+        "consent",
+        "shareholder",
+        "alternative",
+        "early",
+        "corpchannel"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.sec.state.ma.us/divisions/corporations/filing-by-subject/corporations/corporations-domestic.htm"
+    },
+    "nonprofit": {
+      "formName": "Administrative Dissolution Petition",
+      "formNumber": null,
+      "formUrl": "https://www.mass.gov/guides/dissolving-a-charity",
+      "fee": {
+        "amount": 0,
+        "basis": "Administrative petition for a public charity with no remaining net assets",
+        "sourceId": "administrative_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Massachusetts Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm reporting compliance and complete Form PC-F as applicable.",
+        "Send the authorized petition and required documents to the Attorney General for approval."
+      ],
+      "notes": "Charities with remaining net assets need Supreme Judicial Court approval. The $315 court filing fee applies only to judicial dissolution.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "nonprofitfee",
+        "assets",
+        "administrative_fee",
+        "court_fee"
+      ],
+      "onlineFiling": false,
+      "onlineFilingUrl": null
+    },
+    "foreignEntity": {
+      "formName": "Foreign Certificate of Withdrawal",
+      "formNumber": null,
+      "formUrl": "https://www.sec.state.ma.us/divisions/corporations/download/c156ds1520950c11351.pdf",
+      "fee": {
+        "amount": 100,
+        "basis": "Foreign business corporation paper filing",
+        "sourceId": "foreignEntityfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Massachusetts Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "File any reports owed for the last 10 fiscal years.",
+        "Type and submit the withdrawal certificate to the Corporations Division."
+      ],
+      "notes": "This ends the foreign corporation’s authority in Massachusetts. Fax adds $10. Electronic filing is unavailable.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "foreignEntityfee",
+        "foreign",
+        "foreignEntitychannel"
+      ],
+      "onlineFiling": false,
+      "onlineFilingUrl": null
+    }
+  },
+  "tax": {
+    "taxAgency": "Massachusetts Department of Revenue",
+    "taxAgencyUrl": "https://www.mass.gov/info-details/closing-your-business-registration",
+    "taxAgencyPhone": null,
+    "finalReturnRequired": true,
+    "notes": "Cancel applicable DOR registrations through MassTaxConnect or Form AI-1 and file through the closing period.",
+    "clearanceRequired": false
+  },
+  "timeline": {
+    "standardProcessingDays": "Processing time varies by filing",
+    "expeditedAvailable": true,
+    "expeditedFee": 10,
+    "expeditedProcessingDays": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File through the final corporate tax period.",
+    "salesTax": "Cancel sales registrations with MassTaxConnect.",
+    "payrollWithholding": "Cancel withholding registrations with MassTaxConnect.",
+    "unemploymentSUTA": "Request employer account suspension with DUA.",
+    "sourceIds": [
+      "accounts",
+      "dua",
+      "notify"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "current_report",
+      "sourceIds": [
+        "current",
+        "shares"
+      ],
+      "title": "Current-year corporate report",
+      "description": "An unfinished fiscal year still needs a report if more than six months have passed since the prior year ended or the corporation issued additional shares in that prior year.",
+      "deadline": "Before voluntary dissolution",
+      "amount": null,
+      "formula": null,
+      "inputs": []
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "LLC cancellation by fax or online",
+      "turnaround": "Channel surcharge, timing unspecified",
+      "fee": 10,
+      "sourceId": "llcchannel"
+    },
+    {
+      "tier": "Corporate dissolution by fax or online",
+      "turnaround": "Channel surcharge, timing unspecified",
+      "fee": 10,
+      "sourceId": "corpchannel"
+    },
+    {
+      "tier": "Foreign corporation withdrawal by fax only",
+      "turnaround": "Channel surcharge, timing unspecified",
+      "fee": 10,
+      "sourceId": "foreignEntitychannel"
+    }
+  ],
+  "es": {
+    "agency": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+    "standardProcessingDays": "El plazo depende del trámite",
+    "expedite": [
+      {
+        "tier": "Cancelación de LLC por fax o en línea",
+        "turnaround": "Recargo por canal, plazo sin especificar",
+        "fee": 10,
+        "sourceId": "llcchannel"
+      },
+      {
+        "tier": "Disolución de sociedad por fax o en línea",
+        "turnaround": "Recargo por canal, plazo sin especificar",
+        "fee": 10,
+        "sourceId": "corpchannel"
+      },
+      {
+        "tier": "Retiro de sociedad foránea solo por fax",
+        "turnaround": "Recargo por canal, plazo sin especificar",
+        "fee": 10,
+        "sourceId": "foreignEntitychannel"
+      }
+    ],
+    "llc_steps": [
+      "Concluye la liquidación e indica el motivo de cancelación.",
+      "Pide la firma de una persona autorizada y presenta el certificado ante la Corporations Division."
+    ],
+    "llc_notes": "Confirma que la LLC esté al día antes de cancelarla. La presentación por fax o en línea cuesta $10 adicionales.",
+    "llc_feeBasis": "Presentación en papel de una LLC local",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Si no se emitieron acciones o nunca se iniciaron operaciones, consulta las instrucciones de disolución temprana. En los demás casos registra el voto de los accionistas o documenta el procedimiento alternativo autorizado por los estatutos.",
+      "Presenta los informes pendientes de los últimos 10 ejercicios y el documento mecanografiado.",
+      "Envía a DOR una carta en papel membretado firmada por un directivo y una copia de la votación de disolución."
+    ],
+    "corp_notes": "Verifica si corresponde presentar el informe del ejercicio en curso. DOR ya no exige el certificado de cumplimiento para la disolución voluntaria. La presentación por fax o en línea cuesta $10 adicionales.",
+    "corp_feeBasis": "Presentación en papel de una sociedad mercantil local",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Verifica los informes y completa el formulario PC-F cuando corresponda.",
+      "Envía la petición autorizada y los documentos exigidos a la Fiscalía General para su aprobación."
+    ],
+    "nonprofit_notes": "Las entidades benéficas con activos netos restantes necesitan la aprobación de la Supreme Judicial Court. La tarifa judicial de $315 se aplica solo a la disolución por vía judicial.",
+    "nonprofit_feeBasis": "Petición administrativa de una entidad benéfica pública sin activos netos restantes",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Presenta los informes pendientes de los últimos 10 ejercicios.",
+      "Completa a máquina el certificado de retiro y preséntalo ante la Corporations Division."
+    ],
+    "foreignEntity_notes": "El retiro pone fin a la autorización de la sociedad foránea en Massachusetts. El fax cuesta $10 adicionales. No se admite la presentación electrónica.",
+    "foreignEntity_feeBasis": "Retiro en papel de una sociedad mercantil foránea",
+    "foreignEntity_fieldTraps": [],
+    "taxAccounts": {
+      "incomeFranchise": "Declara hasta el último período fiscal de la sociedad.",
+      "salesTax": "Cancela las cuentas de ventas en MassTaxConnect.",
+      "payrollWithholding": "Cancela las cuentas de retenciones en MassTaxConnect.",
+      "unemploymentSUTA": "Solicita la suspensión de la cuenta patronal ante DUA.",
+      "sourceIds": [
+        "accounts",
+        "dua",
+        "notify"
+      ]
+    },
+    "tax_notes": "Cancela los registros de DOR en MassTaxConnect o con el formulario AI-1 y declara hasta el período de cierre.",
+    "stateTraps": [
+      {
+        "id": "current_report",
+        "sourceIds": [
+          "current",
+          "shares"
+        ],
+        "title": "Informe del ejercicio en curso",
+        "description": "Presenta el informe del ejercicio en curso si han pasado más de seis meses desde el cierre anterior o si la sociedad emitió acciones adicionales en el ejercicio anterior.",
+        "deadline": "Antes de la disolución voluntaria",
+        "amount": null,
+        "formula": null,
+        "inputs": []
+      }
+    ]
+  },
+  "provenance": {
+    "waveId": "wave2",
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

@@ -1,79 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "FL",
   "name": "Florida",
   "slug": "florida",
-  "agency": "Florida Division of Corporations",
-  "agencyAbbr": "DoC",
-  "website": "https://dos.fl.gov/sunbiz/",
-  "onlinePortal": "https://efile.sunbiz.org",
-  "phone": "(850) 245-6052",
-  "address": "Clifton Building, 2661 Executive Center Circle, Tallahassee, FL 32301",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Articles of Dissolution (LLC)",
-      "formNumber": null,
-      "formUrl": null,
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://efile.sunbiz.org/dissolvellc.html",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority of members",
-        "Wind up business affairs and settle debts",
-        "Ensure current year annual report is filed ($138.75)",
-        "File Articles of Dissolution through Sunbiz e-filing portal",
-        "Pay $25 filing fee",
-        "File final state tax returns with Florida Department of Revenue"
-      ],
-      "notes": "Filing through Sunbiz e-filing portal. Current year annual report ($138.75) must be filed before or with dissolution. Processing takes 2-3 business days."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution (Corporation)",
-      "formNumber": null,
-      "formUrl": "https://form.sunbiz.org/pdf/cr2e012.pdf",
-      "fee": 35,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://efile.sunbiz.org/dissolve01.html",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "Ensure current year annual report is filed ($150)",
-        "File Articles of Dissolution through Sunbiz e-filing portal or by mail",
-        "Pay $35 filing fee",
-        "File final state tax returns with Florida Department of Revenue"
-      ],
-      "notes": "Filing through Sunbiz e-filing portal or by mail. Annual report must be current before dissolution."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Florida Department of Revenue",
-    "taxAgencyUrl": "https://floridarevenue.com",
-    "taxAgencyPhone": "(850) 488-6800",
-    "notes": "Florida has no personal income tax. File final corporate income/franchise tax return (Form F-1120) if applicable. Close all sales tax and other state tax accounts."
-  },
-  "timeline": {
-    "standardProcessingDays": "2-3 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "Same day to 1 business day",
-    "expeditedFee": 100,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing; publish notice for unknown creditors",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Reasonable time to wind up affairs",
-    "boardOrMemberApproval": "Majority vote of members (LLC) or shareholders (Corp) required"
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -87,40 +16,740 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución conforme al acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio y saldar las deudas",
-      "Asegurarse de que el informe anual del año en curso esté presentado ($138.75)",
-      "Presentar los artículos de disolución a través del portal de presentación electrónica Sunbiz",
-      "Pagar la tarifa de presentación de $25",
-      "Presentar las declaraciones de impuestos estatales finales ante Florida Department of Revenue"
-    ],
-    "llc_notes": "La presentación se realiza a través del portal de presentación electrónica Sunbiz. El informe anual del año en curso ($138.75) debe presentarse antes de la disolución o al mismo tiempo. El procesamiento tarda de 2 a 3 días hábiles.",
-    "corp_steps": [
-      "La junta directiva adopta una resolución recomendando la disolución",
-      "Los accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar las deudas",
-      "Asegurarse de que el informe anual del año en curso esté presentado ($150)",
-      "Presentar los artículos de disolución a través del portal de presentación electrónica Sunbiz o por correo",
-      "Pagar la tarifa de presentación de $35",
-      "Presentar las declaraciones de impuestos estatales finales ante Florida Department of Revenue"
-    ],
-    "corp_notes": "La presentación se realiza a través del portal de presentación electrónica Sunbiz o por correo. El informe anual debe estar al día antes de la disolución.",
-    "tax_notes": "Florida no tiene impuesto estatal sobre la renta personal. Presentar la declaración final de impuesto sobre la renta/franquicia corporativa (Formulario F-1120) si corresponde. Cerrar todas las cuentas de impuesto sobre ventas y demás cuentas fiscales estatales.",
-    "employeeNotification": "Cumplir con la Ley WARN federal si se tienen 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; publicar un aviso para los acreedores desconocidos",
-    "registeredAgentNotes": "El agente registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "Tiempo razonable para liquidar los asuntos del negocio",
-    "boardOrMemberApproval": "Se requiere voto mayoritario de los miembros (LLC) o accionistas (corporación)",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "llc",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "CR2E048 — llc filing fee",
+      "url": "https://form.sunbiz.org/pdf/cr2e048.pdf",
+      "retrievedAt": "2026-12-19T14:12:45+00:00",
+      "quote": "$25.00        Filing Fee and automatic certificate of dissolution",
+      "coversFields": [
+        "entities.llc.formName",
+        "entities.llc.formUrl",
+        "entities.llc.formNumber",
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.taxGate.type"
+      ],
+      "snapshot": "state_cr2e048.pdf",
+      "sha256": "37e0f1b8012b78217c441728af39d8ba714847862cf690ebcf18b0abe6806506",
+      "httpStatus": 200
+    },
+    {
+      "id": "stock",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "CR2E012 — corporation filing fee",
+      "url": "https://form.sunbiz.org/pdf/cr2e012.pdf",
+      "retrievedAt": "2026-12-17T05:03:00Z",
+      "quote": "Articles of Dissolution                  $ 35.00 (Includes a letter of acknowledgment)",
+      "coversFields": [
+        "entities.corporation.formName",
+        "entities.corporation.formUrl",
+        "entities.corporation.formNumber",
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.taxGate.type"
+      ],
+      "snapshot": "fl_sunbiz_cr2e012.pdf",
+      "sha256": "6a14be608d2284789b2a4d810ea3911caaa72bbdf3524e1f6dd295ac7f29e5d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "CR2E059 — nonprofit filing fee",
+      "url": "https://form.sunbiz.org/pdf/cr2e059.pdf",
+      "retrievedAt": "2026-12-19T14:13:42+00:00",
+      "quote": "Articles of Dissolution               $ 35.00 (Includes a letter of acknowledgment)",
+      "coversFields": [
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.taxGate.type"
+      ],
+      "snapshot": "state_cr2e059.pdf",
+      "sha256": "fd5a4e1f1966d46e23b3b373589ba03ca32375184e8c54f4af78d335ffe67cf2",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "CR2E023 — foreignEntity filing fee",
+      "url": "https://form.sunbiz.org/pdf/cr2e023.pdf",
+      "retrievedAt": "2026-12-19T14:12:49+00:00",
+      "quote": "Filing Fee -                                            $ 35.00",
+      "coversFields": [
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.taxGate.type"
+      ],
+      "snapshot": "state_cr2e023.pdf",
+      "sha256": "16c939d009e2dd55e52b4f0673aefce5674264911df11b62f6f1c86acbcecdfa",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_online",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "E-file Florida LLC dissolution",
+      "url": "https://efile.sunbiz.org/dissolvellc.html",
+      "retrievedAt": "2026-12-19T14:15:47+00:00",
+      "quote": "This form dissolves a Florida Limited Liability Company only.",
+      "coversFields": [
+        "filingChannel",
+        "entities.llc.onlineFiling",
+        "entities.llc.onlineFilingUrl"
+      ],
+      "snapshot": "state_efllc.html",
+      "sha256": "c05cd8bb33dbe42badb7885d3a3999f1dbe5a6cc0165afd49b93f89cf91e5953",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_online",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "E-file Florida corporate dissolution",
+      "url": "https://efile.sunbiz.org/dissolve01.html",
+      "retrievedAt": "2026-12-19T14:15:47+00:00",
+      "quote": "This form dissolves a Florida Profit or Non-Profit corporation only.",
+      "coversFields": [
+        "entities.corporation.onlineFiling",
+        "entities.nonprofit.onlineFiling",
+        "entities.corporation.onlineFilingUrl",
+        "entities.nonprofit.onlineFilingUrl",
+        "website"
+      ],
+      "snapshot": "state_efcorp.html",
+      "sha256": "0299f41542ee92a611623a80ad913d45e025b3046a2f7688a6959e463ccc5bb7",
+      "httpStatus": 200
+    },
+    {
+      "id": "withdraw_online",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "E-file foreign withdrawal",
+      "url": "https://efile.sunbiz.org/withdraw01.html",
+      "retrievedAt": "2026-12-19T14:15:47+00:00",
+      "quote": "This form withdraws foreign profit corporations, non-profit corporations and limited liability companies only.",
+      "coversFields": [
+        "entities.foreignEntity.onlineFiling",
+        "entities.foreignEntity.onlineFilingUrl"
+      ],
+      "snapshot": "state_efwd.html",
+      "sha256": "9bcd77466ed537285d90ba493e64d27750a5581ceb3c9c465e3aa0ad4350b4d4",
+      "httpStatus": 200
+    },
+    {
+      "id": "mail",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "Division of Corporations mailing instructions",
+      "url": "https://form.sunbiz.org/pdf/cr2e012.pdf",
+      "retrievedAt": "2026-12-17T05:03:00Z",
+      "quote": "Amendment Section\nDivision of Corporations\nP.O. Box 6327\nTallahassee, FL 32314",
+      "coversFields": [
+        "filingChannel",
+        "agency"
+      ],
+      "snapshot": "fl_sunbiz_cr2e012.pdf",
+      "sha256": "6a14be608d2284789b2a4d810ea3911caaa72bbdf3524e1f6dd295ac7f29e5d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "approval",
+      "agency": "Florida Legislature",
+      "title": "Florida Statutes 605.0701 — member consent",
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0605/Sections/0605.0701.html",
+      "retrievedAt": "2026-12-19T14:10:46+00:00",
+      "quote": "The consent of all the members.",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_leg6050701.html",
+      "sha256": "e414ba9947bda076f43d33653dbc769fa3287886889467134c8f0ef1b9db6eb8",
+      "httpStatus": 200
+    },
+    {
+      "id": "agreement",
+      "agency": "Florida Legislature",
+      "title": "Florida Statutes 605.0701 — operating agreement",
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0605/Sections/0605.0701.html",
+      "retrievedAt": "2026-12-19T14:10:46+00:00",
+      "quote": "An event or circumstance that the operating agreement states causes dissolution.",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_leg6050701.html",
+      "sha256": "e414ba9947bda076f43d33653dbc769fa3287886889467134c8f0ef1b9db6eb8",
+      "httpStatus": 200
+    },
+    {
+      "id": "event",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "LLC dissolution event",
+      "url": "https://form.sunbiz.org/pdf/cr2e048.pdf",
+      "retrievedAt": "2026-12-19T14:12:45+00:00",
+      "quote": "The occurrence that resulted in the limited liability company’s dissolution.",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_cr2e048.pdf",
+      "sha256": "37e0f1b8012b78217c441728af39d8ba714847862cf690ebcf18b0abe6806506",
+      "httpStatus": 200
+    },
+    {
+      "id": "copy",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "Optional LLC certified copy",
+      "url": "https://form.sunbiz.org/pdf/cr2e048.pdf",
+      "retrievedAt": "2026-12-19T14:12:45+00:00",
+      "quote": "$30.00        Certified copy (optional)",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_cr2e048.pdf",
+      "sha256": "37e0f1b8012b78217c441728af39d8ba714847862cf690ebcf18b0abe6806506",
+      "httpStatus": 200
+    },
+    {
+      "id": "issued",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "Corporation with issued shares",
+      "url": "https://form.sunbiz.org/pdf/cr2e012.pdf",
+      "retrievedAt": "2026-12-17T05:03:00Z",
+      "quote": "provides for the dissolution of a corporation that has issued shares.",
+      "coversFields": [
+        "entities.corporation.notes"
+      ],
+      "snapshot": "fl_sunbiz_cr2e012.pdf",
+      "sha256": "6a14be608d2284789b2a4d810ea3911caaa72bbdf3524e1f6dd295ac7f29e5d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "vote",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "Shareholder approval",
+      "url": "https://form.sunbiz.org/pdf/cr2e012.pdf",
+      "retrievedAt": "2026-12-17T05:03:00Z",
+      "quote": "Dissolution was approved by the shareholders",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "fl_sunbiz_cr2e012.pdf",
+      "sha256": "6a14be608d2284789b2a4d810ea3911caaa72bbdf3524e1f6dd295ac7f29e5d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "Optional corporate notice",
+      "url": "https://form.sunbiz.org/pdf/cr2e012.pdf",
+      "retrievedAt": "2026-12-17T05:03:00Z",
+      "quote": "optional and is not required when filing a dissolution. No additional fee is required if it is included.",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "requirements.creditorNotification"
+      ],
+      "snapshot": "fl_sunbiz_cr2e012.pdf",
+      "sha256": "6a14be608d2284789b2a4d810ea3911caaa72bbdf3524e1f6dd295ac7f29e5d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "operating",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "Nonprofit that commenced activities",
+      "url": "https://form.sunbiz.org/pdf/cr2e059.pdf",
+      "retrievedAt": "2026-12-19T14:13:42+00:00",
+      "quote": "provides for the dissolution of a corporation that has commenced to\nconduct its affairs.",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_cr2e059.pdf",
+      "sha256": "fd5a4e1f1966d46e23b3b373589ba03ca32375184e8c54f4af78d335ffe67cf2",
+      "httpStatus": 200
+    },
+    {
+      "id": "members",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "Nonprofit member consent",
+      "url": "https://form.sunbiz.org/pdf/cr2e059.pdf",
+      "retrievedAt": "2026-12-19T14:13:42+00:00",
+      "quote": "The resolution was adopted by written consent of the members",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_cr2e059.pdf",
+      "sha256": "fd5a4e1f1966d46e23b3b373589ba03ca32375184e8c54f4af78d335ffe67cf2",
+      "httpStatus": 200
+    },
+    {
+      "id": "directors",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "Nonprofit board resolution",
+      "url": "https://form.sunbiz.org/pdf/cr2e059.pdf",
+      "retrievedAt": "2026-12-19T14:13:42+00:00",
+      "quote": "The date of adoption of the resolution by the board of directors was",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_cr2e059.pdf",
+      "sha256": "fd5a4e1f1966d46e23b3b373589ba03ca32375184e8c54f4af78d335ffe67cf2",
+      "httpStatus": 200
+    },
+    {
+      "id": "withdraw",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "Foreign corporation ending Florida operations",
+      "url": "https://form.sunbiz.org/pdf/cr2e023.pdf",
+      "retrievedAt": "2026-12-19T14:12:49+00:00",
+      "quote": "This corporation is no longer transacting business or conducting affairs within the State of Florida",
+      "coversFields": [
+        "entities.foreignEntity.steps.0",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_cr2e023.pdf",
+      "sha256": "16c939d009e2dd55e52b4f0673aefce5674264911df11b62f6f1c86acbcecdfa",
+      "httpStatus": 200
+    },
+    {
+      "id": "mailing",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "Address for process after withdrawal",
+      "url": "https://form.sunbiz.org/pdf/cr2e023.pdf",
+      "retrievedAt": "2026-12-19T14:12:49+00:00",
+      "quote": "The corporation agrees to notify the Department of State in the future of any change in its mailing address.",
+      "coversFields": [
+        "entities.foreignEntity.steps.1",
+        "requirements.registeredAgentNotes"
+      ],
+      "snapshot": "state_cr2e023.pdf",
+      "sha256": "16c939d009e2dd55e52b4f0673aefce5674264911df11b62f6f1c86acbcecdfa",
+      "httpStatus": 200
+    },
+    {
+      "id": "deadline",
+      "agency": "Florida Department of Revenue",
+      "title": "Account cancellation — final return",
+      "url": "https://taxapp.floridarevenue.com/TaxInquiry/",
+      "retrievedAt": "2026-12-19T14:12:11+00:00",
+      "quote": "you must file a final return and pay all applicable taxes due within 15 days of your inactivation or closing date.",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "tax.finalReturnRequired",
+        "tax.notes",
+        "stateTraps.0.deadline",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_flinquiry.html",
+      "sha256": "17f6e892baf46f8b2621f8302e1b0b703856fd4c4246082829061d89849ad56d",
+      "httpStatus": 200
+    },
+    {
+      "id": "cancel",
+      "agency": "Florida Department of Revenue",
+      "title": "Permanent cancellation",
+      "url": "https://taxapp.floridarevenue.com/TaxInquiry/",
+      "retrievedAt": "2026-12-19T14:12:11+00:00",
+      "quote": "Cancellations cannot be reversed.",
+      "coversFields": [
+        "tax.notes",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_flinquiry.html",
+      "sha256": "17f6e892baf46f8b2621f8302e1b0b703856fd4c4246082829061d89849ad56d",
+      "httpStatus": 200
+    },
+    {
+      "id": "employees",
+      "agency": "Florida Department of Revenue",
+      "title": "Reemployment account status",
+      "url": "https://taxapp.floridarevenue.com/TaxInquiry/",
+      "retrievedAt": "2026-12-19T14:12:11+00:00",
+      "quote": "You have no plans for future business activity or you no longer have employees.",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_flinquiry.html",
+      "sha256": "17f6e892baf46f8b2621f8302e1b0b703856fd4c4246082829061d89849ad56d",
+      "httpStatus": 200
+    },
+    {
+      "id": "income",
+      "agency": "Florida Department of Revenue",
+      "title": "Corporate income tax account changes",
+      "url": "https://floridarevenue.com/taxes/taxesfees/Pages/corporate.aspx",
+      "retrievedAt": "2026-12-19T14:12:08+00:00",
+      "quote": "Close or sell your business; or",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_flcorporate.html",
+      "sha256": "b6a17775b047251412f329751e1ee6b01b7dd8039d96a5670b96312cdf8f54d3",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "Florida Department of Revenue",
+      "title": "Sales and use tax account changes",
+      "url": "https://floridarevenue.com/taxes/taxesfees/Pages/sales_tax.aspx",
+      "retrievedAt": "2026-12-19T14:11:54+00:00",
+      "quote": "Close or sell your business; or",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_flsut.html",
+      "sha256": "fa099afc378cdaa7a317586cc8548f351cfacd667b9b2bdbf18167e55d175ca0",
+      "httpStatus": 200
+    },
+    {
+      "id": "pit",
+      "agency": "Florida Department of Revenue",
+      "title": "Personal income tax",
+      "url": "https://floridarevenue.com/faq/Pages/FAQDetails.aspx?faqid=1466",
+      "retrievedAt": "2026-12-19T14:15:47+00:00",
+      "quote": "Florida does not impose a personal income tax",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_nopit.html",
+      "sha256": "8056d5711c43d550559f74aa3cd113e858491c9e4adcf871ed9009de76b10f79",
+      "httpStatus": 200
+    },
+    {
+      "id": "rt",
+      "agency": "Florida Department of Revenue",
+      "title": "Reemployment tax account selection",
+      "url": "https://taxapp.floridarevenue.com/TaxInquiry/",
+      "retrievedAt": "2026-12-19T14:12:11+00:00",
+      "quote": "Reemployment Tax",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_flinquiry.html",
+      "sha256": "17f6e892baf46f8b2621f8302e1b0b703856fd4c4246082829061d89849ad56d",
+      "httpStatus": 200
+    },
+    {
+      "id": "dated",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "Date of authorization",
+      "url": "https://form.sunbiz.org/pdf/cr2e012.pdf",
+      "retrievedAt": "2026-12-17T05:03:00Z",
+      "quote": "The date dissolution was authorized:",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "fl_sunbiz_cr2e012.pdf",
+      "sha256": "6a14be608d2284789b2a4d810ea3911caaa72bbdf3524e1f6dd295ac7f29e5d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "CR2E012 — corporate dissolution inquiries",
+      "url": "https://form.sunbiz.org/pdf/cr2e012.pdf",
+      "retrievedAt": "2026-12-17T05:03:00Z",
+      "quote": "For further information, you may contact the Amendment Section at (850) 245-6050.",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "fl_sunbiz_cr2e012.pdf",
+      "sha256": "6a14be608d2284789b2a4d810ea3911caaa72bbdf3524e1f6dd295ac7f29e5d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_phone",
+      "agency": "Florida Department of State, Division of Corporations",
+      "title": "LLC dissolution inquiries",
+      "url": "https://form.sunbiz.org/pdf/cr2e048.pdf",
+      "retrievedAt": "2026-12-19T14:12:45+00:00",
+      "quote": "(850) 245-6051",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_cr2e048.pdf",
+      "sha256": "37e0f1b8012b78217c441728af39d8ba714847862cf690ebcf18b0abe6806506",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Florida Department of State, Division of Corporations",
+  "agencyAbbr": "Sunbiz",
+  "address": null,
+  "email": null,
+  "website": "https://efile.sunbiz.org/dissolve01.html",
+  "phone": "(850) 245-6050",
+  "onlinePortal": null,
+  "officialHosts": [
+    "efile.sunbiz.org",
+    "floridarevenue.com",
+    "form.sunbiz.org",
+    "taxapp.floridarevenue.com",
+    "www.leg.state.fl.us"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "CR2E048",
+      "formUrl": "https://form.sunbiz.org/pdf/cr2e048.pdf",
+      "fee": {
+        "amount": 25,
+        "basis": "Includes the automatic certificate of dissolution.",
+        "sourceId": "llc"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Florida Department of State, Division of Corporations",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm the dissolution event under the operating agreement or obtain consent from all members for the consent route.",
+        "Describe the event in the articles and file with the Division of Corporations."
+      ],
+      "notes": "The certificate is included. A certified copy costs an optional $30. LLC filing questions go to (850) 245-6051. The Amendment Section handles corporate filings.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://efile.sunbiz.org/dissolvellc.html",
+      "sourceIds": [
+        "llc",
+        "llc_online",
+        "approval",
+        "agreement",
+        "event",
+        "copy",
+        "llc_phone"
+      ]
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "CR2E012",
+      "formUrl": "https://form.sunbiz.org/pdf/cr2e012.pdf",
+      "fee": {
+        "amount": 35,
+        "basis": "Filing with acknowledgment letter.",
+        "sourceId": "stock"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Florida Department of State, Division of Corporations",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Record shareholder approval and the date dissolution was authorized.",
+        "File the articles. The attached Notice of Corporate Dissolution is optional."
+      ],
+      "notes": "Use CR2E012 for a Florida profit corporation that issued shares.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://efile.sunbiz.org/dissolve01.html",
+      "sourceIds": [
+        "stock",
+        "corp_online",
+        "issued",
+        "vote",
+        "notice",
+        "mail",
+        "dated"
+      ]
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "CR2E059",
+      "formUrl": "https://form.sunbiz.org/pdf/cr2e059.pdf",
+      "fee": {
+        "amount": 35,
+        "basis": "Filing with acknowledgment letter.",
+        "sourceId": "np"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Florida Department of State, Division of Corporations",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Record the member vote or written consent. Without voting members, report the board resolution and vote.",
+        "Submit the articles to the Division of Corporations."
+      ],
+      "notes": "For a Florida nonprofit that began operations.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://efile.sunbiz.org/dissolve01.html",
+      "sourceIds": [
+        "np",
+        "corp_online",
+        "operating",
+        "members",
+        "directors"
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Application by Foreign Corporation for Withdrawal of Authority",
+      "formNumber": "CR2E023",
+      "formUrl": "https://form.sunbiz.org/pdf/cr2e023.pdf",
+      "fee": {
+        "amount": 35,
+        "basis": "Withdrawal of a foreign profit corporation.",
+        "sourceId": "foreign"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Florida Department of State, Division of Corporations",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm the foreign corporation has stopped doing business in Florida before applying to withdraw.",
+        "Provide a mailing address and notify the Department of State of future changes."
+      ],
+      "notes": "This ends the corporation’s Florida authority only.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://efile.sunbiz.org/withdraw01.html",
+      "sourceIds": [
+        "foreign",
+        "withdraw_online",
+        "withdraw",
+        "mailing"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Florida Department of Revenue",
+    "taxAgencyUrl": "https://taxapp.floridarevenue.com/TaxInquiry/",
+    "taxAgencyPhone": null,
+    "clearanceRequired": false,
+    "finalReturnRequired": true,
+    "notes": "When cancelling or inactivating a sales tax account, file the final return and pay applicable tax within 15 days of closing or inactivation."
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current turnaround before filing.",
+    "expeditedAvailable": null,
+    "expeditedFee": null,
+    "expeditedProcessingDays": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": "The notice attached to CR2E012 is optional for filing the articles.",
+    "registeredAgentNotes": "Keep the foreign corporation’s mailing address current after withdrawal.",
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Check the LLC dissolution event or document corporate shareholder approval as applicable.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Notify Revenue of the sale or closure for corporate income tax.",
+    "salesTax": "Update the sales and use tax account on closing.",
+    "payrollWithholding": "Florida imposes no personal income tax.",
+    "unemploymentSUTA": "Review the Reemployment Tax account when employment ends.",
+    "sourceIds": [
+      "deadline",
+      "income",
+      "sales",
+      "pit",
+      "employees",
+      "rt"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "sales_close",
+      "sourceIds": [
+        "deadline",
+        "cancel",
+        "employees"
+      ],
+      "amount": null,
+      "title": "Sales tax cancellation",
+      "description": "Cancellation is irreversible. For a permanent closure, file the final sales tax return and pay the tax due.",
+      "deadline": "Within 15 days of closing or inactivation",
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "División de Corporaciones de Florida",
+    "standardProcessingDays": "Consulta el plazo vigente antes de presentar la solicitud.",
+    "expedite": [],
+    "stateTraps": [
+      {
+        "id": "sales_close",
+        "sourceIds": [
+          "deadline",
+          "cancel",
+          "employees"
+        ],
+        "amount": null,
+        "title": "Cancelación del impuesto sobre ventas",
+        "description": "La cancelación es irreversible. Si cierras definitivamente, presenta la declaración final del impuesto sobre ventas y paga el saldo.",
+        "deadline": "Dentro de los 15 días del cierre o la desactivación",
+        "inputs": [],
+        "formula": null
+      }
+    ],
+    "llc_steps": [
+      "Confirma el supuesto de disolución previsto en el acuerdo operativo o consigue el consentimiento de todos los miembros si optas por esa vía.",
+      "Describe el motivo en los artículos de disolución y preséntalos ante la División de Corporaciones."
+    ],
+    "llc_notes": "El certificado está incluido. La copia certificada es opcional y cuesta $30. Para consultas sobre LLC, llama al (850) 245-6051. La Amendment Section atiende los trámites de corporaciones.",
+    "corp_steps": [
+      "Documenta la aprobación de los accionistas y la fecha de autorización de la disolución.",
+      "Presenta los artículos de disolución. El aviso adjunto de disolución societaria es opcional."
+    ],
+    "corp_notes": "Utiliza CR2E012 para una sociedad de Florida con fines de lucro que emitió acciones.",
+    "nonprofit_steps": [
+      "Documenta la votación o el consentimiento escrito de los miembros. Si no hay miembros con derecho a voto, informa de la resolución y la votación de la junta.",
+      "Presenta los artículos de disolución ante la División de Corporaciones."
+    ],
+    "nonprofit_notes": "Para una entidad sin fines de lucro de Florida que ya inició actividades.",
+    "foreignEntity_steps": [
+      "Confirma que la sociedad de otra jurisdicción haya cesado su actividad en Florida antes de solicitar el retiro.",
+      "Indica una dirección postal y notifica al Departamento de Estado cualquier cambio posterior."
+    ],
+    "foreignEntity_notes": "Este trámite solo cancela la autorización de la sociedad en Florida.",
+    "boardOrMemberApproval": "Comprueba el motivo de disolución de la LLC o documenta la aprobación de los accionistas según corresponda.",
+    "creditorNotification": "El aviso adjunto a CR2E012 es opcional al presentar los artículos de disolución.",
+    "registeredAgentNotes": "Mantén actualizada la dirección postal de la sociedad de otra jurisdicción tras el retiro.",
+    "tax_notes": "Al cancelar o desactivar una cuenta del impuesto sobre ventas, presenta la declaración final y paga el impuesto aplicable dentro de los 15 días del cierre o la desactivación.",
+    "taxAccounts": {
+      "incomeFranchise": "Notifica la venta o el cierre al Departamento de Ingresos para el impuesto de sociedades.",
+      "salesTax": "Actualiza la cuenta del impuesto sobre ventas y uso al cerrar.",
+      "payrollWithholding": "Florida no cobra impuestos sobre la renta personal.",
+      "unemploymentSUTA": "Revisa la cuenta del impuesto de reempleo al dejar de tener empleados.",
+      "sourceIds": [
+        "deadline",
+        "income",
+        "sales",
+        "pit",
+        "employees",
+        "rt"
+      ]
+    },
+    "llc_feeBasis": "Incluye el certificado automático de disolución.",
+    "llc_fieldTraps": [],
+    "corp_feeBasis": "Presentación con carta de acuse de recibo.",
+    "corp_fieldTraps": [],
+    "nonprofit_feeBasis": "Presentación con carta de acuse de recibo.",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_feeBasis": "Retiro de una sociedad con fines de lucro de otra jurisdicción.",
+    "foreignEntity_fieldTraps": []
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-17",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review.",
+    "waveId": "wave1"
   }
 }

@@ -1,4 +1,5 @@
 ---
+import FilingLinks from '../../components/FilingLinks.astro';
 import FilingDetails from '../../components/FilingDetails.astro';
 import { money } from '../../lib/data/money';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -42,7 +43,7 @@ const s = stateView(code, 'en');
               <span class="rounded-full bg-amber-100 px-3 py-1 text-xs font-medium text-amber-700">Tax Clearance Required</span>
             )}
             {s.entities?.llc?.onlineFiling && (
-              <span class="rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-700">Online Filing Available</span>
+              <span class="rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-700">LLC online filing</span>
             )}
           </div>
         </div>
@@ -59,10 +60,10 @@ const s = stateView(code, 'en');
       <div class="mb-8 rounded-xl border border-blue-200 bg-blue-50 p-6">
         <p class="mb-1 text-xs font-medium uppercase tracking-wider text-blue-600">Quick Answer</p>
         <p class="text-sm text-slate-700">
-          To dissolve an LLC in {s.name}, file {s.entities?.llc?.formName || 'dissolution paperwork'} with the {s.agency}.
-          The LLC filing fee is {money(s.entities?.llc?.fee)} and corporation fee is {money(s.entities?.corporation?.fee)}.
-          {s.tax?.clearanceRequired === null ? s.tax.notes : s.tax?.clearanceRequired ? `${s.name} requires tax clearance from the ${s.tax.taxAgency} before dissolution.` : `${s.name} does not require tax clearance before filing.`}
-          Processing time: {s.timeline?.standardProcessingDays || 'varies'}.
+          LLC · {money(s.entities.llc.fee)}. {s.filings?.llc.fee.basis}<br />
+          Corporation · {money(s.entities.corporation.fee)}. {s.filings?.corporation.fee.basis}<br />
+          Check the steps for your entity for any additional filings and charges.
+          {s.tax.notes}
         </p>
       </div>
 
@@ -100,8 +101,8 @@ const s = stateView(code, 'en');
               <td class="px-6 py-3 text-slate-900">{s.timeline?.standardProcessingDays || '—'}</td>
             </tr>
             <tr class="border-b border-slate-100">
-              <td class="px-6 py-3 font-medium text-slate-600">Online Filing</td>
-              <td class="px-6 py-3 text-slate-900">{s.entities?.llc?.onlineFiling ? 'Yes' : 'No'}</td>
+              <td class="px-6 py-3 font-medium text-slate-600">Online filing for LLCs</td>
+              <td class="px-6 py-3 text-slate-900">{s.entities?.llc?.onlineFiling ? 'Yes' : s.filings ? 'See filing instructions' : 'No'}</td>
             </tr>
             <tr>
               <td class="px-6 py-3 font-medium text-slate-600">Phone</td>
@@ -127,7 +128,7 @@ const s = stateView(code, 'en');
               </div>
               <div class="rounded-lg bg-slate-50 p-3 text-center">
                 <div class="text-xs text-slate-500">Online</div>
-                <div class="text-sm font-bold text-slate-900">{s.entities.llc.onlineFiling ? 'Yes' : 'No'}</div>
+                <div class="text-sm font-bold text-slate-900">{s.entities.llc.onlineFiling ? 'Yes' : s.filings ? 'See filing instructions' : 'No'}</div>
               </div>
               <div class="rounded-lg bg-slate-50 p-3 text-center">
                 <div class="text-xs text-slate-500">Processing</div>
@@ -135,7 +136,9 @@ const s = stateView(code, 'en');
               </div>
             </div>
 
-            {s.entities.llc.formUrl && (
+            {s.filings ? (
+              <FilingLinks filing={s.filings.llc} locale={s.locale} />
+            ) : s.entities.llc.formUrl && (
               <a href={s.entities.llc.formUrl} class="mb-4 inline-block text-sm text-red-600 hover:underline" target="_blank" rel="noopener">
                 Download Form &rarr;
               </a>
@@ -150,7 +153,7 @@ const s = stateView(code, 'en');
                 </li>
               ))}
             </ol>
-            {s.filings && <p class="mt-4 rounded-lg bg-slate-50 p-3 text-xs text-slate-600">{s.entities.llc.notes}</p>}
+            {s.filings && s.entities.llc.notes && <p class="mt-4 rounded-lg bg-slate-50 p-3 text-xs text-slate-600">{s.entities.llc.notes}</p>}
           </div>
         </section>
       )}
@@ -171,7 +174,7 @@ const s = stateView(code, 'en');
               </div>
               <div class="rounded-lg bg-slate-50 p-3 text-center">
                 <div class="text-xs text-slate-500">Online</div>
-                <div class="text-sm font-bold text-slate-900">{s.entities.corporation.onlineFiling ? 'Yes' : 'No'}</div>
+                <div class="text-sm font-bold text-slate-900">{s.entities.corporation.onlineFiling ? 'Yes' : s.filings ? 'See filing instructions' : 'No'}</div>
               </div>
               <div class="rounded-lg bg-slate-50 p-3 text-center">
                 <div class="text-xs text-slate-500">Processing</div>
@@ -179,7 +182,9 @@ const s = stateView(code, 'en');
               </div>
             </div>
 
-            {s.entities.corporation.formUrl && (
+            {s.filings ? (
+              <FilingLinks filing={s.filings.corporation} locale={s.locale} />
+            ) : s.entities.corporation.formUrl && (
               <a href={s.entities.corporation.formUrl} class="mb-4 inline-block text-sm text-red-600 hover:underline" target="_blank" rel="noopener">
                 Download Form &rarr;
               </a>
@@ -194,7 +199,7 @@ const s = stateView(code, 'en');
                 </li>
               ))}
             </ol>
-            {s.filings && <p class="mt-4 rounded-lg bg-slate-50 p-3 text-xs text-slate-600">{s.entities.corporation.notes}</p>}
+            {s.filings && s.entities.corporation.notes && <p class="mt-4 rounded-lg bg-slate-50 p-3 text-xs text-slate-600">{s.entities.corporation.notes}</p>}
           </div>
         </section>
       )}
@@ -207,13 +212,13 @@ const s = stateView(code, 'en');
             <div class="mb-4 grid grid-cols-2 gap-4">
               <div class="rounded-lg bg-slate-50 p-3">
                 <div class="text-xs text-slate-500">Tax Clearance Required</div>
-                <div class="text-sm font-bold" class:list={[s.tax.clearanceRequired ? 'text-amber-600' : 'text-green-600']}>
+                <div class="text-sm font-bold" class:list={[s.tax.clearanceRequired === false ? 'text-green-600' : 'text-amber-700']}>
                   {s.clearanceLabel}
                 </div>
               </div>
               <div class="rounded-lg bg-slate-50 p-3">
                 <div class="text-xs text-slate-500">Final Return Required</div>
-                <div class="text-sm font-bold text-slate-900">{s.tax.finalReturnRequired ? 'Yes' : 'No'}</div>
+                <div class="text-sm font-bold text-slate-900">{s.finalReturnLabel}</div>
               </div>
             </div>
             <div class="space-y-2 text-sm text-slate-600">
@@ -237,28 +242,36 @@ const s = stateView(code, 'en');
                 <span class="text-slate-600"> {s.requirements.publicationRequired == null ? 'Not verified' : s.requirements.publicationRequired ? 'Yes' : 'No'}</span>
                 {s.requirements.publicationDetails && <p class="mt-1 text-slate-500">{s.requirements.publicationDetails}</p>}
               </div>
-              <div>
-                <span class="font-medium text-slate-800">Creditor Notification:</span>
-                <span class="text-slate-600"> {s.requirements.creditorNotification}</span>
-              </div>
-              <div>
-                <span class="font-medium text-slate-800">Employee Notification:</span>
-                <span class="text-slate-600"> {s.requirements.employeeNotification}</span>
-              </div>
-              <div>
-                <span class="font-medium text-slate-800">Board/Member Approval:</span>
-                <span class="text-slate-600"> {s.requirements.boardOrMemberApproval}</span>
-              </div>
+              {s.requirements.creditorNotification && (
+                <div>
+                  <span class="font-medium text-slate-800">Creditor Notification:</span>
+                  <span class="text-slate-600"> {s.requirements.creditorNotification}</span>
+                </div>
+              )}
+              {s.requirements.employeeNotification && (
+                <div>
+                  <span class="font-medium text-slate-800">Employee Notification:</span>
+                  <span class="text-slate-600"> {s.requirements.employeeNotification}</span>
+                </div>
+              )}
+              {s.requirements.boardOrMemberApproval && (
+                <div>
+                  <span class="font-medium text-slate-800">Board/Member Approval:</span>
+                  <span class="text-slate-600"> {s.requirements.boardOrMemberApproval}</span>
+                </div>
+              )}
               {s.requirements.windingUpPeriod && (
                 <div>
                   <span class="font-medium text-slate-800">Winding Up Period:</span>
                   <span class="text-slate-600"> {s.requirements.windingUpPeriod}</span>
                 </div>
               )}
-              <div>
-                <span class="font-medium text-slate-800">Registered Agent:</span>
-                <span class="text-slate-600"> {s.requirements.registeredAgentNotes}</span>
-              </div>
+              {s.requirements.registeredAgentNotes && (
+                <div>
+                  <span class="font-medium text-slate-800">Registered Agent:</span>
+                  <span class="text-slate-600"> {s.requirements.registeredAgentNotes}</span>
+                </div>
+              )}
             </div>
           </div>
         </section>

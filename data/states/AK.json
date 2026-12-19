@@ -1,78 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "AK",
   "name": "Alaska",
   "slug": "alaska",
-  "agency": "Alaska Division of Corporations, Business and Professional Licensing",
-  "agencyAbbr": "DCBPL",
-  "website": "https://www.commerce.alaska.gov/web/cbpl/corporations",
-  "onlinePortal": "https://www.commerce.alaska.gov/web/cbpl/corporations/corpformsfees.aspx",
-  "phone": "(907) 465-2550",
-  "address": "P.O. Box 110806, Juneau, AK 99811-0806",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Articles of Dissolution (LLC)",
-      "formNumber": "08-490",
-      "formUrl": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-490.pdf",
-      "fee": 25,
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
-      "steps": [
-        "Vote to dissolve per operating agreement or majority of members",
-        "Ensure all biennial reports are current and entity is in good standing",
-        "Wind up business affairs and settle debts",
-        "Complete Articles of Dissolution form (08-490)",
-        "Mail form with $25 filing fee to Division of Corporations",
-        "File final state tax returns with Alaska Department of Revenue"
-      ],
-      "notes": "Entity must be current with all biennial reports and in good standing prior to voluntary dissolution. Mail filing only."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution (Corporation)",
-      "formNumber": "08-407",
-      "formUrl": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-407.pdf",
-      "fee": 25,
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "File Certificate of Election to Dissolve ($10 fee)",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File Articles of Dissolution (08-407) with $15 filing fee",
-        "File final state tax returns with Alaska Department of Revenue"
-      ],
-      "notes": "Corporation dissolution requires filing both a Certificate of Election to Dissolve ($10) and Articles of Dissolution ($15), totaling $25."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Alaska Department of Revenue",
-    "taxAgencyUrl": "https://www.tax.alaska.gov",
-    "taxAgencyPhone": "(907) 465-2320",
-    "notes": "Alaska has no state income tax or sales tax. File final corporate income tax return if applicable. Close all state tax accounts."
-  },
-  "timeline": {
-    "standardProcessingDays": "10-15 business days",
-    "expeditedAvailable": false,
-    "expeditedProcessingDays": null,
-    "expeditedFee": null,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Reasonable time to wind up affairs",
-    "boardOrMemberApproval": "Majority vote of members (LLC) or shareholders (Corp) required"
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -86,39 +16,541 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver conforme al acuerdo operativo o por voto mayoritario de los miembros",
-      "Asegurarse de que todos los informes bienales estén al día y que la entidad esté en regla",
-      "Liquidar los asuntos del negocio y saldar las deudas",
-      "Completar el formulario de Artículos de disolución (08-490)",
-      "Enviar el formulario por correo con la tarifa de presentación de $25 a la Division of Corporations",
-      "Presentar las declaraciones de impuestos estatales finales ante Alaska Department of Revenue"
-    ],
-    "llc_notes": "La entidad debe estar al día con todos los informes bienales y en regla antes de la disolución voluntaria. Solo se acepta presentación por correo.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Presentar el certificado de Elección para Disolver (tarifa de $10)",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar las deudas",
-      "Presentar los artículos de disolución (08-407) con tarifa de presentación de $15",
-      "Presentar las declaraciones de impuestos estatales finales ante Alaska Department of Revenue"
-    ],
-    "corp_notes": "La disolución de una corporación requiere presentar tanto un Certificado de Elección para Disolver ($10) como los artículos de disolución ($15), con un total de $25.",
-    "tax_notes": "Alaska no tiene impuesto estatal sobre la renta ni impuesto sobre ventas. Presentar la declaración final de impuesto sobre la renta corporativa si corresponde. Cerrar todas las cuentas fiscales estatales.",
-    "employeeNotification": "Cumplir con la Ley WARN federal si se tienen 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "Tiempo razonable para liquidar los asuntos del negocio",
-    "boardOrMemberApproval": "Se requiere voto mayoritario de los miembros (LLC) o Accionistas (Corporación)",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "forms",
+      "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+      "title": "Corporation Forms & Fees",
+      "url": "https://www.commerce.alaska.gov/web/cbpl/Corporations/CorporationFormsFees",
+      "retrievedAt": "2026-12-19T14:29:00+00:00",
+      "quote": "Corporation Forms & Fees",
+      "coversFields": [
+        "website",
+        "agency"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "a40bf2bc4a906fd0cf1346c19bad1b76cf763033b9e00f778510d666ab2d6b2b",
+      "httpStatus": 200
+    },
+    {
+      "id": "b",
+      "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+      "title": "LLC Articles of Dissolution",
+      "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-490.pdf",
+      "retrievedAt": "2026-12-19T14:29:02+00:00",
+      "quote": "Mail this form and the non-refundable $25 filing fee",
+      "coversFields": [
+        "filingChannel",
+        "entities.llc.formUrl",
+        "entities.llc.formName",
+        "entities.llc.formNumber",
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.steps",
+        "entities.llc.notes",
+        "entities.llc.fieldTraps",
+        "entities.llc.taxGate.type",
+        "entities.llc.onlineFiling"
+      ],
+      "snapshot": "state_b.pdf",
+      "sha256": "ae3f20492a8a750d1bd1aa81b6828a8697e5462b88f7a7cdf96805a97f1a67d0",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+      "title": "Corporate Articles of Dissolution",
+      "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-407.pdf",
+      "retrievedAt": "2026-12-19T14:30:01+00:00",
+      "quote": "Mail this form and the non-refundable $15 filing fee",
+      "coversFields": [
+        "filingChannel",
+        "entities.corporation.formUrl",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.steps",
+        "entities.corporation.notes",
+        "entities.corporation.fieldTraps",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.onlineFiling"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "213e286f32c0d3d9dcd807fe8236ec111b2118034830aea40ff1ddd6c408ac4f",
+      "httpStatus": 200
+    },
+    {
+      "id": "a",
+      "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+      "title": "Nonprofit Articles of Dissolution",
+      "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-445.pdf",
+      "retrievedAt": "2026-12-19T14:29:02+00:00",
+      "quote": "Mail this form and the non-refundable $15 filing fee",
+      "coversFields": [
+        "filingChannel",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.steps",
+        "entities.nonprofit.notes",
+        "entities.nonprofit.fieldTraps",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.onlineFiling"
+      ],
+      "snapshot": "state_a.pdf",
+      "sha256": "8a989442c98044f2bb102d54f0479befbeabdfad4313ac678d01087cda389913",
+      "httpStatus": 200
+    },
+    {
+      "id": "d",
+      "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+      "title": "Certificate of Election to Dissolve",
+      "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-406.pdf",
+      "retrievedAt": "2026-12-19T14:29:03+00:00",
+      "quote": "Mail this form and the non-refundable $10 filing fee",
+      "coversFields": [
+        "filingChannel",
+        "stateTraps.0.amount"
+      ],
+      "snapshot": "state_d.pdf",
+      "sha256": "e8a7399ef97495e3047fade8c65ea2043c60c2529969c6bb62a096da654b51f1",
+      "httpStatus": 200
+    },
+    {
+      "id": "c",
+      "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+      "title": "Resolution to Dissolve",
+      "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-444.pdf",
+      "retrievedAt": "2026-12-19T14:29:02+00:00",
+      "quote": "Mail this form and the non-refundable $10 filing fee",
+      "coversFields": [
+        "filingChannel",
+        "stateTraps.0.amount"
+      ],
+      "snapshot": "state_c.pdf",
+      "sha256": "94f864620f5ead4045d8be1672f19dd442813cf131720732d2105f24e5a2d041",
+      "httpStatus": 200
+    },
+    {
+      "id": "fo",
+      "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+      "title": "Certificate of Cancellation",
+      "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-502.pdf",
+      "retrievedAt": "2026-12-19T14:30:02+00:00",
+      "quote": "$25.00",
+      "coversFields": [
+        "filingChannel",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.steps",
+        "entities.foreignEntity.notes",
+        "entities.foreignEntity.fieldTraps",
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.onlineFiling"
+      ],
+      "snapshot": "state_fo.pdf",
+      "sha256": "5ababb8db64ed523d62ed9575f20d52e4de29c75ba22a142bb526c39a00fd402",
+      "httpStatus": 200
+    },
+    {
+      "id": "time",
+      "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+      "title": "Processing",
+      "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-407.pdf",
+      "retrievedAt": "2026-12-19T14:30:01+00:00",
+      "quote": "Standard processing time for complete and correct filings submitted to this office is approximately 10-15 business",
+      "coversFields": [
+        "timeline.standardProcessingDays"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "213e286f32c0d3d9dcd807fe8236ec111b2118034830aea40ff1ddd6c408ac4f",
+      "httpStatus": 200
+    },
+    {
+      "id": "both",
+      "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+      "title": "Nonprofit sequence",
+      "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-445.pdf",
+      "retrievedAt": "2026-12-19T14:29:02+00:00",
+      "quote": "Both forms are required to complete the dissolution.",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_a.pdf",
+      "sha256": "8a989442c98044f2bb102d54f0479befbeabdfad4313ac678d01087cda389913",
+      "httpStatus": 200
+    },
+    {
+      "id": "election",
+      "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+      "title": "Corporate sequence",
+      "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-407.pdf",
+      "retrievedAt": "2026-12-19T14:30:01+00:00",
+      "quote": "must be submitted together with, or after, the Certificate of Election to Dissolve",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "213e286f32c0d3d9dcd807fe8236ec111b2118034830aea40ff1ddd6c408ac4f",
+      "httpStatus": 200
+    },
+    {
+      "id": "lic",
+      "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+      "title": "Business license",
+      "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-490.pdf",
+      "retrievedAt": "2026-12-19T14:29:02+00:00",
+      "quote": "Submit Business License: Request to Cancel (form 08-4732)",
+      "coversFields": [
+        "requirements.localPermitsAndDBA"
+      ],
+      "snapshot": "state_b.pdf",
+      "sha256": "ae3f20492a8a750d1bd1aa81b6828a8697e5462b88f7a7cdf96805a97f1a67d0",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Alaska Department of Revenue - Tax Division",
+      "title": "Tax Division",
+      "url": "https://tax.alaska.gov/",
+      "retrievedAt": "2026-12-19T14:30:00+00:00",
+      "quote": "Alaska Department of Revenue - Tax Division",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "tax.notes"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "ecf7c029e8db047725a40b7a28c58f4eac03143f4686106e2772f16625908086",
+      "httpStatus": 200
+    },
+    {
+      "id": "prog",
+      "agency": "Alaska Department of Revenue - Tax Division",
+      "title": "Tax programs",
+      "url": "https://tax.alaska.gov/programs/index.aspx",
+      "retrievedAt": "2026-12-19T14:30:42+00:00",
+      "quote": "Corporate Income Tax",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_prog.html",
+      "sha256": "e7ad25d8dcb5ac28d8d9d33d518bc5952e6aa96a3e6029ba4b08940a1664d6de",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Alaska Department of Labor and Workforce Development",
+      "title": "Employer handbook",
+      "url": "https://labor.alaska.gov/estax/documents/taxbook.pdf",
+      "retrievedAt": "2026-12-19T14:30:44+00:00",
+      "quote": "and wage schedule must be filed within 10 days after the date the employer ceases",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_ui.pdf",
+      "sha256": "fd6144257791d47f312fda41c5a20279f3d73472e1ca489887f79d48a78d5161",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+      "title": "Corporate Articles of Dissolution",
+      "url": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-407.pdf",
+      "retrievedAt": "2026-12-19T14:30:01+00:00",
+      "quote": "Phone: (907) 465-2550",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "213e286f32c0d3d9dcd807fe8236ec111b2118034830aea40ff1ddd6c408ac4f",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+  "agencyAbbr": "CBPL",
+  "address": null,
+  "email": null,
+  "website": "https://www.commerce.alaska.gov/web/cbpl/Corporations/CorporationFormsFees",
+  "phone": "(907) 465-2550",
+  "onlinePortal": null,
+  "officialHosts": [
+    "labor.alaska.gov",
+    "tax.alaska.gov",
+    "www.commerce.alaska.gov"
+  ],
+  "filingChannel": "mail_only",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "08-490",
+      "formUrl": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-490.pdf",
+      "fee": {
+        "amount": 25,
+        "basis": "Standard filing without optional services",
+        "sourceId": "b"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Alaska Department of Revenue - Tax Division",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Verify good standing and file and pay all due biennial reports.",
+        "Document unanimous written member consent or the operating agreement event.",
+        "List formation and amendment dates and the dissolution reason. Have a member or manager on record sign and mail the articles."
+      ],
+      "notes": "Complete the effective date only if it differs from filing.",
+      "fieldTraps": [
+        "Complete the effective date only if it differs from filing."
+      ],
+      "sourceIds": [
+        "b"
+      ]
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "08-407",
+      "formUrl": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-407.pdf",
+      "fee": {
+        "amount": 15,
+        "basis": "Final articles only, excluding the first filing",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Alaska Department of Revenue - Tax Division",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Verify good standing and file and pay all due biennial reports.",
+        "On the written consent route, attach consent signed by all shareholders to 08-406.",
+        "Document debts and asset disposition. Mail the articles signed by a majority of directors on record with or after the election certificate."
+      ],
+      "notes": "Select only one debt option to avoid a return.",
+      "fieldTraps": [
+        "Select only one debt option to avoid a return."
+      ],
+      "sourceIds": [
+        "corp",
+        "d",
+        "election"
+      ]
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "08-445",
+      "formUrl": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-445.pdf",
+      "fee": {
+        "amount": 15,
+        "basis": "Final articles only, excluding the first filing",
+        "sourceId": "a"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Alaska Department of Revenue - Tax Division",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Verify good standing and file and pay all due biennial reports.",
+        "Confirm no pending suits or provide for any judgment, order or decree. Attach payment arrangements for outstanding liabilities and the distribution plan if adopted.",
+        "Without voting members, record majority approval by directors in office on 08-444.",
+        "Provide for debts and transfer remaining assets. Mail the articles with or after the resolution."
+      ],
+      "notes": "Obtain both signatures, president or vice president and secretary or assistant secretary.",
+      "fieldTraps": [
+        "Obtain both signatures, president or vice president and secretary or assistant secretary."
+      ],
+      "sourceIds": [
+        "a",
+        "c",
+        "both"
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Certificate of Cancellation",
+      "formNumber": "08-502",
+      "formUrl": "https://www.commerce.alaska.gov/web/Portals/5/pub/08-502.pdf",
+      "fee": {
+        "amount": 25,
+        "basis": "Standard filing without optional services",
+        "sourceId": "fo"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Alaska Department of Revenue - Tax Division",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Verify good standing and file and pay all due biennial reports.",
+        "Confirm the LLC no longer transacts business in Alaska.",
+        "Identify the foreign LLC and give a forwarding address for legal notices.",
+        "Have a signer on record authorized under formation law sign and send the certificate to the Corporations Section."
+      ],
+      "notes": "This withdraws the Alaska registration only.",
+      "fieldTraps": [
+        "This withdraws the Alaska registration only."
+      ],
+      "sourceIds": [
+        "fo"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Alaska Department of Revenue - Tax Division",
+    "taxAgencyUrl": "https://tax.alaska.gov/",
+    "taxAgencyPhone": null,
+    "clearanceRequired": false,
+    "finalReturnRequired": null,
+    "notes": "Check Tax Division obligations separately from the business license."
+  },
+  "timeline": {
+    "standardProcessingDays": "About 10-15 business days for complete filings",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": "Cancel related Alaska business licenses separately with form 08-4732."
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Confirm final corporate income tax obligations with the Tax Division.",
+    "salesTax": "Check local sales accounts separately.",
+    "payrollWithholding": "Reconcile wages for the last employer report.",
+    "unemploymentSUTA": "File the contribution report and wage schedule within 10 days after the employer ceases business.",
+    "sourceIds": [
+      "tax",
+      "prog",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "filing",
+      "title": "The first corporate filing costs extra",
+      "description": "A domestic business corporation files its election certificate and a nonprofit files its resolution. Each still needs final articles.",
+      "deadline": "Before or with the final articles",
+      "amount": 10,
+      "sourceIds": [
+        "d",
+        "c",
+        "both",
+        "election"
+      ],
+      "formula": null,
+      "inputs": []
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Alaska Division of Corporations, Business and Professional Licensing",
+    "standardProcessingDays": "Unos 10-15 días hábiles para trámites completos",
+    "expedite": [],
+    "taxAccounts": {
+      "incomeFranchise": "Confirma las obligaciones finales de renta corporativa con Tax Division.",
+      "salesTax": "Verifica las cuentas locales de ventas por separado.",
+      "payrollWithholding": "Concilia los salarios para el último informe patronal.",
+      "unemploymentSUTA": "Presenta el informe de contribuciones y el registro salarial dentro de 10 días tras el cese de actividad del empleador.",
+      "sourceIds": [
+        "tax",
+        "prog",
+        "ui"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "filing",
+        "title": "El primer trámite societario cuesta aparte",
+        "description": "Una sociedad mercantil local presenta el certificado de elección y una entidad sin fines de lucro su resolución. Ambas deben presentar los artículos finales.",
+        "deadline": "Antes o junto con los artículos finales",
+        "amount": 10,
+        "sourceIds": [
+          "d",
+          "c",
+          "both",
+          "election"
+        ],
+        "formula": null,
+        "inputs": []
+      }
+    ],
+    "localPermitsAndDBA": "Cancela por separado las licencias comerciales de Alaska con el formulario 08-4732.",
+    "llc_steps": [
+      "Verifica la vigencia y presenta y paga los informes bienales pendientes.",
+      "Documenta el consentimiento escrito unánime de los socios o la causa prevista en el acuerdo operativo.",
+      "Anota las fechas de constitución y enmiendas y el motivo de disolución. Pide la firma de un socio o administrador inscrito y envía los artículos por correo."
+    ],
+    "llc_notes": "Indica la fecha de efecto solo si difiere de la presentación.",
+    "llc_fieldTraps": [
+      "Indica la fecha de efecto solo si difiere de la presentación."
+    ],
+    "llc_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "corp_steps": [
+      "Verifica la vigencia y presenta y paga los informes bienales pendientes.",
+      "Si usas el consentimiento escrito, adjunta al 08-406 la aprobación firmada por todos los accionistas.",
+      "Detalla deudas y destino de bienes. Envía por correo los artículos firmados por la mayoría de directores inscritos junto con el certificado de elección o después."
+    ],
+    "corp_notes": "Elige una sola opción de deudas para evitar la devolución.",
+    "corp_fieldTraps": [
+      "Elige una sola opción de deudas para evitar la devolución."
+    ],
+    "corp_feeBasis": "Solo los artículos finales, sin el primer trámite",
+    "nonprofit_steps": [
+      "Verifica la vigencia y presenta y paga los informes bienales pendientes.",
+      "Confirma que no haya litigios pendientes o cubre cualquier sentencia, orden o decreto. Adjunta las medidas de pago de deudas pendientes y el plan de distribución si se adoptó.",
+      "Sin miembros con voto, registra en 08-444 la aprobación mayoritaria de los directores en funciones.",
+      "Cubre las deudas y transfiere los bienes restantes. Envía los artículos por correo junto con la resolución o después."
+    ],
+    "nonprofit_notes": "Obtén ambas firmas, presidente o vicepresidente y secretario o subsecretario.",
+    "nonprofit_fieldTraps": [
+      "Obtén ambas firmas, presidente o vicepresidente y secretario o subsecretario."
+    ],
+    "nonprofit_feeBasis": "Solo los artículos finales, sin el primer trámite",
+    "foreignEntity_steps": [
+      "Verifica la vigencia y presenta y paga los informes bienales pendientes.",
+      "Confirma que la LLC ya no opera en Alaska.",
+      "Identifica la LLC extranjera e indica una dirección para notificaciones legales.",
+      "Pide la firma de una persona inscrita y autorizada conforme a la ley de constitución y envía el certificado a la Corporations Section."
+    ],
+    "foreignEntity_notes": "Solo se retira el registro de Alaska.",
+    "foreignEntity_fieldTraps": [
+      "Solo se retira el registro de Alaska."
+    ],
+    "foreignEntity_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "tax_notes": "Revisa las obligaciones de Tax Division por separado de la licencia comercial."
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }
