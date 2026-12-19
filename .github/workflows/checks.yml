@@ -22,6 +22,7 @@ jobs:
       - run: npm run validate
       - run: npm run build
       - run: node scripts/validate-sitemap.mjs
+      - run: python3 scripts/validate-local-closeout.py
       - run: python3 tests/wave-import.py
       - run: node tests/worker-invariants.mjs
       - run: python3 scripts/lint_shutdown_content.py --public
