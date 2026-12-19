@@ -102,7 +102,7 @@
       "retrievedAt": "2026-12-19T14:18:15+00:00",
       "quote": "Both the notice and the statutory waiting period must be completed before Articles of Dissolution may be filed",
       "coversFields": [
-        "entities.nonprofit.steps.1"
+        "entities.nonprofit.steps.2"
       ],
       "snapshot": "state_close.html",
       "sha256": "ac5e8d9644cb18d7d28b08957e5623b8802785b4a262b07c0e79c330cc123597",
@@ -357,6 +357,163 @@
       "snapshot": "state_portal.html",
       "sha256": "fb427bfc5899a2fac54ae3ad7220f91e36a54274775815f82fadd487314aa0c7",
       "httpStatus": 200
+    },
+    {
+      "id": "intent_certification",
+      "agency": "Minnesota Secretary of State",
+      "title": "nonprofit – Intent to Dissolve",
+      "url": "https://www.sos.mn.gov/media/5417/intenttodissolvenonprofitcorporation.pdf",
+      "retrievedAt": "2026-12-19T14:18:37+00:00",
+      "quote": "If applicable, the corporation has also notified the attorney general under section 317A.811.",
+      "coversFields": [
+        "entities.nonprofit.steps.1",
+        "entities.nonprofit.fieldTraps.0"
+      ],
+      "snapshot": "state_f4.pdf",
+      "sha256": "69cd56d6410692539520b6ed29eee662782e270adcf9dc148ee63c4a795552fc",
+      "httpStatus": 200
+    },
+    {
+      "id": "charitable_assets",
+      "agency": "Minnesota Office of the Revisor of Statutes",
+      "title": "Minnesota Statutes 317A.811 · Notice to the attorney general and waiting period",
+      "url": "https://www.revisor.mn.gov/statutes/cite/317A.811",
+      "retrievedAt": "2026-12-19T18:08:35+00:00",
+      "quote": "a corporation that holds assets for a charitable purpose",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_agnotice.html",
+      "sha256": "578e745dadc9c272bb034db7fb5ead590509c44deeb1f93e0c0643de731da1be",
+      "httpStatus": 200
+    },
+    {
+      "id": "exemption",
+      "agency": "Minnesota Office of the Revisor of Statutes",
+      "title": "Minnesota Statutes 317A.811 · Notice to the attorney general and waiting period",
+      "url": "https://www.revisor.mn.gov/statutes/cite/317A.811",
+      "retrievedAt": "2026-12-19T18:08:35+00:00",
+      "quote": "a corporation that is exempt under section 501(c)(3)",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_agnotice.html",
+      "sha256": "578e745dadc9c272bb034db7fb5ead590509c44deeb1f93e0c0643de731da1be",
+      "httpStatus": 200
+    },
+    {
+      "id": "coverage",
+      "agency": "Minnesota Office of the Revisor of Statutes",
+      "title": "Minnesota Statutes 317A.811 · Notice to the attorney general and waiting period",
+      "url": "https://www.revisor.mn.gov/statutes/cite/317A.811",
+      "retrievedAt": "2026-12-19T18:08:35+00:00",
+      "quote": "a nonprofit health coverage entity as defined in section",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_agnotice.html",
+      "sha256": "578e745dadc9c272bb034db7fb5ead590509c44deeb1f93e0c0643de731da1be",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag_hold",
+      "agency": "Minnesota Office of the Revisor of Statutes",
+      "title": "Minnesota Statutes 317A.811 · Notice to the attorney general and waiting period",
+      "url": "https://www.revisor.mn.gov/statutes/cite/317A.811",
+      "retrievedAt": "2026-12-19T18:08:35+00:00",
+      "quote": "45 days after it has given written notice to the attorney general",
+      "coversFields": [
+        "entities.nonprofit.steps.2",
+        "entities.nonprofit.fieldTraps.0"
+      ],
+      "snapshot": "state_agnotice.html",
+      "sha256": "578e745dadc9c272bb034db7fb5ead590509c44deeb1f93e0c0643de731da1be",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag_extension",
+      "agency": "Minnesota Office of the Revisor of Statutes",
+      "title": "Minnesota Statutes 317A.811 · Notice to the attorney general and waiting period",
+      "url": "https://www.revisor.mn.gov/statutes/cite/317A.811",
+      "retrievedAt": "2026-12-19T18:08:35+00:00",
+      "quote": "one additional 30-day period by notifying the corporation in writing",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_agnotice.html",
+      "sha256": "578e745dadc9c272bb034db7fb5ead590509c44deeb1f93e0c0643de731da1be",
+      "httpStatus": 200
+    },
+    {
+      "id": "waiver",
+      "agency": "Minnesota Office of the Revisor of Statutes",
+      "title": "Minnesota Statutes 317A.811 · Notice to the attorney general and waiting period",
+      "url": "https://www.revisor.mn.gov/statutes/cite/317A.811",
+      "retrievedAt": "2026-12-19T18:08:35+00:00",
+      "quote": "unless the attorney general waives all or part of the waiting period",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_agnotice.html",
+      "sha256": "578e745dadc9c272bb034db7fb5ead590509c44deeb1f93e0c0643de731da1be",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag_recipients",
+      "agency": "Minnesota Office of the Revisor of Statutes",
+      "title": "Minnesota Statutes 317A.811 · Notice to the attorney general and waiting period",
+      "url": "https://www.revisor.mn.gov/statutes/cite/317A.811",
+      "retrievedAt": "2026-12-19T18:08:35+00:00",
+      "quote": "The list must include the addresses of each person who received assets and show what assets the person received.",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_agnotice.html",
+      "sha256": "578e745dadc9c272bb034db7fb5ead590509c44deeb1f93e0c0643de731da1be",
+      "httpStatus": 200
+    },
+    {
+      "id": "limits",
+      "agency": "Minnesota Office of the Revisor of Statutes",
+      "title": "Minnesota Statutes 317A.723 · Notice of intent and winding up",
+      "url": "https://www.revisor.mn.gov/statutes/cite/317A.723",
+      "retrievedAt": "2026-12-19T18:08:35+00:00",
+      "quote": "except to the extent necessary for the winding up of the corporation",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npintent.html",
+      "sha256": "0716d2e19f018dde747e8c30c6cc9d9c94def2187b886d643d4042c5ed00b9eb",
+      "httpStatus": 200
+    },
+    {
+      "id": "wait_end",
+      "agency": "Minnesota Office of the Revisor of Statutes",
+      "title": "Minnesota Statutes 317A.733 · Articles of dissolution",
+      "url": "https://www.revisor.mn.gov/statutes/cite/317A.733",
+      "retrievedAt": "2026-12-19T18:08:35+00:00",
+      "quote": "the waiting period has expired or has been waived by the attorney general",
+      "coversFields": [
+        "entities.nonprofit.steps.2",
+        "entities.nonprofit.fieldTraps.0"
+      ],
+      "snapshot": "state_npfile.html",
+      "sha256": "bba2be176054261b1d45069f998a3db9310ab9833593bb94e5f8f006aa2b5eba",
+      "httpStatus": 200
+    },
+    {
+      "id": "creditor_choice",
+      "agency": "Minnesota Secretary of State",
+      "title": "nonprofit – Articles of Dissolution",
+      "url": "https://www.sos.mn.gov/media/5418/npdissolutiondirectorsnamed.pdf",
+      "retrievedAt": "2026-12-19T14:18:39+00:00",
+      "quote": "for nonprofit corporations that have NOT given notice to creditors and claimants.",
+      "coversFields": [
+        "entities.nonprofit.steps.3"
+      ],
+      "snapshot": "state_f5.pdf",
+      "sha256": "53eece331ca77cc9bd85c16928d85b2d7a9f2d3e6d6542aa50b2c10d07a9f257",
+      "httpStatus": 200
     }
   ],
   "agency": "Minnesota Secretary of State",
@@ -462,16 +619,28 @@
         "vote",
         "wait",
         "f4",
-        "portal"
+        "portal",
+        "intent_certification",
+        "charitable_assets",
+        "exemption",
+        "coverage",
+        "ag_hold",
+        "ag_extension",
+        "waiver",
+        "ag_recipients",
+        "limits",
+        "wait_end",
+        "creditor_choice"
       ],
       "steps": [
         "With a board in place, obtain a majority of directors and approval by voting members if any.",
-        "File Intent to Dissolve. Check the Attorney General notice requirement and wait for any applicable period or waiver.",
-        "Complete winding up, select the creditor notice route and file Articles of Dissolution online or by mail."
+        "Check section 317A.811, which covers corporations holding charitable assets, 501(c)(3) organizations and qualifying nonprofit health coverage entities. If it applies, give the attorney general written notice before certifying item 4 on the Intent to Dissolve. File the Intent with the Secretary of State and begin winding up.",
+        "If notice applies, wait 45 days from written notice before transferring assets or filing the Articles of Dissolution. The attorney general can waive all or part of the wait or extend it once in writing by 30 days.",
+        "Meet the separate requirements for the creditor notice option you choose. Complete winding up and file the Articles online or by mail."
       ],
-      "notes": "This route assumes the first board was named. Verify the Attorney General certification before filing.",
+      "notes": "This route assumes the first board was named. If notice applies, once all or substantially all assets have been transferred the board must report each recipient’s name, address and assets received to the attorney general.",
       "fieldTraps": [
-        "This route assumes the first board was named. Verify the Attorney General certification before filing."
+        "Item 4 of the Intent confirms that any required notice was already given. The waiting period applies to transferring assets and filing final Articles."
       ],
       "taxGate": {
         "type": "none",
@@ -623,12 +792,13 @@
     "corp_feeBasis": "Tarifa por documento por correo. También se requiere Intent to Dissolve y se cobra por separado.",
     "nonprofit_steps": [
       "Con junta constituida, obtén la mayoría de los directores y la aprobación de los miembros votantes si los hay.",
-      "Presenta Intent to Dissolve. Comprueba el aviso al Attorney General y espera el plazo que corresponda o su dispensa.",
-      "Completa la liquidación, selecciona la vía de aviso a acreedores y presenta Articles of Dissolution en línea o por correo."
+      "Revisa la sección 317A.811, que abarca sociedades con bienes destinados a fines benéficos, entidades 501(c)(3) y determinadas entidades sin fines de lucro de cobertura médica. Si corresponde, avisa por escrito a la Fiscalía General antes de certificar el punto 4 del aviso de intención de disolver (Intent to Dissolve). Presenta el aviso ante la Secretaría de Estado e inicia la liquidación.",
+      "Si corresponde el aviso, espera 45 días desde la notificación escrita antes de transferir bienes o presentar los artículos de disolución (Articles of Dissolution). La Fiscalía General puede dispensar todo o parte del plazo o ampliarlo una sola vez por escrito por 30 días.",
+      "Cumple los requisitos específicos de la opción de aviso a acreedores que elijas. Concluye la liquidación y presenta los artículos en línea o por correo postal."
     ],
-    "nonprofit_notes": "Esta vía supone que ya se nombró la primera junta. Verifica la certificación sobre el Attorney General antes de presentar el documento.",
+    "nonprofit_notes": "Esta vía supone que ya se nombró a la primera junta. Si corresponde el aviso, una vez transferidos todos o casi todos los bienes, la junta debe comunicar a la Fiscalía General el nombre y la dirección de cada destinatario y los bienes que recibió.",
     "nonprofit_fieldTraps": [
-      "Esta vía supone que ya se nombró la primera junta. Verifica la certificación sobre el Attorney General antes de presentar el documento."
+      "El punto 4 del aviso de intención confirma que ya se dio la notificación exigida. El plazo de espera se aplica a la transferencia de bienes y a la presentación de los artículos finales."
     ],
     "nonprofit_feeBasis": "Tarifa por documento por correo. También se requiere Intent to Dissolve y se cobra por separado.",
     "foreignEntity_steps": [
@@ -673,7 +843,7 @@
   },
   "provenance": {
     "oldestFactDate": "2026-12-19",
-    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "lastVerified": "2026-12-19T18:20:10+00:00",
     "waveId": "wave2",
     "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }

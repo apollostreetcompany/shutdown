@@ -38,9 +38,16 @@
       "title": "Business Services",
       "url": "https://www.sos.nm.gov/business-services/",
       "retrievedAt": "2026-12-19T14:29:05+00:00",
-      "quote": "Once logged in, all forms can be located on the left hand side under the tab labeled",
+      "quote": "under the tab labeled &#8220;Forms&#8221;.",
       "coversFields": [
-        "onlinePortal"
+        "onlinePortal",
+        "entities.corporation.steps.4",
+        "entities.nonprofit.steps.4",
+        "entities.foreignEntity.steps.4",
+        "entities.llc.portalInstruction",
+        "entities.corporation.portalInstruction",
+        "entities.nonprofit.portalInstruction",
+        "entities.foreignEntity.portalInstruction"
       ],
       "snapshot": "state_sos.html",
       "sha256": "017422da08f81b1a3acd0acea0a3a803eb1113977ef5670220f160f4954b9606",
@@ -385,6 +392,249 @@
       "snapshot": "state_advisor.html",
       "sha256": "c02ce82b8b47431fdee9e29c0cde2cee72998398ff3021d6e4b9268cada8cfa4",
       "httpStatus": 200
+    },
+    {
+      "id": "clearance",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "secretary of state shall not issue any certificate of\ndissolution to any taxpayer",
+      "coversFields": [
+        "tax.notes",
+        "entities.corporation.steps.3",
+        "entities.nonprofit.steps.3",
+        "entities.foreignEntity.steps.3",
+        "entities.corporation.taxGate.unverifiedReason",
+        "entities.nonprofit.taxGate.unverifiedReason",
+        "entities.foreignEntity.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "withdrawal",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "or allow any corporate taxpayer to\nwithdraw from the state until",
+      "coversFields": [
+        "tax.notes",
+        "entities.corporation.steps.3",
+        "entities.nonprofit.steps.3",
+        "entities.foreignEntity.steps.3",
+        "entities.corporation.taxGate.unverifiedReason",
+        "entities.nonprofit.taxGate.unverifiedReason",
+        "entities.foreignEntity.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "file_clearance",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "the taxpayer files with the secretary of state\n\na certificate signed by the secretary of taxation and revenue",
+      "coversFields": [
+        "tax.notes",
+        "entities.corporation.steps.3",
+        "entities.nonprofit.steps.3",
+        "entities.foreignEntity.steps.3",
+        "entities.corporation.taxGate.unverifiedReason",
+        "entities.nonprofit.taxGate.unverifiedReason",
+        "entities.foreignEntity.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "statement",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "has not engaged in business after the date above specified.",
+      "coversFields": [
+        "tax.notes",
+        "entities.corporation.steps.3",
+        "entities.nonprofit.steps.3",
+        "entities.foreignEntity.steps.3",
+        "entities.corporation.taxGate.unverifiedReason",
+        "entities.nonprofit.taxGate.unverifiedReason",
+        "entities.foreignEntity.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "signer",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "a statement verified by a responsible\nofficial of the corporation",
+      "coversFields": [
+        "tax.notes",
+        "entities.corporation.steps.3",
+        "entities.nonprofit.steps.3",
+        "entities.foreignEntity.steps.3",
+        "entities.corporation.taxGate.unverifiedReason",
+        "entities.nonprofit.taxGate.unverifiedReason",
+        "entities.foreignEntity.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "security",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "satisfactory security for payment of the taxes",
+      "coversFields": [
+        "tax.notes"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "successor",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "binding agreement by provision of which the successor assumes\nfull liability",
+      "coversFields": [
+        "tax.notes"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "enacted_clearance",
+      "agency": "New Mexico Legislature",
+      "title": "Chapter 75 · Enactment of 2013 HB 46",
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legno=46&legtype=B&year=13",
+      "retrievedAt": "2026-12-19T18:03:54+00:00",
+      "quote": "Signed by Governor - Chapter 75",
+      "coversFields": [
+        "tax.notes"
+      ],
+      "snapshot": "state_chapter75.html",
+      "sha256": "0a5be2d09ca9f5ada10c59dc5e075cfef0bc92ed13494643757d4c8687b11424",
+      "httpStatus": 200
+    },
+    {
+      "id": "lead",
+      "agency": "New Mexico Taxation and Revenue Department",
+      "title": "ACD-31096 Tax Clearance Request",
+      "url": "https://www.tax.newmexico.gov/wp-content/uploads/2022/11/acd-31096.pdf",
+      "retrievedAt": "2026-12-19T14:31:51+00:00",
+      "quote": "Please allow at least 45 days",
+      "coversFields": [
+        "entities.corporation.steps.2",
+        "entities.nonprofit.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_cert.pdf",
+      "sha256": "65f836adac90f934365543a665a4c159874bb63adbdef5e8c3eadb23075196d0",
+      "httpStatus": 200
+    },
+    {
+      "id": "domestic_contributions",
+      "agency": "New Mexico Legislature",
+      "title": "Business Corporation Act 53-16-12 and 53-17-16 · Final acceptance",
+      "url": "https://www.nmlegis.gov/sessions/03%20Regular/FinalVersions/SB0379.pdf",
+      "retrievedAt": "2026-12-19T18:03:54+00:00",
+      "quote": "corporation has complied with the Tax Administration Act and has paid all contributions",
+      "coversFields": [
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_exit2003.pdf",
+      "sha256": "be728ee85cc7958e6f8252b876d07cf629649f0a0e123990042ab2fb492d9d4c",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_contributions",
+      "agency": "New Mexico Legislature",
+      "title": "Business Corporation Act 53-16-12 and 53-17-16 · Final acceptance",
+      "url": "https://www.nmlegis.gov/sessions/03%20Regular/FinalVersions/SB0379.pdf",
+      "retrievedAt": "2026-12-19T18:03:54+00:00",
+      "quote": "and has paid all contributions required by the Unemployment Compensation Law",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_exit2003.pdf",
+      "sha256": "be728ee85cc7958e6f8252b876d07cf629649f0a0e123990042ab2fb492d9d4c",
+      "httpStatus": 200
+    },
+    {
+      "id": "enacted_exit",
+      "agency": "New Mexico Legislature",
+      "title": "Chapter 318 · Enactment of 2003 SB 379",
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legno=379&legtype=B&year=03",
+      "retrievedAt": "2026-12-19T18:03:58+00:00",
+      "quote": "Signed by Governor - Chapter 318",
+      "coversFields": [
+        "entities.corporation.notes",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_chapter318.html",
+      "sha256": "7e20232982c9f59e563fc972717949b6e46212b6fa2dfe85df2c1d4580b4a6ac",
+      "httpStatus": 200
+    },
+    {
+      "id": "compliance",
+      "agency": "New Mexico Department of Workforce Solutions",
+      "title": "Tax Clearance Request · Corporate dissolution or withdrawal",
+      "url": "https://www.dws.nm.gov/Portals/0/DM/UI/NM_Tax_Clearance_Request.pdf",
+      "retrievedAt": "2026-12-19T18:03:58+00:00",
+      "quote": "file missing reports, and request suspension before a Notice of Compliance can be requested.",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_dwsnotice.pdf",
+      "sha256": "4a86280092796539e95816e21daed048ecd338883ca23d69de051a7061009e07",
+      "httpStatus": 200
+    },
+    {
+      "id": "suspend",
+      "agency": "New Mexico Department of Workforce Solutions",
+      "title": "Tax Clearance Request · Corporate dissolution or withdrawal",
+      "url": "https://www.dws.nm.gov/Portals/0/DM/UI/NM_Tax_Clearance_Request.pdf",
+      "retrievedAt": "2026-12-19T18:03:58+00:00",
+      "quote": "straight delinquency (missing wage reports), and account must be suspended",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_dwsnotice.pdf",
+      "sha256": "4a86280092796539e95816e21daed048ecd338883ca23d69de051a7061009e07",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporate_return",
+      "agency": "New Mexico Taxation and Revenue Department",
+      "title": "Register or close a corporation",
+      "url": "https://www.tax.newmexico.gov/businesses/register-close-your-corporation/",
+      "retrievedAt": "2026-12-19T18:03:50+00:00",
+      "quote": "file a final corporate income tax return with Taxation and Revenue when your annual income tax return is due",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_trdclose.html",
+      "sha256": "9b0eb816a07b0a6b34983764b03fc33fc45eade87e9b3d4eeeb6075ac97ee4b1",
+      "httpStatus": 200
     }
   ],
   "agency": "New Mexico Secretary of State",
@@ -437,7 +687,7 @@
         "authority"
       ],
       "portalUrl": "https://www.sos.nm.gov/business-services/",
-      "portalInstruction": "Once logged in, all forms can be located on the left hand side"
+      "portalInstruction": "Forms"
     },
     "corporation": {
       "formNumber": null,
@@ -453,17 +703,18 @@
         "agency": "New Mexico Taxation and Revenue Department",
         "form": null,
         "typicalWait": null,
-        "unverifiedReason": "TRD requires a corporate certificate request but does not specify whether the certificate must issue before filing."
+        "unverifiedReason": "The corporate taxpayer must satisfy the statutory condition for final approval. The reviewed sources do not fix the upload deadline for the first online submission."
       },
       "onlineFiling": true,
       "onlineFilingUrl": "https://enterprise.sos.nm.gov/",
       "steps": [
         "For the unanimous consent route, obtain written consent from every shareholder and file the statement of intent first.",
         "Provide for debts, distribute remaining assets and have an officer sign articles stating the intent filing date. State in the articles that no suits are pending or that adequate provision covers any resulting judgment, order or decree.",
-        "Use ACD-31096 to request the Corporate Certificate of No Tax Due. Confirm timing with the filing office.",
+        "Request the Corporate Certificate of No Tax Due on ACD-31096. For an ordinary corporate exit, allow at least 45 days for processing.",
+        "Before filing online, ask the Secretary of State when to upload the certificate. For the ordinary corporate taxpayer route, file the signed certificate with the Secretary of State. Include a statement verified by a responsible corporate official that the corporation did no business after the certificate date.",
         "Sign in to the Secretary of State portal and open Forms to file online."
       ],
-      "notes": "The statement of intent costs a separate $50. Confirm with the Secretary of State whether to wait for the tax certificate before filing.",
+      "notes": "The statement of intent costs a separate $50. Final acceptance requires tax compliance and payment of all required unemployment contributions.",
       "fieldTraps": [],
       "sourceIds": [
         "corp",
@@ -476,10 +727,18 @@
         "close",
         "consent",
         "intent",
-        "suits"
+        "suits",
+        "clearance",
+        "withdrawal",
+        "file_clearance",
+        "statement",
+        "signer",
+        "lead",
+        "domestic_contributions",
+        "enacted_exit"
       ],
       "portalUrl": "https://www.sos.nm.gov/business-services/",
-      "portalInstruction": "Once logged in, all forms can be located on the left hand side"
+      "portalInstruction": "Forms"
     },
     "nonprofit": {
       "formNumber": null,
@@ -495,17 +754,18 @@
         "agency": "New Mexico Taxation and Revenue Department",
         "form": null,
         "typicalWait": null,
-        "unverifiedReason": "TRD requires a corporate certificate request but does not specify whether the certificate must issue before filing."
+        "unverifiedReason": "The corporate taxpayer must satisfy the statutory condition for final approval. The reviewed sources do not fix the upload deadline for the first online submission. Confirm that the nonprofit is a taxpayer before applying this condition."
       },
       "onlineFiling": true,
       "onlineFilingUrl": "https://enterprise.sos.nm.gov/",
       "steps": [
         "For the written consent route, collect signatures from every voting member. Without voting members, document majority approval by directors in office.",
         "Have two authorized officers execute the nonprofit articles. State in the articles that no suits are pending or that adequate provision covers any resulting judgment, order or decree.",
-        "Use ACD-31096 to request the Corporate Certificate of No Tax Due. Confirm timing with the filing office.",
+        "Confirm the nonprofit’s taxpayer status with the Taxation and Revenue Department. If this requirement applies, request the Corporate Certificate of No Tax Due on ACD-31096. For an ordinary corporate exit, allow at least 45 days for processing.",
+        "Before filing online, ask the Secretary of State when to upload the certificate. For the ordinary corporate taxpayer route, file the signed certificate with the Secretary of State. Include a statement verified by a responsible corporate official that the corporation did no business after the certificate date.",
         "Sign in to the Secretary of State portal and open Forms to file online."
       ],
-      "notes": "Settle or provide for debts and distribute property under nonprofit rules. Confirm with the Secretary of State whether to wait for the tax certificate before filing.",
+      "notes": "Settle debts or set aside enough to pay them. Distribute assets under the nonprofit rules. Confirm whether the taxpayer requirement applies to the organization.",
       "fieldTraps": [],
       "sourceIds": [
         "np",
@@ -517,10 +777,16 @@
         "cert",
         "close",
         "officers",
-        "suits"
+        "suits",
+        "clearance",
+        "withdrawal",
+        "file_clearance",
+        "statement",
+        "signer",
+        "lead"
       ],
       "portalUrl": "https://www.sos.nm.gov/business-services/",
-      "portalInstruction": "Once logged in, all forms can be located on the left hand side"
+      "portalInstruction": "Forms"
     },
     "foreignEntity": {
       "formNumber": null,
@@ -536,17 +802,18 @@
         "agency": "New Mexico Taxation and Revenue Department",
         "form": null,
         "typicalWait": null,
-        "unverifiedReason": "TRD requires a corporate certificate request but does not specify whether the certificate must issue before filing."
+        "unverifiedReason": "The corporate taxpayer must satisfy the statutory condition for final approval. The reviewed sources do not fix the upload deadline for the first online submission."
       },
       "onlineFiling": true,
       "onlineFilingUrl": "https://enterprise.sos.nm.gov/",
       "steps": [
         "Confirm local business has ended and authorize an officer to apply.",
         "Provide share details and a forwarding address for process through the Secretary of State.",
-        "Use ACD-31096 to request the Corporate Certificate of No Tax Due. Confirm timing with the filing office.",
+        "Request the Corporate Certificate of No Tax Due on ACD-31096. For an ordinary corporate exit, allow at least 45 days for processing.",
+        "Before filing online, ask the Secretary of State when to upload the certificate. For the ordinary corporate taxpayer route, file the signed certificate with the Secretary of State. Include a statement verified by a responsible corporate official that the corporation did no business after the certificate date.",
         "Sign in to the Secretary of State portal and open Forms to file online."
       ],
-      "notes": "Foreign business corporation only. Withdrawal leaves the home corporation intact. Confirm with the Secretary of State whether to wait for the tax certificate before filing.",
+      "notes": "This withdrawal ends only the foreign business corporation’s New Mexico authority. Final acceptance requires tax compliance and payment of all required unemployment contributions.",
       "fieldTraps": [],
       "sourceIds": [
         "foreign",
@@ -556,17 +823,25 @@
         "sos",
         "current",
         "cert",
-        "close"
+        "close",
+        "clearance",
+        "withdrawal",
+        "file_clearance",
+        "statement",
+        "signer",
+        "lead",
+        "foreign_contributions",
+        "enacted_exit"
       ],
       "portalUrl": "https://www.sos.nm.gov/business-services/",
-      "portalInstruction": "Once logged in, all forms can be located on the left hand side"
+      "portalInstruction": "Forms"
     }
   },
   "tax": {
     "taxAgency": "New Mexico Taxation and Revenue Department",
     "taxAgencyUrl": "https://www.tax.newmexico.gov/businesses/close-my-business/",
     "taxAgencyPhone": null,
-    "notes": "Corporations must request the Corporate Certificate of No Tax Due. ACD-31096 is the request. Confirm whether the certificate must issue before filing. Keep all tax filings current.",
+    "notes": "Corporate taxpayers need clearance before the Secretary of State can complete dissolution or withdrawal. ACD-31096 requests the certificate. In the ordinary case, file the signed certificate and verified statement of no later business. Alternatives require the tax department to certify a binding assumption of all tax liability by an acceptable successor or satisfactory security. Confirm when to upload documents for the first online submission.",
     "clearanceRequired": null,
     "finalReturnRequired": null
   },
@@ -590,14 +865,17 @@
     "localPermitsAndDBA": null
   },
   "taxAccounts": {
-    "incomeFranchise": "Bring returns current through the closing date and close accounts in TAP.",
+    "incomeFranchise": "Bring returns current through closure and close accounts in TAP. File any required final corporate income tax return when the annual return is due.",
     "salesTax": "Report gross receipts through closure even for zero periods.",
     "payrollWithholding": "Check withholding periods under the business tax ID before closing the account.",
-    "unemploymentSUTA": "Continue quarterly wage reports even without employees unless the account is suspended.",
+    "unemploymentSUTA": "Continue quarterly wage reports until the account is suspended. A corporate employer seeking a Notice of Compliance must pay amounts due, file missing wage reports and suspend the account before submitting the Department of Workforce Solutions Tax Clearance Request.",
     "sourceIds": [
       "current",
       "gross",
-      "uc"
+      "uc",
+      "compliance",
+      "suspend",
+      "corporate_return"
     ]
   },
   "stateTraps": [
@@ -630,28 +908,31 @@
     "corp_steps": [
       "Para la vía unánime, obtén consentimiento escrito de todos los accionistas y presenta primero la declaración de intención.",
       "Cubre las deudas, distribuye los bienes restantes y pide a un directivo que firme los artículos con la fecha de presentación de la intención. Declara en los artículos que no hay demandas pendientes o que hay fondos suficientes para cumplir cualquier sentencia, orden o decreto resultante.",
-      "Solicita el Corporate Certificate of No Tax Due con ACD-31096. Confirma los plazos con la oficina de registro.",
-      "Inicia sesión en el portal de la Secretaría de Estado y abre Forms para presentar en línea."
+      "Solicita el certificado de ausencia de deuda fiscal (Corporate Certificate of No Tax Due) con el ACD-31096. En un cierre ordinario, calcula al menos 45 días para el trámite.",
+      "Antes de iniciar la solicitud en línea, pregunta a la Secretaría de Estado cuándo adjuntar el certificado. En la vía ordinaria para sociedades contribuyentes, presenta el certificado firmado ante la Secretaría de Estado. Incluye una declaración verificada por un responsable de la sociedad que confirme que no hubo actividad comercial después de la fecha del certificado.",
+      "Entra en el portal de la Secretaría de Estado y abre Forms para presentar la solicitud."
     ],
-    "corp_notes": "La declaración de intención cuesta otros $50. Confirma con la Secretaría de Estado si debes esperar el certificado fiscal antes de presentar.",
+    "corp_notes": "La declaración de intención cuesta otros $50. La aceptación final exige cumplir las obligaciones fiscales y pagar las contribuciones de desempleo que correspondan.",
     "corp_fieldTraps": [],
     "corp_feeBasis": "Solo artículos de sociedad comercial, sin la declaración de intención",
     "nonprofit_steps": [
       "Por la vía escrita, reúne firmas de todos los miembros con voto. Sin miembros con voto, documenta la aprobación mayoritaria de los directores en funciones.",
       "Dos directivos autorizados deben firmar los artículos sin fines de lucro. Declara en los artículos que no hay demandas pendientes o que hay fondos suficientes para cumplir cualquier sentencia, orden o decreto resultante.",
-      "Solicita el Corporate Certificate of No Tax Due con ACD-31096. Confirma los plazos con la oficina de registro.",
-      "Inicia sesión en el portal de la Secretaría de Estado y abre Forms para presentar en línea."
+      "Confirma con el Departamento de Impuestos e Ingresos si la entidad es contribuyente. Si se aplica este requisito, solicita el certificado de ausencia de deuda fiscal (Corporate Certificate of No Tax Due) con el ACD-31096. En un cierre ordinario, calcula al menos 45 días para el trámite.",
+      "Antes de iniciar la solicitud en línea, pregunta a la Secretaría de Estado cuándo adjuntar el certificado. En la vía ordinaria para sociedades contribuyentes, presenta el certificado firmado ante la Secretaría de Estado. Incluye una declaración verificada por un responsable de la sociedad que confirme que no hubo actividad comercial después de la fecha del certificado.",
+      "Entra en el portal de la Secretaría de Estado y abre Forms para presentar la solicitud."
     ],
-    "nonprofit_notes": "Cubre o reserva fondos para deudas y distribuye los bienes según las normas sin fines de lucro. Confirma con la Secretaría de Estado si debes esperar el certificado fiscal antes de presentar.",
+    "nonprofit_notes": "Paga las deudas o reserva fondos suficientes para cubrirlas. Distribuye los bienes según las normas de las entidades sin fines de lucro. Confirma si el requisito para contribuyentes se aplica a la entidad.",
     "nonprofit_fieldTraps": [],
     "nonprofit_feeBasis": "Solo artículos sin fines de lucro",
     "foreignEntity_steps": [
       "Confirma el cese local y autoriza a un directivo a solicitar el retiro.",
       "Indica los datos de las acciones y una dirección para notificaciones por medio de la Secretaría de Estado.",
-      "Solicita el Corporate Certificate of No Tax Due con ACD-31096. Confirma los plazos con la oficina de registro.",
-      "Inicia sesión en el portal de la Secretaría de Estado y abre Forms para presentar en línea."
+      "Solicita el certificado de ausencia de deuda fiscal (Corporate Certificate of No Tax Due) con el ACD-31096. En un cierre ordinario, calcula al menos 45 días para el trámite.",
+      "Antes de iniciar la solicitud en línea, pregunta a la Secretaría de Estado cuándo adjuntar el certificado. En la vía ordinaria para sociedades contribuyentes, presenta el certificado firmado ante la Secretaría de Estado. Incluye una declaración verificada por un responsable de la sociedad que confirme que no hubo actividad comercial después de la fecha del certificado.",
+      "Entra en el portal de la Secretaría de Estado y abre Forms para presentar la solicitud."
     ],
-    "foreignEntity_notes": "Solo para sociedades comerciales extranjeras. El retiro conserva la sociedad de origen. Confirma con la Secretaría de Estado si debes esperar el certificado fiscal antes de presentar.",
+    "foreignEntity_notes": "Este retiro solo pone fin a la autorización de la sociedad extranjera en Nuevo México. La aceptación final exige cumplir las obligaciones fiscales y pagar las contribuciones de desempleo que correspondan.",
     "foreignEntity_fieldTraps": [],
     "foreignEntity_feeBasis": "Solicitud y certificado de sociedad comercial extranjera",
     "publicationRequired": null,
@@ -665,16 +946,19 @@
     "warnAct": null,
     "registeredAgentCutoff": null,
     "localPermitsAndDBA": null,
-    "tax_notes": "Las sociedades deben solicitar el Corporate Certificate of No Tax Due. ACD-31096 es la solicitud. Confirma si el certificado debe emitirse antes de presentar. Mantén las declaraciones al día.",
+    "tax_notes": "Las sociedades contribuyentes necesitan autorización fiscal antes de que la Secretaría de Estado pueda completar la disolución o el retiro. Usa el ACD-31096 para solicitar el certificado. En la vía ordinaria, presenta el certificado firmado y la declaración verificada de que no hubo actividad posterior. Las alternativas exigen que la autoridad fiscal certifique que un sucesor aceptable asumió toda la deuda fiscal mediante un acuerdo vinculante o que se aportó una garantía suficiente. Confirma cuándo adjuntar los documentos en el primer trámite en línea.",
     "taxAccounts": {
-      "incomeFranchise": "Actualiza las declaraciones hasta el cierre y cierra las cuentas en TAP.",
+      "incomeFranchise": "Pon al día las declaraciones hasta el cierre y cierra las cuentas en TAP. Si corresponde una declaración final del impuesto sobre la renta de sociedades, preséntala cuando venza la declaración anual.",
       "salesTax": "Declara ingresos brutos hasta el cierre incluso en períodos en cero.",
       "payrollWithholding": "Verifica los períodos de retención bajo el identificador fiscal antes de cerrar la cuenta.",
-      "unemploymentSUTA": "Sigue presentando informes salariales trimestrales incluso sin empleados salvo suspensión de la cuenta.",
+      "unemploymentSUTA": "Sigue presentando informes salariales trimestrales hasta que se suspenda la cuenta. Para obtener un aviso de cumplimiento, la sociedad empleadora debe pagar los saldos pendientes, presentar los informes salariales faltantes y suspender la cuenta antes de enviar la solicitud de autorización fiscal (Tax Clearance Request) al Departamento de Soluciones Laborales.",
       "sourceIds": [
         "current",
         "gross",
-        "uc"
+        "uc",
+        "compliance",
+        "suspend",
+        "corporate_return"
       ]
     },
     "stateTraps": [
@@ -694,7 +978,7 @@
   },
   "provenance": {
     "oldestFactDate": "2026-12-19",
-    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "lastVerified": "2026-12-19T18:52:27+00:00",
     "waveId": "wave3",
     "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }

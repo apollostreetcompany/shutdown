@@ -73,13 +73,19 @@ export default function StateComparisonTable({ states }: Props) {
               <tr>
                 <td className="px-4 py-3 font-medium text-slate-600">LLC Dissolution Fee</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center">{money(s.entities?.llc?.fee)}</td>
+                  <td key={s.code} className="px-4 py-3 text-center">
+                    {money(s.entities.llc.fee)}
+                    {s.entities.llc.basis && <small className="mt-1 block text-slate-600">{s.entities.llc.basis}</small>}
+                  </td>
                 ))}
               </tr>
               <tr>
                 <td className="px-4 py-3 font-medium text-slate-600">Corp Dissolution Fee</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center">{money(s.entities?.corporation?.fee)}</td>
+                  <td key={s.code} className="px-4 py-3 text-center">
+                    {money(s.entities.corporation.fee)}
+                    {s.entities.corporation.basis && <small className="mt-1 block text-slate-600">{s.entities.corporation.basis}</small>}
+                  </td>
                 ))}
               </tr>
               <tr>

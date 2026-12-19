@@ -40,7 +40,11 @@
       "retrievedAt": "2026-12-19T14:31:36+00:00",
       "quote": "Customer Order Form</a> with your filing",
       "coversFields": [
-        "filingChannel"
+        "filingChannel",
+        "entities.llc.steps.2",
+        "entities.corporation.steps.2",
+        "entities.nonprofit.steps.2",
+        "entities.foreignEntity.steps.2"
       ],
       "snapshot": "state_allforms.html",
       "sha256": "3749ce35d76da0f15dc9c6668d2c2947d54342ca664cf465c528c5b9fd86baca",
@@ -82,7 +86,11 @@
       "retrievedAt": "2026-12-19T14:31:36+00:00",
       "quote": "via the online portal, ORION",
       "coversFields": [
-        "filingChannel"
+        "filingChannel",
+        "entities.llc.steps.2",
+        "entities.corporation.steps.2",
+        "entities.nonprofit.steps.2",
+        "entities.foreignEntity.steps.2"
       ],
       "snapshot": "state_allforms.html",
       "sha256": "3749ce35d76da0f15dc9c6668d2c2947d54342ca664cf465c528c5b9fd86baca",
@@ -91,12 +99,15 @@
     {
       "id": "changes-link",
       "agency": "Nevada Secretary of State",
-      "title": "ORION launch",
+      "title": "Project ORION · Business portal link",
       "url": "https://www.nvsos.gov/businesses/project-orion",
       "retrievedAt": "2026-12-19T14:30:43+00:00",
       "quote": "ORION Business Portal",
       "coversFields": [
-        "onlinePortal"
+        "entities.llc.steps.2",
+        "entities.corporation.steps.2",
+        "entities.nonprofit.steps.2",
+        "entities.foreignEntity.steps.2"
       ],
       "snapshot": "state_changes.html",
       "sha256": "9983d0d91a5851a67a94570a35dffc51d4fa12a66a0cc09927adba22b773f9ef",
@@ -419,6 +430,113 @@
       "snapshot": "state_allforms.html",
       "sha256": "3749ce35d76da0f15dc9c6668d2c2947d54342ca664cf465c528c5b9fd86baca",
       "httpStatus": 200
+    },
+    {
+      "id": "llc_speed0",
+      "agency": "Nevada Secretary of State",
+      "title": "Customer order instructions",
+      "url": "https://www.nvsos.gov/home/showpublisheddocument/6541/638544719974270000",
+      "retrievedAt": "2026-12-19T14:30:43+00:00",
+      "quote": "24-Hour Expedite fee for above filings                                                                                               $125.00",
+      "coversFields": [
+        "expedite.0.fee",
+        "expedite.0.tier",
+        "expedite.0.turnaround",
+        "timeline.expeditedAvailable"
+      ],
+      "snapshot": "state_feesheet.pdf",
+      "sha256": "a28a31967267d37e27e156a13070d81db201900aaae20eed47f0b239c8ca3b30",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_speed1",
+      "agency": "Nevada Secretary of State",
+      "title": "Customer order instructions",
+      "url": "https://www.nvsos.gov/home/showpublisheddocument/6541/638544719974270000",
+      "retrievedAt": "2026-12-19T14:30:43+00:00",
+      "quote": "2-Hour Expedite is available on all of the above filings at the fee of $500.00 per item.",
+      "coversFields": [
+        "expedite.1.fee",
+        "expedite.1.tier",
+        "expedite.1.turnaround",
+        "timeline.expeditedAvailable"
+      ],
+      "snapshot": "state_feesheet.pdf",
+      "sha256": "a28a31967267d37e27e156a13070d81db201900aaae20eed47f0b239c8ca3b30",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_speed2",
+      "agency": "Nevada Secretary of State",
+      "title": "Customer order instructions",
+      "url": "https://www.nvsos.gov/home/showpublisheddocument/6541/638544719974270000",
+      "retrievedAt": "2026-12-19T14:30:43+00:00",
+      "quote": "1-Hour Expedite is available on all of the above filings at the fee of $1000.00 per item.",
+      "coversFields": [
+        "expedite.2.fee",
+        "expedite.2.tier",
+        "expedite.2.turnaround",
+        "timeline.expeditedAvailable"
+      ],
+      "snapshot": "state_feesheet.pdf",
+      "sha256": "a28a31967267d37e27e156a13070d81db201900aaae20eed47f0b239c8ca3b30",
+      "httpStatus": 200
+    },
+    {
+      "id": "clock",
+      "agency": "Nevada Secretary of State",
+      "title": "Customer order instructions",
+      "url": "https://www.nvsos.gov/home/showpublisheddocument/6541/638544719974270000",
+      "retrievedAt": "2026-12-19T14:30:43+00:00",
+      "quote": "Expedite period begins when filing or service request is received in this office in fileable form.",
+      "coversFields": [
+        "entities.llc.steps.2"
+      ],
+      "snapshot": "state_feesheet.pdf",
+      "sha256": "a28a31967267d37e27e156a13070d81db201900aaae20eed47f0b239c8ca3b30",
+      "httpStatus": 200
+    },
+    {
+      "id": "order_type",
+      "agency": "Nevada Secretary of State",
+      "title": "Customer order forms for regular and expedited service",
+      "url": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/customer-order-forms",
+      "retrievedAt": "2026-12-19T18:28:31+00:00",
+      "quote": "Customer Order Instructions - 1 &amp; 2 Hour Expedite",
+      "coversFields": [
+        "entities.llc.steps.2"
+      ],
+      "snapshot": "state_orderforms.html",
+      "sha256": "4014f0cb75706fc425fd86d4b7d8354924c57d15cc9260015f480c12880e3d72",
+      "httpStatus": 200
+    },
+    {
+      "id": "unused",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 78",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-078.html",
+      "retrievedAt": "2026-12-19T14:30:39+00:00",
+      "quote": "stating that no part of the capital has been paid and the\r\nbusiness has not begun",
+      "coversFields": [
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_profact.html",
+      "sha256": "b3d130dcb968cc886c8e4cbb742929cbdfd4ed0d7f89e1432dbdad95f4ccff08",
+      "httpStatus": 200
+    },
+    {
+      "id": "early_signer",
+      "agency": "Nevada Legislature",
+      "title": "NRS Chapter 78",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-078.html",
+      "retrievedAt": "2026-12-19T14:30:39+00:00",
+      "quote": "a certificate, signed by a majority of the\r\nincorporators or of the board of directors named",
+      "coversFields": [
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_profact.html",
+      "sha256": "b3d130dcb968cc886c8e4cbb742929cbdfd4ed0d7f89e1432dbdad95f4ccff08",
+      "httpStatus": 200
     }
   ],
   "agency": "Nevada Secretary of State",
@@ -427,7 +545,7 @@
   "email": null,
   "website": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
   "phone": "775-684-5708",
-  "onlinePortal": "https://www.nvsos.gov/businesses/project-orion",
+  "onlinePortal": null,
   "officialHosts": [
     "tax.nv.gov",
     "www.leg.state.nv.us",
@@ -463,12 +581,15 @@
         "allforms-mail",
         "allforms-online",
         "changes",
-        "feesheet"
+        "feesheet",
+        "clock",
+        "order_type",
+        "changes-link"
       ],
       "steps": [
         "Unless the articles or operating agreement provide otherwise, obtain the affirmative vote or written agreement of all members.",
         "Give the name, approval and effective date and time. Have a manager sign if manager-managed, otherwise a member. Submit the dissolution filing.",
-        "Check ORION for availability. For paper filing, include the Customer Order Form and payment."
+        "On the Project ORION page, use the ORION Business Portal link to check availability. For paper filing, select the matching document under All Business Forms and include the Customer Order Form and payment. Choose the order form for the requested speed. Expedited time starts on receipt of a filing the office can accept."
       ],
       "portalUrl": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
       "portalInstruction": "Certificate of Dissolution/Cancellation Limited-Liability Company"
@@ -490,7 +611,7 @@
       },
       "onlineFiling": false,
       "onlineFilingUrl": null,
-      "notes": "With written consent, give written notice to shareholders whose consent was not solicited within 10 days after dissolution takes effect.",
+      "notes": "These steps cover an operating corporation. If shareholders approve by written consent, send written notice within 10 days after dissolution takes effect to those whose consent was not solicited. If no capital was paid and business never began, use a certificate stating both facts, signed by a majority of the incorporators or of the directors named in the articles.",
       "fieldTraps": [],
       "sourceIds": [
         "profact",
@@ -501,12 +622,15 @@
         "allforms-mail",
         "allforms-online",
         "changes",
-        "feesheet"
+        "feesheet",
+        "unused",
+        "early_signer",
+        "changes-link"
       ],
       "steps": [
         "Adopt a board resolution. If stock was issued, recommend dissolution to shareholders and obtain approval. For a meeting, notify all shareholders, including nonvoters.",
         "Have an officer sign and file the name, approvals, names and addresses of directors and principal officers, and effective date and time.",
-        "Check ORION for availability. For paper filing, include the Customer Order Form and payment."
+        "On the Project ORION page, use the ORION Business Portal link to check availability. For paper filing, select the matching document under All Business Forms and include the Customer Order Form and payment."
       ],
       "portalUrl": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
       "portalInstruction": "Profit Corporation Certificate of Dissolution"
@@ -538,12 +662,13 @@
         "allforms-mail",
         "allforms-online",
         "changes",
-        "feesheet"
+        "feesheet",
+        "changes-link"
       ],
       "steps": [
         "Pass a board resolution and obtain any required outside approval. If voting members exist, call a duly noticed meeting and secure a majority of all voting power.",
         "File an officer-signed certificate confirming approval with names and addresses of the president, secretary, treasurer or equivalents and all directors.",
-        "Check ORION for availability. For paper filing, include the Customer Order Form and payment."
+        "On the Project ORION page, use the ORION Business Portal link to check availability. For paper filing, select the matching document under All Business Forms and include the Customer Order Form and payment."
       ],
       "portalUrl": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
       "portalInstruction": "Nonprofit Corporation Certificate of Dissolution"
@@ -575,12 +700,13 @@
         "allforms-mail",
         "allforms-online",
         "changes",
-        "feesheet"
+        "feesheet",
+        "changes-link"
       ],
       "steps": [
         "Confirm the Nevada authority is still active.",
         "Authorize withdrawal by board resolution. Have the proper officers sign and file the notice of surrender.",
-        "Check ORION for availability. For paper filing, include the Customer Order Form and payment."
+        "On the Project ORION page, use the ORION Business Portal link to check availability. For paper filing, select the matching document under All Business Forms and include the Customer Order Form and payment."
       ],
       "portalUrl": "https://www.nvsos.gov/businesses/commercial-recordings/forms-fees/all-business-forms",
       "portalInstruction": "Profit Corporation Certificate of Dissolution"
@@ -596,7 +722,7 @@
   },
   "timeline": {
     "standardProcessingDays": "Check current turnaround with the filing office.",
-    "expeditedAvailable": null,
+    "expeditedAvailable": true,
     "expeditedProcessingDays": null,
     "expeditedFee": null
   },
@@ -640,25 +766,63 @@
       "formula": null
     }
   ],
-  "expedite": [],
+  "expedite": [
+    {
+      "tier": "Paper LLC dissolution per filing",
+      "turnaround": "24-hour service",
+      "fee": 125,
+      "sourceId": "llc_speed0"
+    },
+    {
+      "tier": "Paper LLC dissolution per filing",
+      "turnaround": "2-hour service",
+      "fee": 500,
+      "sourceId": "llc_speed1"
+    },
+    {
+      "tier": "Paper LLC dissolution per filing",
+      "turnaround": "1-hour service",
+      "fee": 1000,
+      "sourceId": "llc_speed2"
+    }
+  ],
   "es": {
     "agency": "Nevada Secretary of State",
-    "expedite": [],
+    "expedite": [
+      {
+        "tier": "Disolución de LLC en papel, por trámite",
+        "turnaround": "Servicio de 24 horas",
+        "fee": 125,
+        "sourceId": "llc_speed0"
+      },
+      {
+        "tier": "Disolución de LLC en papel, por trámite",
+        "turnaround": "Servicio de 2 horas",
+        "fee": 500,
+        "sourceId": "llc_speed1"
+      },
+      {
+        "tier": "Disolución de LLC en papel, por trámite",
+        "turnaround": "Servicio de 1 hora",
+        "fee": 1000,
+        "sourceId": "llc_speed2"
+      }
+    ],
     "standardProcessingDays": "Consulta el plazo actual con la oficina de registro.",
     "llc_feeBasis": "Presentación de disolución de LLC local.",
     "llc_notes": "La fecha de vigencia diferida debe quedar dentro de 90 días tras la presentación.",
     "llc_steps": [
       "Salvo disposición distinta del documento constitutivo o acuerdo operativo, obtén el voto afirmativo o acuerdo escrito de todos los socios.",
       "Indica el nombre, la aprobación y la fecha y hora de vigencia. Firma un gerente si gestiona la LLC o, en caso contrario, un socio. Presenta la disolución.",
-      "Consulta la disponibilidad en ORION. Para presentar en papel, incluye Customer Order Form y el pago."
+      "En la página Project ORION, usa el enlace ORION Business Portal para consultar la disponibilidad. Para presentar en papel, elige el documento correspondiente en All Business Forms e incluye el Customer Order Form y el pago. Elige la hoja de pedido según el plazo solicitado. El plazo acelerado empieza cuando la oficina recibe un documento apto para su registro."
     ],
     "llc_fieldTraps": [],
     "corp_feeBasis": "Corporación mercantil local que inició actividades.",
-    "corp_notes": "Si se usa consentimiento escrito, avisa por escrito a los accionistas cuyo consentimiento no se solicitó dentro de 10 días tras la entrada en vigor de la disolución.",
+    "corp_notes": "Estos pasos son para una sociedad que ya inició operaciones. Si los accionistas aprueban por escrito, notifica por escrito a quienes no se les pidió el consentimiento. Hazlo dentro de los 10 días siguientes a la fecha de efecto de la disolución. Si no se pagó capital ni se inició la actividad, usa un certificado que indique ambos hechos, firmado por la mayoría de quienes constituyeron formalmente la sociedad o de los directores nombrados en el acta constitutiva.",
     "corp_steps": [
       "Adopta una resolución de la junta. Si se emitieron acciones, recomienda la disolución a los accionistas y obtén la aprobación. Para una reunión, avisa incluso a quienes no tengan voto.",
       "Un directivo debe firmar y presentar el nombre, las aprobaciones, nombres y direcciones de consejeros y principales directivos, y la fecha y hora de vigencia.",
-      "Consulta la disponibilidad en ORION. Para presentar en papel, incluye Customer Order Form y el pago."
+      "En la página Project ORION, usa el enlace ORION Business Portal para consultar la disponibilidad. Para presentar en papel, elige el documento correspondiente en All Business Forms e incluye el Customer Order Form y el pago."
     ],
     "corp_fieldTraps": [],
     "nonprofit_feeBasis": "Disolución de entidad local sin fines de lucro por documento.",
@@ -666,7 +830,7 @@
     "nonprofit_steps": [
       "Aprueba una resolución de la junta y obtén cualquier aprobación externa exigida. Si hay miembros con voto, convoca una reunión con aviso debido y consigue la mayoría del poder de voto total.",
       "Presenta el certificado firmado por un directivo que confirme la aprobación e incluya nombres y direcciones de presidente, secretario, tesorero o equivalentes y todos los consejeros.",
-      "Consulta la disponibilidad en ORION. Para presentar en papel, incluye Customer Order Form y el pago."
+      "En la página Project ORION, usa el enlace ORION Business Portal para consultar la disponibilidad. Para presentar en papel, elige el documento correspondiente en All Business Forms e incluye el Customer Order Form y el pago."
     ],
     "nonprofit_fieldTraps": [],
     "foreignEntity_feeBasis": "Retiro de corporación mercantil externa.",
@@ -674,7 +838,7 @@
     "foreignEntity_steps": [
       "Confirma que la autorización de Nevada siga vigente.",
       "Autoriza el retiro por resolución de la junta. Los directivos correspondientes deben firmar y presentar el aviso de renuncia.",
-      "Consulta la disponibilidad en ORION. Para presentar en papel, incluye Customer Order Form y el pago."
+      "En la página Project ORION, usa el enlace ORION Business Portal para consultar la disponibilidad. Para presentar en papel, elige el documento correspondiente en All Business Forms e incluye el Customer Order Form y el pago."
     ],
     "foreignEntity_fieldTraps": [],
     "tax_notes": "Usa My Nevada Tax para cerrar las cuentas de ventas, uso y Commerce Tax. El Close Account Form deja abiertos los demás registros.",
@@ -709,7 +873,7 @@
   },
   "provenance": {
     "oldestFactDate": "2026-12-19",
-    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "lastVerified": "2026-12-19T18:39:39+00:00",
     "waveId": "wave2",
     "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }

@@ -25,8 +25,7 @@
       "retrievedAt": "2026-12-19T14:23:38+00:00",
       "quote": "Processing time. Processing times\nare posted on our website each Monday",
       "coversFields": [
-        "timeline.standardProcessingDays",
-        "website"
+        "timeline.standardProcessingDays"
       ],
       "snapshot": "state_li.pdf",
       "sha256": "19fbce5ea25a49649c081b5674a3bf93d88597f5ce276813eba3dcd4252ec2a9",
@@ -58,7 +57,10 @@
         "tax.notes",
         "entities.corporation.taxGate.type",
         "entities.nonprofit.taxGate.type",
-        "stateTraps.0.description"
+        "stateTraps.0.description",
+        "entities.corporation.steps.3",
+        "entities.nonprofit.steps.3",
+        "stateTraps.0.deadline"
       ],
       "snapshot": "state_corp.pdf",
       "sha256": "da39059f1386dd3a77054f54ab69b394eeda587a51bfa4502760194d8890b17b",
@@ -72,7 +74,6 @@
       "retrievedAt": "2026-12-19T14:23:44+00:00",
       "quote": "all taxes imposed by this title have been paid or are secured by bond, deposit or otherwise",
       "coversFields": [
-        "tax.taxAgencyUrl",
         "taxAccounts.incomeFranchise"
       ],
       "snapshot": "state_dor.html",
@@ -88,8 +89,7 @@
       "quote": "Within sixty days after the commission approves the filing, either of the following must occur:",
       "coversFields": [
         "entities.corporation.notes",
-        "entities.nonprofit.notes",
-        "stateTraps.0.deadline"
+        "entities.corporation.steps.3"
       ],
       "snapshot": "state_law.html",
       "sha256": "32894ec41c680d9603c3fe04f128d1c4f17526eb4fe47153a71fcc6fdb98f361",
@@ -103,8 +103,7 @@
       "retrievedAt": "2026-12-19T14:23:44+00:00",
       "quote": "The commission shall input the information regarding the approval into the database",
       "coversFields": [
-        "entities.corporation.notes",
-        "entities.nonprofit.notes"
+        "entities.corporation.notes"
       ],
       "snapshot": "state_law.html",
       "sha256": "32894ec41c680d9603c3fe04f128d1c4f17526eb4fe47153a71fcc6fdb98f361",
@@ -118,9 +117,8 @@
       "retrievedAt": "2026-12-19T14:23:44+00:00",
       "quote": "Within sixty days after the commission approves the filing, either of the following must occur:",
       "coversFields": [
-        "entities.corporation.notes",
         "entities.nonprofit.notes",
-        "stateTraps.0.deadline"
+        "entities.nonprofit.steps.3"
       ],
       "snapshot": "state_np.html",
       "sha256": "2da26e9c079b4f30e0d3321a61f1274cd4c0180c3934f3e6b0ab6986ea97f901",
@@ -134,7 +132,6 @@
       "retrievedAt": "2026-12-19T14:23:44+00:00",
       "quote": "The commission shall input the information regarding the approval into the database",
       "coversFields": [
-        "entities.corporation.notes",
         "entities.nonprofit.notes"
       ],
       "snapshot": "state_np.html",
@@ -355,17 +352,482 @@
       "snapshot": "state_li.pdf",
       "sha256": "19fbce5ea25a49649c081b5674a3bf93d88597f5ce276813eba3dcd4252ec2a9",
       "httpStatus": 200
+    },
+    {
+      "id": "division",
+      "agency": "Arizona Corporation Commission",
+      "title": "Corporations Division · Business Services",
+      "url": "https://www.azcc.gov/corporations",
+      "retrievedAt": "2026-12-19T18:27:32+00:00",
+      "quote": "The Corporations Division provides a multitude of services for Arizona businesses",
+      "coversFields": [
+        "website",
+        "agency",
+        "agencyAbbr"
+      ],
+      "snapshot": "state_accmain.html",
+      "sha256": "db61546af4046fb0aabd297a757dc675aada3e5377551a77b750c753d0cb4cf4",
+      "httpStatus": 200
+    },
+    {
+      "id": "revenue",
+      "agency": "Arizona Department of Revenue",
+      "title": "Tax clearance for dissolution or withdrawal",
+      "url": "https://azdor.gov/business/collections-business/tax-clearance-application-and-certificate-compliance-dissolutionwithdrawal",
+      "retrievedAt": "2026-12-19T18:27:33+00:00",
+      "quote": "Tax Clearance Application Form 10523",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "tax.taxAgency",
+        "entities.corporation.taxGate.agency",
+        "entities.nonprofit.taxGate.agency",
+        "entities.corporation.steps.2",
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_adortax.html",
+      "sha256": "a5d3b7a2ec771914add8caf7b62c5a9ebb23a70367e8e5ae6cbb0a2135905195",
+      "httpStatus": 200
+    },
+    {
+      "id": "application",
+      "agency": "Arizona Department of Revenue",
+      "title": "Form 10523 · Application for a Certificate of Compliance",
+      "url": "https://azdor.gov/forms/collections-forms/tax-clearance-application",
+      "retrievedAt": "2026-12-19T18:27:33+00:00",
+      "quote": "Application for Certificate of Compliance",
+      "coversFields": [
+        "entities.corporation.taxGate.formUrl",
+        "entities.nonprofit.taxGate.formUrl"
+      ],
+      "snapshot": "state_request10523.html",
+      "sha256": "adaf03e52d6b08337c166754e079590aef78c068b70badf0a909fbe06be0ae4f",
+      "httpStatus": 200
+    },
+    {
+      "id": "phone_unit",
+      "agency": "Arizona Department of Revenue",
+      "title": "Tax clearance for dissolution or withdrawal",
+      "url": "https://azdor.gov/business/collections-business/tax-clearance-application-and-certificate-compliance-dissolutionwithdrawal",
+      "retrievedAt": "2026-12-19T18:27:33+00:00",
+      "quote": "(602) 716-6234",
+      "coversFields": [
+        "tax.taxAgencyPhone"
+      ],
+      "snapshot": "state_adortax.html",
+      "sha256": "a5d3b7a2ec771914add8caf7b62c5a9ebb23a70367e8e5ae6cbb0a2135905195",
+      "httpStatus": 200
+    },
+    {
+      "id": "operations",
+      "agency": "Arizona Department of Revenue",
+      "title": "Tax clearance for dissolution or withdrawal",
+      "url": "https://azdor.gov/business/collections-business/tax-clearance-application-and-certificate-compliance-dissolutionwithdrawal",
+      "retrievedAt": "2026-12-19T18:27:33+00:00",
+      "quote": "File a final corporate income tax return. Business must be done and over with",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "entities.nonprofit.steps.1",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_adortax.html",
+      "sha256": "a5d3b7a2ec771914add8caf7b62c5a9ebb23a70367e8e5ae6cbb0a2135905195",
+      "httpStatus": 200
+    },
+    {
+      "id": "licenses",
+      "agency": "Arizona Department of Revenue",
+      "title": "Tax clearance for dissolution or withdrawal",
+      "url": "https://azdor.gov/business/collections-business/tax-clearance-application-and-certificate-compliance-dissolutionwithdrawal",
+      "retrievedAt": "2026-12-19T18:27:33+00:00",
+      "quote": "All licenses must be closed.",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_adortax.html",
+      "sha256": "a5d3b7a2ec771914add8caf7b62c5a9ebb23a70367e8e5ae6cbb0a2135905195",
+      "httpStatus": 200
+    },
+    {
+      "id": "full",
+      "agency": "Arizona Department of Revenue",
+      "title": "Tax clearance for dissolution or withdrawal",
+      "url": "https://azdor.gov/business/collections-business/tax-clearance-application-and-certificate-compliance-dissolutionwithdrawal",
+      "retrievedAt": "2026-12-19T18:27:33+00:00",
+      "quote": "All liabilities must be paid in full, being on a payment plan does not suffice.",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "entities.nonprofit.steps.1",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_adortax.html",
+      "sha256": "a5d3b7a2ec771914add8caf7b62c5a9ebb23a70367e8e5ae6cbb0a2135905195",
+      "httpStatus": 200
+    },
+    {
+      "id": "exempt",
+      "agency": "Arizona Department of Revenue",
+      "title": "Tax clearance for dissolution or withdrawal",
+      "url": "https://azdor.gov/business/collections-business/tax-clearance-application-and-certificate-compliance-dissolutionwithdrawal",
+      "retrievedAt": "2026-12-19T18:27:33+00:00",
+      "quote": "If tax exempt, a copy of the Determination Letter from the IRS stating tax exemption is required.",
+      "coversFields": [
+        "entities.nonprofit.steps.2",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_adortax.html",
+      "sha256": "a5d3b7a2ec771914add8caf7b62c5a9ebb23a70367e8e5ae6cbb0a2135905195",
+      "httpStatus": 200
+    },
+    {
+      "id": "processing",
+      "agency": "Arizona Department of Revenue",
+      "title": "Tax clearance for dissolution or withdrawal",
+      "url": "https://azdor.gov/business/collections-business/tax-clearance-application-and-certificate-compliance-dissolutionwithdrawal",
+      "retrievedAt": "2026-12-19T18:27:33+00:00",
+      "quote": "30 business days",
+      "coversFields": [
+        "entities.corporation.taxGate.typicalWait",
+        "entities.nonprofit.taxGate.typicalWait",
+        "tax.notes"
+      ],
+      "snapshot": "state_adortax.html",
+      "sha256": "a5d3b7a2ec771914add8caf7b62c5a9ebb23a70367e8e5ae6cbb0a2135905195",
+      "httpStatus": 200
+    },
+    {
+      "id": "other_signer",
+      "agency": "Arizona Department of Revenue",
+      "title": "Tax clearance for dissolution or withdrawal",
+      "url": "https://azdor.gov/business/collections-business/tax-clearance-application-and-certificate-compliance-dissolutionwithdrawal",
+      "retrievedAt": "2026-12-19T18:27:33+00:00",
+      "quote": "Form 285B must be submitted with the Tax Clearance Application.",
+      "coversFields": [
+        "entities.corporation.steps.2",
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_adortax.html",
+      "sha256": "a5d3b7a2ec771914add8caf7b62c5a9ebb23a70367e8e5ae6cbb0a2135905195",
+      "httpStatus": 200
+    },
+    {
+      "id": "consolidated",
+      "agency": "Arizona Department of Revenue",
+      "title": "Tax clearance for dissolution or withdrawal",
+      "url": "https://azdor.gov/business/collections-business/tax-clearance-application-and-certificate-compliance-dissolutionwithdrawal",
+      "retrievedAt": "2026-12-19T18:27:33+00:00",
+      "quote": "must be submitted from the ultimate parent company",
+      "coversFields": [
+        "entities.corporation.steps.2",
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_adortax.html",
+      "sha256": "a5d3b7a2ec771914add8caf7b62c5a9ebb23a70367e8e5ae6cbb0a2135905195",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporate_debts",
+      "agency": "Arizona Corporation Commission",
+      "title": "Corporate compliance",
+      "url": "https://azcc.gov/docs/default-source/corps-files/forms/c022-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:23:13+00:00",
+      "quote": "No debt of the corporation remains unpaid.",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "da39059f1386dd3a77054f54ab69b394eeda587a51bfa4502760194d8890b17b",
+      "httpStatus": 200
+    },
+    {
+      "id": "sign",
+      "agency": "Arizona Corporation Commission",
+      "title": "Corporate compliance",
+      "url": "https://azcc.gov/docs/default-source/corps-files/forms/c022-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:23:13+00:00",
+      "quote": "A majority of the original incorporators or initial directors authorized the dissolution.",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "da39059f1386dd3a77054f54ab69b394eeda587a51bfa4502760194d8890b17b",
+      "httpStatus": 200
+    },
+    {
+      "id": "distributed",
+      "agency": "Arizona Corporation Commission",
+      "title": "Corporate compliance",
+      "url": "https://azcc.gov/docs/default-source/corps-files/forms/c022-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:23:13+00:00",
+      "quote": "The net assets of the corporation remaining after winding up have been distributed",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "da39059f1386dd3a77054f54ab69b394eeda587a51bfa4502760194d8890b17b",
+      "httpStatus": 200
+    },
+    {
+      "id": "approval_income",
+      "agency": "Arizona State Legislature",
+      "title": "Arizona corporate dissolution rules",
+      "url": "https://www.azleg.gov/ars/10/01403.htm",
+      "retrievedAt": "2026-12-19T14:23:44+00:00",
+      "quote": "commission has received from the department of revenue its certificate",
+      "coversFields": [
+        "entities.corporation.steps.3",
+        "entities.corporation.taxGate.type"
+      ],
+      "snapshot": "state_law.html",
+      "sha256": "32894ec41c680d9603c3fe04f128d1c4f17526eb4fe47153a71fcc6fdb98f361",
+      "httpStatus": 200
+    },
+    {
+      "id": "approval_nonprofit",
+      "agency": "Arizona State Legislature",
+      "title": "Arizona corporate dissolution rules",
+      "url": "https://www.azleg.gov/ars/10/11403.htm",
+      "retrievedAt": "2026-12-19T14:23:44+00:00",
+      "quote": "commission has received from the department of revenue a certificate",
+      "coversFields": [
+        "entities.nonprofit.steps.3",
+        "entities.nonprofit.taxGate.type"
+      ],
+      "snapshot": "state_np.html",
+      "sha256": "2da26e9c079b4f30e0d3321a61f1274cd4c0180c3934f3e6b0ab6986ea97f901",
+      "httpStatus": 200
+    },
+    {
+      "id": "database",
+      "agency": "Arizona Legislature",
+      "title": "Arizona Revised Statutes 10-130 · Publication database",
+      "url": "https://www.azleg.gov/ars/10/00130.htm",
+      "retrievedAt": "2026-12-19T18:28:27+00:00",
+      "quote": "located in a county with a population of more than eight hundred thousand persons",
+      "coversFields": [
+        "entities.corporation.notes",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_dbpubl.html",
+      "sha256": "88b98fdce05851cb10c7fa9ccb989ac6af53f31cc45c91a9731bb51cbc75a655",
+      "httpStatus": 200
+    },
+    {
+      "id": "publication",
+      "agency": "Arizona Legislature",
+      "title": "Arizona Revised Statutes 10-140 · Corporate publication",
+      "url": "https://www.azleg.gov/ars/10/00140.htm",
+      "retrievedAt": "2026-12-19T18:28:27+00:00",
+      "quote": "known place of business for three consecutive publications",
+      "coversFields": [
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_corpdef.html",
+      "sha256": "0091592778fd49d5afb326388ee3d4b36241571a65afbdbd956ceaa87d38802b",
+      "httpStatus": 200
+    },
+    {
+      "id": "publication_np",
+      "agency": "Arizona Legislature",
+      "title": "Arizona Revised Statutes 10-3140 · Nonprofit publication",
+      "url": "https://www.azleg.gov/ars/10/03140.htm",
+      "retrievedAt": "2026-12-19T18:28:28+00:00",
+      "quote": "known place of business for three consecutive publications",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_npdef.html",
+      "sha256": "f14f59de9d44a97a4754502d82dd27618912c99d1a9b67197a9d877bbd588a3a",
+      "httpStatus": 200
+    },
+    {
+      "id": "rush_add",
+      "agency": "Arizona Corporation Commission",
+      "title": "Arizona filing fees, regular and expedited columns",
+      "url": "https://azcc.gov/docs/default-source/corps-files/fee-schedules/fee-schedule-corporations.pdf",
+      "retrievedAt": "2026-12-19T14:23:17+00:00",
+      "quote": "The optional $35 expedite fee remains available for all filings.",
+      "coversFields": [
+        "expedite.0.fee",
+        "expedite.0.tier"
+      ],
+      "snapshot": "state_cf.pdf",
+      "sha256": "494d6efaf94c1d542235644d08e3ab0d963e8d394c59bf72f0c1a5847c9b835b",
+      "httpStatus": 200
+    },
+    {
+      "id": "queue",
+      "agency": "Arizona Corporation Commission",
+      "title": "Accelerated services · Deadlines for examination",
+      "url": "https://azcc.gov/corporations/accelerated-services",
+      "retrievedAt": "2026-12-19T18:28:31+00:00",
+      "quote": "only guarantees examination of the document by stated service time.",
+      "coversFields": [
+        "tax.notes",
+        "expedite.1.tier",
+        "expedite.2.tier",
+        "expedite.3.tier"
+      ],
+      "snapshot": "state_acceleration.html",
+      "sha256": "2ce1462808eb431939933c81247e8944a195745406aca6ec2488b67c77f29fbe",
+      "httpStatus": 200
+    },
+    {
+      "id": "nomail",
+      "agency": "Arizona Corporation Commission",
+      "title": "Accelerated services · Deadlines for examination",
+      "url": "https://azcc.gov/corporations/accelerated-services",
+      "retrievedAt": "2026-12-19T18:28:31+00:00",
+      "quote": "We will not accept mailed documents for same day/next day filings.",
+      "coversFields": [
+        "stateTraps.1.description"
+      ],
+      "snapshot": "state_acceleration.html",
+      "sha256": "2ce1462808eb431939933c81247e8944a195745406aca6ec2488b67c77f29fbe",
+      "httpStatus": 200
+    },
+    {
+      "id": "clock",
+      "agency": "Arizona Corporation Commission",
+      "title": "Accelerated services · Deadlines for examination",
+      "url": "https://azcc.gov/corporations/accelerated-services",
+      "retrievedAt": "2026-12-19T18:28:31+00:00",
+      "quote": "clock starts once the document is complete (all necessary items included) and paid for.",
+      "coversFields": [
+        "stateTraps.1.description"
+      ],
+      "snapshot": "state_acceleration.html",
+      "sha256": "2ce1462808eb431939933c81247e8944a195745406aca6ec2488b67c77f29fbe",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_speed1",
+      "agency": "Arizona Corporation Commission",
+      "title": "Arizona filing fees, regular and expedited columns",
+      "url": "https://azcc.gov/docs/default-source/corps-files/fee-schedules/fee-schedule-corporations.pdf",
+      "retrievedAt": "2026-12-19T14:23:17+00:00",
+      "quote": "Next Day Service\n$100",
+      "coversFields": [
+        "expedite.1.tier",
+        "expedite.1.fee"
+      ],
+      "snapshot": "state_cf.pdf",
+      "sha256": "494d6efaf94c1d542235644d08e3ab0d963e8d394c59bf72f0c1a5847c9b835b",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_speed2",
+      "agency": "Arizona Corporation Commission",
+      "title": "Arizona filing fees, regular and expedited columns",
+      "url": "https://azcc.gov/docs/default-source/corps-files/fee-schedules/fee-schedule-corporations.pdf",
+      "retrievedAt": "2026-12-19T14:23:17+00:00",
+      "quote": "Same Day Service\n$200",
+      "coversFields": [
+        "expedite.2.tier",
+        "expedite.2.fee"
+      ],
+      "snapshot": "state_cf.pdf",
+      "sha256": "494d6efaf94c1d542235644d08e3ab0d963e8d394c59bf72f0c1a5847c9b835b",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_speed3",
+      "agency": "Arizona Corporation Commission",
+      "title": "Arizona filing fees, regular and expedited columns",
+      "url": "https://azcc.gov/docs/default-source/corps-files/fee-schedules/fee-schedule-corporations.pdf",
+      "retrievedAt": "2026-12-19T14:23:17+00:00",
+      "quote": "2-Hour Service\n$400",
+      "coversFields": [
+        "expedite.3.tier",
+        "expedite.3.fee"
+      ],
+      "snapshot": "state_cf.pdf",
+      "sha256": "494d6efaf94c1d542235644d08e3ab0d963e8d394c59bf72f0c1a5847c9b835b",
+      "httpStatus": 200
+    },
+    {
+      "id": "deadline1",
+      "agency": "Arizona Corporation Commission",
+      "title": "Arizona filing fees, regular and expedited columns",
+      "url": "https://azcc.gov/docs/default-source/corps-files/fee-schedules/fee-schedule-corporations.pdf",
+      "retrievedAt": "2026-12-19T14:23:17+00:00",
+      "quote": "Must be received before 5pm",
+      "coversFields": [
+        "expedite.1.turnaround"
+      ],
+      "snapshot": "state_cf.pdf",
+      "sha256": "494d6efaf94c1d542235644d08e3ab0d963e8d394c59bf72f0c1a5847c9b835b",
+      "httpStatus": 200
+    },
+    {
+      "id": "deadline2",
+      "agency": "Arizona Corporation Commission",
+      "title": "Arizona filing fees, regular and expedited columns",
+      "url": "https://azcc.gov/docs/default-source/corps-files/fee-schedules/fee-schedule-corporations.pdf",
+      "retrievedAt": "2026-12-19T14:23:17+00:00",
+      "quote": "Must be received before 10am",
+      "coversFields": [
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "state_cf.pdf",
+      "sha256": "494d6efaf94c1d542235644d08e3ab0d963e8d394c59bf72f0c1a5847c9b835b",
+      "httpStatus": 200
+    },
+    {
+      "id": "deadline3",
+      "agency": "Arizona Corporation Commission",
+      "title": "Arizona filing fees, regular and expedited columns",
+      "url": "https://azcc.gov/docs/default-source/corps-files/fee-schedules/fee-schedule-corporations.pdf",
+      "retrievedAt": "2026-12-19T14:23:17+00:00",
+      "quote": "Available 8am – 3pm",
+      "coversFields": [
+        "expedite.3.turnaround"
+      ],
+      "snapshot": "state_cf.pdf",
+      "sha256": "494d6efaf94c1d542235644d08e3ab0d963e8d394c59bf72f0c1a5847c9b835b",
+      "httpStatus": 200
+    },
+    {
+      "id": "review_clock",
+      "agency": "Arizona Corporation Commission",
+      "title": "Accelerated services · Deadlines for examination",
+      "url": "https://azcc.gov/corporations/accelerated-services",
+      "retrievedAt": "2026-12-19T18:28:31+00:00",
+      "quote": "All same day/next day filing fees are in addition to the document filing fee.",
+      "coversFields": [
+        "expedite.1.tier",
+        "expedite.2.tier"
+      ],
+      "snapshot": "state_acceleration.html",
+      "sha256": "2ce1462808eb431939933c81247e8944a195745406aca6ec2488b67c77f29fbe",
+      "httpStatus": 200
+    },
+    {
+      "id": "dated",
+      "agency": "Arizona Corporation Commission",
+      "title": "Corporate compliance",
+      "url": "https://azcc.gov/docs/default-source/corps-files/forms/c022-articles-of-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:23:13+00:00",
+      "quote": "DATE ON WHICH DISSOLUTION WAS AUTHORIZED",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "da39059f1386dd3a77054f54ab69b394eeda587a51bfa4502760194d8890b17b",
+      "httpStatus": 200
     }
   ],
   "agency": "Arizona Corporation Commission",
-  "agencyAbbr": "AZ SOS",
+  "agencyAbbr": "ACC",
   "address": "1300 W. Washington St., Phoenix, AZ 85007",
   "email": null,
-  "website": "https://azcc.gov/docs/default-source/corps-files/instructions/l031i-instructions-articles-of-termination.pdf",
+  "website": "https://www.azcc.gov/corporations",
   "phone": "602-542-3026",
   "onlinePortal": null,
   "officialHosts": [
     "azcc.gov",
+    "azdor.gov",
+    "www.azcc.gov",
     "www.azleg.gov"
   ],
   "filingChannel": "mail_or_in_person",
@@ -409,10 +871,11 @@
         "sourceId": "corporationfee"
       },
       "taxGate": {
-        "type": "consent_with_filing",
-        "agency": "Arizona Corporation Commission",
-        "form": "Certificate of Compliance",
-        "typicalWait": null
+        "type": "certificate_before_approval",
+        "agency": "Arizona Department of Revenue",
+        "form": "Form 10523 · Certificate of Compliance",
+        "typicalWait": "Allow 30 business days for a dissolution or withdrawal request.",
+        "formUrl": "https://azdor.gov/forms/collections-forms/tax-clearance-application"
       },
       "onlineFiling": false,
       "onlineFilingUrl": null,
@@ -421,13 +884,30 @@
         "law",
         "lawdb",
         "gate",
-        "income"
+        "income",
+        "revenue",
+        "application",
+        "operations",
+        "licenses",
+        "full",
+        "processing",
+        "other_signer",
+        "consolidated",
+        "corporate_debts",
+        "sign",
+        "distributed",
+        "approval_income",
+        "database",
+        "publication",
+        "dated"
       ],
       "steps": [
-        "Document authorization and confirm every C022 certification, including the original incorporator or initial director majority, debt settlement and asset distribution.",
-        "File C022 and arrange for Revenue to send compliance clearance before approval."
+        "Record the authorization date and vote totals. Check every certification on page 2 of C022, including payment of debts and distribution of net assets to shareholders if shares were issued. If you cannot certify approval by a majority of the original incorporators or initial directors, ask the ACC how to document authorization before signing.",
+        "For Revenue clearance, end operations, close all licenses, file the final corporate income tax return and resolve missing filings and balances. A payment plan alone is insufficient.",
+        "Request dissolution clearance from Arizona Revenue with signed Form 10523. Include Form 285B if someone other than an authorized officer signs. For consolidated returns, include the ultimate parent’s Letter of Assumption.",
+        "File C022 with the Arizona Corporation Commission (ACC). Before approval, confirm the ACC has received Revenue’s Certificate of Compliance and the transaction privilege tax notice."
       ],
-      "notes": "Within sixty days after approval, confirm Commission database entry or complete the required publication.",
+      "notes": "Within sixty days after approval, check the ACC database entry if the corporation’s known place of business is in a county with more than 800,000 residents. In other counties, publish the articles in three consecutive issues of a local newspaper of general circulation within that period.",
       "fieldTraps": []
     },
     "nonprofit": {
@@ -440,10 +920,11 @@
         "sourceId": "nonprofitfee"
       },
       "taxGate": {
-        "type": "consent_with_filing",
-        "agency": "Arizona Corporation Commission",
-        "form": "Certificate of Compliance",
-        "typicalWait": null
+        "type": "certificate_before_approval",
+        "agency": "Arizona Department of Revenue",
+        "form": "Form 10523 · Certificate of Compliance",
+        "typicalWait": "Allow 30 business days for a dissolution or withdrawal request.",
+        "formUrl": "https://azdor.gov/forms/collections-forms/tax-clearance-application"
       },
       "onlineFiling": false,
       "onlineFilingUrl": null,
@@ -452,13 +933,27 @@
         "np",
         "npdb",
         "gate",
-        "income"
+        "income",
+        "revenue",
+        "application",
+        "operations",
+        "licenses",
+        "full",
+        "exempt",
+        "processing",
+        "other_signer",
+        "consolidated",
+        "approval_nonprofit",
+        "database",
+        "publication_np"
       ],
       "steps": [
         "Record member or board approval and any required written third-party consent.",
-        "File C022 and arrange for Revenue to send compliance clearance before approval."
+        "For Revenue clearance, end operations, close all licenses, file the final corporate income tax return and resolve missing filings and balances. A payment plan alone is insufficient.",
+        "Request dissolution clearance from Arizona Revenue with signed Form 10523. Include Form 285B if someone other than an authorized officer signs. For consolidated returns, include the ultimate parent’s Letter of Assumption. If tax exempt, include the IRS determination letter.",
+        "File C022 with the Arizona Corporation Commission (ACC). Before approval, confirm the ACC has received Revenue’s Certificate of Compliance and the transaction privilege tax notice."
       ],
-      "notes": "Within sixty days after approval, confirm Commission database entry or complete the required publication.",
+      "notes": "Within sixty days after approval, check the ACC database entry if the corporation’s known place of business is in a county with more than 800,000 residents. In other counties, publish the articles in three consecutive issues of a local newspaper of general circulation within that period.",
       "fieldTraps": []
     },
     "foreignEntity": {
@@ -467,7 +962,7 @@
       "formUrl": "https://azcc.gov/docs/default-source/corps-files/forms/l026-cancel-foreign-registration5aa4e647ae894d1e81f8b6cc456bffaf.pdf",
       "fee": {
         "amount": 10,
-        "basis": "Operating foreign LLC leaving Arizona",
+        "basis": "Foreign LLC or foreign series that has stopped doing business in Arizona",
         "sourceId": "foreignEntityfee"
       },
       "taxGate": {
@@ -492,9 +987,9 @@
   },
   "tax": {
     "taxAgency": "Arizona Department of Revenue",
-    "taxAgencyUrl": "https://www.azleg.gov/ars/43/01151.htm",
-    "taxAgencyPhone": null,
-    "notes": "Corporations, including tax-exempt nonprofits, need a Certificate of Compliance before approval. The LLC forms do not list this attachment.",
+    "taxAgencyUrl": "https://azdor.gov/business/collections-business/tax-clearance-application-and-certificate-compliance-dissolutionwithdrawal",
+    "taxAgencyPhone": "(602) 716-6234",
+    "notes": "Arizona Revenue issues the corporate Certificate of Compliance. Allow 30 business days for dissolution or withdrawal clearance. Expedited Commission review covers the filing only. The listed LLC forms do not require this attachment.",
     "clearanceRequired": null,
     "finalReturnRequired": null
   },
@@ -518,51 +1013,67 @@
     "localPermitsAndDBA": null
   },
   "taxAccounts": {
-    "incomeFranchise": "Confirm corporate income taxes are paid or secured.",
+    "incomeFranchise": "File the final corporate income tax return. Revenue’s standard clearance instructions require payment in full. Ask Revenue about any statutory security alternative.",
     "salesTax": "Confirm transaction privilege tax payment or nonliability for corporate clearance.",
     "payrollWithholding": "Review payroll withholding separately.",
     "unemploymentSUTA": "Check unemployment contributions separately.",
     "sourceIds": [
       "income",
-      "tpt"
+      "tpt",
+      "operations",
+      "full"
     ]
   },
   "stateTraps": [
     {
       "id": "compliance",
       "title": "Nonprofit tax clearance",
-      "description": "Tax exemption does not remove the corporate clearance requirement.",
+      "description": "Even a tax-exempt nonprofit needs a Certificate of Compliance. Attach a copy of the IRS determination letter to the clearance request.",
       "deadline": "Before approval of dissolution",
       "amount": null,
       "inputs": [],
       "formula": null,
       "sourceIds": [
-        "gate"
+        "gate",
+        "exempt"
+      ]
+    },
+    {
+      "id": "rush",
+      "title": "Same-day and next-day review",
+      "description": "Submit a complete, paid filing. Mailed requests, including overnight deliveries, are ineligible for these two speeds.",
+      "deadline": null,
+      "amount": null,
+      "inputs": [],
+      "formula": null,
+      "sourceIds": [
+        "nomail",
+        "clock"
       ]
     }
   ],
   "expedite": [
     {
-      "tier": "LLC expedited",
+      "tier": "Expedited review for eligible LLC and corporate filings",
       "turnaround": "Check the current expedited queue",
       "fee": 35,
       "sourceId": "fast0"
     },
     {
-      "tier": "LLC next day",
-      "turnaround": "Next day",
+      "tier": "Next business day for eligible LLC and corporate filings",
+      "turnaround": "Submit before 5 pm Arizona time",
       "fee": 100,
       "sourceId": "fast1"
     },
     {
-      "tier": "LLC same day",
-      "turnaround": "Same day",
+      "tier": "Same business day for eligible LLC and corporate filings",
+      "turnaround": "Submit before 10 am Arizona time",
       "fee": 200,
       "sourceId": "fast2"
     },
     {
-      "tier": "LLC two-hour",
-      "turnaround": "Two hours",
+      "tier": "Two hours for eligible LLC and corporate filings",
+      "turnaround": "Available from 8 am to 3 pm Arizona time",
       "fee": 400,
       "sourceId": "fast3"
     }
@@ -571,26 +1082,26 @@
     "agency": "Arizona Corporation Commission",
     "expedite": [
       {
-        "tier": "LLC acelerado",
-        "turnaround": "Consulta la cola acelerada vigente",
+        "tier": "Revisión acelerada para trámites elegibles de LLC y sociedades",
+        "turnaround": "Consulta el plazo vigente",
         "fee": 35,
         "sourceId": "fast0"
       },
       {
-        "tier": "LLC día siguiente",
-        "turnaround": "Día siguiente",
+        "tier": "Siguiente día hábil para trámites elegibles de LLC y sociedades",
+        "turnaround": "Presenta antes de las 5 de la tarde, hora de Arizona",
         "fee": 100,
         "sourceId": "fast1"
       },
       {
-        "tier": "LLC mismo día",
-        "turnaround": "Mismo día",
+        "tier": "Mismo día hábil para trámites elegibles de LLC y sociedades",
+        "turnaround": "Presenta antes de las 10 de la mañana, hora de Arizona",
         "fee": 200,
         "sourceId": "fast2"
       },
       {
-        "tier": "LLC dos horas",
-        "turnaround": "Dos horas",
+        "tier": "Dos horas para trámites elegibles de LLC y sociedades",
+        "turnaround": "Disponible de 8 de la mañana a 3 de la tarde, hora de Arizona",
         "fee": 400,
         "sourceId": "fast3"
       }
@@ -603,17 +1114,21 @@
     "llc_feeBasis": "LLC de Arizona, trámite ordinario",
     "llc_fieldTraps": [],
     "corp_steps": [
-      "Documenta la autorización y confirma cada certificación del C022, incluida la mayoría de fundadores o directores iniciales, la liquidación de deudas y el reparto de activos.",
-      "Presenta el C022 y gestiona el envío del certificado fiscal antes de la aprobación."
+      "Registra la fecha de autorización y el recuento de votos. Verifica cada declaración de la página 2 del C022, incluido el pago de deudas y el reparto de bienes netos entre los accionistas si se emitieron acciones. Si no puedes certificar la aprobación de la mayoría de los constituyentes originales o de los directores iniciales, consulta a la ACC cómo acreditar la autorización antes de firmar.",
+      "Para obtener la autorización fiscal, termina las operaciones, cancela todas las licencias, presenta la declaración final del impuesto sobre la renta de sociedades y regulariza las declaraciones y los pagos pendientes. Un plan de pagos por sí solo no basta.",
+      "Solicita al Departamento de Ingresos de Arizona la autorización para disolver con el formulario 10523 firmado. Adjunta el formulario 285B si firma alguien que no sea un directivo autorizado. Si se declara en forma consolidada, adjunta la carta de asunción de responsabilidad (Letter of Assumption) de la sociedad matriz última.",
+      "Presenta el C022 ante la Comisión de Corporaciones de Arizona (ACC). Antes de la aprobación, confirma que la ACC recibió el certificado de cumplimiento de la autoridad fiscal y el aviso sobre el impuesto al privilegio de realizar transacciones."
     ],
-    "corp_notes": "Dentro de los sesenta días posteriores a la aprobación, confirma la inscripción en la base de datos de la Comisión o realiza la publicación exigida.",
+    "corp_notes": "Dentro de los sesenta días siguientes a la aprobación, verifica la inscripción en la base de datos de la ACC si el domicilio comercial declarado está en un condado con más de 800,000 habitantes. En los demás condados, publica los artículos en tres ediciones consecutivas de un periódico de circulación general del condado dentro de ese plazo.",
     "corp_feeBasis": "Sociedad con fines de lucro de Arizona que cumple todas las certificaciones del C022",
     "corp_fieldTraps": [],
     "nonprofit_steps": [
       "Registra la aprobación de los miembros o de la junta y los consentimientos escritos de terceros necesarios.",
-      "Presenta el C022 y gestiona el envío del certificado fiscal antes de la aprobación."
+      "Para obtener la autorización fiscal, termina las operaciones, cancela todas las licencias, presenta la declaración final del impuesto sobre la renta de sociedades y regulariza las declaraciones y los pagos pendientes. Un plan de pagos por sí solo no basta.",
+      "Solicita al Departamento de Ingresos de Arizona la autorización para disolver con el formulario 10523 firmado. Adjunta el formulario 285B si firma alguien que no sea un directivo autorizado. Si se declara en forma consolidada, adjunta la carta de asunción de responsabilidad (Letter of Assumption) de la sociedad matriz última. Si la entidad está exenta, adjunta la carta de determinación del IRS.",
+      "Presenta el C022 ante la Comisión de Corporaciones de Arizona (ACC). Antes de la aprobación, confirma que la ACC recibió el certificado de cumplimiento de la autoridad fiscal y el aviso sobre el impuesto al privilegio de realizar transacciones."
     ],
-    "nonprofit_notes": "Dentro de los sesenta días posteriores a la aprobación, confirma la inscripción en la base de datos de la Comisión o realiza la publicación exigida.",
+    "nonprofit_notes": "Dentro de los sesenta días siguientes a la aprobación, verifica la inscripción en la base de datos de la ACC si el domicilio comercial declarado está en un condado con más de 800,000 habitantes. En los demás condados, publica los artículos en tres ediciones consecutivas de un periódico de circulación general del condado dentro de ese plazo.",
     "nonprofit_feeBasis": "Entidad sin fines de lucro de Arizona",
     "nonprofit_fieldTraps": [],
     "foreignEntity_steps": [
@@ -621,39 +1136,55 @@
       "Indica una dirección de notificaciones y presenta el retiro firmado con el pago."
     ],
     "foreignEntity_notes": "El retiro revoca la autoridad del agente estatutario en Arizona.",
-    "foreignEntity_feeBasis": "LLC extranjera que deja Arizona",
+    "foreignEntity_feeBasis": "LLC o serie extranjera que ha dejado de operar en Arizona",
     "foreignEntity_fieldTraps": [],
     "boardOrMemberApproval": "Revisa las aprobaciones de la sociedad y las certificaciones de firma antes de presentar la solicitud.",
-    "tax_notes": "Las sociedades, incluidas las entidades exentas sin fines de lucro, necesitan un Certificate of Compliance antes de la aprobación. Los formularios de LLC no lo incluyen.",
+    "tax_notes": "El Departamento de Ingresos de Arizona emite el certificado de cumplimiento de las sociedades. Calcula 30 días hábiles para la autorización fiscal de disolución o retiro. La revisión acelerada de la Comisión solo cubre el trámite societario. Los formularios de LLC indicados no exigen este anexo.",
     "standardProcessingDays": "Consulta los plazos actuales con la Comisión.",
     "stateTraps": [
       {
         "id": "compliance",
         "title": "Certificado fiscal para entidades sin fines de lucro",
-        "description": "La exención fiscal no elimina el requisito del certificado para las sociedades.",
+        "description": "Incluso una entidad sin fines de lucro exenta necesita un certificado de cumplimiento. Adjunta una copia de la carta de determinación del IRS a la solicitud de autorización fiscal.",
         "deadline": "Antes de la aprobación de la disolución",
         "amount": null,
         "inputs": [],
         "formula": null,
         "sourceIds": [
-          "gate"
+          "gate",
+          "exempt"
+        ]
+      },
+      {
+        "id": "rush",
+        "title": "Revisión el mismo día o el siguiente día hábil",
+        "description": "Presenta el trámite completo y pagado. Los envíos por correo, incluso los de entrega al día siguiente, no admiten estas dos modalidades.",
+        "deadline": null,
+        "amount": null,
+        "inputs": [],
+        "formula": null,
+        "sourceIds": [
+          "nomail",
+          "clock"
         ]
       }
     ],
     "taxAccounts": {
-      "incomeFranchise": "Confirma el pago o la garantía de los impuestos sobre ingresos empresariales.",
+      "incomeFranchise": "Presenta la declaración final del impuesto sobre la renta de sociedades. El trámite ordinario de autorización fiscal exige el pago total. Consulta con la autoridad fiscal si corresponde otra garantía prevista por ley.",
       "salesTax": "Confirma el pago o la no sujeción al impuesto sobre privilegios de transacción para el certificado.",
       "payrollWithholding": "Revisa las retenciones de nómina por separado.",
       "unemploymentSUTA": "Revisa por separado las contribuciones por desempleo.",
       "sourceIds": [
         "income",
-        "tpt"
+        "tpt",
+        "operations",
+        "full"
       ]
     }
   },
   "provenance": {
     "oldestFactDate": "2026-12-19",
-    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "lastVerified": "2026-12-19T18:39:37+00:00",
     "waveId": "wave2",
     "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }

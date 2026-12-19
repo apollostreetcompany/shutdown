@@ -13,14 +13,14 @@ const online = filing.onlineFiling && filing.onlineFilingUrl;
     <a class="block text-red-700 underline" href={url}>
       {filing.formUrl
         ? (es ? 'Abrir formulario oficial' : 'Open official form')
-        : (es ? 'Abrir portal' : 'Open portal')}
+        : (es ? 'Abrir página de trámites' : 'Open filing page')}
       {filing.formNumber && <> · {filing.formNumber}</>}
       {!filing.formUrl && <> · {filing.portalInstruction}</>}
     </a>
   )}
   {online && online !== url && (
     <a class="block text-red-700 underline" href={online}>
-      {es ? 'Consultar el trámite en línea' : 'See online filing instructions'}
+      {es ? 'Trámite en línea' : 'Online filing'}
     </a>
   )}
 </div>

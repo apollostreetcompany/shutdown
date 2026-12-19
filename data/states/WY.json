@@ -382,6 +382,107 @@
       "snapshot": "r3_law.pdf",
       "sha256": "f0fd7eb843b83bb60095bad496330f8dfd46ff7051dff8d1bec822650a3671f6",
       "httpStatus": 200
+    },
+    {
+      "id": "pad_email",
+      "agency": "Wyoming Secretary of State",
+      "title": "How to request an expedited filing",
+      "url": "https://sos.wyo.gov/Business/docs/HowToRequestAnExpeditedFiling.pdf",
+      "retrievedAt": "2026-12-19T18:08:38+00:00",
+      "quote": "By email to expedite@wyo.gov, using a PAD account with sufficient funds.",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_fasthow.pdf",
+      "sha256": "66fae67d2caff23334ebc508443a465a45c6ebb7877b8b5da6bb22b32971e350",
+      "httpStatus": 200
+    },
+    {
+      "id": "subject",
+      "agency": "Wyoming Secretary of State",
+      "title": "How to request an expedited filing",
+      "url": "https://sos.wyo.gov/Business/docs/HowToRequestAnExpeditedFiling.pdf",
+      "retrievedAt": "2026-12-19T18:08:38+00:00",
+      "quote": "plus the business name and its filing ID number",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_fasthow.pdf",
+      "sha256": "66fae67d2caff23334ebc508443a465a45c6ebb7877b8b5da6bb22b32971e350",
+      "httpStatus": 200
+    },
+    {
+      "id": "eligible",
+      "agency": "Wyoming Secretary of State",
+      "title": "How to request an expedited filing",
+      "url": "https://sos.wyo.gov/Business/docs/HowToRequestAnExpeditedFiling.pdf",
+      "retrievedAt": "2026-12-19T18:08:38+00:00",
+      "quote": "any document requiring inter-agency approval",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_fasthow.pdf",
+      "sha256": "66fae67d2caff23334ebc508443a465a45c6ebb7877b8b5da6bb22b32971e350",
+      "httpStatus": 200
+    },
+    {
+      "id": "perdoc",
+      "agency": "Wyoming Secretary of State",
+      "title": "How to request an expedited filing",
+      "url": "https://sos.wyo.gov/Business/docs/HowToRequestAnExpeditedFiling.pdf",
+      "retrievedAt": "2026-12-19T18:08:38+00:00",
+      "quote": "Fees for this service are per document and are in addition to any standard statutory filing fees.",
+      "coversFields": [
+        "stateTraps.0.description",
+        "expedite.0.tier",
+        "expedite.1.tier"
+      ],
+      "snapshot": "state_fasthow.pdf",
+      "sha256": "66fae67d2caff23334ebc508443a465a45c6ebb7877b8b5da6bb22b32971e350",
+      "httpStatus": 200
+    },
+    {
+      "id": "signed",
+      "agency": "Wyoming Secretary of State",
+      "title": "How to request an expedited filing",
+      "url": "https://sos.wyo.gov/Business/docs/HowToRequestAnExpeditedFiling.pdf",
+      "retrievedAt": "2026-12-19T18:08:38+00:00",
+      "quote": "Every expedited request must include a completed, signed Expedited Filing Cover Form.",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_fasthow.pdf",
+      "sha256": "66fae67d2caff23334ebc508443a465a45c6ebb7877b8b5da6bb22b32971e350",
+      "httpStatus": 200
+    },
+    {
+      "id": "examine",
+      "agency": "Wyoming Secretary of State",
+      "title": "How to request an expedited filing",
+      "url": "https://sos.wyo.gov/Business/docs/HowToRequestAnExpeditedFiling.pdf",
+      "retrievedAt": "2026-12-19T18:08:38+00:00",
+      "quote": "it does not guarantee approval or acceptance of the filing.",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_fasthow.pdf",
+      "sha256": "66fae67d2caff23334ebc508443a465a45c6ebb7877b8b5da6bb22b32971e350",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice_issuer",
+      "agency": "Wyoming Legislature",
+      "title": "Wyoming Statutes 17-19-1403",
+      "url": "https://wyoleg.gov/statutes/compress/title17.pdf",
+      "retrievedAt": "2026-12-19T14:13:21.358508+00:00",
+      "quote": "The secretary of state shall then\ngive notice of the plan to the attorney general.",
+      "coversFields": [
+        "entities.nonprofit.steps.1",
+        "entities.nonprofit.steps.3"
+      ],
+      "snapshot": "r3_law.pdf",
+      "sha256": "f0fd7eb843b83bb60095bad496330f8dfd46ff7051dff8d1bec822650a3671f6",
+      "httpStatus": 200
     }
   ],
   "agency": "Wyoming Secretary of State",
@@ -425,7 +526,7 @@
       "steps": [
         "Confirm the dissolution event, such as unanimous member consent.",
         "Settle liabilities and complete winding up. Verify active status and good standing before signing.",
-        "To record dissolution, mail the signed articles with payment to the Secretary of State."
+        "For standard service, mail the signed articles of dissolution and payment to the Secretary of State."
       ],
       "notes": "Match the LLC name exactly to the state record.",
       "fieldTraps": []
@@ -456,7 +557,7 @@
       "steps": [
         "Document shareholder approval and the authorization date.",
         "Verify active status and good standing. Complete the shareholder form.",
-        "Mail the signed articles and payment to the Secretary of State."
+        "For standard service, mail the signed articles and payment to the Secretary of State."
       ],
       "notes": "Use this route for shareholder-approved dissolution.",
       "fieldTraps": []
@@ -487,13 +588,14 @@
         "delay",
         "hold",
         "early",
-        "reporting"
+        "reporting",
+        "notice_issuer"
       ],
       "steps": [
         "Record board approval and any required member or third-party consent.",
-        "Public benefit and religious corporations must send the Secretary of State written notice and a copy or summary of the plan before or with the articles.",
-        "Mail the signed articles and payment to the Secretary of State.",
-        "For either type, wait 20 days after notice before transferring assets unless the Attorney General gives earlier written consent or written notice of no action.",
+        "Public benefit and religious corporations must send the Wyoming Secretary of State written notice and a copy or summary of the dissolution plan no later than the articles. The Secretary of State notifies the Attorney General.",
+        "For standard service, mail the signed articles and payment to the Secretary of State.",
+        "For either type, count 20 days from written notice to the Secretary of State before transferring assets. Transfer sooner only if the Attorney General consents to dissolution in writing or confirms in writing that no action will be taken on the transfer.",
         "After all or substantially all assets transfer, the public benefit board must report noncreditor recipients, their addresses and assets received to the Secretary of State."
       ],
       "notes": "Allow extra time for Attorney General review of public benefit and religious corporations.",
@@ -524,7 +626,7 @@
       ],
       "steps": [
         "Confirm the corporation has stopped operating in Wyoming.",
-        "Provide a forwarding address for legal papers and mail the signed application with payment."
+        "Give a forwarding address for legal documents. For standard service, mail the signed application with payment."
       ],
       "notes": "Keep the forwarding address current after withdrawal from Wyoming.",
       "fieldTraps": []
@@ -572,28 +674,34 @@
     {
       "id": "expedited",
       "title": "Expedited review has separate instructions",
-      "description": "Use the expedited cover sheet in person. Mailed requests and checks are excluded. Expedited review does not guarantee approval.",
-      "deadline": "Check the Mountain time cutoff before delivery.",
+      "description": "For an eligible document, submit the signed cover sheet and filing in person. You can email both to expedite@wyo.gov if your prepaid account (PAD) covers both fees. Put the service tier, business name and filing ID in the subject. Postal requests and filings requiring another agency’s approval are excluded. The deadline covers review only.",
+      "deadline": "The office must receive the request by the Mountain time cutoff on a business day.",
       "amount": null,
       "inputs": [],
       "formula": null,
       "sourceIds": [
         "rushrules",
         "rush0",
-        "rush1"
+        "rush1",
+        "pad_email",
+        "subject",
+        "eligible",
+        "perdoc",
+        "signed",
+        "examine"
       ]
     }
   ],
   "expedite": [
     {
-      "tier": "Next business day review",
-      "turnaround": "Submit by 5 pm Mountain time",
+      "tier": "Next business day review per document",
+      "turnaround": "Received by 5 pm Mountain time",
       "fee": 700,
       "sourceId": "rush0"
     },
     {
-      "tier": "Same business day review",
-      "turnaround": "Submit by noon Mountain time",
+      "tier": "Same business day review per document",
+      "turnaround": "Received by noon Mountain time",
       "fee": 1400,
       "sourceId": "rush1"
     }
@@ -602,14 +710,14 @@
     "agency": "Secretaría de Estado de Wyoming",
     "expedite": [
       {
-        "tier": "Revisión el siguiente día hábil",
-        "turnaround": "Presenta antes de las 5 de la tarde, hora de la montaña",
+        "tier": "Revisión el siguiente día hábil por documento",
+        "turnaround": "Recepción a más tardar a las 5 de la tarde, hora de la montaña",
         "fee": 700,
         "sourceId": "rush0"
       },
       {
-        "tier": "Revisión el mismo día hábil",
-        "turnaround": "Presenta antes del mediodía, hora de la montaña",
+        "tier": "Revisión el mismo día hábil por documento",
+        "turnaround": "Recepción a más tardar al mediodía, hora de la montaña",
         "fee": 1400,
         "sourceId": "rush1"
       }
@@ -617,26 +725,26 @@
     "llc_steps": [
       "Confirma la causa de disolución, como el consentimiento unánime de los miembros.",
       "Liquida las deudas y concluye las operaciones. Verifica que la entidad esté activa y al día antes de firmar.",
-      "Para registrar la disolución, envía por correo el documento firmado y el pago a la Secretaría de Estado."
+      "Para el trámite ordinario, envía los artículos de disolución firmados y el pago por correo postal a la Secretaría de Estado."
     ],
     "llc_notes": "Usa el nombre exacto de la LLC que figura en el registro estatal.",
     "corp_steps": [
       "Documenta la aprobación de los accionistas y la fecha de autorización.",
       "Verifica que la entidad esté activa y al día. Completa el formulario de accionistas.",
-      "Envía por correo el documento firmado y el pago a la Secretaría de Estado."
+      "Para el trámite ordinario, envía por correo el documento firmado y el pago a la Secretaría de Estado."
     ],
     "corp_notes": "Usa esta vía para la disolución aprobada por los accionistas.",
     "nonprofit_steps": [
       "Documenta la aprobación de la junta y los consentimientos necesarios de miembros o terceros.",
-      "Las entidades de beneficio público y religiosas deben enviar a la Secretaría de Estado aviso escrito y una copia o resumen del plan antes de presentar el documento o junto con él.",
-      "Envía por correo el documento firmado y el pago a la Secretaría de Estado.",
-      "Para ambos tipos de entidad, espera 20 días tras el aviso antes de transferir bienes, salvo que el fiscal general antes autorice por escrito o indique por escrito que no intervendrá.",
+      "Las entidades de beneficio público y religiosas deben enviar a la Secretaría de Estado de Wyoming un aviso escrito y una copia o resumen del plan de disolución a más tardar al presentar los artículos. La Secretaría avisa al fiscal general.",
+      "Para el trámite ordinario, envía por correo el documento firmado y el pago a la Secretaría de Estado.",
+      "En ambos casos, cuenta 20 días desde el aviso escrito a la Secretaría de Estado antes de transferir bienes. Solo puedes transferirlos antes si el fiscal general autoriza la disolución por escrito o confirma por escrito que no tomará medidas sobre la transferencia.",
       "Una vez transferidos todos o casi todos los bienes, la junta de la entidad de beneficio público debe informar a la Secretaría de Estado de los destinatarios que no sean acreedores, sus direcciones y los bienes recibidos."
     ],
     "nonprofit_notes": "Prevé tiempo adicional para la revisión de la Fiscalía General de las entidades religiosas y de beneficio público.",
     "foreignEntity_steps": [
       "Confirma que la sociedad dejó de operar en Wyoming.",
-      "Indica una dirección para las notificaciones legales y envía la solicitud firmada con el pago por correo."
+      "Indica una dirección para recibir notificaciones judiciales. Para el trámite ordinario, envía la solicitud firmada y el pago por correo postal."
     ],
     "foreignEntity_notes": "Mantén actualizada la dirección de notificaciones después del retiro de Wyoming.",
     "boardOrMemberApproval": "Documenta la causa de disolución de la LLC o las aprobaciones societarias correspondientes.",
@@ -646,15 +754,21 @@
       {
         "id": "expedited",
         "title": "La revisión acelerada tiene instrucciones propias",
-        "description": "Presenta la portada de trámite acelerado en persona. No se aceptan solicitudes por correo ni cheques. La revisión acelerada no garantiza la aprobación.",
-        "deadline": "Verifica la hora límite de la montaña antes de entregar la solicitud.",
+        "description": "Si el trámite es elegible, entrega en persona el documento y la portada firmada. Puedes enviar ambos a expedite@wyo.gov si tu cuenta de prepago (PAD) cubre ambas tarifas. En el asunto indica el nivel de servicio, el nombre de la empresa y el identificador del trámite. Se excluyen el correo postal y los trámites que requieren aprobación de otra agencia. El plazo solo cubre la revisión.",
+        "deadline": "La oficina debe recibir la solicitud en un día hábil a más tardar a la hora límite de la zona de la montaña.",
         "amount": null,
         "inputs": [],
         "formula": null,
         "sourceIds": [
           "rushrules",
           "rush0",
-          "rush1"
+          "rush1",
+          "pad_email",
+          "subject",
+          "eligible",
+          "perdoc",
+          "signed",
+          "examine"
         ]
       }
     ],
@@ -680,7 +794,7 @@
   },
   "provenance": {
     "oldestFactDate": "2026-12-17",
-    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "lastVerified": "2026-12-19T18:39:42+00:00",
     "waveId": "wave1",
     "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }

@@ -419,6 +419,62 @@
       "snapshot": "state_advisor.html",
       "sha256": "8e114b03428733ba866a542a0a4abb0317d285934f3e364b33141df3c9cb5ff5",
       "httpStatus": 200
+    },
+    {
+      "id": "officers",
+      "agency": "North Carolina Secretary of State",
+      "title": "B-06 — filing instructions",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/business_Corporations/articles_of_dissolution_by_board_of_directors_and_shareholders.pdf",
+      "retrievedAt": "2026-12-19T14:18:14+00:00",
+      "quote": "The names, titles, and business addresses of the officers of the corporation",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "fb95c9d45903b8177baa07c148950c2616e89a101c582d83823cc041598e5958",
+      "httpStatus": 200
+    },
+    {
+      "id": "approval_date",
+      "agency": "North Carolina Secretary of State",
+      "title": "B-06 — filing instructions",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/business_Corporations/articles_of_dissolution_by_board_of_directors_and_shareholders.pdf",
+      "retrievedAt": "2026-12-19T14:18:14+00:00",
+      "quote": "The dissolution of the corporation was authorized on",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "fb95c9d45903b8177baa07c148950c2616e89a101c582d83823cc041598e5958",
+      "httpStatus": 200
+    },
+    {
+      "id": "forwarding",
+      "agency": "North Carolina Secretary of State",
+      "title": "BE-08 — filing instructions",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/business_Entities_common/application_for_certificate_of_withdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "file a statement of any subsequent change in its mailing address with the Secretary of State.",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "8b879e1a60c7ccd5bcf50c939cdeaee036f81f57fd6447308309a2569c6eaf68",
+      "httpStatus": 200
+    },
+    {
+      "id": "withdraw_agent",
+      "agency": "North Carolina Secretary of State",
+      "title": "BE-08 — filing instructions",
+      "url": "https://www.sosnc.gov/webfiles/documents/forms/Business_Registration/business_Entities_common/application_for_certificate_of_withdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "The corporation revokes the authority of its registered agent to accept service of process",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "8b879e1a60c7ccd5bcf50c939cdeaee036f81f57fd6447308309a2569c6eaf68",
+      "httpStatus": 200
     }
   ],
   "agency": "North Carolina Secretary of State",
@@ -484,7 +540,7 @@
       },
       "steps": [
         "Confirm shareholder approval for this board and shareholder route.",
-        "List directors and business addresses on B-06 and file it."
+        "In item 2 of B-06, list each director’s name and business address. In item 3, give each officer’s name, title and business address. Enter the authorization date in item 4 and file the form."
       ],
       "notes": "After dissolution, limit activity to winding up.",
       "fieldTraps": [],
@@ -494,7 +550,9 @@
         "corp_detail0",
         "corp_fee",
         "routes",
-        "corp_detail1"
+        "corp_detail1",
+        "officers",
+        "approval_date"
       ]
     },
     "nonprofit": {
@@ -543,8 +601,8 @@
         "typicalWait": null
       },
       "steps": [
-        "Confirm that the foreign corporation has ceased North Carolina activities.",
-        "Enter a mailing address for legal papers and file BE-08."
+        "Confirm the foreign corporation has stopped doing business in North Carolina. Item 4 of BE-08 revokes the registered agent’s authority and allows service through the Secretary of State for covered prior activities.",
+        "In item 5 of BE-08, give the full mailing address where the Secretary of State can forward legal papers. File the application. If that address changes, file a statement with the new address."
       ],
       "notes": "For a foreign business corporation surrendering state authority.",
       "fieldTraps": [],
@@ -553,7 +611,9 @@
       "sourceIds": [
         "foreign_detail0",
         "foreign_fee",
-        "foreign_detail1"
+        "foreign_detail1",
+        "forwarding",
+        "withdraw_agent"
       ]
     }
   },
@@ -639,7 +699,7 @@
     "llc_fieldTraps": [],
     "corp_steps": [
       "Confirma la aprobación de los accionistas para esta vía de la junta y los accionistas.",
-      "Indica los directores y sus domicilios comerciales en B-06 y preséntalo."
+      "En el punto 2 del B-06, indica el nombre y la dirección comercial de cada integrante de la junta directiva. En el punto 3, indica el nombre, el cargo y la dirección comercial de cada persona designada formalmente para ocupar un cargo en la sociedad (officer). Anota la fecha de autorización en el punto 4 y presenta el formulario."
     ],
     "corp_notes": "Tras la disolución, limita la actividad a la liquidación.",
     "corp_feeBasis": "Tarifa básica de presentación",
@@ -652,8 +712,8 @@
     "nonprofit_feeBasis": "Tarifa básica de presentación",
     "nonprofit_fieldTraps": [],
     "foreignEntity_steps": [
-      "Confirma que la sociedad de otra jurisdicción haya cesado sus actividades en Carolina del Norte.",
-      "Indica la dirección para notificaciones legales y presenta BE-08."
+      "Confirma que la sociedad extranjera dejó de operar en Carolina del Norte. El punto 4 del BE-08 revoca la facultad del agente registrado y permite que la Secretaría de Estado reciba notificaciones por las actividades anteriores cubiertas.",
+      "En el punto 5 del BE-08, indica la dirección postal completa a la que la Secretaría de Estado pueda reenviar las notificaciones judiciales. Presenta la solicitud. Si esa dirección cambia, presenta una declaración con la nueva dirección."
     ],
     "foreignEntity_notes": "Para una sociedad mercantil de otra jurisdicción que renuncia a su autorización estatal.",
     "foreignEntity_feeBasis": "Tarifa básica de presentación",
@@ -676,7 +736,7 @@
   },
   "provenance": {
     "oldestFactDate": "2026-12-19",
-    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "lastVerified": "2026-12-19T18:25:38+00:00",
     "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review.",
     "waveId": "wave2"
   }

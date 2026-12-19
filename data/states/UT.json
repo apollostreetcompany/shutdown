@@ -32,20 +32,6 @@
       "httpStatus": 200
     },
     {
-      "id": "cover",
-      "agency": "Utah Division of Corporations & Commercial Code",
-      "title": "Submission instructions",
-      "url": "https://commerce.utah.gov/wp-content/uploads/2021/09/PaymentCoverLetter.pdf",
-      "retrievedAt": "2026-12-19T14:32:29+00:00",
-      "quote": "We no longer accept orders or\npayments by fax.",
-      "coversFields": [
-        "filingChannel"
-      ],
-      "snapshot": "state_cover.pdf",
-      "sha256": "b5a3f39b6d19f79ae49c4e75a142e6b6aad68ec107564d99a2a848bc2c36bc0d",
-      "httpStatus": 200
-    },
-    {
       "id": "llcu",
       "agency": "Utah State Legislature",
       "title": "Utah Code 16-20-701",
@@ -68,7 +54,9 @@
       "retrievedAt": "2026-12-19T14:30:03+00:00",
       "quote": "deliver to the division for filing a statement of dissolution stating the name of the limited",
       "coversFields": [
-        "entities.llc.steps.1"
+        "entities.llc.notes",
+        "entities.llc.steps.0",
+        "entities.llc.steps.2"
       ],
       "snapshot": "state_llcu.pdf",
       "sha256": "c607398647c631696764cfae744918dd717e506d4927f055c4e574164be4c189",
@@ -97,7 +85,10 @@
       "retrievedAt": "2026-12-19T14:29:12+00:00",
       "quote": "if dissolution was approved by the members pursuant to Section 16-6a-1402",
       "coversFields": [
-        "entities.nonprofit.steps.0"
+        "entities.nonprofit.formName",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.steps.0",
+        "entities.nonprofit.steps.2"
       ],
       "snapshot": "state_np.pdf",
       "sha256": "afa357b3a787acb3ad23891ffef3804685cab199f48dea7e12accf090c4441ab",
@@ -128,7 +119,9 @@
       "coversFields": [
         "tax.taxAgencyUrl",
         "taxAccounts.incomeFranchise",
-        "tax.notes"
+        "tax.notes",
+        "entities.corporation.notes",
+        "entities.nonprofit.notes"
       ],
       "snapshot": "state_acct.pdf",
       "sha256": "15e867b90e95cc879c38b79f24f0219e68dfb2186b21e7156179f65ccb84626c",
@@ -193,20 +186,6 @@
       "httpStatus": 200
     },
     {
-      "id": "time",
-      "agency": "Utah Division of Corporations & Commercial Code",
-      "title": "Foreign corporation processing",
-      "url": "https://commerce.utah.gov/wp-content/uploads/2023/06/Application-for-Withdrawal-of-a-Foreign-Profit_Non-Profit-Corporation-7.1.23.pdf",
-      "retrievedAt": "2026-12-19T14:32:30+00:00",
-      "quote": "five to seven business days.",
-      "coversFields": [
-        "timeline.standardProcessingDays"
-      ],
-      "snapshot": "state_fcorp.pdf",
-      "sha256": "40327441f8fcf2f9982784abbce715547e7d05235f3d2c652683d6fad4f942d6",
-      "httpStatus": 200
-    },
-    {
       "id": "foreignfee",
       "agency": "Utah Division of Corporations & Commercial Code",
       "title": "Foreign withdrawal filing options",
@@ -214,7 +193,8 @@
       "retrievedAt": "2026-12-19T14:32:30+00:00",
       "quote": "There is no fee associated with this filing.",
       "coversFields": [
-        "entities.foreignEntity.fee.amount"
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
       ],
       "snapshot": "state_fcorp.pdf",
       "sha256": "40327441f8fcf2f9982784abbce715547e7d05235f3d2c652683d6fad4f942d6",
@@ -244,7 +224,10 @@
       "coversFields": [
         "entities.llc.fee.amount",
         "entities.corporation.fee.amount",
-        "entities.nonprofit.fee.amount"
+        "entities.nonprofit.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.corporation.fee.basis",
+        "entities.nonprofit.fee.basis"
       ],
       "snapshot": "state_latest.pdf",
       "sha256": "8867a18b8b65d6252e371f711d2e64878139a57353d788fcf1a3784ed4f0f09a",
@@ -272,14 +255,9 @@
       "retrievedAt": "2026-12-19T14:31:33+00:00",
       "quote": "The dissolution shall be signed by a person authorized by the LLC.",
       "coversFields": [
-        "entities.llc.fee.amount",
-        "entities.llc.fee.basis",
         "entities.llc.formName",
-        "entities.llc.formUrl",
         "entities.llc.taxGate.type",
-        "entities.llc.steps.0",
-        "entities.llc.steps.1",
-        "entities.llc.notes"
+        "entities.llc.steps.2"
       ],
       "snapshot": "state_llc.pdf",
       "sha256": "aefd467a9c0c7443e8ba872365333bff99b6de8a38e2371214b4bd266f7d1c04",
@@ -293,35 +271,9 @@
       "retrievedAt": "2026-12-19T14:31:33+00:00",
       "quote": "The total number of votes cast for dissolution was:",
       "coversFields": [
-        "entities.corporation.fee.amount",
-        "entities.corporation.fee.basis",
         "entities.corporation.formName",
-        "entities.corporation.formUrl",
         "entities.corporation.taxGate.type",
-        "entities.corporation.steps.0",
-        "entities.corporation.steps.1",
-        "entities.corporation.notes"
-      ],
-      "snapshot": "state_dissolve.pdf",
-      "sha256": "9a36d66f4ce0096641bf0211e447dbdec355a5c8afd29d37f160ce85eea875d9",
-      "httpStatus": 200
-    },
-    {
-      "id": "nonprofitform",
-      "agency": "Utah Division of Corporations & Commercial Code",
-      "title": "Articles of Dissolution (After Issuance of Shares)",
-      "url": "https://commerce.utah.gov/wp-content/uploads/2021/09/dissolve.pdf",
-      "retrievedAt": "2026-12-19T14:31:33+00:00",
-      "quote": "Nonprofit Corporation (Skip Number 4)",
-      "coversFields": [
-        "entities.nonprofit.fee.amount",
-        "entities.nonprofit.fee.basis",
-        "entities.nonprofit.formName",
-        "entities.nonprofit.formUrl",
-        "entities.nonprofit.taxGate.type",
-        "entities.nonprofit.steps.0",
-        "entities.nonprofit.steps.1",
-        "entities.nonprofit.notes"
+        "entities.corporation.steps.2"
       ],
       "snapshot": "state_dissolve.pdf",
       "sha256": "9a36d66f4ce0096641bf0211e447dbdec355a5c8afd29d37f160ce85eea875d9",
@@ -335,17 +287,242 @@
       "retrievedAt": "2026-12-19T14:32:30+00:00",
       "quote": "We will use the FEIN number to verify that you are in good standing with the Utah State Tax Commission.",
       "coversFields": [
-        "entities.foreignEntity.fee.amount",
-        "entities.foreignEntity.fee.basis",
-        "entities.foreignEntity.formName",
-        "entities.foreignEntity.formUrl",
         "entities.foreignEntity.taxGate.type",
-        "entities.foreignEntity.steps.0",
-        "entities.foreignEntity.steps.1",
-        "entities.foreignEntity.notes"
+        "entities.foreignEntity.steps.2"
       ],
       "snapshot": "state_fcorp.pdf",
       "sha256": "40327441f8fcf2f9982784abbce715547e7d05235f3d2c652683d6fad4f942d6",
+      "httpStatus": 200
+    },
+    {
+      "id": "utahid",
+      "agency": "Utah Division of Corporations & Commercial Code",
+      "title": "Utah Business Registration System",
+      "url": "https://businessregistration.utah.gov/",
+      "retrievedAt": "2026-12-19T18:03:55+00:00",
+      "quote": "you may need to create a UtahID account.",
+      "coversFields": [
+        "onlinePortal",
+        "filingChannel",
+        "entities.llc.portalUrl",
+        "entities.llc.portalInstruction",
+        "entities.corporation.portalUrl",
+        "entities.corporation.portalInstruction",
+        "entities.nonprofit.portalUrl",
+        "entities.nonprofit.portalInstruction",
+        "entities.foreignEntity.portalUrl",
+        "entities.foreignEntity.portalInstruction"
+      ],
+      "snapshot": "state_registrystart.html",
+      "sha256": "7d958254f44317f2eaf1bba1d824bc916af50ddb4fcd20b2034baf99f8f37571",
+      "httpStatus": 200
+    },
+    {
+      "id": "manual",
+      "agency": "Utah Division of Corporations & Commercial Code",
+      "title": "Utah Business Registration System",
+      "url": "https://businessregistration.utah.gov/",
+      "retrievedAt": "2026-12-19T18:03:55+00:00",
+      "quote": "For submissions that require manual review please allow 5 to 7 business days from receipt for processing.",
+      "coversFields": [
+        "timeline.standardProcessingDays"
+      ],
+      "snapshot": "state_registrystart.html",
+      "sha256": "7d958254f44317f2eaf1bba1d824bc916af50ddb4fcd20b2034baf99f8f37571",
+      "httpStatus": 200
+    },
+    {
+      "id": "online_llc",
+      "agency": "Utah Division of Corporations & Commercial Code",
+      "title": "Domestic LLC dissolution and termination",
+      "url": "https://commerce.utah.gov/corporations/business-entities/domestic-limited-liability-company/",
+      "retrievedAt": "2026-12-19T18:01:53+00:00",
+      "quote": "File On An Existing Business",
+      "coversFields": [
+        "filingChannel",
+        "entities.llc.onlineFiling",
+        "entities.llc.onlineFilingUrl",
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_domesticllc.html",
+      "sha256": "1f7e7b4a69cd0940dd1ffd49574494aa5d7ca75b383c921d1419567e9d6cd661",
+      "httpStatus": 200
+    },
+    {
+      "id": "online_corporation",
+      "agency": "Utah Division of Corporations & Commercial Code",
+      "title": "Domestic profit corporation dissolution",
+      "url": "https://commerce.utah.gov/corporations/business-entities/domestic-profit-corporation/",
+      "retrievedAt": "2026-12-19T18:01:53+00:00",
+      "quote": "File On An Existing Business",
+      "coversFields": [
+        "filingChannel",
+        "entities.corporation.onlineFiling",
+        "entities.corporation.onlineFilingUrl",
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_domesticprofit.html",
+      "sha256": "615d469f55b17a61ac219cbe887b09af309edb0043a7b0c3e2a5d1437c8cd121",
+      "httpStatus": 200
+    },
+    {
+      "id": "reinstate_corporation",
+      "agency": "Utah Division of Corporations & Commercial Code",
+      "title": "Domestic profit corporation dissolution",
+      "url": "https://commerce.utah.gov/corporations/business-entities/domestic-profit-corporation/",
+      "retrievedAt": "2026-12-19T18:01:53+00:00",
+      "quote": "reinstate it first (as long as the name is available) before you can file the dissolution",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_domesticprofit.html",
+      "sha256": "615d469f55b17a61ac219cbe887b09af309edb0043a7b0c3e2a5d1437c8cd121",
+      "httpStatus": 200
+    },
+    {
+      "id": "online_nonprofit",
+      "agency": "Utah Division of Corporations & Commercial Code",
+      "title": "Domestic nonprofit corporation dissolution",
+      "url": "https://commerce.utah.gov/corporations/business-entities/domestic-non-profit-corporation/",
+      "retrievedAt": "2026-12-19T18:01:53+00:00",
+      "quote": "File On An Existing Business",
+      "coversFields": [
+        "filingChannel",
+        "entities.nonprofit.onlineFiling",
+        "entities.nonprofit.onlineFilingUrl",
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_domesticnonprofit.html",
+      "sha256": "afe9cd667d6b8bd7fa242559d6487a24b082741402c9c97276f9203be0d42049",
+      "httpStatus": 200
+    },
+    {
+      "id": "reinstate_nonprofit",
+      "agency": "Utah Division of Corporations & Commercial Code",
+      "title": "Domestic nonprofit corporation dissolution",
+      "url": "https://commerce.utah.gov/corporations/business-entities/domestic-non-profit-corporation/",
+      "retrievedAt": "2026-12-19T18:01:53+00:00",
+      "quote": "reinstate it first (as long as the name is available) before you can file the dissolution",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_domesticnonprofit.html",
+      "sha256": "afe9cd667d6b8bd7fa242559d6487a24b082741402c9c97276f9203be0d42049",
+      "httpStatus": 200
+    },
+    {
+      "id": "online_foreignEntity",
+      "agency": "Utah Division of Corporations & Commercial Code",
+      "title": "Foreign profit corporation withdrawal",
+      "url": "https://commerce.utah.gov/corporations/business-entities/foreign-profit-corporation/",
+      "retrievedAt": "2026-12-19T18:01:53+00:00",
+      "quote": "File On An Existing Business",
+      "coversFields": [
+        "filingChannel",
+        "entities.foreignEntity.onlineFiling",
+        "entities.foreignEntity.onlineFilingUrl",
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreignprofit.html",
+      "sha256": "c37e9eedd7af15eca29f28562b4e65d0835c9e414bb95e378e4857caf0ed8c11",
+      "httpStatus": 200
+    },
+    {
+      "id": "revoked",
+      "agency": "Utah Division of Corporations & Commercial Code",
+      "title": "Foreign profit corporation withdrawal",
+      "url": "https://commerce.utah.gov/corporations/business-entities/foreign-profit-corporation/",
+      "retrievedAt": "2026-12-19T18:01:53+00:00",
+      "quote": "If the Foreign Business Corporation is expired/administratively revoked, a withdrawal can not be filed.",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_foreignprofit.html",
+      "sha256": "c37e9eedd7af15eca29f28562b4e65d0835c9e414bb95e378e4857caf0ed8c11",
+      "httpStatus": 200
+    },
+    {
+      "id": "standing",
+      "agency": "Utah Division of Corporations & Commercial Code",
+      "title": "Foreign profit corporation withdrawal",
+      "url": "https://commerce.utah.gov/corporations/business-entities/foreign-profit-corporation/",
+      "retrievedAt": "2026-12-19T18:01:53+00:00",
+      "quote": "Before submitting the withdrawal, confirm that your entity is in good standing with the Utah Tax Commission",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_foreignprofit.html",
+      "sha256": "c37e9eedd7af15eca29f28562b4e65d0835c9e414bb95e378e4857caf0ed8c11",
+      "httpStatus": 200
+    },
+    {
+      "id": "terminate",
+      "agency": "Utah Division of Corporations & Commercial Code",
+      "title": "Domestic LLC dissolution and termination",
+      "url": "https://commerce.utah.gov/corporations/business-entities/domestic-limited-liability-company/",
+      "retrievedAt": "2026-12-19T18:01:53+00:00",
+      "quote": "When a Statement of Termination is filed, it terminates the existence of the entity.",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_domesticllc.html",
+      "sha256": "1f7e7b4a69cd0940dd1ffd49574494aa5d7ca75b383c921d1419567e9d6cd661",
+      "httpStatus": 200
+    },
+    {
+      "id": "windup",
+      "agency": "Utah State Legislature",
+      "title": "Utah Code 16-20-701",
+      "url": "https://le.utah.gov/xcode/Title16/Chapter20/C16-20-P7_2026050620261001.pdf",
+      "retrievedAt": "2026-12-19T14:30:03+00:00",
+      "quote": "shall discharge the limited liability company's debts, obligations, and other liabilities",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_llcu.pdf",
+      "sha256": "c607398647c631696764cfae744918dd717e506d4927f055c4e574164be4c189",
+      "httpStatus": 200
+    },
+    {
+      "id": "groupvote",
+      "agency": "Utah State Legislature",
+      "title": "Utah Code 16-10a-1402",
+      "url": "https://le.utah.gov/xcode/Title16/Chapter10A/C16-10a-P14_1800010118000101.pdf",
+      "retrievedAt": "2026-12-19T14:29:12+00:00",
+      "quote": "the number of votes entitled to be cast on the proposal to dissolve by each voting group",
+      "coversFields": [
+        "entities.corporation.steps.2"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "a2b2f5d29eec948ea757d8562298bea0d758a604eabab9f23246706df8f20507",
+      "httpStatus": 200
+    },
+    {
+      "id": "result",
+      "agency": "Utah State Legislature",
+      "title": "Utah Code 16-10a-1402",
+      "url": "https://le.utah.gov/xcode/Title16/Chapter10A/C16-10a-P14_1800010118000101.pdf",
+      "retrievedAt": "2026-12-19T14:29:12+00:00",
+      "quote": "the total number of votes cast for and against dissolution by each voting group",
+      "coversFields": [
+        "entities.corporation.steps.2"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "a2b2f5d29eec948ea757d8562298bea0d758a604eabab9f23246706df8f20507",
+      "httpStatus": 200
+    },
+    {
+      "id": "authority",
+      "agency": "Utah State Legislature",
+      "title": "Utah Code 16-6a-1403",
+      "url": "https://le.utah.gov/xcode/Title16/Chapter6A/C16-6a-S1403_1800010118000101.pdf",
+      "retrievedAt": "2026-12-19T14:29:12+00:00",
+      "quote": "the number of votes cast for the proposal to dissolve by each voting group entitled to vote",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "afa357b3a787acb3ad23891ffef3804685cab199f48dea7e12accf090c4441ab",
       "httpStatus": 200
     }
   ],
@@ -355,22 +532,23 @@
   "email": "corpucc@utah.gov",
   "website": "https://www.utah.gov/business/closing/",
   "phone": "(801) 530-4849",
-  "onlinePortal": null,
+  "onlinePortal": "https://businessregistration.utah.gov/",
   "officialHosts": [
+    "businessregistration.utah.gov",
     "commerce.utah.gov",
     "files.tax.utah.gov",
     "le.utah.gov",
     "www.utah.gov"
   ],
-  "filingChannel": "mail_or_in_person",
+  "filingChannel": "online",
   "entities": {
     "llc": {
       "formName": "Statement of Dissolution",
       "formNumber": null,
-      "formUrl": "https://commerce.utah.gov/wp-content/uploads/2021/09/llcdiss.pdf",
+      "formUrl": null,
       "fee": {
         "amount": 0,
-        "basis": "Domestic LLC, fiscal year 2026 schedule",
+        "basis": "Domestic LLC, fiscal year 2026 schedule. Check the current fee in the portal before submitting.",
         "sourceId": "latest"
       },
       "taxGate": {
@@ -379,28 +557,35 @@
         "form": null,
         "typicalWait": null
       },
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://commerce.utah.gov/corporations/business-entities/domestic-limited-liability-company/",
       "sourceIds": [
         "llc",
         "llcu",
         "diss",
-        "latest"
+        "latest",
+        "utahid",
+        "online_llc",
+        "terminate",
+        "windup"
       ],
       "steps": [
-        "Document the dissolution event, such as unanimous member consent, and wind up company affairs.",
-        "To record dissolution, type the LLC name, entity number and effective date and have an authorized person sign the statement."
+        "Record the event that dissolved the LLC, such as consent from all members. Begin winding up the LLC.",
+        "If you choose to record dissolution during winding up, sign in with UtahID. Choose “File On An Existing Business” and find the LLC by name or number.",
+        "Select the Statement of Dissolution. Give the LLC name, state that it has dissolved and have an authorized person sign."
       ],
-      "notes": "Choose effectiveness on filing or specify a future date.",
-      "fieldTraps": []
+      "notes": "A Statement of Dissolution is optional. In either case, pay debts and distribute remaining assets as part of winding up. A Statement of Termination ends the LLC’s legal existence.",
+      "fieldTraps": [],
+      "portalInstruction": "UtahID",
+      "portalUrl": "https://businessregistration.utah.gov/"
     },
     "corporation": {
       "formName": "Articles of Dissolution (After Issuance of Shares)",
       "formNumber": null,
-      "formUrl": "https://commerce.utah.gov/wp-content/uploads/2021/09/dissolve.pdf",
+      "formUrl": null,
       "fee": {
         "amount": 0,
-        "basis": "Domestic corporation after share issuance, fiscal year 2026 schedule",
+        "basis": "Domestic corporation after share issuance, fiscal year 2026 schedule. Check the current fee in the portal before submitting.",
         "sourceId": "latest"
       },
       "taxGate": {
@@ -409,28 +594,36 @@
         "form": null,
         "typicalWait": null
       },
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://commerce.utah.gov/corporations/business-entities/domestic-profit-corporation/",
       "sourceIds": [
         "corporationform",
         "corp",
         "latest",
-        "acct"
+        "acct",
+        "utahid",
+        "online_corporation",
+        "reinstate_corporation",
+        "groupvote",
+        "result"
       ],
       "steps": [
-        "Obtain shareholder approval and record the vote by voting group.",
-        "File the typed articles with the authorization date, address and voting information."
+        "If the corporation expired or was administratively dissolved, reinstate it first if the name is available. Obtain shareholder approval and record the vote by group.",
+        "Sign in with UtahID and choose “File On An Existing Business”. Search by name or number and select the business.",
+        "Choose dissolution. Give the authorization date and addresses. For each voting group, report the votes entitled to be cast and the voting result."
       ],
       "notes": "Attach a copy of the articles when closing the corporate tax account on TC-69C.",
-      "fieldTraps": []
+      "fieldTraps": [],
+      "portalInstruction": "UtahID",
+      "portalUrl": "https://businessregistration.utah.gov/"
     },
     "nonprofit": {
-      "formName": "Articles of Dissolution (After Issuance of Shares)",
+      "formName": "Articles of Dissolution (Nonprofit Corporation)",
       "formNumber": null,
-      "formUrl": "https://commerce.utah.gov/wp-content/uploads/2021/09/dissolve.pdf",
+      "formUrl": null,
       "fee": {
         "amount": 0,
-        "basis": "Domestic nonprofit, fiscal year 2026 schedule",
+        "basis": "Domestic nonprofit, fiscal year 2026 schedule. Check the current fee in the portal before submitting.",
         "sourceId": "latest"
       },
       "taxGate": {
@@ -439,25 +632,31 @@
         "form": null,
         "typicalWait": null
       },
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://commerce.utah.gov/corporations/business-entities/domestic-non-profit-corporation/",
       "sourceIds": [
-        "nonprofitform",
         "np",
         "latest",
-        "acct"
+        "acct",
+        "utahid",
+        "online_nonprofit",
+        "reinstate_nonprofit",
+        "authority"
       ],
       "steps": [
-        "Record director or member authorization as applicable and document any required voting group approval.",
-        "Select the nonprofit box, provide the authorization date and address, and skip item 4 as directed."
+        "If the corporation expired or was administratively dissolved, reinstate it first if the name is available. Document who authorized dissolution.",
+        "Sign in with UtahID and choose “File On An Existing Business”. Search by name or number and select the business.",
+        "Choose dissolution and enter the date of authorization and address information. State whether the directors or incorporators authorized it. For member approval, confirm that each voting group had enough votes to approve."
       ],
       "notes": "Attach a copy of the articles when closing the corporate tax account on TC-69C.",
-      "fieldTraps": []
+      "fieldTraps": [],
+      "portalInstruction": "UtahID",
+      "portalUrl": "https://businessregistration.utah.gov/"
     },
     "foreignEntity": {
-      "formName": "Application for Withdrawal of a Foreign Profit/Non-Profit Corporation",
+      "formName": "Application for Withdrawal of a Foreign Profit Corporation",
       "formNumber": null,
-      "formUrl": "https://commerce.utah.gov/wp-content/uploads/2023/06/Application-for-Withdrawal-of-a-Foreign-Profit_Non-Profit-Corporation-7.1.23.pdf",
+      "formUrl": null,
       "fee": {
         "amount": 0,
         "basis": "Foreign for-profit corporation withdrawal",
@@ -469,21 +668,28 @@
         "form": "Division-requested verification of good standing",
         "typicalWait": null
       },
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://commerce.utah.gov/corporations/business-entities/foreign-profit-corporation/",
       "sourceIds": [
         "fcorp",
         "foreignfee",
         "withdraw",
         "restrictions",
-        "title16"
+        "title16",
+        "utahid",
+        "online_foreignEntity",
+        "revoked",
+        "standing"
       ],
       "steps": [
-        "Confirm Utah operations have stopped and supply the FEIN, incorporation jurisdiction and service address.",
-        "Submit the signed application. The Division requests tax verification directly using the FEIN."
+        "Check that Utah operations have stopped and the corporation is in good standing with the Utah Tax Commission. An expired or administratively revoked registration cannot be withdrawn.",
+        "Sign in with UtahID and choose “File On An Existing Business”. Search by name or number and select the business.",
+        "Select withdrawal. Give the FEIN, jurisdiction of incorporation and address for legal notices, then sign and submit. The Division uses the FEIN to check tax standing."
       ],
       "notes": "Expedited processing is unavailable for this withdrawal.",
-      "fieldTraps": []
+      "fieldTraps": [],
+      "portalInstruction": "UtahID",
+      "portalUrl": "https://businessregistration.utah.gov/"
     }
   },
   "tax": {
@@ -495,7 +701,7 @@
     "finalReturnRequired": true
   },
   "timeline": {
-    "standardProcessingDays": "Allow five to seven business days for a complete foreign corporation withdrawal. Confirm domestic timing separately.",
+    "standardProcessingDays": "Allow 5 to 7 business days from receipt for manual review, including filings with attachments or Tax Commission review.",
     "expeditedAvailable": null,
     "expeditedProcessingDays": null,
     "expeditedFee": null
@@ -545,36 +751,40 @@
     "agency": "Utah Division of Corporations & Commercial Code",
     "expedite": [],
     "llc_steps": [
-      "Documenta la causa de disolución, como el consentimiento unánime de los miembros, y liquida los asuntos de la empresa.",
-      "Para registrar la disolución, escribe a máquina el nombre de la LLC, el número de entidad y la fecha de vigencia. Solicita la firma de una persona autorizada."
+      "Documenta el motivo de la disolución de la LLC, como el consentimiento de todos los socios. Inicia la liquidación de la LLC.",
+      "Si decides dejar constancia de la disolución durante la liquidación, inicia sesión con UtahID. Elige “File On An Existing Business” y busca la LLC por nombre o número.",
+      "Elige Statement of Dissolution. Indica el nombre de la LLC, declara que se disolvió y pide la firma de una persona autorizada."
     ],
-    "llc_notes": "Elige la vigencia al presentar el documento o indica una fecha futura.",
-    "llc_feeBasis": "LLC de Utah, tarifa del año fiscal 2026",
+    "llc_notes": "La declaración de disolución es opcional. En todo caso, paga las deudas y reparte los bienes restantes durante la liquidación. La declaración de terminación (Statement of Termination) pone fin a la existencia legal de la LLC.",
+    "llc_feeBasis": "LLC de Utah, tarifa del año fiscal 2026. Confirma la tarifa vigente en el portal antes de enviar la solicitud.",
     "llc_fieldTraps": [],
     "corp_steps": [
-      "Obtén la aprobación de los accionistas y registra los votos por grupo.",
-      "Presenta el documento escrito a máquina con la fecha de autorización, dirección y datos de la votación."
+      "Si la inscripción venció o hubo disolución administrativa, primero restablece la sociedad si el nombre sigue disponible. Obtén la aprobación de los accionistas y registra la votación por grupo.",
+      "Inicia sesión con UtahID y elige “File On An Existing Business”. Busca la empresa por nombre o número y selecciónala.",
+      "Elige la disolución. Indica la fecha de autorización y las direcciones. Por cada grupo de votantes, informa cuántos votos podían emitirse y el resultado de la votación."
     ],
     "corp_notes": "Adjunta una copia del documento al cerrar la cuenta fiscal de la sociedad con el TC-69C.",
-    "corp_feeBasis": "Sociedad de Utah tras emitir acciones, tarifa del año fiscal 2026",
+    "corp_feeBasis": "Sociedad de Utah tras emitir acciones, tarifa del año fiscal 2026. Confirma la tarifa vigente en el portal antes de enviar la solicitud.",
     "corp_fieldTraps": [],
     "nonprofit_steps": [
-      "Registra la autorización de directores o miembros y la aprobación de los grupos de votación cuando corresponda.",
-      "Marca la casilla de entidad sin fines de lucro, indica la fecha de autorización y la dirección y omite el punto 4 según las instrucciones."
+      "Si la inscripción venció o hubo disolución administrativa, primero restablece la sociedad si el nombre sigue disponible. Documenta quién autorizó la disolución.",
+      "Inicia sesión con UtahID y elige “File On An Existing Business”. Busca la empresa por nombre o número y selecciónala.",
+      "Elige la disolución e indica la fecha de autorización y las direcciones. Indica si la autorizaron los directores o quienes constituyeron formalmente la entidad (incorporators). Si la aprobaron los miembros, confirma que cada grupo reunió los votos necesarios."
     ],
     "nonprofit_notes": "Adjunta una copia del documento al cerrar la cuenta fiscal de la sociedad con el TC-69C.",
-    "nonprofit_feeBasis": "Entidad sin fines de lucro de Utah, tarifa del año fiscal 2026",
+    "nonprofit_feeBasis": "Entidad sin fines de lucro de Utah, tarifa del año fiscal 2026. Confirma la tarifa vigente en el portal antes de enviar la solicitud.",
     "nonprofit_fieldTraps": [],
     "foreignEntity_steps": [
-      "Confirma el cese de operaciones en Utah e indica el FEIN, la jurisdicción de constitución y la dirección de notificaciones.",
-      "Presenta la solicitud firmada. La División solicita la verificación fiscal directamente con el FEIN."
+      "Verifica que hayan cesado las operaciones en Utah y que la sociedad esté al día con la Comisión Tributaria de Utah. No se puede retirar una inscripción vencida o revocada por vía administrativa.",
+      "Inicia sesión con UtahID y elige “File On An Existing Business”. Busca la empresa por nombre o número y selecciónala.",
+      "Elige el retiro. Indica el FEIN, la jurisdicción de constitución y la dirección para notificaciones judiciales. Firma y presenta la solicitud. La División usa el FEIN para verificar la situación fiscal."
     ],
     "foreignEntity_notes": "Este retiro no admite trámite acelerado.",
     "foreignEntity_feeBasis": "Retiro de sociedad extranjera con fines de lucro",
     "foreignEntity_fieldTraps": [],
     "boardOrMemberApproval": "Documenta la causa de disolución de la LLC o la votación de la sociedad antes de presentar el documento.",
     "tax_notes": "Los formularios de disolución de Utah no exigen adjuntar un certificado fiscal. Para las sociedades extranjeras, la División verifica la situación fiscal con el FEIN.",
-    "standardProcessingDays": "Calcula de cinco a siete días hábiles para el retiro completo de una sociedad extranjera. Confirma aparte los plazos de las entidades de Utah.",
+    "standardProcessingDays": "Calcula de 5 a 7 días hábiles desde la recepción para la revisión manual, incluidos los trámites con anexos o revisión de la Comisión Tributaria.",
     "stateTraps": [
       {
         "id": "sales",
@@ -605,7 +815,7 @@
   },
   "provenance": {
     "oldestFactDate": "2026-12-19",
-    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "lastVerified": "2026-12-19T18:26:00+00:00",
     "waveId": "wave2",
     "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }

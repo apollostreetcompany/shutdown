@@ -112,7 +112,9 @@
       "coversFields": [
         "entities.corporation.taxGate.form",
         "entities.foreignEntity.taxGate.form",
-        "tax.notes"
+        "tax.notes",
+        "entities.corporation.steps.1",
+        "entities.foreignEntity.steps.1"
       ],
       "snapshot": "dec19_tax.pdf",
       "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
@@ -127,7 +129,7 @@
       "quote": "Estimated Summary Tax Return (Form A-5052-TC)",
       "coversFields": [
         "entities.corporation.steps.1",
-        "entities.foreignEntity.steps.0"
+        "entities.foreignEntity.steps.1"
       ],
       "snapshot": "dec19_tax.pdf",
       "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
@@ -241,7 +243,9 @@
       "quote": "Estimated final return (Form A-5052-TC) or final CBT return",
       "coversFields": [
         "taxAccounts.incomeFranchise",
-        "tax.finalReturnRequired"
+        "tax.finalReturnRequired",
+        "entities.corporation.steps.1",
+        "entities.foreignEntity.steps.1"
       ],
       "snapshot": "dec19_corp.pdf",
       "sha256": "bcb8141b076ac1d1c4883bec23cb5abf23231a4defc6603c4238b46391b4fb23",
@@ -327,8 +331,8 @@
       "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
       "quote": "along with the required affidavit and a separate payment for any taxes due",
       "coversFields": [
-        "entities.corporation.steps.1",
-        "entities.foreignEntity.steps.0"
+        "entities.corporation.steps.2",
+        "entities.foreignEntity.steps.2"
       ],
       "snapshot": "dec19_tax.pdf",
       "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
@@ -343,7 +347,7 @@
       "quote": "members on a combined Corporation Business Tax (CBT) return are not required to report\nand/or remit an estimated CBT liability.",
       "coversFields": [
         "entities.corporation.steps.1",
-        "entities.foreignEntity.steps.0"
+        "entities.foreignEntity.steps.1"
       ],
       "snapshot": "dec19_tax.pdf",
       "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
@@ -357,7 +361,7 @@
       "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
       "quote": "The effective date of the dissolution is the date the Division of Revenue and Enterprise Services\nreceives the Tax Clearance Certificate.",
       "coversFields": [
-        "entities.corporation.steps.2"
+        "entities.corporation.steps.3"
       ],
       "snapshot": "dec19_tax.pdf",
       "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
@@ -399,7 +403,7 @@
       "retrievedAt": "2026-12-19T14:10:12.835099+00:00",
       "quote": "payment for all fees, and notice of Tax Clearance\nfrom the Division of Taxation.",
       "coversFields": [
-        "entities.foreignEntity.steps.2"
+        "entities.foreignEntity.steps.3"
       ],
       "snapshot": "dec19_foreign.pdf",
       "sha256": "854412b546a5b67629999f3f1bd949db6c948b4fb179e6668d59855c5b20aa7f",
@@ -447,6 +451,93 @@
       ],
       "snapshot": "dec19_guide.html",
       "sha256": "df5bd508b76c9ccba11830d89c22032324e003972dd86b58470a3e8ff3ac5a80",
+      "httpStatus": 200
+    },
+    {
+      "id": "duplicate_dissolution",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Application for Dissolution Without a Meeting of Shareholders",
+      "url": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c159d.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.324104+00:00",
+      "quote": "This form C-159D is to be filed in duplicate with the other documents of the dissolution package.",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "dec19_corp.pdf",
+      "sha256": "bcb8141b076ac1d1c4883bec23cb5abf23231a4defc6603c4238b46391b4fb23",
+      "httpStatus": 200
+    },
+    {
+      "id": "duplicate_withdrawal",
+      "agency": "New Jersey Division of Revenue and Enterprise Services",
+      "title": "Certificate of Withdrawal",
+      "url": "https://www.nj.gov/treasury/revenue/dcr/pdforms/c124p.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.835099+00:00",
+      "quote": "This form C-124P is to be filed in duplicate with the other documents of the withdrawal package.",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "dec19_foreign.pdf",
+      "sha256": "854412b546a5b67629999f3f1bd949db6c948b4fb179e6668d59855c5b20aa7f",
+      "httpStatus": 200
+    },
+    {
+      "id": "manager",
+      "agency": "New Jersey Division of Taxation",
+      "title": "A-5033-TC corporate paper package",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/current/cbt/5033tc.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
+      "quote": "provide the name of the managerial member of the combined return\nalong with their NU filing number.",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "dec19_tax.pdf",
+      "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
+      "httpStatus": 200
+    },
+    {
+      "id": "federal_copies",
+      "agency": "New Jersey Division of Taxation",
+      "title": "A-5033-TC corporate paper package",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/current/cbt/5033tc.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
+      "quote": "Submit copies of federal Forms 966, 1120, and any other required schedule or data.",
+      "coversFields": [
+        "entities.corporation.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "dec19_tax.pdf",
+      "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
+      "httpStatus": 200
+    },
+    {
+      "id": "minutes",
+      "agency": "New Jersey Division of Taxation",
+      "title": "A-5033-TC corporate paper package",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/current/cbt/5033tc.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
+      "quote": "provide a copy of corporate minutes authorizing dissolution with liquidation and distribution of assets",
+      "coversFields": [
+        "entities.corporation.steps.2"
+      ],
+      "snapshot": "dec19_tax.pdf",
+      "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
+      "httpStatus": 200
+    },
+    {
+      "id": "assumption",
+      "agency": "New Jersey Division of Taxation",
+      "title": "A-5033-TC corporate paper package",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/current/cbt/5033tc.pdf",
+      "retrievedAt": "2026-12-19T14:10:12.999127+00:00",
+      "quote": "unless the application is submitted with an Assumption of Tax Liability for all taxes due.",
+      "coversFields": [
+        "entities.corporation.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "dec19_tax.pdf",
+      "sha256": "0fa2f0017beefc90bfc1333b356c28203f9d1bc138ff03eabda5be9d7d1e1f41",
       "httpStatus": 200
     }
   ],
@@ -512,8 +603,9 @@
         "typicalWait": null
       },
       "steps": [
-        "Obtain written consent and signatures from all shareholders entitled to vote.",
-        "Include A-5088-TC and the applicable final CBT return or estimated A-5052-TC with schedules, affidavit and separate tax payment. Combined CBT members certify group filing instead of estimating separate CBT.",
+        "Obtain written consent and signatures from all shareholders entitled to vote. For paper filing, include two copies of the signed and dated C-159D in the dissolution package.",
+        "Include A-5088-TC and the applicable final CBT return or estimated A-5052-TC. Combined CBT members certify group filing through the exit date and give the managerial member’s name and NU filing number in place of a separate CBT estimate.",
+        "For the estimate, attach schedules, the affidavit and copies of federal Forms 966 and 1120. Pay the tax deposit separately unless a qualifying assumption of liability applies. Include the minutes authorizing liquidation and distribution, or the liquidation plan if omitted from the minutes.",
         "Dissolution takes effect when the Division of Revenue and Enterprise Services receives tax clearance for the completed, paid filing."
       ],
       "notes": "The $120 paper package includes the $95 filing charge and $25 clearance application. Clearance must be issued before dissolution takes effect.",
@@ -527,7 +619,12 @@
         "finalcbt",
         "affidavit",
         "combined",
-        "effective"
+        "effective",
+        "duplicate_dissolution",
+        "manager",
+        "federal_copies",
+        "minutes",
+        "assumption"
       ],
       "onlineFiling": true,
       "onlineFilingUrl": "https://www.njportal.com/dor/annualreports",
@@ -579,8 +676,9 @@
         "typicalWait": null
       },
       "steps": [
-        "After ceasing New Jersey activity, give a current address for legal notices. Have the board chair, president or vice president sign and date the application. Include A-5088-TC and the applicable final CBT return or estimated A-5052-TC with schedules, affidavit and separate tax payment. Combined CBT members certify group filing instead of estimating separate CBT.",
-        "Resolve outstanding obligations so the state can issue clearance.",
+        "Once New Jersey activity ends, give a current address for legal notices. Have the board chair, president or vice president sign and date the application. For paper filing, include two copies of the signed C-124P in the withdrawal package.",
+        "Include A-5088-TC and the applicable final CBT return or estimated A-5052-TC. Combined CBT members certify group filing through the exit date and give the managerial member’s name and NU filing number in place of a separate CBT estimate.",
+        "For the estimate, attach schedules, the affidavit and copies of federal Forms 966 and 1120. Pay the tax deposit separately unless a qualifying assumption of liability applies. Resolve outstanding obligations so the state can issue clearance.",
         "Withdrawal takes effect when Revenue receives the completed filing, fees and clearance notice."
       ],
       "notes": "The $120 paper package includes the $95 filing charge and $25 clearance application. Withdrawal ends only the New Jersey registration.",
@@ -595,7 +693,12 @@
         "combined",
         "service",
         "signer",
-        "withdrawn"
+        "withdrawn",
+        "duplicate_withdrawal",
+        "manager",
+        "federal_copies",
+        "assumption",
+        "finalcbt"
       ],
       "onlineFiling": true,
       "onlineFilingUrl": "https://www.njportal.com/dor/annualreports",
@@ -669,8 +772,9 @@
     ],
     "llc_notes": "No se requiere certificado de cumplimiento fiscal. Cierra por separado los registros fiscales activos.",
     "corp_steps": [
-      "Obtén el consentimiento escrito y la firma de todos los accionistas con derecho a voto.",
-      "Incluye A-5088-TC y la declaración final de CBT aplicable o la estimación A-5052-TC con anexos, declaración jurada y pago de impuestos por separado. Los miembros de un grupo de CBT certifican la presentación conjunta en vez de estimar el CBT individual.",
+      "Obtén el consentimiento escrito y las firmas de todos los accionistas con derecho a voto. Si presentas en papel, incluye dos ejemplares del C-159D firmado y fechado en el expediente de disolución.",
+      "Incluye el A-5088-TC y la declaración final del CBT o la estimación A-5052-TC, según corresponda. En lugar de estimar el CBT por separado, los miembros de un grupo combinado certifican la declaración grupal hasta la fecha de salida e indican el nombre y número de registro NU del miembro administrador.",
+      "Para la estimación, adjunta los anexos, la declaración jurada y copias de los formularios federales 966 y 1120. Paga el depósito del impuesto por separado, salvo que se aplique una asunción de responsabilidad fiscal que cumpla los requisitos. Incluye el acta que autoriza la liquidación y el reparto o el plan de liquidación si no figura en el acta.",
       "La disolución surte efecto cuando la Division of Revenue and Enterprise Services recibe la autorización fiscal del trámite completo y pagado."
     ],
     "corp_notes": "Los $120 del trámite en papel incluyen $95 por la presentación y $25 por la solicitud de autorización fiscal. La disolución requiere que se emita la autorización.",
@@ -680,8 +784,9 @@
     ],
     "nonprofit_notes": "Esta vía de consentimiento de los miembros de una entidad local sin fines de lucro no exige autorización fiscal.",
     "foreignEntity_steps": [
-      "Cuando cesen las operaciones en Nueva Jersey, indica una dirección vigente para notificaciones judiciales. Pide al presidente de la junta, al presidente o al vicepresidente que firme y feche la solicitud. Incluye A-5088-TC y la declaración final de CBT aplicable o la estimación A-5052-TC con anexos, declaración jurada y pago de impuestos por separado. Los miembros de un grupo de CBT certifican la presentación conjunta en vez de estimar el CBT individual.",
-      "Resuelve las obligaciones pendientes para que el estado pueda emitir la autorización.",
+      "Una vez terminadas las actividades en Nueva Jersey, indica una dirección vigente para notificaciones judiciales. Quien presida la junta, el presidente o el vicepresidente debe firmar y fechar la solicitud. Si presentas en papel, incluye dos ejemplares del C-124P firmado en el expediente de retiro.",
+      "Incluye el A-5088-TC y la declaración final del CBT o la estimación A-5052-TC, según corresponda. En lugar de estimar el CBT por separado, los miembros de un grupo combinado certifican la declaración grupal hasta la fecha de salida e indican el nombre y número de registro NU del miembro administrador.",
+      "Para la estimación, adjunta los anexos, la declaración jurada y copias de los formularios federales 966 y 1120. Paga el depósito del impuesto por separado, salvo que se aplique una asunción de responsabilidad fiscal que cumpla los requisitos. Resuelve las obligaciones pendientes para que el estado pueda emitir la autorización.",
       "El retiro surte efecto cuando la División de Ingresos recibe el trámite completo, las tarifas y el aviso de autorización fiscal."
     ],
     "foreignEntity_notes": "Los $120 del trámite en papel incluyen $95 por la presentación y $25 por la solicitud de autorización fiscal. El retiro solo cancela el registro de Nueva Jersey.",
@@ -694,7 +799,9 @@
         "sales",
         "withholding",
         "unemployment",
-        "finalcbt"
+        "finalcbt",
+        "deadline",
+        "group"
       ]
     },
     "stateTraps": [
@@ -729,7 +836,7 @@
   "provenance": {
     "waveId": "wave1",
     "oldestFactDate": "2026-12-19",
-    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "lastVerified": "2026-12-19T18:39:38+00:00",
     "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

@@ -155,9 +155,8 @@ export function deriveStateTraits(s: any, locale: 'en' | 'es' = 'en'): { pros: s
   // Fees
   const llcFee = s.entities?.llc?.fee;
   if (llcFee === 0) {
-    pros.push(isEs
-      ? 'Sin tarifa de presentaci\u00F3n para disoluci\u00F3n de LLC'
-      : 'No filing fee for LLC dissolution');
+    const label = isEs ? 'Tarifa de disolución de LLC' : 'LLC dissolution filing fee';
+    pros.push([label, money(llcFee, locale), s.filings?.llc.fee.basis].filter(Boolean).join(' · '));
   } else if (llcFee != null && llcFee <= 30) {
     pros.push(isEs
       ? `Tarifa baja de disoluci\u00F3n de LLC (${money(llcFee, locale)})`

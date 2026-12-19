@@ -134,13 +134,14 @@ export default function ShutdownWizard({ states }: Props) {
           {/* Summary Card */}
           <div className="mb-6 rounded-xl border border-slate-200 bg-white p-6">
             <div className="grid grid-cols-2 gap-4 text-sm">
-              <div>
-                <div className="text-slate-500">Form Required</div>
-                <div className="font-bold text-slate-900">{entityData.formName}</div>
+              <div className="col-span-full">
+                <div className="text-slate-500">State filing</div>
+                <div className="font-semibold text-slate-900">{entityData.formName}</div>
               </div>
-              <div>
+              <div className="col-span-full">
                 <div className="text-slate-500">Filing Fee</div>
                 <div className="font-bold text-slate-900">{money(entityData.fee)}</div>
+                {entityData.basis && <p className="mt-1 text-slate-600">{entityData.basis}</p>}
               </div>
               <div>
                 <div className="text-slate-500">Tax Clearance</div>
@@ -149,16 +150,16 @@ export default function ShutdownWizard({ states }: Props) {
                 </div>
               </div>
               <div>
-                <div className="text-slate-500">Processing Time</div>
-                <div className="font-bold text-slate-900">{stateData.timeline.standardProcessingDays}</div>
-              </div>
-              <div>
                 <div className="text-slate-500">Online Filing</div>
                 <div className="font-bold text-slate-900">{entityData.onlineFiling ? 'Available' : 'Check instructions'}</div>
               </div>
-              <div>
+              <div className="col-span-full">
+                <div className="text-slate-500">Processing Time</div>
+                <div className="text-slate-900">{stateData.timeline.standardProcessingDays}</div>
+              </div>
+              <div className="col-span-full">
                 <div className="text-slate-500">Filing Agency</div>
-                <div className="font-bold text-slate-900">{stateData.agency}</div>
+                <div className="font-semibold text-slate-900">{stateData.agency}</div>
               </div>
             </div>
           </div>

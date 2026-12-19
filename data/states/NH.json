@@ -318,6 +318,104 @@
       "snapshot": "state_faq.html",
       "sha256": "f357d09e2015a85a809d7441e51463ee0bf1bf209fb0ab1217680383b38a62c7",
       "httpStatus": 200
+    },
+    {
+      "id": "final_period",
+      "agency": "New Hampshire Department of Revenue Administration",
+      "title": "AU-22 instructions",
+      "url": "https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/au-22-instructions.pdf",
+      "retrievedAt": "2026-12-19T14:28:54+00:00",
+      "quote": "attach a copy of the federal return actually filed with the Internal Revenue Service",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_au.pdf",
+      "sha256": "bbda065a5f81aae47354add37d1194816108c023a0a30bca074c457e15adf1ac",
+      "httpStatus": 200
+    },
+    {
+      "id": "below_threshold",
+      "agency": "New Hampshire Department of Revenue Administration",
+      "title": "AU-22 instructions",
+      "url": "https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/au-22-instructions.pdf",
+      "retrievedAt": "2026-12-19T14:28:54+00:00",
+      "quote": "include copies of pages 1 through 4 of your\nfederal returns.",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_au.pdf",
+      "sha256": "bbda065a5f81aae47354add37d1194816108c023a0a30bca074c457e15adf1ac",
+      "httpStatus": 200
+    },
+    {
+      "id": "no_federal",
+      "agency": "New Hampshire Department of Revenue Administration",
+      "title": "AU-22 instructions",
+      "url": "https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/au-22-instructions.pdf",
+      "retrievedAt": "2026-12-19T14:28:54+00:00",
+      "quote": "If a federal return was not required to be filed a written statement can be submitted",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_au.pdf",
+      "sha256": "bbda065a5f81aae47354add37d1194816108c023a0a30bca074c457e15adf1ac",
+      "httpStatus": 200
+    },
+    {
+      "id": "attach_final",
+      "agency": "New Hampshire Department of Revenue Administration",
+      "title": "AU-22 instructions",
+      "url": "https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/au-22-instructions.pdf",
+      "retrievedAt": "2026-12-19T14:28:54+00:00",
+      "quote": "submit your completed final return with this request.",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_au.pdf",
+      "sha256": "bbda065a5f81aae47354add37d1194816108c023a0a30bca074c457e15adf1ac",
+      "httpStatus": 200
+    },
+    {
+      "id": "liquidation",
+      "agency": "New Hampshire Department of Revenue Administration",
+      "title": "AU-22 instructions",
+      "url": "https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/au-22-instructions.pdf",
+      "retrievedAt": "2026-12-19T14:28:54+00:00",
+      "quote": "If a plan of liquidation has been adopted, attach a copy of Federal Form 966.",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_au.pdf",
+      "sha256": "bbda065a5f81aae47354add37d1194816108c023a0a30bca074c457e15adf1ac",
+      "httpStatus": 200
+    },
+    {
+      "id": "disposition",
+      "agency": "New Hampshire Department of Revenue Administration",
+      "title": "AU-22 instructions",
+      "url": "https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/au-22-instructions.pdf",
+      "retrievedAt": "2026-12-19T14:28:54+00:00",
+      "quote": "A statement addressing the disposition of all non-cash assets",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_au.pdf",
+      "sha256": "bbda065a5f81aae47354add37d1194816108c023a0a30bca074c457e15adf1ac",
+      "httpStatus": 200
+    },
+    {
+      "id": "extra_original",
+      "agency": "New Hampshire Department of Revenue Administration",
+      "title": "AU-22 instructions",
+      "url": "https://www.revenue.nh.gov/sites/g/files/ehbemt736/files/documents/au-22-instructions.pdf",
+      "retrievedAt": "2026-12-19T14:28:54+00:00",
+      "quote": "a separate Form AU-22 and fee\nmust be submitted for each additional request",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_au.pdf",
+      "sha256": "bbda065a5f81aae47354add37d1194816108c023a0a30bca074c457e15adf1ac",
+      "httpStatus": 200
     }
   ],
   "agency": "New Hampshire Department of State, Corporation Division",
@@ -497,26 +595,33 @@
     "localPermitsAndDBA": null
   },
   "taxAccounts": {
-    "incomeFranchise": "Attach any outstanding final Business Enterprise and Business Profits returns with federal pages. If no state filing is required, provide the federal return covering the last business day. Document noncash asset disposition for either route. For dissolution include applicable board minutes, liquidation plan and corporate Form 966. For withdrawal include Form 966 if a liquidation plan was adopted.",
+    "incomeFranchise": "Enter the last day of business in New Hampshire. Attach required final state returns still outstanding with all federal pages as filed. If no state return is required, attach the federal return filed for the period covering that day. For each year below the Business Profits or Business Enterprise Tax filing threshold, include federal pages 1–4. If no federal return was required, a written explanation can replace it. Document noncash asset disposition. For dissolution include applicable board minutes, liquidation plan and corporate Form 966. For withdrawal include Form 966 if a liquidation plan was adopted.",
     "salesTax": "Check applicable Meals and Rentals license details on AU-22.",
     "payrollWithholding": "Check payroll obligations separately.",
     "unemploymentSUTA": "Confirm employer account status separately.",
     "sourceIds": [
       "tax",
       "au",
-      "returns"
+      "returns",
+      "final_period",
+      "below_threshold",
+      "no_federal",
+      "attach_final",
+      "liquidation",
+      "disposition"
     ]
   },
   "stateTraps": [
     {
       "id": "filing",
       "title": "Separate DRA request",
-      "description": "AU-22 requests the tax document for business corporations and LLCs. The request fee is separate from the filing fee.",
-      "deadline": "Apply at least 60 days before filing",
+      "description": "AU-22 requests the tax document for business corporations and LLCs. The request fee is separate from the filing fee. Each additional original requires another AU-22 and fee.",
+      "deadline": "DRA recommends submitting AU-22 at least 60 days before applying to the Secretary of State.",
       "amount": 30,
       "sourceIds": [
         "au",
-        "gate"
+        "gate",
+        "extra_original"
       ],
       "formula": null,
       "inputs": []
@@ -528,26 +633,33 @@
     "standardProcessingDays": "Consulta las fechas de trámite en los anuncios. El plazo depende del trámite y la temporada.",
     "expedite": [],
     "taxAccounts": {
-      "incomeFranchise": "Adjunta declaraciones finales pendientes de Business Enterprise y Business Profits con las páginas federales. Si no debes declarar en el estado, aporta la declaración federal que cubra el último día de actividad. En ambas vías documenta el destino de bienes no monetarios. Para disolución incluye actas de la junta si corresponden, plan de liquidación y Form 966 para sociedades. Para retiro incluye Form 966 si se adoptó un plan de liquidación.",
+      "incomeFranchise": "Indica el último día de actividad en Nuevo Hampshire. Adjunta las declaraciones estatales finales obligatorias pendientes con todas las páginas federales tal como se presentaron. Si no debes declarar en el estado, adjunta la declaración federal presentada para el período que incluye ese día. Por cada año por debajo del umbral del Business Profits Tax o Business Enterprise Tax, incluye las páginas federales 1–4. Si no tenías obligación de presentar una declaración federal, puedes sustituirla por una explicación escrita. Documenta el destino de los bienes no monetarios. Para la disolución, incluye el acta de la junta, el plan de liquidación y el formulario 966 de la sociedad, según corresponda. Para el retiro, incluye el formulario 966 si se adoptó un plan de liquidación.",
       "salesTax": "Revisa en AU-22 la licencia de Meals and Rentals si corresponde.",
       "payrollWithholding": "Revisa las obligaciones de nómina por separado.",
       "unemploymentSUTA": "Confirma por separado el estado de la cuenta patronal.",
       "sourceIds": [
         "tax",
         "au",
-        "returns"
+        "returns",
+        "final_period",
+        "below_threshold",
+        "no_federal",
+        "attach_final",
+        "liquidation",
+        "disposition"
       ]
     },
     "stateTraps": [
       {
         "id": "filing",
         "title": "Solicitud separada ante DRA",
-        "description": "AU-22 solicita el documento fiscal para sociedades mercantiles y LLC. La tarifa de solicitud es independiente de la de presentación.",
-        "deadline": "Solicita al menos 60 días antes de presentar",
+        "description": "Las sociedades comerciales y las LLC solicitan el documento fiscal con el AU-22. Esta tarifa se paga aparte de la presentación. Para cada original adicional se exige otro AU-22 y su tarifa.",
+        "deadline": "El DRA recomienda presentar el AU-22 al menos 60 días antes de hacer la solicitud ante la Secretaría de Estado.",
         "amount": 30,
         "sourceIds": [
           "au",
-          "gate"
+          "gate",
+          "extra_original"
         ],
         "formula": null,
         "inputs": []
@@ -596,7 +708,7 @@
   },
   "provenance": {
     "oldestFactDate": "2026-12-19",
-    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "lastVerified": "2026-12-19T18:21:01+00:00",
     "waveId": "wave3",
     "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }

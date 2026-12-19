@@ -44,7 +44,8 @@
       "quote": "A dissolution/withdrawal must be filed electronically through our website.",
       "coversFields": [
         "website",
-        "filingChannel"
+        "filingChannel",
+        "timeline.expeditedAvailable"
       ],
       "snapshot": "state_close.html",
       "sha256": "ba7155b3b42e255f797fd8a43deefebe5fe2b1888604519ba8d1b226b3ed838f",
@@ -352,6 +353,71 @@
       "snapshot": "state_advisor.html",
       "sha256": "f82634714e620e709c66abc26a45d608582e623357bda822aec563df1b0bf286",
       "httpStatus": 200
+    },
+    {
+      "id": "selection",
+      "agency": "Colorado Secretary of State",
+      "title": "Dissolving a business",
+      "url": "https://www.sos.state.co.us/pubs/business/FAQs/dissolve.html",
+      "retrievedAt": "2026-12-19T14:18:29+00:00",
+      "quote": "select Dissolve or Withdrawal",
+      "coversFields": [
+        "entities.llc.steps.1",
+        "entities.corporation.steps.1",
+        "entities.nonprofit.steps.1",
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "ba7155b3b42e255f797fd8a43deefebe5fe2b1888604519ba8d1b226b3ed838f",
+      "httpStatus": 200
+    },
+    {
+      "id": "pay",
+      "agency": "Colorado Secretary of State",
+      "title": "Dissolving a business",
+      "url": "https://www.sos.state.co.us/pubs/business/FAQs/dissolve.html",
+      "retrievedAt": "2026-12-19T14:18:29+00:00",
+      "quote": "If the information is correct, click Pay now",
+      "coversFields": [
+        "entities.llc.steps.2",
+        "entities.corporation.steps.2",
+        "entities.nonprofit.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "ba7155b3b42e255f797fd8a43deefebe5fe2b1888604519ba8d1b226b3ed838f",
+      "httpStatus": 200
+    },
+    {
+      "id": "finish",
+      "agency": "Colorado Secretary of State",
+      "title": "Dissolving a business",
+      "url": "https://www.sos.state.co.us/pubs/business/FAQs/dissolve.html",
+      "retrievedAt": "2026-12-19T14:18:29+00:00",
+      "quote": "Your filing is complete once you see a Confirmation page.",
+      "coversFields": [
+        "entities.llc.steps.2",
+        "entities.corporation.steps.2",
+        "entities.nonprofit.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "ba7155b3b42e255f797fd8a43deefebe5fe2b1888604519ba8d1b226b3ed838f",
+      "httpStatus": 200
+    },
+    {
+      "id": "paper_only",
+      "agency": "Colorado Secretary of State",
+      "title": "Dissolve a Limited Liability Company",
+      "url": "https://www.sos.state.co.us/pubs/info_center/fees/business.html",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "Expedited Service, business organization document filing (fulfilled within 3 business days) - additional fee</td>\n<td>n/a</td>\n<td>$150.00</td>",
+      "coversFields": [
+        "timeline.expeditedAvailable"
+      ],
+      "snapshot": "state_fee.html",
+      "sha256": "3d767649da539438eefcb00897efc163e56e7648b69a2adc6150b080d959b419",
+      "httpStatus": 200
     }
   ],
   "agency": "Colorado Secretary of State",
@@ -387,11 +453,15 @@
         "llcfee",
         "llcapproval",
         "close",
-        "portal"
+        "portal",
+        "selection",
+        "pay",
+        "finish"
       ],
       "steps": [
         "For a voluntary agreement, document consent from all LLC members. Check the operating agreement for dissolution events.",
-        "Find the entity by name in Business Database Search. Open Summary, choose File a form and submit Statement of Dissolution online."
+        "Find the entity in Business Database Search. On Summary, select File a form, then Dissolve. Complete the Statement of Dissolution.",
+        "Review the PDF. Select Pay now and continue through payment until the Confirmation page appears."
       ],
       "notes": "Use a physical street address for the principal office.",
       "fieldTraps": [
@@ -420,11 +490,15 @@
         "corpfee",
         "corpapproval",
         "close",
-        "portal"
+        "portal",
+        "selection",
+        "pay",
+        "finish"
       ],
       "steps": [
         "After issuing shares, have the board adopt the proposal and put it to eligible shareholders for approval after proper notice.",
-        "Find the entity by name in Business Database Search. Open Summary, choose File a form and submit Articles of Dissolution online."
+        "Find the entity in Business Database Search. On Summary, select File a form, then Dissolve. Complete the Articles of Dissolution.",
+        "Review the PDF. Select Pay now and continue through payment until the Confirmation page appears."
       ],
       "notes": "Check the optional effective date before submission.",
       "fieldTraps": [
@@ -453,11 +527,15 @@
         "npfee",
         "npapproval",
         "close",
-        "portal"
+        "portal",
+        "selection",
+        "pay",
+        "finish"
       ],
       "steps": [
         "Check the bylaws. Under the default voting-member route, obtain board adoption and approval by voting members after notice.",
-        "Find the entity by name in Business Database Search. Open Summary, choose File a form and submit Articles of Dissolution online."
+        "Find the entity in Business Database Search. On Summary, select File a form, then Dissolve. Complete the Articles of Dissolution.",
+        "Review the PDF. Select Pay now and continue through payment until the Confirmation page appears."
       ],
       "notes": "Select the nonprofit filing on the entity record.",
       "fieldTraps": [
@@ -486,11 +564,15 @@
         "foreignfee",
         "foreignapproval",
         "close",
-        "portal"
+        "portal",
+        "selection",
+        "pay",
+        "finish"
       ],
       "steps": [
         "Authorize withdrawal of the foreign LLC from Colorado under its governing rules. Decide whether to retain a Colorado agent.",
-        "Find the entity by name in Business Database Search. Open Summary, choose File a form and submit Statement of Foreign Entity Withdrawal online."
+        "Find the entity in Business Database Search. On Summary, select File a form, then Withdrawal. Complete the Statement of Foreign Entity Withdrawal.",
+        "Review the PDF. Select Pay now and continue through payment until the Confirmation page appears."
       ],
       "notes": "If ending agent service, leave the agent fields blank and consent unchecked. Withdrawal affects Colorado authority only.",
       "fieldTraps": [
@@ -514,7 +596,7 @@
   },
   "timeline": {
     "standardProcessingDays": "Online filings process immediately after payment confirmation.",
-    "expeditedAvailable": null,
+    "expeditedAvailable": false,
     "expeditedProcessingDays": null,
     "expeditedFee": null
   },
@@ -577,7 +659,8 @@
     "localPermitsAndDBA": null,
     "llc_steps": [
       "Para la vía voluntaria por acuerdo, registra el consentimiento de todos los socios. Revisa las causas de disolución del acuerdo operativo.",
-      "Busca la entidad por nombre en Business Database Search. Abre Summary, selecciona File a form y presenta Statement of Dissolution en línea."
+      "Busca la entidad en Business Database Search. En Summary elige File a form y luego Dissolve. Completa el documento Statement of Dissolution.",
+      "Revisa el PDF. Selecciona Pay now y completa el pago hasta que aparezca la página Confirmation."
     ],
     "llc_notes": "Usa una dirección física para la oficina principal.",
     "llc_fieldTraps": [
@@ -586,7 +669,8 @@
     "llc_feeBasis": "Solo presentación en línea",
     "corp_steps": [
       "Si se emitieron acciones, la junta debe adoptar la propuesta y someterla a aprobación de los accionistas con derecho a voto tras la debida notificación.",
-      "Busca la entidad por nombre en Business Database Search. Abre Summary, selecciona File a form y presenta Articles of Dissolution en línea."
+      "Busca la entidad en Business Database Search. En Summary elige File a form y luego Dissolve. Completa el documento Articles of Dissolution.",
+      "Revisa el PDF. Selecciona Pay now y completa el pago hasta que aparezca la página Confirmation."
     ],
     "corp_notes": "Verifica la fecha de vigencia opcional antes de presentar el documento.",
     "corp_fieldTraps": [
@@ -595,7 +679,8 @@
     "corp_feeBasis": "Solo presentación en línea",
     "nonprofit_steps": [
       "Revisa los estatutos. En la vía ordinaria con miembros votantes, la junta adopta la propuesta y los miembros con voto la aprueban tras recibir aviso.",
-      "Busca la entidad por nombre en Business Database Search. Abre Summary, selecciona File a form y presenta Articles of Dissolution en línea."
+      "Busca la entidad en Business Database Search. En Summary elige File a form y luego Dissolve. Completa el documento Articles of Dissolution.",
+      "Revisa el PDF. Selecciona Pay now y completa el pago hasta que aparezca la página Confirmation."
     ],
     "nonprofit_notes": "Selecciona el trámite para entidades sin fines de lucro en el registro.",
     "nonprofit_fieldTraps": [
@@ -604,7 +689,8 @@
     "nonprofit_feeBasis": "Solo presentación en línea",
     "foreignEntity_steps": [
       "Autoriza el retiro de la LLC extranjera de Colorado según sus normas internas. Decide si conservarás un agente en Colorado.",
-      "Busca la entidad por nombre en Business Database Search. Abre Summary, selecciona File a form y presenta Statement of Foreign Entity Withdrawal en línea."
+      "Busca la entidad en Business Database Search. En Summary elige File a form y luego Withdrawal. Completa el documento Statement of Foreign Entity Withdrawal.",
+      "Revisa el PDF. Selecciona Pay now y completa el pago hasta que aparezca la página Confirmation."
     ],
     "foreignEntity_notes": "Si dejas de usar agente, deja sus campos en blanco y no marques el consentimiento. El retiro solo afecta la autorización de Colorado.",
     "foreignEntity_fieldTraps": [
@@ -641,7 +727,7 @@
   },
   "provenance": {
     "oldestFactDate": "2026-12-19",
-    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "lastVerified": "2026-12-19T18:33:22+00:00",
     "waveId": "wave2",
     "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
