@@ -1,0 +1,57 @@
+---
+import { locations } from '../lib/data/local-closeout';
+import { states, formLinkCount, type Locale } from '../lib/data/state-view';
+
+interface Props { locale: Locale }
+const es = Astro.props.locale === 'es';
+const prefix = es ? '/es' : '';
+---
+<header class="intro">
+  <img src="/city-swallow.webp" alt="" width="816" height="544" />
+  <div>
+    <h1>{es ? 'Cómo cerrar tu negocio' : 'How to close your business'}</h1>
+    <p>{es
+      ? 'Consulta los formularios, las tarifas y los requisitos fiscales de tu estado. Busca tu ciudad o condado para ver cómo cancelar licencias o cerrar cuentas locales.'
+      : 'Find filing forms, fees and tax requirements for your state. Look up your city or county to see how to cancel licenses or close local accounts.'}</p>
+    <div class="actions">
+      <a href="#states">{es ? 'Buscar mi estado' : 'Find your state'}</a>
+      <a href={prefix + '/cities/'}>{es ? 'Buscar mi ciudad o condado' : 'Find your city or county'}</a>
+    </div>
+    <a class="service" href={prefix + '/shutdown-agent/'}>
+      {es ? 'Contratar a un agente de cierre' : 'Hire a shutdown agent'} — $1,000
+    </a>
+  </div>
+</header>
+<ul class="coverage">
+  <li><strong>{states.length}</strong> {es ? 'Guías estatales' : 'State guides'}</li>
+  <li><strong>{locations.length}</strong> {es ? 'Localidades' : 'Locations'}</li>
+  <li><strong>{formLinkCount}</strong> {es ? 'Enlaces a formularios y portales estatales' : 'State form and portal links'}</li>
+</ul>
+
+<style>
+  .intro { max-width: 70rem; margin: 0 auto; padding: clamp(2rem, 6vw, 5.5rem) clamp(1rem, 4vw, 2.25rem);
+    display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; gap: 4%; }
+  img { grid-area: 1 / 2; width: 100%; height: auto; }
+  h1 { max-width: 14ch; font-size: clamp(2.6rem, 5vw, 4.6rem); font-weight: 750; letter-spacing: -.05em;
+    line-height: 1.04; text-wrap: balance; }
+  p { margin-top: 1.5rem; max-width: 32rem; font-size: 1.12rem; line-height: 1.65; color: #475569; }
+  .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-block: 2rem .9rem; }
+  .actions a { display: inline-flex; justify-content: center; align-items: center; text-align: center;
+    min-height: 3.6rem; padding: .7rem 1.3rem; border: 1px solid #0f172a; font-weight: 650; background: white; }
+  .actions a:first-child { background: #0f172a; color: white; }
+  .actions a:hover { background: #991b1b; border-color: #991b1b; color: white; }
+  .service { display: inline-block; padding-block: .75rem; font-size: .95rem; font-weight: 600;
+    color: #b91c1c; text-decoration: underline; text-underline-offset: .25em; }
+  a:focus-visible { outline: 3px solid #be123c; outline-offset: 3px; }
+  .coverage { display: flex; flex-wrap: wrap; justify-content: center; gap: .7rem 2.5rem; text-align: center;
+    background: white; border-block: 1px solid #e2e8f0; padding: 1.5rem 1rem; font-size: .93rem; color: #475569; }
+  strong { margin-right: .2rem; color: #0f172a; }
+  @media (max-width: 53rem) {
+    .intro { display: block; max-width: 37rem; padding-top: 1.25rem; }
+    img { width: min(48vw, 13rem); margin: 0 0 1rem auto; }
+    p { margin-top: 1.15rem; font-size: 1.05rem; }
+    .actions { margin-top: 1.5rem; }
+    .actions a { flex: 1 0 auto; }
+    .coverage { column-gap: 1.25rem; }
+  }
+</style>

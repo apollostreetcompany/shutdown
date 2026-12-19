@@ -11,7 +11,7 @@ const Layout = es ? BaseLayoutES : BaseLayout;
 const places = localDirectory(es ? 'es' : 'en');
 const regions = Array.from(new Map(places.map(p => [p.state, p.name])))
   .sort((a, b) => a[1].localeCompare(b[1]));
-const title = es ? 'Cómo cerrar cuentas y licencias locales' : 'Closing local accounts and licenses';
+const title = es ? 'Cierra cuentas y licencias locales' : 'Close local accounts and licenses';
 const description = es
   ? 'Busca tu ciudad o condado y consulta cómo cancelar una licencia, cerrar una cuenta fiscal o dar de baja un nombre comercial.'
   : 'Look up your city or county to see how to cancel a license, close a tax account or retire a business name.';
@@ -22,8 +22,13 @@ const statesPath = es ? '/es/states/' : '/states/';
   <article id="city-directory">
     <header>
       <a class="back" href={statesPath}>← {es ? 'Guías por estado' : 'State guides'}</a>
-      <h1>{title}</h1>
-      <p>{description}</p>
+      <img class="swallow" src="/city-swallow.webp" alt="" width="816" height="544" />
+      <div class="introduction">
+        <h1>{title}</h1>
+        <p>{es
+          ? 'Busca tu ciudad o condado. Comprueba qué trámites te corresponden y consulta las instrucciones de la oficina local.'
+          : 'Find your city or county. See which steps apply to your business and open the instructions from the local office.'}</p>
+      </div>
     </header>
 
     <div class="controls" hidden>
@@ -46,7 +51,9 @@ const statesPath = es ? '/es/states/' : '/states/';
     </div>
 
     <div class="results">
-      <span role="status" aria-live="polite">{es ? 'Localidades' : 'Locations'} · <strong id="local-count">{places.length}</strong></span>
+      <span role="status" aria-live="polite" aria-atomic="true">
+        <strong id="local-count">{places.length}</strong> <span id="local-unit">{es ? 'localidades' : 'locations'}</span>
+      </span>
       <button id="local-reset" type="button" hidden>{es ? 'Quitar filtros' : 'Clear filters'}</button>
     </div>
     <p id="local-empty" hidden>
@@ -94,6 +101,8 @@ const statesPath = es ? '/es/states/' : '/states/';
   const query = directory.querySelector<HTMLInputElement>('#local-query')!;
   const region = directory.querySelector<HTMLSelectElement>('#local-region')!;
   const count = directory.querySelector<HTMLElement>('#local-count')!;
+  const unit = directory.querySelector<HTMLElement>('#local-unit')!;
+  const spanish = document.documentElement.lang.startsWith('es');
   const reset = directory.querySelector<HTMLButtonElement>('#local-reset')!;
   const empty = directory.querySelector<HTMLElement>('#local-empty')!;
   const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f’']/g, '')
@@ -116,7 +125,13 @@ const statesPath = es ? '/es/states/' : '/states/';
     for (const link of alternates) link.hash = hash;
   }
   function filter() {
-    const terms = fold(query.value).split(' ').filter(Boolean);
+    // Official agency names stay in English in both editions.
+    const terms = fold(query.value)
+      .replace(/^(?:ciudad de|city of) /, '')
+      .replace(/^condado(?: de)? /, 'county ')
+      .replace(/^parroquia(?: de)? /, 'parish ')
+      .replace(/\bd c$/, 'dc')
+      .split(' ').filter(Boolean);
     // In "Albany, NY", the NY belongs to the state field. Every Albany ends in "ny".
     const suffix = terms.at(-1)?.toUpperCase();
     const code = suffix && codes.has(suffix) ? terms.pop()!.toUpperCase() : '';
@@ -129,6 +144,7 @@ const statesPath = es ? '/es/states/' : '/states/';
       else if (row.open) row.open = false;
     }
     count.textContent = String(visible);
+    unit.textContent = spanish ? (visible === 1 ? 'localidad' : 'localidades') : (visible === 1 ? 'location' : 'locations');
     empty.hidden = visible > 0;
     reset.hidden = !(query.value || region.value);
   }
@@ -158,6 +174,8 @@ const statesPath = es ? '/es/states/' : '/states/';
   reset.addEventListener('click', () => {
     query.value = '';
     region.value = '';
+    for (const { row } of rows) if (row.open) row.open = false;
+    selectPlace('');
     filter();
     query.focus();
   });
@@ -167,26 +185,28 @@ const statesPath = es ? '/es/states/' : '/states/';
 </script>
 
 <style>
-  article { max-width: 58rem; margin: 0 auto; padding: clamp(1.5rem, 4.5vw, 4rem) clamp(1rem, 4vw, 2.25rem) 2rem; }
+  article { max-width: 64rem; margin: 0 auto; padding: clamp(1rem, 4vw, 3.5rem) clamp(1rem, 4vw, 2.25rem) 3rem; }
   a, button { color: #b91c1c; text-underline-offset: .2em; font-weight: 600; }
   a:hover, button:hover { text-decoration: underline; }
-  .back { font-size: .9rem; }
-  h1 { margin: 1.35rem 0 .9rem; max-width: 18em; font-size: clamp(2.25rem, 5vw, 3.35rem); font-weight: 750; line-height: 1.06; text-wrap: balance; letter-spacing: -.045em; }
-  header p { max-width: 44rem; font-size: 1.1rem; color: #475569; line-height: 1.55; }
+  header { display: grid; grid-template-columns: 1.65fr 1fr; gap: 1.5rem 4%; align-items: center; }
+  .back { font-size: .94rem; justify-self: start; padding-block: .5rem; }
+  .swallow { grid-column: 2; grid-row: 1 / 3; align-self: center; width: 100%; height: auto; }
+  h1 { margin: 0 0 1.1rem; font-size: clamp(2.25rem, 5vw, 3.5rem); font-weight: 750; line-height: 1.06; text-wrap: balance; letter-spacing: -.045em; }
+  header p { max-width: 32rem; font-size: 1.1rem; color: #475569; line-height: 1.6; }
   [hidden] { display: none !important; }
-  .controls { display: grid; grid-template-columns: 1.7fr 1fr; gap: 1rem; margin-top: 2rem; align-items: end; }
+  .controls { display: grid; grid-template-columns: 1.7fr 1fr; gap: 1.25rem; margin-top: clamp(1.7rem, 4.6vw, 3.4rem); align-items: end; }
   label { display: grid; gap: .45rem; font-size: .875rem; font-weight: 650; }
   .search { display: flex; align-items: center; position: relative; }
   .search svg { left: 1rem; position: absolute; color: #475569; }
-  input, select { font-size: 1rem; font-weight: 450; background: white; width: 100%; min-width: 0; border: 1px solid #94a3b8; border-radius: .5rem; padding: 0 .9rem; height: 3.25rem; }
+  input, select { font-size: 1rem; font-weight: 450; background: white; width: 100%; min-width: 0; border: 1px solid #64748b; border-radius: .125rem; padding: 0 .9rem; height: 3.5rem; }
   input { padding-left: 3rem; }
   :is(input, select, summary, a, button):focus-visible { outline: 3px solid #be123c; outline-offset: 3px; }
   .results { display: flex; align-items: center; justify-content: space-between; min-height: 3.8rem; color: #475569; font-size: .91rem; }
   .results button { min-height: 44px; }
   .directory { border-bottom: 1px solid #cbd5e1; }
   /* Leave space for the sticky site navigation and the reset button on deep links. */
-  details { border-top: 1px solid #cbd5e1; scroll-margin-top: 9.5rem; }
-  summary { display: grid; grid-template-columns: 1fr 1fr 1.5rem; column-gap: 1rem; align-items: center; min-height: 4.1rem; padding: .85rem .25rem; list-style: none; cursor: pointer; }
+  details { border-top: 1px solid #cbd5e1; scroll-margin-top: 8.125rem; }
+  summary { display: grid; grid-template-columns: 1fr 1fr 1.5rem; column-gap: 1rem; align-items: center; min-height: 4.5rem; padding: 1rem .25rem; list-style: none; cursor: pointer; }
   summary::-webkit-details-marker { display: none; }
   summary:hover .place, details[open] .place { color: #b91c1c; }
   .place { font-size: 1.12rem; font-weight: 700; }
@@ -196,17 +216,19 @@ const statesPath = es ? '/es/states/' : '/states/';
   .plus::before, .plus::after { content: ''; grid-area: 1/1; width: 1rem; height: 2px; background: currentColor; }
   .plus::after { transform: rotate(90deg); }
   details[open] .plus::after { display: none; }
-  .body { max-width: 45rem; padding: 0 .25rem 1.55rem; overflow-wrap: anywhere; }
-  section { margin-bottom: 1.2rem; }
-  h2 { line-height: 1.4; font-size: 1.05rem; font-weight: 680; }
-  section p, aside p { color: #334155; margin-top: .5rem; line-height: 1.6; }
+  .body { max-width: 44rem; padding: .4rem .25rem 1.7rem; overflow-wrap: anywhere; }
+  section { margin-bottom: 1.75rem; }
+  h2 { line-height: 1.4; font-size: 1.15rem; font-weight: 680; }
+  section p, aside p { color: #334155; margin-top: .6rem; line-height: 1.65; }
   .agency { margin-top: .85rem; font-size: .915rem; }
-  .references { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 1rem; row-gap: .4rem; margin-top: .5rem; font-size: .875rem; }
-  .references a { text-decoration: underline; }
-  .state { font-size: .92rem; }
+  .references { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1.2rem; font-size: .875rem; }
+  .references a, .state { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; font-size: .96rem; }
   aside { margin-top: 2.5rem; }
   @media (max-width: 40rem) {
-    .controls { grid-template-columns: 1fr; }
+    header { grid-template-columns: 1fr min(35vw, 10rem); gap: .85rem .5rem; }
+    .swallow { grid-row: 1; }
+    .introduction { grid-column: 1 / -1; }
+    .controls { grid-template-columns: 1fr; gap: .9rem; }
     summary { grid-template-columns: 1fr 1.5rem; row-gap: .18rem; }
     .plus { grid-column: 2; grid-row: 1 / 3; }
     .subject { grid-column: 1; font-size: .9rem; }

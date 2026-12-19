@@ -5,6 +5,8 @@ import hashlib
 import json
 import re
 import unicodedata
+import xml.etree.ElementTree as ET
+import zipfile
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -15,6 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TOPICS = {"business-license", "local-tax", "dba", "permit", "payroll", "property-tax",
           "utilities", "premises", "waste", "other"}
 TODAY = datetime.now(timezone.utc).date()
+STATE_FIPS = "-- AL AK -- AZ AR CA -- CO CT DE DC FL GA -- HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA -- RI SC SD TN TX UT VT VA -- WA WV WI WY".split()
 
 
 def check(ok, message):
@@ -44,6 +47,21 @@ def fields(record, expected, label):
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def principal_places(path, metros):
+    """Read List 2 as published. The metro title names only a subset of its principal places."""
+    with zipfile.ZipFile(path) as workbook:
+        strings = ["".join(s.itertext()) for s in ET.fromstring(workbook.read("xl/sharedStrings.xml"))]
+        sheet = ET.fromstring(workbook.read("xl/worksheets/sheet1.xml"))
+    places = {}
+    for row in list(sheet.find("{*}sheetData"))[3:]:
+        values = [strings[int(c.findtext("{*}v"))] if c.get("t") == "s" else c.findtext("{*}v") for c in row]
+        if values[0] in metros:
+            cbsa, title, _, name, state, place = values
+            check(metros[cbsa] == title, f"Conflicting Census references for {cbsa}")
+            places[state + place] = (cbsa, name)
+    return places
 
 
 def check_source(source, label, evidence):
@@ -134,28 +152,37 @@ def check_pages(places, states, locale):
 def validate(evidence):
     registry = json.loads((ROOT / "data/local-closeout.json").read_text())
     states = json.loads((ROOT / "data/states/index.json").read_text())
-    fields(registry, "schemaVersion metroSource metroSourceSha256 places", "directory")
+    fields(registry, "schemaVersion metroSource metroSourceSha256 principalSource principalSourceSha256 places", "directory")
     check(registry["schemaVersion"] == 1, "Invalid directory version")
-    check(registry["metroSource"].startswith("https://www2.census.gov/") and
-          re.fullmatch("[0-9a-f]{64}", registry["metroSourceSha256"]), "Invalid geography reference")
+    for name in ["metroSource", "principalSource"]:
+        check(registry[name].startswith("https://www2.census.gov/") and
+              re.fullmatch("[0-9a-f]{64}", registry[name + "Sha256"]), f"Invalid {name}")
     if evidence:
         path = evidence / "census.csv"
         check(digest(path) == registry["metroSourceSha256"], "Census file changed")
         with path.open(encoding="latin-1") as source:
             metros = {r["CBSA"]: r["NAME"] for r in csv.DictReader(source)
                       if r["LSAD"] == "Metropolitan Statistical Area" and not r["MDIV"] and not r["STCOU"]}
-    codes, locations, urls = set(), set(), set()
+        path = evidence / "principal.xlsx"
+        check(digest(path) == registry["principalSourceSha256"], "Principal city file changed")
+        principal = principal_places(path, metros)
+    codes, locations, geoids, urls = {}, set(), set(), set()
     steps = 0
     for place in registry["places"]:
-        fields(place, "cbsa metro city state actions", "location")
+        fields(place, "cbsa metro geoid city state actions" + (" censusName" if "censusName" in place else ""), "location")
         cbsa, city, code = place["cbsa"], place["city"], place["state"]
         label = f"{city}, {code}"
-        check(re.fullmatch(r"\d{5}", cbsa) and cbsa not in codes and label not in locations, f"Duplicate or invalid {label}")
-        metro, region = place["metro"].rsplit(", ", 1)
-        check(city in metro and code in region.split("-") and (code in states or code == "DC"), f"{label} geography")
+        geoid = place["geoid"]
+        name = place.get("censusName", city)
+        check(re.fullmatch(r"\d{5}", cbsa) and codes.setdefault(cbsa, place["metro"]) == place["metro"], f"{label} metro")
+        check(re.fullmatch(r"\d{7}", geoid) and geoid not in geoids and label not in locations, f"Duplicate or invalid {label}")
+        region = place["metro"].rsplit(", ", 1)[1]
+        check(city in name and code in region.split("-") and (code in states or code == "DC")
+              and STATE_FIPS.index(code) == int(geoid[:2]), f"{label} geography")
         if evidence:
-            check(metros.get(cbsa) == place["metro"], f"{label} does not match Census geography")
-        codes.add(cbsa)
+            check(metros.get(cbsa) == place["metro"] and principal.get(geoid) == (cbsa, name),
+                  f"{label} does not match Census geography")
+        geoids.add(geoid)
         locations.add(label)
         check(place["actions"], f"{label} missing local instructions")
         seen = set()
@@ -179,12 +206,17 @@ def validate(evidence):
                 if body and key == "source":
                     for token in numbers:
                         check(folded(token).replace(" ", "") in body, f"{label} {token} absent from primary source")
-    check(codes, "Empty city directory")
+    # Both published Census inputs are fixed releases. Losing a row in both
+    # the data and the generated page would otherwise pass all link checks.
+    check(len(geoids) == 717 and len(codes) == 387, "Expected 717 principal places in 387 metros")
+    if evidence:
+        check(geoids == set(principal) and codes == metros, "Incomplete Census coverage")
     for locale in ("en", "es"):
         check_pages(registry["places"], states, locale)
-    print(f"{len(locations)} locations, {steps} bilingual steps, {len(urls)} distinct source URLs. Both directories and state links verified.")
+    print(f"{len(locations)} locations in {len(codes)} metros, {steps} bilingual steps, {len(urls)} distinct source URLs.")
+    print("Both directories and state links verified.")
     if evidence:
-        print(f"Rehashed Census and agency captures. Matched excerpts against saved text for {len(codes)} of {len(metros)} metros.")
+        print(f"Rehashed Census and agency captures. Matched excerpts and {len(geoids)} of {len(principal)} principal places in {len(codes)} of {len(metros)} metros.")
 
 
 if __name__ == "__main__":

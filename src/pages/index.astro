@@ -1,54 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PricingCard from '../components/PricingCard.astro';
-import { states, formLinkCount } from '../lib/data/state-view';
+import DirectoryIntro from '../components/DirectoryIntro.astro';
+import { states } from '../lib/data/state-view';
 ---
 
 <BaseLayout
-  title="Close Your Business the Right Way"
-  description="The most comprehensive US business shutdown directory. Every state, every form, every fee, every step. Free guides by state plus full-service shutdown agent."
+  title="How to close your business in the US"
+  description="Find free state filing guides and check local tax accounts, business names and licenses when you close a US business."
   locale="en"
 >
-  <!-- Hero -->
-  <section class="bg-gradient-to-br from-slate-900 via-slate-800 to-red-900 px-4 py-20 text-white">
-    <div class="mx-auto max-w-4xl text-center">
-      <div class="mb-4 inline-block rounded-full bg-red-600/20 px-4 py-1 text-sm font-medium text-red-300">
-        {states.length} State Guides
-      </div>
-      <h1 class="mb-6 text-4xl font-bold leading-tight md:text-6xl">
-        Shut Down Your Business<br />
-        <span class="text-red-400">Without Missing a Single Step</span>
-      </h1>
-      <p class="mx-auto mb-8 max-w-2xl text-lg text-slate-300">
-        Find your state’s filing forms, fees and tax requirements. Start with a free guide or get help closing your business.
-      </p>
-
-      <!-- AI Answer Block -->
-      <div class="mx-auto mb-8 max-w-2xl rounded-xl border border-slate-700 bg-slate-800/50 p-6 text-left">
-        <p class="mb-2 text-xs font-medium uppercase tracking-wider text-slate-400">Quick Answer</p>
-        <p class="text-sm text-slate-200">
-          To shut down a business in the US, you must: (1) vote to dissolve, (2) file dissolution paperwork with your state's Secretary of State, (3) obtain tax clearance if required, (4) notify creditors, (5) file final tax returns, and (6) cancel licenses and permits. Requirements, forms, and fees vary by state. Select your state below for the exact process.
-        </p>
-      </div>
-
-      <div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
-        <a href="#states" class="rounded-lg bg-white px-8 py-3 text-sm font-bold text-slate-900 shadow-lg hover:bg-slate-100">
-          Find Your State
-        </a>
-        <a href="/shutdown-agent/" class="rounded-lg border border-red-500 bg-red-600/10 px-8 py-3 text-sm font-bold text-white hover:bg-red-600/20">
-          Hire a Shutdown Agent — $1,000
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Trust Bar -->
-  <section class="border-b border-slate-200 bg-white px-4 py-6">
-    <div class="mx-auto flex max-w-4xl flex-wrap items-center justify-center gap-8 text-center text-sm text-slate-500">
-      <div><span class="font-bold text-slate-900">{states.length}</span> State guides</div>
-      <div><span class="font-bold text-slate-900">{formLinkCount}</span> Form and portal links</div>
-    </div>
-  </section>
+  <DirectoryIntro locale="en" />
 
   <!-- How It Works -->
   <section class="px-4 py-16">
@@ -58,27 +20,27 @@ import { states, formLinkCount } from '../lib/data/state-view';
         <div class="rounded-xl bg-white p-6 shadow-sm border border-slate-200">
           <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-red-100 text-lg font-bold text-red-600">1</div>
           <h3 class="mb-2 font-bold text-slate-900">Find Your State</h3>
-          <p class="text-sm text-slate-500">Select your state below. We show you the exact forms, fees, and steps required by your Secretary of State.</p>
+          <p class="text-sm text-slate-500">Choose your state and business type to find the filing office, forms and fees.</p>
         </div>
         <div class="rounded-xl bg-white p-6 shadow-sm border border-slate-200">
           <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-red-100 text-lg font-bold text-red-600">2</div>
           <h3 class="mb-2 font-bold text-slate-900">Follow the Checklist</h3>
-          <p class="text-sm text-slate-500">Our free guide covers every step. Need more detail? The paid guide includes templates, timelines, and form-filling instructions.</p>
+          <p class="text-sm text-slate-500">Use the free guide to review state filings and taxes. Check local accounts separately with the city or county that issued your license.</p>
         </div>
         <div class="rounded-xl bg-white p-6 shadow-sm border border-slate-200">
           <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-red-100 text-lg font-bold text-red-600">3</div>
           <h3 class="mb-2 font-bold text-slate-900">Or Let Us Handle It</h3>
-          <p class="text-sm text-slate-500">Our Shutdown Agent service handles every filing, notification, and deadline for a flat $1,000. You sign, we execute.</p>
+          <p class="text-sm text-slate-500">Review the $1,000 Shutdown Agent service to see which filings and notifications it covers and what you’ll need to sign.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- State Grid -->
-  <section id="states" class="bg-white px-4 py-16">
+  <section id="states" class="scroll-mt-20 bg-white px-4 py-16">
     <div class="mx-auto max-w-6xl">
       <h2 class="mb-2 text-center text-3xl font-bold text-slate-900">Choose Your State</h2>
-      <p class="mb-12 text-center text-slate-500">Click any state for the complete shutdown guide</p>
+      <p class="mb-12 text-center text-slate-500">Select your state to review the filing steps for your business type.</p>
 
       <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-10">
         {states.map(s => (
@@ -152,30 +114,30 @@ import { states, formLinkCount } from '../lib/data/state-view';
     </div>
   </section>
 
-  <!-- FAQ / AI Block -->
+  <!-- State and local filing questions -->
   <section class="bg-white px-4 py-16">
     <div class="mx-auto max-w-3xl">
       <h2 class="mb-8 text-center text-3xl font-bold text-slate-900">Frequently Asked Questions</h2>
       <div class="space-y-6">
         <div class="rounded-xl border border-slate-200 p-6">
           <h3 class="mb-2 font-bold text-slate-900">How much does it cost to dissolve a business?</h3>
-          <p class="text-sm text-slate-600">Filing fees range from $0 (some states) to $250+. Most states charge between $25-$100 for LLC dissolution and $25-$150 for corporate dissolution. Our state guides include the exact fee for your state and entity type.</p>
+          <p class="text-sm text-slate-600">Check the filing fee for your business type in the <a class="font-semibold text-red-700 underline" href="/states/">state directory</a>. A $0 filing fee covers that filing only. Check for unpaid taxes, local bills and any extra charge for faster processing.</p>
         </div>
         <div class="rounded-xl border border-slate-200 p-6">
           <h3 class="mb-2 font-bold text-slate-900">How long does it take to shut down a business?</h3>
-          <p class="text-sm text-slate-600">The filing itself typically processes in 1-10 business days. However, the full shutdown process (including tax clearance, creditor notifications, and final filings) can take 90 days to 6 months depending on your state and situation.</p>
+          <p class="text-sm text-slate-600">Your state’s processing time covers the filing. Allow separate time to get any required tax clearance, notify creditors and close local accounts. Check the dates on your final bills and returns.</p>
         </div>
         <div class="rounded-xl border border-slate-200 p-6">
           <h3 class="mb-2 font-bold text-slate-900">Do I need tax clearance to dissolve my business?</h3>
-          <p class="text-sm text-slate-600">About half of US states require tax clearance before they will process your dissolution. This means you must file all outstanding returns and pay any taxes owed. States like New York, New Jersey, and Massachusetts require it. States like Delaware and Wyoming do not.</p>
+          <p class="text-sm text-slate-600">It depends on your state and business type. Check your state guide for whether you need a certificate or consent before filing. Review the <a class="font-semibold text-red-700 underline" href="https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business">IRS final return instructions</a> separately.</p>
         </div>
         <div class="rounded-xl border border-slate-200 p-6">
           <h3 class="mb-2 font-bold text-slate-900">What happens if I just stop operating without formally dissolving?</h3>
-          <p class="text-sm text-slate-600">Bad things. Most states will continue to charge annual report fees, franchise taxes, and penalties. You may also remain personally liable for the business. The state may eventually administratively dissolve the entity, but you'll owe all accumulated fees and penalties. Always formally dissolve.</p>
+          <p class="text-sm text-slate-600">Your business registration and local accounts may remain active after your last sale. Check your state filing status and look up the <a class="font-semibold text-red-700 underline" href="/cities/">city or county offices</a> that issued your licenses or opened your accounts.</p>
         </div>
         <div class="rounded-xl border border-slate-200 p-6">
           <h3 class="mb-2 font-bold text-slate-900">Can I dissolve a business that owes money?</h3>
-          <p class="text-sm text-slate-600">Yes, but you must follow your state's wind-down procedures. This typically involves notifying known creditors, publishing notice to unknown creditors (in some states), and distributing remaining assets according to priority. Debts don't disappear - they may pass to members/shareholders.</p>
+          <p class="text-sm text-slate-600">Make a list of creditors, debts and available assets. Ask an attorney about notice requirements, personal guarantees and the order of payments before distributing assets to owners.</p>
         </div>
       </div>
     </div>
@@ -185,7 +147,7 @@ import { states, formLinkCount } from '../lib/data/state-view';
   <section class="bg-gradient-to-r from-red-600 to-red-700 px-4 py-16 text-white">
     <div class="mx-auto max-w-3xl text-center">
       <h2 class="mb-4 text-3xl font-bold">Ready to Close Your Business?</h2>
-      <p class="mb-8 text-red-100">Don't let paperwork, penalties, and missed deadlines turn a simple shutdown into a legal headache. Get it done right.</p>
+      <p class="mb-8 text-red-100">Start with your state’s free guide or review the filing service.</p>
       <div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
         <a href="#states" class="rounded-lg bg-white px-8 py-3 text-sm font-bold text-red-600 hover:bg-red-50">
           Free State Guide
