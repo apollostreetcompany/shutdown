@@ -54,12 +54,18 @@ export interface GuideTranslations {
   officialWebsite: string;
   allStates: string;
   footerRights: string;
+  footerEditorial: string;
   footerTerms: string;
   footerPrivacy: string;
   footerPosthog: string;
   footerDisclaimer: string;
   footerSupport: string;
   footerDisclaimerTemplate: string;
+  authorshipLead: string;
+  authorshipEditor: string;
+  authorshipVerified: string;
+  authorshipGuidance: string;
+  authorshipAbout: string;
   seoTitleTemplate: string;
   seoDescriptionTemplate: string;
 }
@@ -119,12 +125,18 @@ export const EN: GuideTranslations = {
   officialWebsite: 'Official Agency Site ↗',
   allStates: 'All States',
   footerRights: '© 2026 Shutdown Assistant. All rights reserved.',
+  footerEditorial: 'Editorial Standards',
   footerTerms: 'Terms',
   footerPrivacy: 'Privacy',
   footerPosthog: 'PostHog analytics choice',
   footerDisclaimer: 'Disclaimer',
   footerSupport: 'Support: apollostreetcompany@gmail.com',
   footerDisclaimerTemplate: 'This guide is for informational purposes only and does not constitute legal advice. Information is sourced from official state websites including the {agency}. Always confirm current requirements directly. Consult an attorney for advice specific to your situation.',
+  authorshipLead: 'Written by the Shutdown Assistant Editorial Team.',
+  authorshipEditor: 'Editorial standards overseen by Ryan Borker, founder and editor-in-chief.',
+  authorshipVerified: 'Facts verified as of {date} against official records including {agency}.',
+  authorshipGuidance: 'Confirm current filing rules directly with the agency before submitting.',
+  authorshipAbout: 'About',
   seoTitleTemplate: 'How to Shut Down a Business {inState} — Complete Dissolution Guide',
   seoDescriptionTemplate: 'Review filing routes, fees and tax steps for dissolving an LLC or corporation {inState}. Includes links to {agency}.',
 };
@@ -184,12 +196,18 @@ export const ES: GuideTranslations = {
   officialWebsite: 'Sitio Oficial de la Agencia ↗',
   allStates: 'Todos los Estados',
   footerRights: '© 2026 Shutdown Assistant. Todos los derechos reservados.',
+  footerEditorial: 'Estándares Editoriales',
   footerTerms: 'Términos',
   footerPrivacy: 'Privacidad',
   footerPosthog: 'Preferencia de analítica de PostHog',
   footerDisclaimer: 'Aviso legal',
   footerSupport: 'Soporte: apollostreetcompany@gmail.com',
   footerDisclaimerTemplate: 'Esta guía es solo para fines informativos y no constituye asesoramiento legal. La información proviene de sitios web oficiales del estado, incluyendo la {agency}. Siempre confirma los requisitos vigentes directamente. Consulta a un abogado para asesoría específica a tu situación.',
+  authorshipLead: 'Escrito por el Equipo Editorial de Shutdown Assistant.',
+  authorshipEditor: 'Estándares editoriales supervisados por Ryan Borker, fundador y editor en jefe.',
+  authorshipVerified: 'Datos verificados al {date} con registros oficiales, incluyendo {agency}.',
+  authorshipGuidance: 'Confirma las reglas vigentes directamente con la agencia antes de presentar.',
+  authorshipAbout: 'Quiénes somos',
   seoTitleTemplate: 'Cómo Cerrar un Negocio {inState} — Guía Completa de Disolución',
   seoDescriptionTemplate: 'Consulta trámites, tarifas y pasos fiscales para disolver una LLC o corporación {inState}. Incluye enlaces a {agency}.',
 };

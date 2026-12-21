@@ -4,13 +4,24 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import UsShutdownMap from '../../components/UsShutdownMap';
 import { mapStatesData } from '../../lib/map-data';
 import { states, feeRange, clearanceCount, formLinkCount } from '../../lib/data/state-view';
+import { SITE_VERIFIED_DATE, breadcrumbJsonLd, jsonLdGraph, webpageJsonLd } from '../../lib/editorial-trust';
 
 const mapStates = mapStatesData();
+const title = 'State Business Shutdown Guides';
+const description = `Official business dissolution guides for ${states.length} US jurisdictions. Forms, filing fees, tax clearance rules, and local closeout steps from Secretary of State sources.`;
+const statesJsonLd = jsonLdGraph([
+  webpageJsonLd({ path: '/states/', title: `${title} | Shutdown Assistant`, description, locale: 'en', type: 'CollectionPage', dateModified: SITE_VERIFIED_DATE }),
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'States', path: '/states/' },
+  ]),
+], 'en');
 ---
 
 <BaseLayout
-  title="State Business Shutdown Guides"
-  description="Complete business dissolution guides for US states. Forms, fees, timelines, and step-by-step instructions from official Secretary of State sources."
+  title={title}
+  description={description}
+  jsonLd={statesJsonLd}
   locale="en"
 >
   <section class="px-4 py-14 sm:px-6">

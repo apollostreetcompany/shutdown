@@ -4,16 +4,27 @@ import BaseLayoutES from '../../../layouts/BaseLayoutES.astro';
 import UsShutdownMap from '../../../components/UsShutdownMap';
 import { mapStatesData } from '../../../lib/map-data';
 import { states, stateView, feeRange, clearanceCount, formLinkCount } from '../../../lib/data/state-view';
+import { SITE_VERIFIED_DATE, breadcrumbJsonLd, jsonLdGraph, webpageJsonLd } from '../../../lib/editorial-trust';
 
 const mapStates = mapStatesData('es');
 const localizedStates = states
   .map((s) => stateView(s.code, 'es'))
   .sort((a, b) => a.name.localeCompare(b.name, 'es'));
+const title = 'Guías de Cierre de Negocios por Estado';
+const description = `Guías oficiales de disolución de negocios para ${states.length} jurisdicciones de Estados Unidos. Formularios, tarifas, liquidación fiscal y pasos locales verificados.`;
+const statesJsonLd = jsonLdGraph([
+  webpageJsonLd({ path: '/es/states/', title: `${title} | Shutdown Assistant`, description, locale: 'es', type: 'CollectionPage', dateModified: SITE_VERIFIED_DATE }),
+  breadcrumbJsonLd([
+    { name: 'Inicio', path: '/es/' },
+    { name: 'Estados', path: '/es/states/' },
+  ]),
+], 'es');
 ---
 
 <BaseLayoutES
-  title="Guías de Cierre de Negocios por Estado"
-  description="Guías completas de disolución de negocios para los estados de EE.UU. Formularios, tarifas, plazos e instrucciones paso a paso de fuentes oficiales de la Secretaría de Estado."
+  title={title}
+  description={description}
+  jsonLd={statesJsonLd}
 >
   <section class="px-4 py-14 sm:px-6">
     <div class="mx-auto max-w-6xl">

@@ -1,0 +1,104 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EditorialAuthorshipNote from '../components/EditorialAuthorshipNote.astro';
+import {
+  CONTACT_EMAIL,
+  EDITOR_IN_CHIEF_NAME,
+  EDITORIAL_AUTHOR,
+  JURISDICTION_COUNT,
+  SITE_VERIFIED_DATE,
+  breadcrumbJsonLd,
+  jsonLdGraph,
+  webpageJsonLd,
+} from '../lib/editorial-trust';
+
+const title = 'Editorial Standards';
+const description =
+  'How Shutdown Assistant researches official state, local, and IRS business-closure rules, handles AI-assisted production, enforces verification gates, and processes corrections.';
+
+const jsonLd = jsonLdGraph([
+  webpageJsonLd({
+    path: '/editorial-standards/',
+    title,
+    description,
+    locale: 'en',
+    dateModified: SITE_VERIFIED_DATE,
+  }),
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Editorial Standards', path: '/editorial-standards/' },
+  ]),
+], 'en');
+---
+
+<BaseLayout title={title} description={description} locale="en" jsonLd={jsonLd}>
+  <article class="px-4 py-14 sm:px-6 lg:py-16">
+    <div class="mx-auto max-w-4xl">
+      <header class="mb-8 border-b-2 border-ink pb-8">
+        <div class="mb-3 font-mono text-xs font-bold uppercase tracking-wider text-crimson">Editorial Standards</div>
+        <h1 class="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
+          How Shutdown Assistant verifies business-closure manuals.
+        </h1>
+        <p class="mt-4 max-w-3xl text-lg leading-relaxed text-muted">
+          Shutdown Assistant uses AI-assisted drafting, translation support, and automated consistency checks across {JURISDICTION_COUNT} U.S. jurisdictions, but our public standard is editorial accountability: official government sources, visible provenance dates, clear limits, correction paths, and human oversight.
+        </p>
+        <p class="mt-4 font-mono text-xs font-bold uppercase tracking-wider text-muted">
+          Registry verified through {SITE_VERIFIED_DATE}
+        </p>
+      </header>
+
+      <EditorialAuthorshipNote locale="en" verifiedDate={SITE_VERIFIED_DATE} />
+
+      <div class="space-y-6">
+        <section class="border-2 border-ink bg-sheet p-6 shadow-arch-sm sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">Authorship and oversight</h2>
+          <p class="leading-relaxed text-muted">
+            Manuals and checklists are written by the <strong class="text-ink">{EDITORIAL_AUTHOR.en}</strong>. Editorial standards are overseen by <a href="/about/#ryan-borker" class="font-semibold text-ink underline hover:text-crimson">{EDITOR_IN_CHIEF_NAME}</a>, founder and editor-in-chief. Editors and specialist reviewers assist with drafting, checking, rewriting, and quality assurance, while Shutdown Assistant remains accountable for the published standard.
+          </p>
+          <p class="mt-4 leading-relaxed text-muted">
+            AI tools assist with document extraction, bilingual alignment, link verification, and large-scale consistency auditing. AI output is never treated as authority. Every filing fee, form number, tax clearance gate, statutory deadline, and local portal link must trace back to an official agency source or be marked unpublished.
+          </p>
+        </section>
+
+        <section class="border-2 border-ink bg-paper p-6 sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">Source hierarchy and provenance</h2>
+          <p class="leading-relaxed text-muted">
+            Shutdown Assistant prioritizes official Secretary of State offices, state departments of revenue and taxation, workforce agencies, official municipal and county business-license portals, published state statutes, and the Internal Revenue Service (<code class="font-mono text-xs">irs.gov</code>). Third-party blogs, forums, and commercial incorporation sites never override primary agency documents.
+          </p>
+          <p class="mt-4 leading-relaxed text-muted">
+            Each state manual captures source snapshots with cryptographic hashes, exact quoted fee or rule excerpts, and retrieval timestamps. The freshness date shown on every manual reflects the oldest underlying verified fact date in that jurisdiction&rsquo;s record rather than a synthetic build timestamp.
+          </p>
+        </section>
+
+        <section class="border-2 border-ink bg-sheet p-6 shadow-arch-sm sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">Publishing and parity gates</h2>
+          <p class="leading-relaxed text-muted">
+            Pages are checked automatically before release against source-trace validation, bilingual EN/ES numerical and URL parity checks, broken-link and sitemap verification, printable US Letter layout checks, and strict anti-deception rules. We do not publish synthetic urgency clocks, fabricated endorsements, or unverified fee estimates.
+          </p>
+          <p class="mt-4 leading-relaxed text-muted">
+            Paid Action Kits, Multi-State &amp; Advisor Passes, and Shutdown Agent services use separate Stripe checkout and fulfillment paths. Public pages disclose prices, scope, and what is already available free before checkout.
+          </p>
+        </section>
+
+        <section class="border-2 border-ink bg-ink p-6 text-white sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight">Corrections and limits</h2>
+          <p class="leading-relaxed text-rule">
+            State fee schedules, filing portals, tax clearance procedures, and municipal licensing rules change without notice. Shutdown Assistant is an informational reference to help founders prepare cleanly, and every reader should confirm current forms and fees directly with the relevant government agency before filing or paying.
+          </p>
+          <p class="mt-4 leading-relaxed text-rule">
+            Report corrections, broken government links, fee updates, or purchase and fulfillment questions to{' '}
+            <a href={`mailto:${CONTACT_EMAIL}`} class="font-semibold text-white underline hover:text-rule">{CONTACT_EMAIL}</a>.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="/about/" class="inline-flex min-h-[44px] items-center border-2 border-white bg-white px-5 py-2.5 text-sm font-bold text-ink transition hover:bg-paper">
+              About Shutdown Assistant
+            </a>
+            <a href="/states/" class="inline-flex min-h-[44px] items-center border-2 border-white px-5 py-2.5 text-sm font-bold text-white transition hover:bg-white hover:text-ink">
+              Browse {JURISDICTION_COUNT} Jurisdictions →
+            </a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

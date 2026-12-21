@@ -1,0 +1,104 @@
+---
+import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
+import EditorialAuthorshipNote from '../../components/EditorialAuthorshipNote.astro';
+import {
+  CONTACT_EMAIL,
+  EDITOR_IN_CHIEF_NAME,
+  EDITORIAL_AUTHOR,
+  JURISDICTION_COUNT,
+  SITE_VERIFIED_DATE,
+  breadcrumbJsonLd,
+  jsonLdGraph,
+  webpageJsonLd,
+} from '../../lib/editorial-trust';
+
+const title = 'Estándares Editoriales';
+const description =
+  'Cómo Shutdown Assistant verifica las reglas estatales, locales y del IRS para cerrar negocios, aplica controles de calidad y procesa correcciones.';
+
+const jsonLd = jsonLdGraph([
+  webpageJsonLd({
+    path: '/es/editorial-standards/',
+    title,
+    description,
+    locale: 'es',
+    dateModified: SITE_VERIFIED_DATE,
+  }),
+  breadcrumbJsonLd([
+    { name: 'Inicio', path: '/es/' },
+    { name: 'Estándares Editoriales', path: '/es/editorial-standards/' },
+  ]),
+], 'es');
+---
+
+<BaseLayoutES title={title} description={description} jsonLd={jsonLd}>
+  <article class="px-4 py-14 sm:px-6 lg:py-16">
+    <div class="mx-auto max-w-4xl">
+      <header class="mb-8 border-b-2 border-ink pb-8">
+        <div class="mb-3 font-mono text-xs font-bold uppercase tracking-wider text-crimson">Estándares Editoriales</div>
+        <h1 class="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
+          Cómo Shutdown Assistant verifica sus manuales de cierre.
+        </h1>
+        <p class="mt-4 max-w-3xl text-lg leading-relaxed text-muted">
+          Shutdown Assistant utiliza redacción asistida por IA, soporte de traducción y auditorías automatizadas en {JURISDICTION_COUNT} jurisdicciones de Estados Unidos, pero nuestro estándar público es la responsabilidad editorial: fuentes gubernamentales oficiales, fechas reales de verificación, límites claros, vías de corrección y supervisión humana.
+        </p>
+        <p class="mt-4 font-mono text-xs font-bold uppercase tracking-wider text-muted">
+          Registro verificado al {SITE_VERIFIED_DATE}
+        </p>
+      </header>
+
+      <EditorialAuthorshipNote locale="es" verifiedDate={SITE_VERIFIED_DATE} />
+
+      <div class="space-y-6">
+        <section class="border-2 border-ink bg-sheet p-6 shadow-arch-sm sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">Autoría y supervisión</h2>
+          <p class="leading-relaxed text-muted">
+            Los manuales y listas son escritos por el <strong class="text-ink">{EDITORIAL_AUTHOR.es}</strong>. Los estándares editoriales son supervisados por <a href="/es/about/#ryan-borker" class="font-semibold text-ink underline hover:text-crimson">{EDITOR_IN_CHIEF_NAME}</a>, fundador y editor en jefe. Editores y revisores especialistas apoyan con redacción, verificación y control de calidad, mientras Shutdown Assistant responde por el estándar publicado.
+          </p>
+          <p class="mt-4 leading-relaxed text-muted">
+            Las herramientas de IA ayudan con extracción documental, alineación bilingüe, revisión de enlaces y control de consistencia a escala. La salida de IA nunca se trata como autoridad. Cada tarifa, número de formulario, requisito de liquidación fiscal, plazo legal y portal local debe rastrearse a una fuente oficial de la agencia o marcarse como no publicado.
+          </p>
+        </section>
+
+        <section class="border-2 border-ink bg-paper p-6 sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">Jerarquía de fuentes y trazabilidad</h2>
+          <p class="leading-relaxed text-muted">
+            Shutdown Assistant prioriza oficinas oficiales de la Secretaría de Estado, departamentos estatales de ingresos e impuestos, agencias laborales, portales municipales y de condado, estatutos estatales publicados y el Servicio de Impuestos Internos (<code class="font-mono text-xs">irs.gov</code>). Los blogs comerciales o foros nunca prevalecen sobre los documentos oficiales.
+          </p>
+          <p class="mt-4 leading-relaxed text-muted">
+            Cada manual estatal conserva evidencia verificada con hashes criptográficos, citas textuales de tarifas o reglas y fechas de consulta. La fecha de vigencia visible en cada manual corresponde a la fecha verificada más antigua del registro de esa jurisdicción, nunca a una fecha generada al compilar.
+          </p>
+        </section>
+
+        <section class="border-2 border-ink bg-sheet p-6 shadow-arch-sm sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">Controles de publicación y paridad</h2>
+          <p class="leading-relaxed text-muted">
+            Las páginas pasan controles automáticos antes de publicarse: trazabilidad a fuentes, paridad numérica y de enlaces entre inglés y español, verificación de mapa del sitio, formato imprimible en hoja Carta EE. UU. y reglas estrictas contra prácticas engañosas. No publicamos relojes de urgencia sintéticos, reseñas inventadas ni tarifas sin respaldo.
+          </p>
+          <p class="mt-4 leading-relaxed text-muted">
+            Los Kits de Cierre, el Pase Multiestado y el servicio de Agente de Cierre usan flujos separados de pago y entrega a través de Stripe. Las páginas públicas muestran precios, alcance y lo que ya está disponible gratis antes de comprar.
+          </p>
+        </section>
+
+        <section class="border-2 border-ink bg-ink p-6 text-white sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight">Correcciones y límites</h2>
+          <p class="leading-relaxed text-rule">
+            Las tarifas estatales, los portales de presentación, las autorizaciones fiscales y las licencias municipales cambian sin previo aviso. Shutdown Assistant es una referencia informativa para preparar tu cierre con orden, y cada persona debe confirmar los formularios y tarifas vigentes directamente con la agencia correspondiente antes de presentar o pagar.
+          </p>
+          <p class="mt-4 leading-relaxed text-rule">
+            Envía correcciones, enlaces gubernamentales rotos, cambios de tarifas o consultas de compra y entrega a{' '}
+            <a href={`mailto:${CONTACT_EMAIL}`} class="font-semibold text-white underline hover:text-rule">{CONTACT_EMAIL}</a>.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="/es/about/" class="inline-flex min-h-[44px] items-center border-2 border-white bg-white px-5 py-2.5 text-sm font-bold text-ink transition hover:bg-paper">
+              Quiénes somos
+            </a>
+            <a href="/es/states/" class="inline-flex min-h-[44px] items-center border-2 border-white px-5 py-2.5 text-sm font-bold text-white transition hover:bg-white hover:text-ink">
+              Ver {JURISDICTION_COUNT} Jurisdicciones →
+            </a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </article>
+</BaseLayoutES>

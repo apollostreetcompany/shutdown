@@ -1,62 +1,110 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import EditorialAuthorshipNote from '../components/EditorialAuthorshipNote.astro';
+import {
+  CONTACT_EMAIL,
+  EDITOR_IN_CHIEF_NAME,
+  EDITORIAL_AUTHOR,
+  JURISDICTION_COUNT,
+  SITE_VERIFIED_DATE,
+  breadcrumbJsonLd,
+  jsonLdGraph,
+  webpageJsonLd,
+} from '../lib/editorial-trust';
+
+const title = 'About Shutdown Assistant';
+const description =
+  'About Shutdown Assistant, our editorial team, founder Ryan Borker, and how we build source-verified US business shutdown manuals.';
+
+const jsonLd = jsonLdGraph([
+  webpageJsonLd({
+    path: '/about/',
+    title,
+    description,
+    locale: 'en',
+    type: 'AboutPage',
+    dateModified: SITE_VERIFIED_DATE,
+  }),
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'About', path: '/about/' },
+  ]),
+], 'en');
 ---
 
-<BaseLayout
-  title="About"
-  description="About Shutdown Assistant - why we built the most comprehensive business shutdown directory in the United States."
-  locale="en"
->
-  <section class="px-4 py-16">
-    <div class="mx-auto max-w-3xl">
-      <h1 class="mb-6 text-4xl font-bold tracking-tight text-ink">Closing a business shouldn't be this hard.</h1>
+<BaseLayout title={title} description={description} locale="en" jsonLd={jsonLd}>
+  <article class="px-4 py-14 sm:px-6 lg:py-16">
+    <div class="mx-auto max-w-4xl">
+      <header class="mb-8 border-b-2 border-ink pb-8">
+        <div class="mb-3 font-mono text-xs font-bold uppercase tracking-wider text-crimson">About</div>
+        <h1 class="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
+          Closing a business shouldn&rsquo;t be this hard.
+        </h1>
+        <p class="mt-4 max-w-3xl text-lg leading-relaxed text-muted">
+          Every year, hundreds of thousands of businesses close in the United States. Most do it imperfectly because forms, fees, tax clearances, and local permits are scattered across dozens of agencies across {JURISDICTION_COUNT} jurisdictions.
+        </p>
+      </header>
 
-      <div class="space-y-6 text-muted leading-relaxed">
-        <p>
-          Every year, hundreds of thousands of businesses close in the United States. Most of them do it wrong.
-        </p>
-        <p>
-          Not because the owners are careless. Because the process is scattered across dozens of agencies, forms, and deadlines that vary wildly by state. What's simple in Wyoming is a multi-step nightmare in New York. What costs $0 in one state costs $250 in another.
-        </p>
-        <p>
-          We built Shutdown Assistant because we couldn't find a single resource that covered the complete process for every state. The information exists — buried in Secretary of State websites, tax agency FAQs, and statute databases. But nobody had pulled it all together.
-        </p>
-        <p>
-          So we did.
-        </p>
+      <EditorialAuthorshipNote locale="en" verifiedDate={SITE_VERIFIED_DATE} />
 
-        <div class="border-2 border-ink bg-sheet p-6 shadow-arch">
-          <h2 class="mb-3 text-xl font-bold text-ink">What we've built</h2>
-          <ul class="space-y-2.5 text-sm text-ink">
-            <li class="flex items-start gap-2.5">
-              <span class="font-mono text-xs font-bold text-crimson">■</span>
-              <span><strong>State guides</strong> — official filing forms and portals, fees, and steps sourced from government websites</span>
-            </li>
-            <li class="flex items-start gap-2.5">
-              <span class="font-mono text-xs font-bold text-crimson">■</span>
-              <span><strong>State Action Kits</strong> — structured dissolution playbooks organized by entity type, tax gates, and filing sequence</span>
-            </li>
-            <li class="flex items-start gap-2.5">
-              <span class="font-mono text-xs font-bold text-crimson">■</span>
-              <span><strong>Shutdown Agent service</strong> — we handle the entire filing process for a flat $1,000</span>
-            </li>
-            <li class="flex items-start gap-2.5">
-              <span class="font-mono text-xs font-bold text-crimson">■</span>
-              <span><strong>State comparison tools</strong> — compare requirements across states side by side</span>
-            </li>
-          </ul>
+      <div class="space-y-8 text-muted leading-relaxed">
+        <div class="grid gap-6 md:grid-cols-2">
+          <section class="border-2 border-ink bg-sheet p-6 shadow-arch-sm">
+            <h2 class="mb-3 text-xl font-bold text-ink">What we publish</h2>
+            <ul class="space-y-2.5 text-sm text-ink">
+              <li class="flex items-start gap-2.5">
+                <span class="font-mono text-xs font-bold text-crimson">■</span>
+                <span><strong>Free state manuals</strong> — official filing forms and portals, base fees, tax clearance gates, and city/county closeout steps across {JURISDICTION_COUNT} U.S. jurisdictions</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-mono text-xs font-bold text-crimson">■</span>
+                <span><strong>State Action Kits &amp; Advisor Pass</strong> — structured filing sequences, printable checklists, and closeout letter templates for founders and advisors</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-mono text-xs font-bold text-crimson">■</span>
+                <span><strong>Shutdown Agent service</strong> — full-service filing preparation and agency coordination for a flat $1,000 home-state fee</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-mono text-xs font-bold text-crimson">■</span>
+                <span><strong>Comparison and local tools</strong> — side-by-side state fee comparisons and bilingual city/county closeout lookups</span>
+              </li>
+            </ul>
+          </section>
+
+          <section id="ryan-borker" class="scroll-mt-24 border-2 border-ink bg-paper p-6">
+            <h2 class="mb-3 text-xl font-bold text-ink">Founder and editor-in-chief</h2>
+            <p class="text-sm leading-relaxed text-ink">
+              Shutdown Assistant is founded and overseen by <strong>{EDITOR_IN_CHIEF_NAME}</strong>. Ryan serves as founder and editor-in-chief for the site, with editorial standards applied by the {EDITORIAL_AUTHOR.en} and specialist reviewers.
+            </p>
+            <p class="mt-4 text-sm leading-relaxed text-muted">
+              Ryan is an MIT and University of Pennsylvania Huntsman Program graduate, a Quora Top Writer, and has been published in Forbes. Those credentials do not replace primary source checking; they clarify who is accountable for the editorial system, correction process, and standard of usefulness Shutdown Assistant aims to meet.
+            </p>
+          </section>
         </div>
 
-        <p>
-          State guides link to filing agencies and tax authorities. Check their current instructions before you file.
-        </p>
-        <p>
-          We're not a law firm. We don't give legal advice. If you want a structured guide, review our paid state playbooks; if you want someone else to coordinate the filings, review our Shutdown Agent service.
-        </p>
-        <p class="font-semibold text-ink">
-          Close your business the right way. Don't let it haunt you with penalties, fees, and compliance issues for years after you've moved on.
+        <section class="border-2 border-ink bg-ink p-6 text-white sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight">Bilingual access and source accountability</h2>
+          <p class="text-sm leading-relaxed text-rule">
+            Closing an LLC or corporation cleanly matters just as much for Spanish-speaking business owners as English-speaking founders. We maintain parallel English and Spanish manuals across all {JURISDICTION_COUNT} jurisdictions with automated source-trace and parity checks so fees, form numbers, and government URLs stay aligned.
+          </p>
+          <p class="mt-4 text-sm leading-relaxed text-rule">
+            Send editorial corrections, source disputes, or customer support questions to{' '}
+            <a href={`mailto:${CONTACT_EMAIL}`} class="font-semibold text-white underline hover:text-rule">{CONTACT_EMAIL}</a>.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="/editorial-standards/" class="inline-flex min-h-[44px] items-center border-2 border-white bg-white px-5 py-2.5 text-sm font-bold text-ink transition hover:bg-paper">
+              Read Editorial Standards
+            </a>
+            <a href="/states/" class="inline-flex min-h-[44px] items-center border-2 border-white px-5 py-2.5 text-sm font-bold text-white transition hover:bg-white hover:text-ink">
+              Browse Free Manuals →
+            </a>
+          </div>
+        </section>
+
+        <p class="text-sm text-muted">
+          State manuals link directly to filing agencies and tax authorities. Check their current instructions before you file. Shutdown Assistant is not a law firm and provides operational reference guides rather than legal representation.
         </p>
       </div>
     </div>
-  </section>
+  </article>
 </BaseLayout>

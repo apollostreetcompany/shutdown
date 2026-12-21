@@ -125,7 +125,33 @@ export function StateGuidePage({
             </div>
 
             {/* Verified Filing Snapshot Strip Directly Below Hero */}
-            <div className="mt-10 border-2 border-ink bg-sheet">
+            <aside className="mt-8 border-2 border-ink bg-sheet px-5 py-4 text-sm leading-relaxed text-ink shadow-arch-sm" data-editorial-authorship="true">
+              <p>
+                <strong>{translations.authorshipLead}</strong>{' '}
+                {translations.authorshipEditor}{' '}
+                {state.verifiedAt && (
+                  <>
+                    {t(translations, 'authorshipVerified', { date: state.verifiedAt, agency: state.agency })}{' '}
+                  </>
+                )}
+                {translations.authorshipGuidance}{' '}
+                <span className="inline">
+                  <a href={`${rootPath}/editorial-standards/`} className="font-semibold text-slatebrand underline hover:text-crimson">
+                    {translations.footerEditorial}
+                  </a>
+                  {' · '}
+                  <a href={`${rootPath}/about/`} className="font-semibold text-slatebrand underline hover:text-crimson">
+                    {translations.authorshipAbout}
+                  </a>
+                  {' · '}
+                  <a href="mailto:apollostreetcompany@gmail.com" className="break-all font-semibold text-slatebrand underline hover:text-crimson">
+                    apollostreetcompany@gmail.com
+                  </a>
+                </span>
+              </p>
+            </aside>
+
+            <div className="mt-8 border-2 border-ink bg-sheet">
               <div className="border-b-2 border-ink bg-paper px-5 py-3 font-mono text-xs font-bold uppercase tracking-wider text-muted">
                 {translations.quickFactsTitle} · {state.agency}
               </div>
@@ -416,6 +442,7 @@ export function StateGuidePage({
               </a>
             </div>
             <div className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-muted">
+              <a href={`${rootPath}/editorial-standards/`} className="hover:text-ink hover:underline">{translations.footerEditorial}</a>
               <a href={`${rootPath}/terms/`} className="hover:text-ink hover:underline">{translations.footerTerms}</a>
               <a href={`${rootPath}/privacy/`} className="hover:text-ink hover:underline">{translations.footerPrivacy}</a>
               <a href={`${rootPath}/privacy/#posthog-choice`} className="hover:text-ink hover:underline">{translations.footerPosthog}</a>
