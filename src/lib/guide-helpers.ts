@@ -213,7 +213,7 @@ export function buildCostCategories(s: any, locale: 'en' | 'es' = 'en') {
     {
       name: isEs ? 'Tarifas de presentación' : 'Filing fees',
       items: [filing('llc', 'LLC'), filing('corporation', isEs ? 'Corporación' : 'Corporation')],
-      color: '#E91E8C',
+      color: '#B8292F',
     },
     {
       name: isEs ? 'Obligaciones fiscales' : 'Tax obligations',
@@ -222,18 +222,18 @@ export function buildCostCategories(s: any, locale: 'en' | 'es' = 'en') {
         `${isEs ? 'Declaración final' : 'Final return'} · ${s.finalReturnLabel}`,
         ...(taxNote ? [taxNote] : []),
       ],
-      color: '#FF6B35',
+      color: '#2E5378',
     },
   ];
   if (speed.length) result.push({
     name: isEs ? 'Tramitación acelerada opcional' : 'Optional expedited service',
-    items: speed, color: '#7B2D8E',
+    items: speed, color: '#151515',
   });
   if (s.stateTraps?.length) result.push({
     name: isEs ? 'Antes de presentar' : 'Before you file',
     items: s.stateTraps.map((t: { description: string; deadline: string | null }) =>
       [t.description, t.deadline].filter(Boolean).join(' ')),
-    color: '#2D8E3B',
+    color: '#525252',
   });
   return result;
 }

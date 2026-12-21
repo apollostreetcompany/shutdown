@@ -1,4 +1,5 @@
 ---
+import '../styles/brand.css';
 import { routeFor } from '../lib/data/routes';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
 import DataFastAnalytics from '../components/DataFastAnalytics.astro';
@@ -22,7 +23,7 @@ const ogImg = ogImage || `${siteUrl}/og-default.png`;
 ---
 
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -67,22 +68,23 @@ const ogImg = ogImage || `${siteUrl}/og-default.png`;
       }
     })} />
   </head>
-  <body class="min-h-screen bg-slate-50 text-slate-900 antialiased">
-    <nav class="sticky top-0 z-50 border-b border-slate-200 bg-white/80 backdrop-blur-md">
-      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-        <a href="/" class="flex items-center gap-2 text-xl font-bold text-slate-900">
-          <span class="rounded-lg bg-red-600 px-2 py-1 text-sm font-bold text-white">SHUT</span>
+  <body class="min-h-screen bg-paper text-ink font-sans antialiased">
+    <nav class="sticky top-0 z-50 border-b-2 border-ink bg-paper/95 backdrop-blur-sm">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+        <a href="/" class="flex shrink-0 items-center gap-2.5 whitespace-nowrap text-base font-bold tracking-tight text-ink sm:text-lg">
+          <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center border-2 border-ink bg-ink font-mono text-xs font-bold tracking-wider text-white">SA</span>
           <span>Shutdown Assistant</span>
         </a>
-        <div class="hidden items-center gap-6 md:flex">
-          <a href="/states/" class="text-sm font-medium text-slate-600 hover:text-slate-900">All States</a>
-          <a href="/pricing/" class="text-sm font-medium text-slate-600 hover:text-slate-900">Pricing</a>
+        <div class="hidden items-center gap-4 md:flex lg:gap-6">
+          <a href="/states/" class="whitespace-nowrap text-sm font-semibold text-ink underline-offset-4 hover:text-crimson hover:underline">States</a>
+          <a href="/pricing/" class="whitespace-nowrap text-sm font-semibold text-ink underline-offset-4 hover:text-crimson hover:underline">Pricing</a>
           {alternateUrl && <LanguageSwitcher currentLocale={locale} alternateUrl={alternateUrl} />}
-          <a href="/shutdown-agent/" class="rounded-lg bg-red-600 px-4 py-2 text-sm font-bold text-white hover:bg-red-700">
-            Hire Shutdown Agent — $1,000
+          <a href="/shutdown-agent/" class="inline-flex min-h-[42px] shrink-0 items-center whitespace-nowrap border-2 border-ink bg-crimson px-3.5 py-2 text-sm font-bold text-white shadow-arch-sm transition hover:bg-crimsonhover">
+            Shutdown Agent — $1,000
           </a>
         </div>
-        <div class="flex items-center gap-3 md:hidden">
+        <div class="flex items-center gap-2.5 md:hidden">
+          <a href="/states/" class="inline-flex min-h-[40px] items-center px-2 text-sm font-semibold text-ink hover:text-crimson">States</a>
           {alternateUrl && <LanguageSwitcher currentLocale={locale} alternateUrl={alternateUrl} />}
         </div>
       </div>
@@ -92,48 +94,51 @@ const ogImg = ogImage || `${siteUrl}/og-default.png`;
       <slot />
     </main>
 
-    <footer class="mt-20 border-t border-slate-200 bg-white">
-      <div class="mx-auto max-w-6xl px-4 py-12">
-        <div class="grid gap-8 md:grid-cols-4">
+    <footer class="mt-24 border-t-2 border-ink bg-sheet">
+      <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <div class="grid gap-10 md:grid-cols-4">
           <div>
-            <h3 class="mb-3 font-bold text-slate-900">Shutdown Assistant</h3>
-            <p class="text-sm text-slate-500">State filing guides and local steps for closing a business in the United States.</p>
+            <div class="mb-3 flex items-center gap-2">
+              <span class="inline-flex h-7 w-7 items-center justify-center border-2 border-ink bg-ink font-mono text-[11px] font-bold text-white">SA</span>
+              <span class="font-bold tracking-tight text-ink">Shutdown Assistant</span>
+            </div>
+            <p class="text-sm leading-relaxed text-muted">Source-verified state dissolution manuals and city closeout instructions for US businesses.</p>
           </div>
           <div>
-            <h4 class="mb-3 text-sm font-bold text-slate-700">Popular States</h4>
-            <ul class="space-y-1 text-sm text-slate-500">
-              <li><a href="/states/california/" class="hover:text-slate-900">California</a></li>
-              <li><a href="/states/texas/" class="hover:text-slate-900">Texas</a></li>
-              <li><a href="/states/new-york/" class="hover:text-slate-900">New York</a></li>
-              <li><a href="/states/florida/" class="hover:text-slate-900">Florida</a></li>
-              <li><a href="/states/delaware/" class="hover:text-slate-900">Delaware</a></li>
+            <h4 class="mb-3 font-mono text-xs font-bold uppercase tracking-wider text-ink">Popular States</h4>
+            <ul class="space-y-2 text-sm text-muted">
+              <li><a href="/states/california/" class="hover:text-crimson hover:underline">California</a></li>
+              <li><a href="/states/delaware/" class="hover:text-crimson hover:underline">Delaware</a></li>
+              <li><a href="/states/texas/" class="hover:text-crimson hover:underline">Texas</a></li>
+              <li><a href="/states/florida/" class="hover:text-crimson hover:underline">Florida</a></li>
+              <li><a href="/states/new-york/" class="hover:text-crimson hover:underline">New York</a></li>
             </ul>
           </div>
           <div>
-            <h4 class="mb-3 text-sm font-bold text-slate-700">Services</h4>
-            <ul class="space-y-1 text-sm text-slate-500">
-              <li><a href="/states/" class="hover:text-slate-900">Free State Guides</a></li>
-              <li><a href="/cities/" class="hover:text-slate-900">Cities and counties</a></li>
-              <li><a href="/compare/" class="hover:text-slate-900">Compare states</a></li>
-              <li><a href="/wizard/" class="hover:text-slate-900">Shutdown wizard</a></li>
-              <li><a href="/pricing/" class="hover:text-slate-900">Paid Detailed Guides</a></li>
-              <li><a href="/shutdown-agent/" class="hover:text-slate-900">Shutdown Agent ($1,000)</a></li>
+            <h4 class="mb-3 font-mono text-xs font-bold uppercase tracking-wider text-ink">Guides & Tools</h4>
+            <ul class="space-y-2 text-sm text-muted">
+              <li><a href="/states/" class="hover:text-crimson hover:underline">Free State Manuals</a></li>
+              <li><a href="/cities/" class="hover:text-crimson hover:underline">Cities and counties</a></li>
+              <li><a href="/compare/" class="hover:text-crimson hover:underline">Compare states</a></li>
+              <li><a href="/wizard/" class="hover:text-crimson hover:underline">Shutdown wizard</a></li>
+              <li><a href="/pricing/" class="hover:text-crimson hover:underline">Pricing & Action Kits</a></li>
+              <li><a href="/shutdown-agent/" class="hover:text-crimson hover:underline">Shutdown Agent ($1,000)</a></li>
             </ul>
           </div>
           <div>
-            <h4 class="mb-3 text-sm font-bold text-slate-700">Legal</h4>
-            <ul class="space-y-1 text-sm text-slate-500">
-              <li><a href="/about/" class="hover:text-slate-900">About</a></li>
-              <li><a href="/terms/" class="hover:text-slate-900">Terms of Service</a></li>
-              <li><a href="/privacy/" class="hover:text-slate-900">Privacy Policy</a></li>
-              <li><a href="/privacy/#posthog-choice" class="hover:text-slate-900">PostHog analytics choice</a></li>
-              <li><a href="mailto:apollostreetcompany@gmail.com" class="break-words hover:text-slate-900">Support: apollostreetcompany@gmail.com</a></li>
-              <li><a href="/disclaimer/" class="hover:text-slate-900">Disclaimer</a></li>
+            <h4 class="mb-3 font-mono text-xs font-bold uppercase tracking-wider text-ink">Legal & Support</h4>
+            <ul class="space-y-2 text-sm text-muted">
+              <li><a href="/about/" class="hover:text-crimson hover:underline">About</a></li>
+              <li><a href="/terms/" class="hover:text-crimson hover:underline">Terms of Service</a></li>
+              <li><a href="/privacy/" class="hover:text-crimson hover:underline">Privacy Policy</a></li>
+              <li><a href="/privacy/#posthog-choice" class="hover:text-crimson hover:underline">PostHog analytics choice</a></li>
+              <li><a href="mailto:apollostreetcompany@gmail.com" class="break-words hover:text-crimson hover:underline">Support: apollostreetcompany@gmail.com</a></li>
+              <li><a href="/disclaimer/" class="hover:text-crimson hover:underline">Disclaimer</a></li>
             </ul>
-            <p class="mt-4 text-xs text-slate-400">This site provides information, not legal advice. Consult an attorney for your specific situation.</p>
+            <p class="mt-4 border-t border-rule pt-3 text-xs leading-relaxed text-muted">This site provides information, not legal advice. Consult an attorney for your specific situation.</p>
           </div>
         </div>
-        <div class="mt-8 border-t border-slate-100 pt-8 text-center text-xs text-slate-400">
+        <div class="mt-10 border-t border-rule pt-6 text-center font-mono text-xs text-muted">
           &copy; {new Date().getFullYear()} Shutdown Assistant. All rights reserved.
         </div>
       </div>

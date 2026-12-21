@@ -20,20 +20,20 @@ const switchUrl = getAlternateUrl();
 const isEn = currentLocale === 'en';
 ---
 
-<div class="flex items-center gap-0.5 rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs font-bold">
+<div class="inline-flex items-stretch border-2 border-ink bg-sheet font-mono text-xs font-bold">
   <a
     href={isEn ? Astro.url.pathname : switchUrl}
     class:list={[
-      'rounded px-2.5 py-1.5 transition',
-      isEn ? 'bg-slate-900 text-white shadow-sm' : 'text-slate-500 hover:text-slate-900',
+      'inline-flex min-h-[38px] items-center px-3 transition',
+      isEn ? 'bg-ink text-white' : 'text-ink hover:bg-paper',
     ]}
     aria-current={isEn ? 'page' : undefined}
   >EN</a>
   <a
     href={isEn ? switchUrl : Astro.url.pathname}
     class:list={[
-      'rounded px-2.5 py-1.5 transition',
-      !isEn ? 'bg-slate-900 text-white shadow-sm' : 'text-slate-500 hover:text-slate-900',
+      'inline-flex min-h-[38px] items-center border-l-2 border-ink px-3 transition',
+      !isEn ? 'bg-ink text-white' : 'text-ink hover:bg-paper',
     ]}
     aria-current={!isEn ? 'page' : undefined}
   >ES</a>

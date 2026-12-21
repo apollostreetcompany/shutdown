@@ -1,122 +1,129 @@
 ---
 import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
+import PricingCard from '../../components/PricingCard.astro';
+import { states } from '../../lib/data/state-view';
 ---
 
 <BaseLayoutES
   title="Precios"
-  description="Precios transparentes para guías y servicios de cierre de negocios. Guías gratuitas por estado, guías detalladas por $49, o servicio completo de cierre por $1,000."
+  description="Precios transparentes para manuales gratuitos, Kit de Cierre Estatal ($49), Pase Multiestado y para Asesores ($99) y Agente de Cierre ($1,000)."
 >
-  <section class="px-4 py-16">
-    <div class="mx-auto max-w-5xl">
-      <h1 class="mb-2 text-center text-4xl font-bold text-slate-900">Precios</h1>
-      <p class="mb-12 text-center text-lg text-slate-500">Elige el nivel de ayuda que necesitas para cerrar tu negocio.</p>
+  <section class="px-4 py-16 sm:px-6 lg:py-20">
+    <div class="mx-auto max-w-6xl">
+      <div class="mb-14 max-w-2xl">
+        <h1 class="text-4xl font-bold tracking-tight text-ink sm:text-5xl">Precios claros y sin suscripciones</h1>
+        <p class="mt-4 text-lg text-muted">
+          Todos los manuales estatales y listas imprimibles son gratuitos. Paga solo si necesitas plantillas listas para enviar, acceso multiestado o gestión completa de trámites.
+        </p>
+      </div>
 
       <div class="grid gap-8 md:grid-cols-3">
+        <PricingCard
+          title="Manual Estatal Gratuito"
+          price="$0"
+          priceSuffix="siempre gratis"
+          description="Todo lo esencial para consultar formularios oficiales, tarifas, avisos fiscales y pasos locales en cualquier estado."
+          features={[
+            'Formularios y portales oficiales verificados',
+            'Reglas para LLC, corporación, sin fines de lucro y foránea',
+            'Notas de liquidación fiscal y declaración final',
+            'Directorio de cancelación de licencias locales',
+            'Reglas federales del IRS (Formulario 966 y EIN)',
+            'Lista de verificación imprimible en formato Carta',
+          ]}
+          cta="Ver Manuales Gratuitos"
+          ctaUrl="/es/states/"
+        />
+        <PricingCard
+          title="Kit de Cierre Estatal"
+          price="$49"
+          priceSuffix="pago único"
+          badge="Guía Autoguiada"
+          description="Para fundadores que presentan por su cuenta y quieren instrucciones paso a paso y cartas modelo listas para usar."
+          features={[
+            'Todo lo del Manual Estatal Gratuito',
+            'Instrucciones detalladas formulario por formulario',
+            'Plantillas de notificación a acreedores',
+            'Plantillas de notificación a empleados',
+            'Secuencia paso a paso de liquidación fiscal',
+            'Lista post-disolución de bancos, nómina y agente registrado',
+            'Errores comunes que provocan rechazos',
+            'Opciones y plazos de presentación acelerada',
+            'Modelo de carta de cierre de EIN ante el IRS',
+          ]}
+          cta="Obtener Kit Estatal"
+          ctaUrl="https://buy.stripe.com/14A00jdmt51r6xFfh2co007"
+          highlighted={true}
+        />
+        <PricingCard
+          title="Agente de Cierre"
+          price="$1,000"
+          priceSuffix="tarifa fija"
+          description="Preparación de formularios y coordinación completa para una entidad en su estado de origen."
+          features={[
+            'Todo lo del Kit de Cierre Estatal',
+            'Preparación y envío de la disolución estatal',
+            'Coordinación de liquidación fiscal con el estado',
+            'Redacción y envío de avisos a acreedores',
+            'Carta de cierre de EIN ante el IRS',
+            'Cierre de cuentas fiscales estatales',
+            'Cancelación de licencias comerciales',
+            'Obtención del certificado oficial de disolución',
+            '90 días de monitoreo posterior al cierre',
+          ]}
+          cta="Ver Agente de Cierre"
+          ctaUrl="/es/shutdown-agent/"
+        />
+      </div>
 
-        <!-- Free Guide -->
-        <div class="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
-          <h2 class="mb-1 text-xl font-bold text-slate-900">Guía Gratuita por Estado</h2>
-          <div class="mb-4 text-4xl font-bold text-slate-900">$0</div>
-          <p class="mb-6 text-sm text-slate-500">Lo esencial para cerrar en cualquier estado.</p>
-          <ul class="mb-8 space-y-2 text-sm text-slate-600">
-            {[
-              'Resumen paso a paso de la disolución',
-              'Formularios clave con enlaces directos',
-              'Tabla de tarifas de presentación',
-              'Enlaces oficiales a la Secretaría de Estado',
-              'Tiempos de procesamiento estimados',
-              'Requisitos de liquidación fiscal',
-            ].map(f => (
-              <li class="flex items-start gap-2">
-                <span class="mt-0.5 text-green-500">✓</span>
-                <span>{f}</span>
-              </li>
-            ))}
-          </ul>
-          <a
-            href="/es/states/"
-            class="block rounded-lg border-2 border-slate-200 px-4 py-3 text-center text-sm font-bold text-slate-700 hover:border-slate-400"
-          >
-            Ver Guías Gratuitas
-          </a>
-        </div>
-
-        <!-- Detailed Guide - Highlighted -->
-        <div class="relative rounded-2xl border-2 border-red-600 bg-white p-8 shadow-lg">
-          <h2 class="mb-1 text-xl font-bold text-slate-900">Guía Detallada por Estado</h2>
-          <div class="mb-4 text-4xl font-bold text-slate-900">$49</div>
-          <p class="mb-6 text-sm text-slate-500">Todo lo que necesitas para cerrar en tu estado.</p>
-          <ul class="mb-8 space-y-2 text-sm text-slate-600">
-            {[
-              'Todo lo de la guía gratuita, más:',
-              'Instrucciones de llenado formulario por formulario',
-              'Plantillas de notificación a acreedores',
-              'Plantillas de notificación a empleados',
-              'Proceso de liquidación fiscal paso a paso',
-              'Lista de verificación completa post-disolución',
-              'Errores comunes y cómo evitarlos',
-              'Opciones y consejos de presentación acelerada',
-              'Coordinación de cierre de múltiples entidades',
-              'Instrucciones para cerrar tu EIN ante el IRS',
-            ].map(f => (
-              <li class="flex items-start gap-2">
-                <span class="mt-0.5 text-green-500">✓</span>
-                <span>{f}</span>
-              </li>
-            ))}
-          </ul>
-          <a
-            href="https://buy.stripe.com/14A00jdmt51r6xFfh2co007"
-            class="block rounded-lg bg-red-600 px-4 py-3 text-center text-sm font-bold text-white hover:bg-red-700"
-          >
-            Obtener la Guía de Tu Estado
-          </a>
-        </div>
-
-        <!-- Shutdown Agent -->
-        <div class="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
-          <h2 class="mb-1 text-xl font-bold text-slate-900">Agente de Cierre</h2>
-          <div class="mb-4 text-4xl font-bold text-slate-900">$1,000</div>
-          <p class="mb-6 text-sm text-slate-500">Nosotros nos encargamos de todo. Tarifa fija.</p>
-          <ul class="mb-8 space-y-2 text-sm text-slate-600">
-            {[
-              'Todo lo de la guía detallada, más:',
-              'Presentación completa de la disolución por nuestro equipo',
-              'Coordinación de liquidación fiscal con el estado',
-              'Todas las notificaciones a acreedores enviadas',
-              'Cierre de EIN ante el IRS',
-              'Cierre de cuentas fiscales estatales',
-              'Cancelación de licencias comerciales',
-              'Certificado de disolución obtenido',
-              '90 días de monitoreo post-cierre',
-              'Coordinador de cierre dedicado',
-            ].map(f => (
-              <li class="flex items-start gap-2">
-                <span class="mt-0.5 text-green-500">✓</span>
-                <span>{f}</span>
-              </li>
-            ))}
-          </ul>
-          <a
-            href="/es/shutdown-agent/"
-            class="block rounded-lg border-2 border-slate-900 bg-slate-900 px-4 py-3 text-center text-sm font-bold text-white hover:bg-slate-800"
-          >
-            Iniciar Cierre
-          </a>
+      <!-- Repositioned $99 Multi-State & Advisor Pass -->
+      <div id="advisor-pass" class="mt-14 scroll-mt-24 border-2 border-ink bg-sheet p-8 shadow-arch sm:p-10">
+        <div class="grid gap-8 lg:grid-cols-[1.45fr_1fr] lg:items-center">
+          <div>
+            <div class="mb-3 inline-block border border-ink bg-paper px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-ink">
+              Multiestado y Asesores
+            </div>
+            <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-3xl">Pase Multiestado y para Asesores</h2>
+            <p class="mt-3 text-base text-muted">
+              Diseñado para negocios registrados en dos o más estados, y para contadores, asesores y abogados que gestionan cierres de clientes. Incluye las {states.length} guías estatales en una sola compra.
+            </p>
+            <ul class="mt-5 grid gap-2.5 text-sm text-ink sm:grid-cols-2">
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Todas las {states.length} guías estatales</span></li>
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Disolución doméstica y retiro foráneo</span></li>
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Plantillas reutilizables de acreedores, empleados y EIN</span></li>
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Pago único, sin suscripciones</span></li>
+            </ul>
+          </div>
+          <div class="border-t-2 border-ink pt-6 lg:border-l-2 lg:border-t-0 lg:pl-8 lg:pt-0">
+            <div class="font-mono text-4xl font-bold text-ink">$99</div>
+            <p class="mt-1 text-sm text-muted">Pago único · Las {states.length} guías estatales</p>
+            <a href="https://buy.stripe.com/9B67sLdmtbpPg8fgl6co008" class="arch-btn-ink mt-6 w-full">
+              Obtener Pase Multiestado y para Asesores
+            </a>
+            <p class="mt-3 text-xs text-muted">
+              Pago seguro con Stripe. ¿Dudas antes de comprar? Escribe a <a href="mailto:apollostreetcompany@gmail.com" class="underline hover:text-crimson">apollostreetcompany@gmail.com</a>.
+            </p>
+          </div>
         </div>
       </div>
 
-      <!-- Bundle -->
-      <div class="mt-12 rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm">
-        <h3 class="mb-2 text-xl font-bold text-slate-900">Paquete Profesional: Los 50 Estados</h3>
-        <p class="mb-4 text-slate-500">Para abogados, contadores y consultores que gestionan cierres de negocios para sus clientes.</p>
-        <div class="mb-4">
-          <span class="text-4xl font-bold text-slate-900">$99</span>
-          <span class="text-sm text-slate-500"> pago único</span>
+      <!-- Honest Who Should Pick What -->
+      <div class="mt-14 border-2 border-ink bg-paper p-8">
+        <h2 class="text-xl font-bold tracking-tight text-ink">¿Qué opción te conviene?</h2>
+        <div class="mt-6 grid gap-6 md:grid-cols-3">
+          <div>
+            <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-ink">Quédate en $0 si</h3>
+            <p class="mt-2 text-sm text-muted">Tuviste una LLC sencilla sin empleados ni acreedores y solo necesitas el formulario oficial, la tarifa y la lista imprimible.</p>
+          </div>
+          <div>
+            <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-crimson">Elige $49 o $99 si</h3>
+            <p class="mt-2 text-sm text-muted">Quieres avisos listos para enviar a acreedores y empleados, guía paso a paso y cierre ante el IRS sin redactar documentos desde cero.</p>
+          </div>
+          <div>
+            <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-slatebrand">Elige $1,000 si</h3>
+            <p class="mt-2 text-sm text-muted">Prefieres delegar la preparación de formularios, la coordinación de liquidación fiscal y el seguimiento con agencias para solo revisar y firmar.</p>
+          </div>
         </div>
-        <a href="https://buy.stripe.com/9B67sLdmtbpPg8fgl6co008" class="inline-block rounded-lg bg-slate-900 px-8 py-3 text-sm font-bold text-white hover:bg-slate-800">
-          Obtener las 50 Guías Estatales
-        </a>
       </div>
     </div>
   </section>

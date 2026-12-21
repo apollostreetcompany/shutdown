@@ -1,0 +1,69 @@
+---
+import { ANNOTATED_FORMS } from '../lib/annotated-forms';
+import type { Locale } from '../lib/data/state-view';
+
+interface Props {
+  code: string;
+  locale: Locale;
+}
+
+const { code, locale } = Astro.props;
+const form = ANNOTATED_FORMS[code];
+const es = locale === 'es';
+---
+
+{form && (
+  <section id="annotated-form" class="mb-14 scroll-mt-24">
+    <div class="mb-4 flex flex-wrap items-baseline justify-between gap-3">
+      <h2 class="text-2xl font-bold tracking-tight text-ink">
+        {es ? form.titleEs : form.titleEn}
+      </h2>
+      <span class="border border-ink bg-sheet px-2.5 py-1 font-mono text-xs font-bold text-ink">
+        {form.formLabel} · {form.revision}
+      </span>
+    </div>
+    <p class="mb-6 text-sm leading-relaxed text-muted">
+      {es ? form.captionEs : form.captionEn}
+    </p>
+
+    <div class="arch-box p-4 sm:p-6">
+      <div class="grid gap-6 lg:grid-cols-[1.2fr_1fr] lg:items-start">
+        <figure class="border-2 border-ink bg-white">
+          <img
+            src={form.image}
+            alt={es ? form.titleEs : form.titleEn}
+            width={form.imageWidth}
+            height={form.imageHeight}
+            loading="lazy"
+            class="block h-auto w-full"
+          />
+        </figure>
+
+        <div class="space-y-4">
+          <div class="font-mono text-xs font-bold uppercase tracking-wider text-crimson">
+            {es ? 'Notas clave sobre el PDF oficial' : 'Key callouts on the official PDF'}
+          </div>
+          <ol class="space-y-3">
+            {form.callouts.map((item) => (
+              <li class="flex gap-3 border-2 border-ink bg-paper p-4">
+                <span class="step-stamp step-stamp-crimson shrink-0">{item.num}</span>
+                <p class="text-sm leading-relaxed text-ink">{es ? item.es : item.en}</p>
+              </li>
+            ))}
+          </ol>
+          <div class="border-t border-rule pt-4">
+            <a
+              href={form.pdfUrl}
+              target="_blank"
+              rel="noopener"
+              class="arch-btn-secondary w-full"
+            >
+              {es ? `Abrir PDF oficial (${form.formLabel}) ↗` : `Open Official PDF (${form.formLabel}) ↗`}
+            </a>
+            <p class="mt-2 font-mono text-xs text-muted">{form.agency}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+)}

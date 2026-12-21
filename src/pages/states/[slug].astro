@@ -3,6 +3,9 @@ import LocalFilingLinks from '../../components/LocalFilingLinks.astro';
 import FilingLinks from '../../components/FilingLinks.astro';
 import FilingFacts from '../../components/FilingFacts.astro';
 import FilingDetails from '../../components/FilingDetails.astro';
+import AnnotatedFormCard from '../../components/AnnotatedFormCard.astro';
+import FederalCloseoutSection from '../../components/FederalCloseoutSection.astro';
+import StateManualTools from '../../components/StateManualTools';
 import { money } from '../../lib/data/money';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { stateView, stateData } from '../../lib/data/state-view';
@@ -16,6 +19,12 @@ export function getStaticPaths() {
 
 const { code } = Astro.props;
 const s = stateView(code, 'en');
+const stages = [
+  { num: '01', img: '/images/birds/01-contract.webp', label: 'Record approval' },
+  { num: '02', img: '/images/birds/02-button.webp', label: 'Clear state taxes' },
+  { num: '03', img: '/images/birds/03-envelope.webp', label: 'File dissolution' },
+  { num: '04', img: '/images/birds/04-drive.webp', label: 'Close IRS & local' },
+];
 ---
 
 <BaseLayout
@@ -24,176 +33,191 @@ const s = stateView(code, 'en');
   locale="en"
 >
   <!-- Breadcrumb -->
-  <div class="border-b border-slate-200 bg-white px-4 py-3">
-    <div class="mx-auto max-w-4xl text-sm text-slate-500">
-      <a href="/" class="hover:text-slate-900">Home</a>
-      <span class="mx-2">/</span>
-      <a href="/states/" class="hover:text-slate-900">States</a>
-      <span class="mx-2">/</span>
-      <span class="text-slate-900">{s.name}</span>
+  <div class="border-b border-rule bg-sheet px-4 py-3 sm:px-6">
+    <div class="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-2 text-sm text-muted">
+      <div>
+        <a href="/" class="hover:text-ink hover:underline">Home</a>
+        <span class="mx-2">/</span>
+        <a href="/states/" class="hover:text-ink hover:underline">States</a>
+        <span class="mx-2">/</span>
+        <span class="font-semibold text-ink">{s.name}</span>
+      </div>
+      <span class="font-mono text-xs text-muted">{s.freshness}</span>
     </div>
   </div>
 
-  <article class="px-4 py-12">
+  <article class="px-4 py-12 sm:px-6 lg:py-16">
     <div class="mx-auto max-w-4xl">
-      <!-- Header -->
-      <div class="mb-8">
-        <div class="mb-2 flex items-center gap-3">
-          <span class="text-3xl font-bold text-red-600">{s.code}</span>
-          <div class="flex gap-2">
-            {s.tax?.clearanceRequired && (
-              <span class="rounded-full bg-amber-100 px-3 py-1 text-xs font-medium text-amber-700">Tax Clearance Required</span>
-            )}
-            {s.entities?.llc?.onlineFiling && (
-              <span class="rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-700">LLC online filing</span>
-            )}
-          </div>
+      <!-- Manual Header -->
+      <header class="mb-10 border-b-2 border-ink pb-8">
+        <div class="mb-4 flex flex-wrap items-center gap-2.5">
+          <span class="step-stamp step-stamp-crimson">{s.code}</span>
+          {s.tax?.clearanceRequired && (
+            <span class="border border-crimson bg-tintwarn px-2.5 py-1 font-mono text-xs font-bold uppercase text-crimson">Tax Clearance Required</span>
+          )}
+          {s.entities?.llc?.onlineFiling && (
+            <span class="border border-slatebrand bg-tintslate px-2.5 py-1 font-mono text-xs font-bold uppercase text-slatebrand">LLC online filing</span>
+          )}
         </div>
-        <h1 class="mb-3 text-3xl font-bold text-slate-900 md:text-4xl">
+        <h1 class="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
           How to Shut Down a Business in {s.name}
         </h1>
-        <p class="text-lg text-slate-500">
-          Complete guide to dissolving your business entity with the {s.agency}.
+        <p class="mt-4 max-w-2xl text-lg text-muted">
+          Official dissolution forms, filing fees, tax clearance rules, and local closeout steps with the {s.agency}.
         </p>
-        <p class="mt-2 text-sm text-slate-600">{s.freshness}</p>
-      </div>
 
-      <!-- AI Answer Block -->
-      <div class="mb-8 rounded-xl border border-blue-200 bg-blue-50 p-6">
-        <p class="mb-1 text-xs font-medium uppercase tracking-wider text-blue-600">Quick Answer</p>
-        <p class="text-sm text-slate-700">
-          LLC · {money(s.entities.llc.fee)}. {s.filings?.llc.fee.basis}<br />
-          Corporation · {money(s.entities.corporation.fee)}. {s.filings?.corporation.fee.basis}<br />
-          Check the steps for your entity for any additional filings and charges.
-          {s.tax.notes}
-        </p>
-      </div>
+        <!-- Primary Jump & Print Controls -->
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#llc" class="arch-btn-secondary">LLC Steps</a>
+          <a href="#corporation" class="arch-btn-secondary">Corporation Steps</a>
+          {s.verifiedAt && (
+            <a href={`/print/${s.slug}/`} class="arch-btn-ink">
+              Printable Checklist (US Letter) →
+            </a>
+          )}
+        </div>
+      </header>
 
+      <!-- Facts-First 2x2 Verdict Grid (above traps) -->
+      <section class="mb-10" aria-label="Filing summary">
+        <div class="grid grid-cols-2 border-2 border-ink bg-sheet shadow-arch md:grid-cols-4">
+          <div class="border-b-2 border-r-2 border-ink p-5 md:border-b-0">
+            <div class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted">LLC base fee</div>
+            <div class="mt-1.5 font-mono text-2xl font-bold text-ink">{money(s.entities?.llc?.fee)}</div>
+          </div>
+          <div class="border-b-2 border-ink p-5 md:border-b-0 md:border-r-2">
+            <div class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted">Corp base fee</div>
+            <div class="mt-1.5 font-mono text-2xl font-bold text-ink">{money(s.entities?.corporation?.fee)}</div>
+          </div>
+          <div class="border-r-2 border-ink p-5">
+            <div class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted">Tax clearance</div>
+            <div class="mt-1.5 text-sm font-bold text-ink">{s.clearanceLabel}</div>
+          </div>
+          <div class="p-5">
+            <div class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted">Processing</div>
+            <div class="mt-1.5 text-sm font-bold text-ink">{s.timeline?.standardProcessingDays || '—'}</div>
+          </div>
+        </div>
+
+        <!-- Quick Answer Strip -->
+        <div class="mt-4 border-2 border-ink bg-tintslate p-5 text-sm leading-relaxed text-ink">
+          <p class="mb-1 font-mono text-[11px] font-bold uppercase tracking-wider text-slatebrand">Quick Answer</p>
+          <p>
+            <strong>LLC:</strong> {money(s.entities.llc.fee)}. {s.filings?.llc.fee.basis}<br />
+            <strong>Corporation:</strong> {money(s.entities.corporation.fee)}. {s.filings?.corporation.fee.basis}<br />
+            Check the steps for your entity for additional filings and charges. {s.tax.notes}
+          </p>
+        </div>
+      </section>
+
+      <!-- 4-Stage Audubon Visual Process Sequence -->
+      <section class="mb-14" aria-label="Closeout stages">
+        <div class="grid grid-cols-2 gap-4 sm:grid-cols-4">
+          {stages.map((st) => (
+            <div class="border-2 border-ink bg-sheet p-4">
+              <div class="mb-2 font-mono text-xs font-bold text-crimson">{st.num}</div>
+              <div class="mb-3 flex aspect-[3/2] items-center justify-center">
+                <img class="audubon-art max-h-24 w-auto object-contain" src={st.img} alt="" width="360" height="240" loading="lazy" />
+              </div>
+              <div class="text-xs font-bold leading-snug text-ink">{st.label}</div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- Verified Traps, Expedite, Short Forms, Nonprofit, Foreign & Sources -->
       {s.filings && <FilingDetails state={s} />}
 
-      <!-- Quick Facts Table -->
-      <div class="mb-10 overflow-hidden rounded-xl border border-slate-200 bg-white">
-        <div class="border-b border-slate-200 bg-slate-50 px-6 py-3">
-          <h2 class="font-bold text-slate-900">Quick Facts</h2>
-        </div>
-        <table class="w-full text-sm">
-          <tbody>
-            <tr class="border-b border-slate-100">
-              <td class="px-6 py-3 font-medium text-slate-600">Filing Agency</td>
-              <td class="px-6 py-3 text-slate-900">{s.agency}</td>
-            </tr>
-            <tr class="border-b border-slate-100">
-              <td class="px-6 py-3 font-medium text-slate-600">Website</td>
-              <td class="px-6 py-3"><a href={s.website} class="break-all text-red-600 hover:underline" target="_blank" rel="noopener">{s.website}</a></td>
-            </tr>
-            <tr class="border-b border-slate-100">
-              <td class="px-6 py-3 font-medium text-slate-600">LLC Dissolution Fee</td>
-              <td class="px-6 py-3 text-slate-900">{money(s.entities?.llc?.fee)}</td>
-            </tr>
-            <tr class="border-b border-slate-100">
-              <td class="px-6 py-3 font-medium text-slate-600">Corporation Dissolution Fee</td>
-              <td class="px-6 py-3 text-slate-900">{money(s.entities?.corporation?.fee)}</td>
-            </tr>
-            <tr class="border-b border-slate-100">
-              <td class="px-6 py-3 font-medium text-slate-600">Tax Clearance Required</td>
-              <td class="px-6 py-3 text-slate-900">{s.clearanceLabel}</td>
-            </tr>
-            <tr class="border-b border-slate-100">
-              <td class="px-6 py-3 font-medium text-slate-600">Processing Time</td>
-              <td class="px-6 py-3 text-slate-900">{s.timeline?.standardProcessingDays || '—'}</td>
-            </tr>
-            <tr class="border-b border-slate-100">
-              <td class="px-6 py-3 font-medium text-slate-600">Online filing for LLCs</td>
-              <td class="px-6 py-3 text-slate-900">{s.entities?.llc?.onlineFiling ? 'Yes' : s.filings ? 'See filing instructions' : 'No'}</td>
-            </tr>
-            <tr>
-              <td class="px-6 py-3 font-medium text-slate-600">Phone</td>
-              <td class="px-6 py-3 text-slate-900">{s.phone || '—'}</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+      <!-- Annotated Official .gov PDF (CA, DE, TX, FL, NY) -->
+      <AnnotatedFormCard code={s.code} locale="en" />
+
+      <!-- Scoped Interactive Cost Estimator (DE Stock Corp / CA LLC) -->
+      {(s.code === 'DE' || s.code === 'CA') && <StateManualTools client:load code={s.code} locale="en" />}
 
       <!-- LLC Dissolution -->
       {s.entities?.llc && (
-        <section class="mb-10" id="llc">
-          <h2 class="mb-4 text-2xl font-bold text-slate-900">LLC Dissolution in {s.name}</h2>
-          <div class="rounded-xl border border-slate-200 bg-white p-6">
+        <section class="mb-14 scroll-mt-24" id="llc">
+          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">LLC Dissolution in {s.name}</h2>
+          <div class="arch-box p-6 sm:p-8">
             <FilingFacts state={s} kind="llc" />
 
             {s.filings ? (
               <FilingLinks filing={s.filings.llc} locale={s.locale} />
             ) : s.entities.llc.formUrl && (
-              <a href={s.entities.llc.formUrl} class="mb-4 inline-block text-sm text-red-600 hover:underline" target="_blank" rel="noopener">
+              <a href={s.entities.llc.formUrl} class="mb-4 inline-block font-semibold text-crimson underline" target="_blank" rel="noopener">
                 Download Form &rarr;
               </a>
             )}
 
-            <h3 class="mb-2 mt-4 font-bold text-slate-800">Steps to Dissolve an LLC</h3>
-            <ol class="space-y-2">
+            <h3 class="mb-4 mt-6 text-lg font-bold text-ink">Steps to dissolve an LLC</h3>
+            <ol class="space-y-4">
               {(s.entities.llc.steps || []).map((step: string, i: number) => (
-                <li class="flex gap-3 text-sm text-slate-600">
-                  <span class="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-red-100 text-xs font-bold text-red-600">{i + 1}</span>
-                  <span>{step}</span>
+                <li class="flex gap-4 border-b border-rule pb-4 last:border-b-0 last:pb-0">
+                  <span class="step-stamp shrink-0">{i + 1}</span>
+                  <span class="pt-1 text-base leading-relaxed text-ink">{step}</span>
                 </li>
               ))}
             </ol>
-            {s.filings && s.entities.llc.notes && <p class="mt-4 rounded-lg bg-slate-50 p-3 text-xs text-slate-600">{s.entities.llc.notes}</p>}
+            {s.filings && s.entities.llc.notes && (
+              <p class="mt-6 border-l-4 border-slatebrand bg-paper p-4 text-sm leading-relaxed text-muted">{s.entities.llc.notes}</p>
+            )}
           </div>
         </section>
       )}
 
       <!-- Corporation Dissolution -->
       {s.entities?.corporation && (
-        <section class="mb-10" id="corporation">
-          <h2 class="mb-4 text-2xl font-bold text-slate-900">Corporation Dissolution in {s.name}</h2>
-          <div class="rounded-xl border border-slate-200 bg-white p-6">
+        <section class="mb-14 scroll-mt-24" id="corporation">
+          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">Corporation Dissolution in {s.name}</h2>
+          <div class="arch-box p-6 sm:p-8">
             <FilingFacts state={s} kind="corporation" />
 
             {s.filings ? (
               <FilingLinks filing={s.filings.corporation} locale={s.locale} />
             ) : s.entities.corporation.formUrl && (
-              <a href={s.entities.corporation.formUrl} class="mb-4 inline-block text-sm text-red-600 hover:underline" target="_blank" rel="noopener">
+              <a href={s.entities.corporation.formUrl} class="mb-4 inline-block font-semibold text-crimson underline" target="_blank" rel="noopener">
                 Download Form &rarr;
               </a>
             )}
 
-            <h3 class="mb-2 mt-4 font-bold text-slate-800">Steps to Dissolve a Corporation</h3>
-            <ol class="space-y-2">
+            <h3 class="mb-4 mt-6 text-lg font-bold text-ink">Steps to dissolve a corporation</h3>
+            <ol class="space-y-4">
               {(s.entities.corporation.steps || []).map((step: string, i: number) => (
-                <li class="flex gap-3 text-sm text-slate-600">
-                  <span class="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-red-100 text-xs font-bold text-red-600">{i + 1}</span>
-                  <span>{step}</span>
+                <li class="flex gap-4 border-b border-rule pb-4 last:border-b-0 last:pb-0">
+                  <span class="step-stamp shrink-0">{i + 1}</span>
+                  <span class="pt-1 text-base leading-relaxed text-ink">{step}</span>
                 </li>
               ))}
             </ol>
-            {s.filings && s.entities.corporation.notes && <p class="mt-4 rounded-lg bg-slate-50 p-3 text-xs text-slate-600">{s.entities.corporation.notes}</p>}
+            {s.filings && s.entities.corporation.notes && (
+              <p class="mt-6 border-l-4 border-slatebrand bg-paper p-4 text-sm leading-relaxed text-muted">{s.entities.corporation.notes}</p>
+            )}
           </div>
         </section>
       )}
 
-      <!-- Tax Requirements -->
+      <!-- State Tax Requirements -->
       {s.tax && (
-        <section class="mb-10" id="tax">
-          <h2 class="mb-4 text-2xl font-bold text-slate-900">Tax Requirements</h2>
-          <div class="rounded-xl border border-slate-200 bg-white p-6">
-            <div class="mb-4 grid grid-cols-2 gap-4">
-              <div class="rounded-lg bg-slate-50 p-3">
-                <div class="text-xs text-slate-500">Tax Clearance Required</div>
-                <div class="text-sm font-bold" class:list={[s.tax.clearanceRequired === false ? 'text-green-600' : 'text-amber-700']}>
+        <section class="mb-14 scroll-mt-24" id="tax">
+          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">State Tax Requirements</h2>
+          <div class="arch-box p-6 sm:p-8">
+            <div class="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div class="border-2 border-ink bg-paper p-4">
+                <div class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted">Tax Clearance Required</div>
+                <div class:list={['mt-1 text-base font-bold', s.tax.clearanceRequired === false ? 'text-slatebrand' : 'text-crimson']}>
                   {s.clearanceLabel}
                 </div>
               </div>
-              <div class="rounded-lg bg-slate-50 p-3">
-                <div class="text-xs text-slate-500">Final Return Required</div>
-                <div class="text-sm font-bold text-slate-900">{s.finalReturnLabel}</div>
+              <div class="border-2 border-ink bg-paper p-4">
+                <div class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted">Final Return Required</div>
+                <div class="mt-1 text-base font-bold text-ink">{s.finalReturnLabel}</div>
               </div>
             </div>
-            <div class="space-y-2 text-sm text-slate-600">
-              <p><span class="font-medium text-slate-800">Tax Agency:</span> {s.tax.taxAgency}</p>
-              {s.tax.taxAgencyUrl && <p><a href={s.tax.taxAgencyUrl} class="break-all text-red-600 hover:underline" target="_blank" rel="noopener">{s.tax.taxAgencyUrl}</a></p>}
-              {s.tax.taxAgencyPhone && <p><span class="font-medium text-slate-800">Phone:</span> {s.tax.taxAgencyPhone}</p>}
-              {s.tax.notes && <p class="rounded-lg bg-amber-50 p-3 text-amber-800">{s.tax.notes}</p>}
+            <div class="space-y-2.5 text-sm leading-relaxed text-muted">
+              <p><strong class="text-ink">Tax Agency:</strong> {s.tax.taxAgency}</p>
+              {s.tax.taxAgencyUrl && <p><a href={s.tax.taxAgencyUrl} class="break-all font-semibold text-slatebrand underline hover:text-crimson" target="_blank" rel="noopener">{s.tax.taxAgencyUrl}</a></p>}
+              {s.tax.taxAgencyPhone && <p><strong class="text-ink">Phone:</strong> <span class="font-mono">{s.tax.taxAgencyPhone}</span></p>}
+              {s.tax.notes && <p class="mt-4 border-l-4 border-crimson bg-tintwarn p-4 text-ink">{s.tax.notes}</p>}
             </div>
           </div>
         </section>
@@ -201,81 +225,117 @@ const s = stateView(code, 'en');
 
       <!-- Additional Requirements -->
       {s.requirements && (
-        <section class="mb-10" id="requirements">
-          <h2 class="mb-4 text-2xl font-bold text-slate-900">Additional Requirements</h2>
-          <div class="rounded-xl border border-slate-200 bg-white p-6">
-            <div class="space-y-4 text-sm">
-              <div>
-                <span class="font-medium text-slate-800">Publication Required:</span>
-                <span class="text-slate-600"> {s.requirements.publicationRequired == null ? 'Not verified' : s.requirements.publicationRequired ? 'Yes' : 'No'}</span>
-                {s.requirements.publicationDetails && <p class="mt-1 text-slate-500">{s.requirements.publicationDetails}</p>}
-              </div>
-              {s.requirements.creditorNotification && (
-                <div>
-                  <span class="font-medium text-slate-800">Creditor Notification:</span>
-                  <span class="text-slate-600"> {s.requirements.creditorNotification}</span>
-                </div>
-              )}
-              {s.requirements.employeeNotification && (
-                <div>
-                  <span class="font-medium text-slate-800">Employee Notification:</span>
-                  <span class="text-slate-600"> {s.requirements.employeeNotification}</span>
-                </div>
-              )}
-              {s.requirements.boardOrMemberApproval && (
-                <div>
-                  <span class="font-medium text-slate-800">Board/Member Approval:</span>
-                  <span class="text-slate-600"> {s.requirements.boardOrMemberApproval}</span>
-                </div>
-              )}
-              {s.requirements.windingUpPeriod && (
-                <div>
-                  <span class="font-medium text-slate-800">Winding Up Period:</span>
-                  <span class="text-slate-600"> {s.requirements.windingUpPeriod}</span>
-                </div>
-              )}
-              {s.requirements.registeredAgentNotes && (
-                <div>
-                  <span class="font-medium text-slate-800">Registered Agent:</span>
-                  <span class="text-slate-600"> {s.requirements.registeredAgentNotes}</span>
-                </div>
-              )}
+        <section class="mb-14 scroll-mt-24" id="requirements">
+          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">Additional Statutory Requirements</h2>
+          <div class="arch-box divide-y divide-rule p-6 text-sm sm:p-8">
+            <div class="pb-4">
+              <strong class="text-ink">Publication Required:</strong>{' '}
+              <span class="text-muted">{s.requirements.publicationRequired == null ? 'Not verified' : s.requirements.publicationRequired ? 'Yes' : 'No'}</span>
+              {s.requirements.publicationDetails && <p class="mt-1 text-muted">{s.requirements.publicationDetails}</p>}
             </div>
+            {s.requirements.creditorNotification && (
+              <div class="py-4">
+                <strong class="text-ink">Creditor Notification:</strong>{' '}
+                <span class="text-muted">{s.requirements.creditorNotification}</span>
+              </div>
+            )}
+            {s.requirements.employeeNotification && (
+              <div class="py-4">
+                <strong class="text-ink">Employee Notification:</strong>{' '}
+                <span class="text-muted">{s.requirements.employeeNotification}</span>
+              </div>
+            )}
+            {s.requirements.boardOrMemberApproval && (
+              <div class="py-4">
+                <strong class="text-ink">Board/Member Approval:</strong>{' '}
+                <span class="text-muted">{s.requirements.boardOrMemberApproval}</span>
+              </div>
+            )}
+            {s.requirements.windingUpPeriod && (
+              <div class="py-4">
+                <strong class="text-ink">Winding Up Period:</strong>{' '}
+                <span class="text-muted">{s.requirements.windingUpPeriod}</span>
+              </div>
+            )}
+            {s.requirements.registeredAgentNotes && (
+              <div class="pt-4">
+                <strong class="text-ink">Registered Agent:</strong>{' '}
+                <span class="text-muted">{s.requirements.registeredAgentNotes}</span>
+              </div>
+            )}
           </div>
         </section>
       )}
 
+      <!-- Federal IRS Closeout (wired to data/federal-closeout.json) -->
+      <FederalCloseoutSection locale="en" />
+
+      <!-- City & County Local Closeout -->
       <LocalFilingLinks state={s} />
 
-      <!-- Contact -->
-      <section class="mb-10" id="contact">
-        <h2 class="mb-4 text-2xl font-bold text-slate-900">Contact Information</h2>
-        <div class="rounded-xl border border-slate-200 bg-white p-6">
-          <div class="space-y-2 text-sm text-slate-600">
-            <p><span class="font-medium text-slate-800">Agency:</span> {s.agency}</p>
-            {s.address && <p><span class="font-medium text-slate-800">Address:</span> {s.address}</p>}
-            {s.phone && <p><span class="font-medium text-slate-800">Phone:</span> {s.phone}</p>}
-            {s.email && <p><span class="font-medium text-slate-800">Email:</span> {s.email}</p>}
-            {s.website && <p><span class="font-medium text-slate-800">Website:</span> <a href={s.website} class="break-all text-red-600 hover:underline" target="_blank" rel="noopener">{s.website}</a></p>}
-            {s.onlinePortal && <p><span class="font-medium text-slate-800">Online Portal:</span> <a href={s.onlinePortal} class="break-all text-red-600 hover:underline" target="_blank" rel="noopener">{s.onlinePortal}</a></p>}
-          </div>
+      <!-- Agency Contact Reference -->
+      <section class="mb-14 scroll-mt-24" id="contact">
+        <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">Filing Agency Reference</h2>
+        <div class="arch-box p-6 sm:p-8">
+          <dl class="grid gap-4 text-sm sm:grid-cols-2">
+            <div>
+              <dt class="font-mono text-[11px] font-bold uppercase text-muted">Filing Agency</dt>
+              <dd class="mt-1 font-semibold text-ink">{s.agency}</dd>
+            </div>
+            <div>
+              <dt class="font-mono text-[11px] font-bold uppercase text-muted">Phone</dt>
+              <dd class="mt-1 font-mono text-ink">{s.phone || '—'}</dd>
+            </div>
+            {s.address && (
+              <div class="sm:col-span-2">
+                <dt class="font-mono text-[11px] font-bold uppercase text-muted">Mailing Address</dt>
+                <dd class="mt-1 text-ink">{s.address}</dd>
+              </div>
+            )}
+            {s.email && (
+              <div>
+                <dt class="font-mono text-[11px] font-bold uppercase text-muted">Email</dt>
+                <dd class="mt-1 break-all text-ink">{s.email}</dd>
+              </div>
+            )}
+            {s.website && (
+              <div class="sm:col-span-2">
+                <dt class="font-mono text-[11px] font-bold uppercase text-muted">Official Website</dt>
+                <dd class="mt-1"><a href={s.website} class="break-all font-semibold text-slatebrand underline hover:text-crimson" target="_blank" rel="noopener">{s.website}</a></dd>
+              </div>
+            )}
+            {s.onlinePortal && (
+              <div class="sm:col-span-2">
+                <dt class="font-mono text-[11px] font-bold uppercase text-muted">Online Portal</dt>
+                <dd class="mt-1"><a href={s.onlinePortal} class="break-all font-semibold text-slatebrand underline hover:text-crimson" target="_blank" rel="noopener">{s.onlinePortal}</a></dd>
+              </div>
+            )}
+          </dl>
         </div>
       </section>
 
-      <!-- CTA -->
-      <div class="rounded-2xl bg-gradient-to-r from-red-600 to-red-700 p-8 text-center text-white">
-        <h2 class="mb-2 text-2xl font-bold">Need Help Shutting Down in {s.name}?</h2>
-        <p class="mb-6 text-red-100">Get the detailed guide with templates and step-by-step form instructions, or let our agent handle everything.</p>
-        <div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <a href={`/guides/${s.slug}/`} class="rounded-lg bg-white px-6 py-3 text-sm font-bold text-red-600 hover:bg-red-50">
-            Detailed Guide — $49
-          </a>
-          <a href="/shutdown-agent/" class="rounded-lg border-2 border-white px-6 py-3 text-sm font-bold text-white hover:bg-white/10">
-            Shutdown Agent — $1,000
-          </a>
+      <!-- Honest Next-Step Handoff -->
+      <section class="border-2 border-ink bg-sheet p-8 shadow-arch">
+        <div class="grid gap-6 md:grid-cols-[1.35fr_1fr] md:items-center">
+          <div>
+            <h2 class="text-2xl font-bold tracking-tight text-ink">Need templates or hands-off execution for {s.name}?</h2>
+            <p class="mt-2 text-sm leading-relaxed text-muted">
+              Every official link above is free. Pick the {s.name} Action Kit if you want ready-to-send creditor and employee notice letters plus a form walkthrough, or hand off filings to our Shutdown Agent.
+            </p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href={`/guides/${s.slug}/`} class="arch-btn-primary">
+                {s.name} Action Kit — $49
+              </a>
+              <a href="/shutdown-agent/" class="arch-btn-secondary">
+                Shutdown Agent — $1,000
+              </a>
+            </div>
+          </div>
+          <div class="flex justify-center">
+            <img class="audubon-art max-h-40 w-auto" src="/images/birds/04-drive.webp" alt="" width="480" height="320" loading="lazy" />
+          </div>
         </div>
-      </div>
-
+      </section>
     </div>
   </article>
 </BaseLayout>

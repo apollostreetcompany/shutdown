@@ -21,8 +21,8 @@ const statesPath = es ? '/es/states/' : '/states/';
 <Layout title={title} description={description}>
   <article id="city-directory">
     <header>
-      <a class="back" href={statesPath}>← {es ? 'Guías por estado' : 'State guides'}</a>
-      <img class="swallow" src="/city-swallow.webp" alt="" width="816" height="544" />
+      <a class="back" href={statesPath}>← {es ? 'Guías por estado' : 'State manuals'}</a>
+      <img class="swallow audubon-art" src="/images/birds/03-envelope.webp" alt="" width="960" height="640" />
       <div class="introduction">
         <h1>{title}</h1>
         <p>{es
@@ -52,7 +52,7 @@ const statesPath = es ? '/es/states/' : '/states/';
 
     <div class="results">
       <span role="status" aria-live="polite" aria-atomic="true">
-        <strong id="local-count">{places.length}</strong> <span id="local-unit">{es ? 'localidades' : 'locations'}</span>
+        <strong id="local-count" class="font-mono">{places.length}</strong> <span id="local-unit">{es ? 'localidades' : 'locations'}</span>
       </span>
       <button id="local-reset" type="button" hidden>{es ? 'Quitar filtros' : 'Clear filters'}</button>
     </div>
@@ -64,7 +64,7 @@ const statesPath = es ? '/es/states/' : '/states/';
       {places.map(({ city, state, name, anchor, topics, entries, guide }) => (
         <details id={anchor} data-state={state} data-name={name} data-city={city}>
           <summary>
-            <span class="place">{city}<span>, {state}</span></span>
+            <span class="place">{city}<span class="font-mono">, {state}</span></span>
             <span class="subject">{topics}</span>
             <span class="plus" aria-hidden="true"></span>
           </summary>
@@ -78,11 +78,11 @@ const statesPath = es ? '/es/states/' : '/states/';
                 <div class="references">
                   <a href={entry.url} aria-label={`${es ? 'Fuente oficial' : 'Official source'} · ${entry.title}`}>{es ? 'Fuente oficial' : 'Official source'} ↗</a>
                   {entry.support && <a href={entry.support} aria-label={`${es ? 'Otra fuente' : 'Additional source'} · ${entry.agency}`}>{es ? 'Otra fuente' : 'Additional source'} ↗</a>}
-                  <span>{es ? 'Consultada el' : 'Checked'} <time datetime={entry.date}>{entry.dateLabel}</time></span>
+                  <span class="font-mono">{es ? 'Consultada el' : 'Checked'} <time datetime={entry.date}>{entry.dateLabel}</time></span>
                 </div>
               </section>
             ))}
-            {guide && <a class="state" href={guide}>{es ? 'Guía estatal de' : 'State guide for'} {name} →</a>}
+            {guide && <a class="state" href={guide}>{es ? 'Manual estatal de' : 'State manual for'} {name} →</a>}
           </div>
         </details>
       ))}
@@ -117,7 +117,6 @@ const statesPath = es ? '/es/states/' : '/states/';
     ].join(' ')),
   }));
 
-  // A shared URL identifies a place. Search text and filters stay on this page.
   const alternates = document.querySelectorAll<HTMLAnchorElement>('nav a[href="/cities/"], nav a[href="/es/cities/"]');
   function selectPlace(id: string) {
     const hash = id ? '#' + id : '';
@@ -125,14 +124,12 @@ const statesPath = es ? '/es/states/' : '/states/';
     for (const link of alternates) link.hash = hash;
   }
   function filter() {
-    // Official agency names stay in English in both editions.
     const terms = fold(query.value)
       .replace(/^(?:ciudad de|city of) /, '')
       .replace(/^condado(?: de)? /, 'county ')
       .replace(/^parroquia(?: de)? /, 'parish ')
       .replace(/\bd c$/, 'dc')
       .split(' ').filter(Boolean);
-    // In "Albany, NY", the NY belongs to the state field. Every Albany ends in "ny".
     const suffix = terms.at(-1)?.toUpperCase();
     const code = suffix && codes.has(suffix) ? terms.pop()!.toUpperCase() : '';
     let visible = 0;
@@ -152,7 +149,6 @@ const statesPath = es ? '/es/states/' : '/states/';
     const id = location.hash.slice(1);
     const match = rows.find(({ row }) => row.id === id);
     if (!match) return;
-    // Keep the controls within reach on links from state pages and the language switcher.
     query.value = match.row.dataset.city!;
     region.value = match.row.dataset.state!;
     filter();
@@ -186,50 +182,51 @@ const statesPath = es ? '/es/states/' : '/states/';
 
 <style>
   article { max-width: 64rem; margin: 0 auto; padding: clamp(1rem, 4vw, 3.5rem) clamp(1rem, 4vw, 2.25rem) 3rem; }
-  a, button { color: #b91c1c; text-underline-offset: .2em; font-weight: 600; }
+  a, button { color: var(--crimson); text-underline-offset: .2em; font-weight: 700; }
   a:hover, button:hover { text-decoration: underline; }
   header { display: grid; grid-template-columns: 1.65fr 1fr; gap: 1.5rem 4%; align-items: center; }
-  .back { font-size: .94rem; justify-self: start; padding-block: .5rem; }
-  .swallow { grid-column: 2; grid-row: 1 / 3; align-self: center; width: 100%; height: auto; }
-  h1 { margin: 0 0 1.1rem; font-size: clamp(2.25rem, 5vw, 3.5rem); font-weight: 750; line-height: 1.06; text-wrap: balance; letter-spacing: -.045em; }
-  header p { max-width: 32rem; font-size: 1.1rem; color: #475569; line-height: 1.6; }
+  .back { font-size: .94rem; justify-self: start; padding-block: .5rem; color: var(--slate); }
+  .swallow { grid-column: 2; grid-row: 1 / 3; align-self: center; width: 100%; max-width: 19rem; justify-self: center; height: auto; }
+  h1 { margin: 0 0 1.1rem; font-size: clamp(2.25rem, 5vw, 3.5rem); font-weight: 700; line-height: 1.06; text-wrap: balance; letter-spacing: -.04em; color: var(--ink); }
+  header p { max-width: 32rem; font-size: 1.08rem; color: var(--muted); line-height: 1.6; }
   [hidden] { display: none !important; }
   .controls { display: grid; grid-template-columns: 1.7fr 1fr; gap: 1.25rem; margin-top: clamp(1.7rem, 4.6vw, 3.4rem); align-items: end; }
-  label { display: grid; gap: .45rem; font-size: .875rem; font-weight: 650; }
+  label { display: grid; gap: .45rem; font-size: .875rem; font-weight: 700; color: var(--ink); }
   .search { display: flex; align-items: center; position: relative; }
-  .search svg { left: 1rem; position: absolute; color: #475569; }
-  input, select { font-size: 1rem; font-weight: 450; background: white; width: 100%; min-width: 0; border: 1px solid #64748b; border-radius: .125rem; padding: 0 .9rem; height: 3.5rem; }
+  .search svg { left: 1rem; position: absolute; color: var(--muted); }
+  input, select { font-size: 1rem; font-weight: 500; background: var(--sheet); color: var(--ink); width: 100%; min-width: 0; border: 2px solid var(--ink); border-radius: 0; padding: 0 .9rem; height: 3.5rem; }
   input { padding-left: 3rem; }
-  :is(input, select, summary, a, button):focus-visible { outline: 3px solid #be123c; outline-offset: 3px; }
-  .results { display: flex; align-items: center; justify-content: space-between; min-height: 3.8rem; color: #475569; font-size: .91rem; }
-  .results button { min-height: 44px; }
-  .directory { border-bottom: 1px solid #cbd5e1; }
-  /* Leave space for the sticky site navigation and the reset button on deep links. */
-  details { border-top: 1px solid #cbd5e1; scroll-margin-top: 8.125rem; }
-  summary { display: grid; grid-template-columns: 1fr 1fr 1.5rem; column-gap: 1rem; align-items: center; min-height: 4.5rem; padding: 1rem .25rem; list-style: none; cursor: pointer; }
+  .results { display: flex; align-items: center; justify-content: space-between; min-height: 3.8rem; color: var(--muted); font-size: .92rem; }
+  .results button { min-height: 44px; padding: 0 .85rem; border: 2px solid var(--ink); background: var(--sheet); color: var(--ink); }
+  .results button:hover { background: var(--ink); color: #FFFFFF; text-decoration: none; }
+  .directory { border-bottom: 2px solid var(--ink); background: var(--sheet); }
+  details { border-top: 1px solid var(--rule); scroll-margin-top: 8.125rem; }
+  details:first-child { border-top: 2px solid var(--ink); }
+  summary { display: grid; grid-template-columns: 1fr 1fr 1.5rem; column-gap: 1rem; align-items: center; min-height: 4.5rem; padding: 1rem .85rem; list-style: none; cursor: pointer; }
   summary::-webkit-details-marker { display: none; }
-  summary:hover .place, details[open] .place { color: #b91c1c; }
-  .place { font-size: 1.12rem; font-weight: 700; }
-  .place span, .subject, .agency, .references span { color: #475569; font-weight: 450; }
-  .subject { font-size: .95rem; }
+  summary:hover .place, details[open] .place { color: var(--crimson); }
+  .place { font-size: 1.1rem; font-weight: 700; color: var(--ink); }
+  .place span, .subject, .agency, .references span { color: var(--muted); font-weight: 450; }
+  .subject { font-size: .94rem; }
   .plus { display: grid; width: 1.3rem; height: 1.3rem; place-items: center; justify-self: end; }
-  .plus::before, .plus::after { content: ''; grid-area: 1/1; width: 1rem; height: 2px; background: currentColor; }
+  .plus::before, .plus::after { content: ''; grid-area: 1/1; width: 1rem; height: 2px; background: var(--ink); }
   .plus::after { transform: rotate(90deg); }
   details[open] .plus::after { display: none; }
-  .body { max-width: 44rem; padding: .4rem .25rem 1.7rem; overflow-wrap: anywhere; }
+  .body { max-width: 44rem; padding: .4rem .85rem 1.7rem; overflow-wrap: anywhere; }
   section { margin-bottom: 1.75rem; }
-  h2 { line-height: 1.4; font-size: 1.15rem; font-weight: 680; }
-  section p, aside p { color: #334155; margin-top: .6rem; line-height: 1.65; }
+  h2 { line-height: 1.4; font-size: 1.15rem; font-weight: 700; color: var(--ink); }
+  section p, aside p { color: var(--muted); margin-top: .6rem; line-height: 1.65; }
   .agency { margin-top: .85rem; font-size: .915rem; }
   .references { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1.2rem; font-size: .875rem; }
-  .references a, .state { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; font-size: .96rem; }
-  aside { margin-top: 2.5rem; }
+  .references a, .state { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; font-size: .96rem; color: var(--slate); }
+  .references a:hover, .state:hover { color: var(--crimson); }
+  aside { margin-top: 2.5rem; border: 2px solid var(--ink); background: var(--sheet); padding: 1.5rem; }
   @media (max-width: 40rem) {
-    header { grid-template-columns: 1fr min(35vw, 10rem); gap: .85rem .5rem; }
+    header { grid-template-columns: 1fr min(35vw, 9.5rem); gap: .85rem .5rem; }
     .swallow { grid-row: 1; }
     .introduction { grid-column: 1 / -1; }
     .controls { grid-template-columns: 1fr; gap: .9rem; }
-    summary { grid-template-columns: 1fr 1.5rem; row-gap: .18rem; }
+    summary { grid-template-columns: 1fr 1.5rem; row-gap: .18rem; padding-inline: .5rem; }
     .plus { grid-column: 2; grid-row: 1 / 3; }
     .subject { grid-column: 1; font-size: .9rem; }
     header p { font-size: 1rem; }

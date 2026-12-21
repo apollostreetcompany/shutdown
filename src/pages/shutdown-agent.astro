@@ -6,48 +6,66 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   title="Shutdown Agent Service"
   description="We handle your entire business shutdown for $1,000. Every form, every filing, every deadline. You sign, we execute."
 >
-  <!-- Hero -->
-  <section class="bg-gradient-to-br from-slate-900 via-slate-800 to-red-900 px-4 py-20 text-white">
-    <div class="mx-auto max-w-4xl text-center">
-      <div class="mb-4 inline-block rounded-full bg-red-600/20 px-4 py-1 text-sm font-medium text-red-300">
-        Full-Service Dissolution
+  <!-- Architectural Hero -->
+  <section class="border-b-2 border-ink bg-paper px-4 py-16 sm:px-6 lg:py-20">
+    <div class="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[1.25fr_1fr] lg:items-center">
+      <div>
+        <div class="mb-4 inline-block border-2 border-ink bg-sheet px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-crimson">
+          Full-Service Dissolution
+        </div>
+        <h1 class="text-4xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
+          We prepare and file your shutdown. You review and sign.
+        </h1>
+        <p class="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
+          Filing dissolution papers is only step one. Tax clearance, creditor notices, IRS EIN closure, state tax account closures, and local license cancellations are where closures stall. Our team handles the coordination for a flat fee.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center gap-6 border-y-2 border-ink bg-sheet px-6 py-5">
+          <div>
+            <div class="font-mono text-4xl font-bold text-ink">$1,000</div>
+            <div class="text-xs font-medium text-muted">Flat fee · home state entity</div>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://buy.stripe.com/9B6cN53LT1PfbRZc4Qco009" class="arch-btn-primary">
+              Start Your Shutdown — $1,000
+            </a>
+            <a href="#process" class="arch-btn-secondary">How it works</a>
+          </div>
+        </div>
       </div>
-      <h1 class="mb-6 text-4xl font-bold leading-tight md:text-5xl">
-        We Shut Down Your Business.<br />
-        <span class="text-red-400">You Just Sign.</span>
-      </h1>
-      <p class="mx-auto mb-6 max-w-2xl text-lg text-slate-300">
-        Filing dissolution papers is the easy part. Tax clearance, creditor notifications, EIN closure, license cancellations, final returns — that's where businesses get stuck. We handle all of it.
-      </p>
-      <div class="mb-8 text-5xl font-bold">$1,000<span class="text-lg font-normal text-slate-400"> flat fee</span></div>
-      <a href="#get-started" class="inline-block rounded-lg bg-red-600 px-8 py-4 text-lg font-bold text-white shadow-lg hover:bg-red-700">
-        Get Started Now
-      </a>
+      <div class="flex justify-center">
+        <img
+          class="audubon-art w-full max-w-md"
+          src="/images/birds/04-drive.webp"
+          alt=""
+          width="960"
+          height="640"
+        />
+      </div>
     </div>
   </section>
 
   <!-- What's Included -->
-  <section class="px-4 py-16">
-    <div class="mx-auto max-w-4xl">
-      <h2 class="mb-12 text-center text-3xl font-bold text-slate-900">Everything That's Included</h2>
-      <div class="grid gap-6 md:grid-cols-2">
+  <section class="px-4 py-16 sm:px-6 lg:py-20">
+    <div class="mx-auto max-w-5xl">
+      <h2 class="mb-10 text-3xl font-bold tracking-tight text-ink">Everything included in the $1,000 scope</h2>
+      <div class="grid gap-5 md:grid-cols-2">
         {[
-          { title: 'State Dissolution Filing', desc: 'We prepare and file your Articles of Dissolution or Certificate of Cancellation with your state.' },
-          { title: 'Tax Clearance Coordination', desc: 'We work with your state tax agency to obtain required clearance letters before filing.' },
-          { title: 'Final Tax Return Guidance', desc: 'Step-by-step guidance on filing final federal and state tax returns with the "final return" box checked.' },
-          { title: 'Creditor Notification', desc: 'We draft and send required creditor notifications per your state\'s statutory requirements.' },
-          { title: 'Employee Notification', desc: 'WARN Act compliance check and employee notification templates customized to your situation.' },
-          { title: 'IRS EIN Closure', desc: 'We submit the IRS letter to close your Employer Identification Number.' },
-          { title: 'State Tax Account Closure', desc: 'Close your state tax accounts (income, sales, withholding) so no future filings are expected.' },
-          { title: 'Business License Cancellations', desc: 'Identify and cancel all state and local business licenses and permits.' },
-          { title: 'Registered Agent Termination', desc: 'Coordinate termination of registered agent service after dissolution is complete.' },
-          { title: 'Certificate of Dissolution', desc: 'Obtain your official Certificate of Dissolution from the state as proof of completed shutdown.' },
-          { title: 'Post-Shutdown Monitoring', desc: '90 days of monitoring for any state correspondence or compliance issues after dissolution.' },
-          { title: 'Digital Asset Checklist', desc: 'Domain transfers, hosting cancellation, email forwarding, and SaaS subscription shutdown checklist.' },
+          { title: 'State Dissolution Filing', desc: 'We prepare and submit your Articles of Dissolution or Certificate of Cancellation with your state filing agency.' },
+          { title: 'Tax Clearance Coordination', desc: 'We coordinate with your state tax agency to request and track any clearance letter or consent required before filing.' },
+          { title: 'Final Tax Return Checklist', desc: 'Structured checklist for your CPA or tax preparer covering final federal and state returns and Form 966 deadlines.' },
+          { title: 'Creditor Notification', desc: 'We draft and send required creditor notifications according to your state statutory notice rules.' },
+          { title: 'Employee Notification Templates', desc: 'WARN Act applicability review and employee notice templates tailored to your closing timeline.' },
+          { title: 'IRS EIN Closure Letter', desc: 'We prepare and submit the IRS letter requesting deactivation of your Employer Identification Number.' },
+          { title: 'State Tax Account Closures', desc: 'We close your state income, sales, payroll withholding, and unemployment accounts so future zero-returns stop.' },
+          { title: 'Business License Cancellations', desc: 'We identify and cancel active state and local city or county business licenses and permits.' },
+          { title: 'Registered Agent Termination', desc: 'We coordinate cancellation of your registered agent service once state dissolution is confirmed.' },
+          { title: 'Certificate of Dissolution', desc: 'We track approval and deliver your official state proof of dissolution for bank and tax records.' },
+          { title: '90-Day Post-Shutdown Monitoring', desc: 'For 90 days after filing, we monitor for state follow-up notices or rejection letters and address filing issues.' },
+          { title: 'Digital & Vendor Closeout List', desc: 'Structured checklist for domains, hosting, email forwarding, and recurring software cancellations.' },
         ].map(item => (
-          <div class="rounded-xl border border-slate-200 bg-white p-6">
-            <h3 class="mb-2 font-bold text-slate-900">{item.title}</h3>
-            <p class="text-sm text-slate-500">{item.desc}</p>
+          <div class="border-2 border-ink bg-sheet p-6">
+            <h3 class="font-bold text-ink">{item.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">{item.desc}</p>
           </div>
         ))}
       </div>
@@ -55,22 +73,22 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   </section>
 
   <!-- Process -->
-  <section class="bg-white px-4 py-16">
-    <div class="mx-auto max-w-3xl">
-      <h2 class="mb-12 text-center text-3xl font-bold text-slate-900">How It Works</h2>
-      <div class="space-y-8">
+  <section id="process" class="border-y-2 border-ink bg-sheet px-4 py-16 sm:px-6 lg:py-20">
+    <div class="mx-auto max-w-4xl">
+      <h2 class="mb-10 text-3xl font-bold tracking-tight text-ink">How it works</h2>
+      <div class="space-y-5">
         {[
-          { step: '1', title: 'Intake', desc: 'Tell us your state, entity type, and current status. We\'ll identify exactly what needs to happen.' },
-          { step: '2', title: 'Audit', desc: 'We check your standing with the state, identify outstanding filings, and create your custom shutdown plan.' },
-          { step: '3', title: 'Execute', desc: 'We prepare all forms, obtain tax clearance, file dissolution papers, and send required notifications.' },
-          { step: '4', title: 'Verify', desc: 'We confirm dissolution with the state, obtain your certificate, and close all ancillary accounts.' },
-          { step: '5', title: 'Monitor', desc: 'For 90 days after dissolution, we watch for any state correspondence and handle issues that arise.' },
+          { step: '01', title: 'Intake', desc: 'Tell us your state, entity type, and current filing status. We verify what is outstanding.' },
+          { step: '02', title: 'Standing & Tax Audit', desc: 'We check good standing, annual reports, and state tax clearance gates, then map your exact closeout sequence.' },
+          { step: '03', title: 'Document Prep & Filing', desc: 'We prepare every form, request tax clearance where required, submit dissolution filings, and issue creditor notices.' },
+          { step: '04', title: 'Verification & Account Closures', desc: 'We confirm official dissolution, deliver your state certificate, and close ancillary state and local accounts.' },
+          { step: '05', title: '90-Day Monitoring', desc: 'We watch for post-filing agency correspondence for 90 days so stray notices do not pile up.' },
         ].map(item => (
-          <div class="flex gap-4">
-            <div class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-red-600 text-sm font-bold text-white">{item.step}</div>
+          <div class="flex gap-5 border-2 border-ink bg-paper p-5">
+            <span class="step-stamp shrink-0">{item.step}</span>
             <div>
-              <h3 class="font-bold text-slate-900">{item.title}</h3>
-              <p class="text-sm text-slate-500">{item.desc}</p>
+              <h3 class="text-lg font-bold text-ink">{item.title}</h3>
+              <p class="mt-1 text-sm leading-relaxed text-muted">{item.desc}</p>
             </div>
           </div>
         ))}
@@ -79,36 +97,36 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   </section>
 
   <!-- FAQ -->
-  <section class="px-4 py-16">
+  <section class="px-4 py-16 sm:px-6 lg:py-20">
     <div class="mx-auto max-w-3xl">
-      <h2 class="mb-8 text-center text-3xl font-bold text-slate-900">Agent Service FAQ</h2>
-      <div class="space-y-4">
-        <div class="rounded-xl border border-slate-200 bg-white p-6">
-          <h3 class="mb-2 font-bold text-slate-900">Is this legal advice?</h3>
-          <p class="text-sm text-slate-500">No. We are a filing and compliance service. We prepare and submit forms based on your state's requirements. For legal questions about liability, debts, or disputes, consult an attorney.</p>
+      <h2 class="mb-8 text-3xl font-bold tracking-tight text-ink">Agent service FAQ</h2>
+      <div class="divide-y-2 divide-ink border-y-2 border-ink bg-sheet">
+        <div class="p-6">
+          <h3 class="font-bold text-ink">Is this legal or CPA advice?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">No. We are a filing and compliance execution service. We prepare and submit forms based on official state procedures. For legal disputes, contested debts, or tax-return preparation, work with a licensed attorney or CPA.</p>
         </div>
-        <div class="rounded-xl border border-slate-200 bg-white p-6">
-          <h3 class="mb-2 font-bold text-slate-900">What if my business has outstanding debts?</h3>
-          <p class="text-sm text-slate-500">We can still help with the filing process, but you'll need to work with creditors or an attorney to resolve debts. We'll handle the creditor notification requirements per your state's statute.</p>
+        <div class="p-6">
+          <h3 class="font-bold text-ink">What if my business has outstanding debts?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">We still handle the state filings and statutory creditor notices, while you work with creditors or an attorney to settle or negotiate the underlying balances.</p>
         </div>
-        <div class="rounded-xl border border-slate-200 bg-white p-6">
-          <h3 class="mb-2 font-bold text-slate-900">How long does the full process take?</h3>
-          <p class="text-sm text-slate-500">Typically 30-90 days depending on your state. Tax clearance is usually the longest step. We start filing within 48 hours of receiving your signed authorization.</p>
+        <div class="p-6">
+          <h3 class="font-bold text-ink">How long does the full process take?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">Most shutdowns take 30 to 90 days depending on state processing and whether your state requires a tax clearance certificate. We begin preparation within 48 hours of receiving your signed authorization.</p>
         </div>
-        <div class="rounded-xl border border-slate-200 bg-white p-6">
-          <h3 class="mb-2 font-bold text-slate-900">What if I'm registered in multiple states?</h3>
-          <p class="text-sm text-slate-500">The $1,000 fee covers your home state. Each additional state where you're registered as a foreign entity is $250 for withdrawal filing.</p>
+        <div class="p-6">
+          <h3 class="font-bold text-ink">What if my business is registered in multiple states?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">The $1,000 flat fee covers your home state. Each additional foreign-qualification withdrawal filing is $250. State government filing fees are paid separately at cost.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section id="get-started" class="bg-gradient-to-r from-red-600 to-red-700 px-4 py-16 text-white">
+  <!-- Bottom CTA -->
+  <section id="get-started" class="border-t-2 border-ink bg-ink px-4 py-16 text-white sm:px-6">
     <div class="mx-auto max-w-2xl text-center">
-      <h2 class="mb-4 text-3xl font-bold">Ready to Shut Down?</h2>
-      <p class="mb-8 text-red-100">$1,000 flat fee. No hidden costs. Every filing handled. Every deadline met.</p>
-      <a href="https://buy.stripe.com/9B6cN53LT1PfbRZc4Qco009" class="inline-block rounded-lg bg-white px-8 py-4 text-lg font-bold text-red-600 shadow-lg hover:bg-red-50">
+      <h2 class="text-3xl font-bold tracking-tight">Ready to close cleanly?</h2>
+      <p class="mt-3 text-base text-rule">$1,000 flat fee for your home-state shutdown. Questions first? Email <a href="mailto:apollostreetcompany@gmail.com" class="underline hover:text-white">apollostreetcompany@gmail.com</a>.</p>
+      <a href="https://buy.stripe.com/9B6cN53LT1PfbRZc4Qco009" class="mt-8 inline-flex min-h-[54px] items-center justify-center border-2 border-white bg-crimson px-8 py-4 text-base font-bold text-white transition hover:bg-crimsonhover">
         Start Your Shutdown — $1,000
       </a>
     </div>

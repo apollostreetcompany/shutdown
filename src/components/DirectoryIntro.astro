@@ -7,51 +7,131 @@ const es = Astro.props.locale === 'es';
 const prefix = es ? '/es' : '';
 ---
 <header class="intro">
-  <img src="/city-swallow.webp" alt="" width="816" height="544" />
-  <div>
+  <img
+    class="audubon-art hero-bird"
+    src="/images/birds/01-contract.webp"
+    alt=""
+    width="960"
+    height="640"
+  />
+  <div class="copy">
     <h1>{es ? 'Cómo cerrar tu negocio' : 'How to close your business'}</h1>
     <p>{es
-      ? 'Consulta los formularios, las tarifas y los requisitos fiscales de tu estado. Busca tu ciudad o condado para ver cómo cancelar licencias o cerrar cuentas locales.'
-      : 'Find filing forms, fees and tax requirements for your state. Look up your city or county to see how to cancel licenses or close local accounts.'}</p>
+      ? 'Manuales paso a paso con formularios oficiales, tarifas, avisos fiscales y trámites de tu ciudad o condado.'
+      : 'Step-by-step dissolution manuals with official forms, filing fees, tax rules and local city or county closeout steps.'}</p>
     <div class="actions">
-      <a href="#states">{es ? 'Buscar mi estado' : 'Find your state'}</a>
-      <a href={prefix + '/cities/'}>{es ? 'Buscar mi ciudad o condado' : 'Find your city or county'}</a>
+      <a class="arch-btn-primary" href="#states">{es ? 'Buscar mi estado' : 'Find your state'}</a>
+      <a class="arch-btn-secondary" href={prefix + '/cities/'}>{es ? 'Buscar mi ciudad o condado' : 'Find your city or county'}</a>
     </div>
     <a class="service" href={prefix + '/shutdown-agent/'}>
-      {es ? 'Contratar a un agente de cierre' : 'Hire a shutdown agent'} — $1,000
+      {es ? '¿Prefieres delegarlo? Agente de Cierre' : 'Want us to handle filings? Shutdown Agent'} — $1,000 →
     </a>
   </div>
 </header>
 <ul class="coverage">
-  <li><strong>{states.length}</strong> {es ? 'Guías estatales' : 'State guides'}</li>
-  <li><strong>{locations.length}</strong> {es ? 'Localidades' : 'Locations'}</li>
-  <li><strong>{formLinkCount}</strong> {es ? 'Enlaces a formularios y portales estatales' : 'State form and portal links'}</li>
+  <li><strong class="font-mono">{states.length}</strong> <span>{es ? 'Guías estatales' : 'State manuals'}</span></li>
+  <li><strong class="font-mono">{locations.length}</strong> <span>{es ? 'Localidades' : 'Cities & counties'}</span></li>
+  <li><strong class="font-mono">{formLinkCount}</strong> <span>{es ? 'Enlaces a formularios y portales' : 'Official form & portal links'}</span></li>
 </ul>
 
 <style>
-  .intro { max-width: 70rem; margin: 0 auto; padding: clamp(2rem, 6vw, 5.5rem) clamp(1rem, 4vw, 2.25rem);
-    display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; gap: 4%; }
-  img { grid-area: 1 / 2; width: 100%; height: auto; }
-  h1 { max-width: 14ch; font-size: clamp(2.6rem, 5vw, 4.6rem); font-weight: 750; letter-spacing: -.05em;
-    line-height: 1.04; text-wrap: balance; }
-  p { margin-top: 1.5rem; max-width: 32rem; font-size: 1.12rem; line-height: 1.65; color: #475569; }
-  .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-block: 2rem .9rem; }
-  .actions a { display: inline-flex; justify-content: center; align-items: center; text-align: center;
-    min-height: 3.6rem; padding: .7rem 1.3rem; border: 1px solid #0f172a; font-weight: 650; background: white; }
-  .actions a:first-child { background: #0f172a; color: white; }
-  .actions a:hover { background: #991b1b; border-color: #991b1b; color: white; }
-  .service { display: inline-block; padding-block: .75rem; font-size: .95rem; font-weight: 600;
-    color: #b91c1c; text-decoration: underline; text-underline-offset: .25em; }
-  a:focus-visible { outline: 3px solid #be123c; outline-offset: 3px; }
-  .coverage { display: flex; flex-wrap: wrap; justify-content: center; gap: .7rem 2.5rem; text-align: center;
-    background: white; border-block: 1px solid #e2e8f0; padding: 1.5rem 1rem; font-size: .93rem; color: #475569; }
-  strong { margin-right: .2rem; color: #0f172a; }
+  .intro {
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: clamp(2rem, 5.5vw, 5rem) clamp(1rem, 4vw, 2rem);
+    display: grid;
+    grid-template-columns: 1.28fr 1fr;
+    align-items: center;
+    gap: 3rem;
+  }
+  .hero-bird {
+    grid-area: 1 / 2;
+    width: 100%;
+    max-width: 28rem;
+    justify-self: center;
+    height: auto;
+  }
+  .copy {
+    grid-area: 1 / 1;
+  }
+  h1 {
+    max-width: 13ch;
+    font-size: clamp(2.45rem, 4.9vw, 4.35rem);
+    font-weight: 700;
+    letter-spacing: -0.045em;
+    line-height: 1.03;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+  p {
+    margin-top: 1.4rem;
+    max-width: 33rem;
+    font-size: 1.125rem;
+    line-height: 1.62;
+    color: var(--muted);
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    margin-block: 2rem 1.15rem;
+  }
+  .service {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 0.96rem;
+    font-weight: 600;
+    color: var(--slate);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+  .service:hover {
+    color: var(--crimson);
+  }
+  .coverage {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.85rem 3rem;
+    text-align: center;
+    background: var(--sheet);
+    border-block: 2px solid var(--ink);
+    padding: 1.35rem 1rem;
+    font-size: 0.93rem;
+    color: var(--muted);
+  }
+  .coverage strong {
+    margin-right: 0.35rem;
+    font-size: 1.05rem;
+    color: var(--ink);
+  }
   @media (max-width: 53rem) {
-    .intro { display: block; max-width: 37rem; padding-top: 1.25rem; }
-    img { width: min(48vw, 13rem); margin: 0 0 1rem auto; }
-    p { margin-top: 1.15rem; font-size: 1.05rem; }
-    .actions { margin-top: 1.5rem; }
-    .actions a { flex: 1 0 auto; }
-    .coverage { column-gap: 1.25rem; }
+    .intro {
+      display: block;
+      max-width: 38rem;
+      padding: 1.25rem 1rem 2rem;
+    }
+    .hero-bird {
+      width: min(44vw, 11.5rem);
+      margin: 0 0 0.75rem auto;
+    }
+    h1 {
+      font-size: 2.3rem;
+    }
+    p {
+      margin-top: 1rem;
+      font-size: 1.02rem;
+    }
+    .actions {
+      margin-block: 1.4rem 0.75rem;
+    }
+    .actions a {
+      flex: 1 1 100%;
+    }
+    .coverage {
+      gap: 0.65rem 1.5rem;
+      padding: 1rem;
+    }
   }
 </style>
