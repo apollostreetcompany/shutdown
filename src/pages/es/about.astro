@@ -1,61 +1,110 @@
 ---
 import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
+import EditorialAuthorshipNote from '../../components/EditorialAuthorshipNote.astro';
+import {
+  CONTACT_EMAIL,
+  EDITOR_IN_CHIEF_NAME,
+  EDITORIAL_AUTHOR,
+  JURISDICTION_COUNT,
+  SITE_VERIFIED_DATE,
+  breadcrumbJsonLd,
+  jsonLdGraph,
+  webpageJsonLd,
+} from '../../lib/editorial-trust';
+
+const title = 'Quiénes Somos';
+const description =
+  'Quiénes somos en Shutdown Assistant, nuestro equipo editorial, el fundador Ryan Borker y cómo construimos manuales verificados para cerrar negocios en Estados Unidos.';
+
+const jsonLd = jsonLdGraph([
+  webpageJsonLd({
+    path: '/es/about/',
+    title,
+    description,
+    locale: 'es',
+    type: 'AboutPage',
+    dateModified: SITE_VERIFIED_DATE,
+  }),
+  breadcrumbJsonLd([
+    { name: 'Inicio', path: '/es/' },
+    { name: 'Quiénes Somos', path: '/es/about/' },
+  ]),
+], 'es');
 ---
 
-<BaseLayoutES
-  title="Acerca de Nosotros"
-  description="Shutdown Assistant — por qué creamos el directorio de cierre de negocios más completo de los Estados Unidos."
->
-  <section class="px-4 py-16">
-    <div class="mx-auto max-w-3xl">
-      <h1 class="mb-6 text-4xl font-bold tracking-tight text-ink">Cerrar un negocio no debería ser tan difícil.</h1>
+<BaseLayoutES title={title} description={description} jsonLd={jsonLd}>
+  <article class="px-4 py-14 sm:px-6 lg:py-16">
+    <div class="mx-auto max-w-4xl">
+      <header class="mb-8 border-b-2 border-ink pb-8">
+        <div class="mb-3 font-mono text-xs font-bold uppercase tracking-wider text-crimson">Quiénes somos</div>
+        <h1 class="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
+          Cerrar un negocio no debería ser tan difícil.
+        </h1>
+        <p class="mt-4 max-w-3xl text-lg leading-relaxed text-muted">
+          Cada año cierran cientos de miles de negocios en Estados Unidos. La mayoría tropieza porque los formularios, tarifas, liquidaciones fiscales y licencias locales están dispersos entre decenas de agencias en {JURISDICTION_COUNT} jurisdicciones.
+        </p>
+      </header>
 
-      <div class="space-y-6 text-muted leading-relaxed">
-        <p>
-          Cada año, cientos de miles de negocios cierran en los Estados Unidos. La mayoría lo hace mal.
-        </p>
-        <p>
-          No porque los dueños sean descuidados, sino porque el proceso está disperso entre docenas de agencias, formularios y plazos que varían enormemente de estado a estado. Lo que en Wyoming es sencillo, en New York es una pesadilla de múltiples pasos. Lo que cuesta $0 en un estado cuesta $250 en otro.
-        </p>
-        <p>
-          Creamos Shutdown Assistant porque no encontramos un solo recurso que cubriera el proceso completo para cada estado. La información existe -- enterrada en sitios web de la Secretaría de Estado, preguntas frecuentes de agencias fiscales y bases de datos de estatutos. Pero nadie la había reunido en un solo lugar.
-        </p>
-        <p>
-          Así que lo hicimos nosotros.
-        </p>
+      <EditorialAuthorshipNote locale="es" verifiedDate={SITE_VERIFIED_DATE} />
 
-        <div class="border-2 border-ink bg-sheet p-6 shadow-arch">
-          <h2 class="mb-3 text-xl font-bold text-ink">Lo que hemos construido</h2>
-          <ul class="space-y-2.5 text-sm text-ink">
-            <li class="flex items-start gap-2.5">
-              <span class="font-mono text-xs font-bold text-crimson">■</span>
-              <span><strong>Guías estatales</strong> — formularios y portales de presentación oficiales, tarifas y pasos obtenidos de sitios gubernamentales</span>
-            </li>
-            <li class="flex items-start gap-2.5">
-              <span class="font-mono text-xs font-bold text-crimson">■</span>
-              <span><strong>Kits de Cierre Estatal</strong> — guías estructuradas por tipo de entidad, requisitos fiscales y orden de presentación</span>
-            </li>
-            <li class="flex items-start gap-2.5">
-              <span class="font-mono text-xs font-bold text-crimson">■</span>
-              <span><strong>Servicio de Agente de Cierre</strong> — manejamos todo el proceso de presentación por una tarifa fija de $1,000</span>
-            </li>
-            <li class="flex items-start gap-2.5">
-              <span class="font-mono text-xs font-bold text-crimson">■</span>
-              <span><strong>Herramientas de comparación</strong> — compara requisitos entre estados lado a lado</span>
-            </li>
-          </ul>
+      <div class="space-y-8 text-muted leading-relaxed">
+        <div class="grid gap-6 md:grid-cols-2">
+          <section class="border-2 border-ink bg-sheet p-6 shadow-arch-sm">
+            <h2 class="mb-3 text-xl font-bold text-ink">Lo que publicamos</h2>
+            <ul class="space-y-2.5 text-sm text-ink">
+              <li class="flex items-start gap-2.5">
+                <span class="font-mono text-xs font-bold text-crimson">■</span>
+                <span><strong>Manuales estatales gratuitos</strong> — formularios oficiales y portales, tarifas base, requisitos fiscales y trámites municipales en {JURISDICTION_COUNT} jurisdicciones de EE. UU.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-mono text-xs font-bold text-crimson">■</span>
+                <span><strong>Kits de Cierre y Pase para Asesores</strong> — secuencias estructuradas, listas imprimibles y plantillas de cartas para fundadores y asesores</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-mono text-xs font-bold text-crimson">■</span>
+                <span><strong>Servicio de Agente de Cierre</strong> — preparación y coordinación de trámites por una tarifa fija de $1,000 en el estado de origen</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-mono text-xs font-bold text-crimson">■</span>
+                <span><strong>Herramientas locales y comparativas</strong> — búsqueda bilingüe de ciudades y condados y comparación entre estados</span>
+              </li>
+            </ul>
+          </section>
+
+          <section id="ryan-borker" class="scroll-mt-24 border-2 border-ink bg-paper p-6">
+            <h2 class="mb-3 text-xl font-bold text-ink">Fundador y editor en jefe</h2>
+            <p class="text-sm leading-relaxed text-ink">
+              Shutdown Assistant fue fundado y es supervisado por <strong>{EDITOR_IN_CHIEF_NAME}</strong>. Ryan actúa como fundador y editor en jefe del sitio, con estándares editoriales aplicados por el {EDITORIAL_AUTHOR.es} y revisores especialistas.
+            </p>
+            <p class="mt-4 text-sm leading-relaxed text-muted">
+              Ryan es graduado del MIT y del Programa Huntsman de la Universidad de Pensilvania, Quora Top Writer y autor publicado en Forbes. Esas credenciales no sustituyen la verificación con fuentes primarias; muestran quién responde por el sistema editorial, las correcciones y el estándar de utilidad de Shutdown Assistant.
+            </p>
+          </section>
         </div>
 
-        <p>
-          Las guías enlazan a organismos estatales y autoridades fiscales. Revisa sus instrucciones vigentes antes de presentar los formularios.
-        </p>
-        <p>
-          No somos un bufete de abogados. No damos asesoramiento legal. Si buscas una guía estructurada, revisa nuestras guías estatales de pago; si prefieres delegar los trámites, consulta nuestro servicio de Agente de Cierre.
-        </p>
-        <p class="font-semibold text-ink">
-          Cierra tu negocio bien. No dejes que te persiga con multas, cargos y problemas de cumplimiento durante años después de haber dado vuelta a la página.
+        <section class="border-2 border-ink bg-ink p-6 text-white sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight">Acceso bilingüe y responsabilidad documental</h2>
+          <p class="text-sm leading-relaxed text-rule">
+            Cerrar una LLC o corporación en orden importa tanto para emprendedores hispanohablantes como para fundadores en inglés. Mantenemos manuales paralelos en inglés y español en las {JURISDICTION_COUNT} jurisdicciones con controles automáticos de fuentes y paridad para que tarifas, formularios y enlaces oficiales coincidan siempre.
+          </p>
+          <p class="mt-4 text-sm leading-relaxed text-rule">
+            Envía correcciones editoriales, dudas sobre fuentes o consultas de soporte a{' '}
+            <a href={`mailto:${CONTACT_EMAIL}`} class="font-semibold text-white underline hover:text-rule">{CONTACT_EMAIL}</a>.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="/es/editorial-standards/" class="inline-flex min-h-[44px] items-center border-2 border-white bg-white px-5 py-2.5 text-sm font-bold text-ink transition hover:bg-paper">
+              Leer Estándares Editoriales
+            </a>
+            <a href="/es/states/" class="inline-flex min-h-[44px] items-center border-2 border-white px-5 py-2.5 text-sm font-bold text-white transition hover:bg-white hover:text-ink">
+              Ver Manuales Gratuitos →
+            </a>
+          </div>
+        </section>
+
+        <p class="text-sm text-muted">
+          Los manuales enlazan directamente a organismos estatales y autoridades fiscales. Revisa sus instrucciones vigentes antes de presentar. Shutdown Assistant no es un bufete de abogados y ofrece guías operativas de referencia en lugar de representación legal.
         </p>
       </div>
     </div>
-  </section>
+  </article>
 </BaseLayoutES>

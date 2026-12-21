@@ -5,11 +5,13 @@ import FilingFacts from '../../components/FilingFacts.astro';
 import FilingDetails from '../../components/FilingDetails.astro';
 import AnnotatedFormCard from '../../components/AnnotatedFormCard.astro';
 import FederalCloseoutSection from '../../components/FederalCloseoutSection.astro';
+import EditorialAuthorshipNote from '../../components/EditorialAuthorshipNote.astro';
 import StateManualTools from '../../components/StateManualTools';
 import { money } from '../../lib/data/money';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { stateView, stateData } from '../../lib/data/state-view';
 import { forPlace, inPlace } from '../../lib/place-grammar';
+import { articleJsonLd, breadcrumbJsonLd, jsonLdGraph, webpageJsonLd } from '../../lib/editorial-trust';
 
 export function getStaticPaths() {
   return Object.values(stateData).map((s) => ({
@@ -20,6 +22,36 @@ export function getStaticPaths() {
 
 const { code } = Astro.props;
 const s = stateView(code, 'en');
+const inState = inPlace(s.code, s.name, 'en');
+const llcFeeText = money(s.entities?.llc?.fee);
+const corpFeeText = money(s.entities?.corporation?.fee);
+const llcFormBit = s.entities?.llc?.formNumber ? `, ${s.entities.llc.formNumber}` : '';
+const seoTitle = `How to Close an LLC or Corp ${inState}`;
+const seoDesc = `Dissolve an LLC (${llcFeeText}${llcFormBit}) or corporation (${corpFeeText}) ${inState}. Official forms, tax clearance rules, and local closeout steps from the ${s.agency}.`;
+const pagePath = `/states/${s.slug}/`;
+const manualJsonLd = jsonLdGraph([
+  webpageJsonLd({ path: pagePath, title: `${seoTitle} | Shutdown Assistant`, description: seoDesc, locale: 'en', dateModified: s.verifiedAt || undefined }),
+  articleJsonLd({
+    path: pagePath,
+    title: seoTitle,
+    description: seoDesc,
+    locale: 'en',
+    dateModified: s.verifiedAt || undefined,
+    articleSection: 'State Business Dissolution Manuals',
+    keywords: [
+      `dissolve LLC ${s.name}`,
+      `close business ${s.name}`,
+      `articles of dissolution ${s.name}`,
+      s.agency,
+      s.entities?.llc?.formName || '',
+    ].filter(Boolean),
+  }),
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'States', path: '/states/' },
+    { name: s.name, path: pagePath },
+  ]),
+], 'en');
 const stages = [
   { num: '01', img: '/images/birds/01-contract.webp', label: 'Record approval' },
   { num: '02', img: '/images/birds/02-button.webp', label: 'Clear state taxes' },
@@ -29,8 +61,12 @@ const stages = [
 ---
 
 <BaseLayout
-  title={`How to Shut Down a Business ${inPlace(s.code, s.name, 'en')}`}
-  description={`Complete guide to dissolving your LLC, corporation, or other business entity ${inPlace(s.code, s.name, 'en')}. Forms, fees, timeline, and step-by-step process from the ${s.agency}.`}
+  title={seoTitle}
+  description={seoDesc}
+  ogType="article"
+  geoRegion={`US-${s.code}`}
+  keywords={`dissolve business ${s.name}, close LLC ${s.name}, dissolve corporation ${s.name}, ${s.agency}, ${s.entities?.llc?.formName || ''}`}
+  jsonLd={manualJsonLd}
   locale="en"
 >
   <!-- Breadcrumb -->
@@ -78,6 +114,13 @@ const stages = [
           )}
         </div>
       </header>
+
+      <EditorialAuthorshipNote
+        locale="en"
+        verifiedDate={s.verifiedAt}
+        sourceCount={s.sources?.length}
+        agency={s.agency}
+      />
 
       <!-- Facts-First 2x2 Verdict Grid (above traps) -->
       <section class="mb-10" aria-label="Filing summary">

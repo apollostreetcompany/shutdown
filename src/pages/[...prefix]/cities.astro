@@ -1,15 +1,18 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
+import EditorialAuthorshipNote from '../../components/EditorialAuthorshipNote.astro';
 import { localDirectory } from '../../lib/data/local-closeout';
 import { forPlace, ofPlace } from '../../lib/place-grammar';
+import { SITE_VERIFIED_DATE, breadcrumbJsonLd, jsonLdGraph, webpageJsonLd } from '../../lib/editorial-trust';
 
 export function getStaticPaths() {
   return [undefined, 'es'].map(prefix => ({ params: { prefix } }));
 }
 const es = Astro.params.prefix === 'es';
+const locale = es ? 'es' : 'en';
 const Layout = es ? BaseLayoutES : BaseLayout;
-const places = localDirectory(es ? 'es' : 'en');
+const places = localDirectory(locale);
 const regions = Array.from(new Map(places.map(p => [p.state, p.name])))
   .sort((a, b) => a[1].localeCompare(b[1]));
 const title = es ? 'Cierra cuentas y licencias locales' : 'Close local accounts and licenses';
@@ -17,9 +20,24 @@ const description = es
   ? 'Busca tu ciudad o condado y consulta cómo cancelar una licencia, cerrar una cuenta fiscal o dar de baja un nombre comercial.'
   : 'Look up your city or county to see how to cancel a license, close a tax account or retire a business name.';
 const statesPath = es ? '/es/states/' : '/states/';
+const pagePath = es ? '/es/cities/' : '/cities/';
+const citiesJsonLd = jsonLdGraph([
+  webpageJsonLd({
+    path: pagePath,
+    title: `${title} | Shutdown Assistant`,
+    description,
+    locale,
+    type: 'CollectionPage',
+    dateModified: SITE_VERIFIED_DATE,
+  }),
+  breadcrumbJsonLd([
+    { name: es ? 'Inicio' : 'Home', path: es ? '/es/' : '/' },
+    { name: es ? 'Ciudades y condados' : 'Cities and counties', path: pagePath },
+  ]),
+], locale);
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} jsonLd={citiesJsonLd}>
   <article id="city-directory">
     <header>
       <a class="back" href={statesPath}>← {es ? 'Guías por estado' : 'State manuals'}</a>
@@ -31,6 +49,10 @@ const statesPath = es ? '/es/states/' : '/states/';
           : 'Find your city or county. See which steps apply to your business and open the instructions from the local office.'}</p>
       </div>
     </header>
+
+    <div class="mb-6">
+      <EditorialAuthorshipNote locale={locale} verifiedDate={SITE_VERIFIED_DATE} compact />
+    </div>
 
     <div class="controls" hidden>
       <label>

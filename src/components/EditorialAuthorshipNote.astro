@@ -1,0 +1,93 @@
+---
+import {
+  CONTACT_EMAIL,
+  EDITOR_IN_CHIEF_NAME,
+  EDITORIAL_AUTHOR,
+  SITE_VERIFIED_DATE,
+  aboutPath,
+  standardsPath,
+} from '../lib/editorial-trust';
+
+interface Props {
+  locale?: 'en' | 'es';
+  verifiedDate?: string | null;
+  sourceCount?: number | null;
+  agency?: string | null;
+  compact?: boolean;
+}
+
+const {
+  locale = 'en',
+  verifiedDate = SITE_VERIFIED_DATE,
+  sourceCount = null,
+  agency = null,
+  compact = false,
+} = Astro.props;
+
+const es = locale === 'es';
+const dateText = verifiedDate || SITE_VERIFIED_DATE;
+const hasSources = typeof sourceCount === 'number' && sourceCount > 0;
+const standardsHref = standardsPath(locale);
+const aboutHref = aboutPath(locale);
+---
+
+<aside
+  class={compact
+    ? 'border-l-4 border-ink bg-sheet px-4 py-3 text-xs leading-relaxed text-muted'
+    : 'mb-8 border-2 border-ink bg-sheet px-5 py-4 text-sm leading-relaxed text-ink shadow-arch-sm'}
+  data-editorial-authorship="true"
+  data-editorial-verified={dateText}
+  data-editorial-sources={hasSources ? String(sourceCount) : ''}
+>
+  {es ? (
+    <p>
+      <strong class="text-ink">Escrito por el {EDITORIAL_AUTHOR.es}.</strong>{' '}
+      Estándares editoriales supervisados por{' '}
+      <a href={`${aboutHref}#ryan-borker`} class="font-semibold text-ink underline decoration-rule underline-offset-2 hover:text-crimson">{EDITOR_IN_CHIEF_NAME}</a>, fundador y editor en jefe.{' '}
+      {hasSources && agency ? (
+        <>
+          Datos verificados al <span class="font-mono font-semibold text-ink">{dateText}</span> con{' '}
+          <span class="font-mono font-semibold text-ink">{sourceCount}</span> fuentes gubernamentales oficiales, incluyendo{' '}
+          <span class="font-semibold text-ink">{agency}</span>.{' '}
+        </>
+      ) : (
+        <>
+          Datos verificados al <span class="font-mono font-semibold text-ink">{dateText}</span> con registros y formularios gubernamentales oficiales.{' '}
+        </>
+      )}
+      Usa esta página como punto de partida informativo y confirma las reglas vigentes directamente con la agencia estatal.{' '}
+      <span class="inline">
+        <a href={standardsHref} class="font-semibold text-slatebrand underline hover:text-crimson">Estándares editoriales</a>
+        {' · '}
+        <a href={aboutHref} class="font-semibold text-slatebrand underline hover:text-crimson">Quiénes somos</a>
+        {' · '}
+        <a href={`mailto:${CONTACT_EMAIL}`} class="break-all font-semibold text-slatebrand underline hover:text-crimson">{CONTACT_EMAIL}</a>
+      </span>
+    </p>
+  ) : (
+    <p>
+      <strong class="text-ink">Written by the {EDITORIAL_AUTHOR.en}.</strong>{' '}
+      Editorial standards overseen by{' '}
+      <a href={`${aboutHref}#ryan-borker`} class="font-semibold text-ink underline decoration-rule underline-offset-2 hover:text-crimson">{EDITOR_IN_CHIEF_NAME}</a>, founder and editor-in-chief.{' '}
+      {hasSources && agency ? (
+        <>
+          Facts verified as of <span class="font-mono font-semibold text-ink">{dateText}</span> against{' '}
+          <span class="font-mono font-semibold text-ink">{sourceCount}</span> official government sources, including{' '}
+          <span class="font-semibold text-ink">{agency}</span>.{' '}
+        </>
+      ) : (
+        <>
+          Facts verified as of <span class="font-mono font-semibold text-ink">{dateText}</span> using official government filing instructions and public agency sources.{' '}
+        </>
+      )}
+      Treat this page as an informational starting point and confirm current rules directly with the filing agency.{' '}
+      <span class="inline">
+        <a href={standardsHref} class="font-semibold text-slatebrand underline hover:text-crimson">Editorial standards</a>
+        {' · '}
+        <a href={aboutHref} class="font-semibold text-slatebrand underline hover:text-crimson">About</a>
+        {' · '}
+        <a href={`mailto:${CONTACT_EMAIL}`} class="break-all font-semibold text-slatebrand underline hover:text-crimson">{CONTACT_EMAIL}</a>
+      </span>
+    </p>
+  )}
+</aside>

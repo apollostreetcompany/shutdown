@@ -1,6 +1,7 @@
 ---
 import '../styles/brand.css';
 import { routeFor } from '../lib/data/routes';
+import { EDITORIAL_AUTHOR, SITE_VERIFIED_DATE, jsonLdGraph, webpageJsonLd } from '../lib/editorial-trust';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
 import DataFastAnalytics from '../components/DataFastAnalytics.astro';
 import PostHogAnalytics from '../components/PostHogAnalytics.astro';
@@ -10,16 +11,45 @@ interface Props {
   title: string;
   description: string;
   ogImage?: string;
+  ogType?: 'website' | 'article';
+  robots?: string;
+  keywords?: string;
+  geoRegion?: string;
+  jsonLd?: Record<string, unknown>;
   locale?: 'en' | 'es';
 }
 
-const { title, description, ogImage, locale = 'en' } = Astro.props;
+const {
+  title,
+  description,
+  ogImage,
+  ogType = 'website',
+  robots = 'index, follow, max-snippet:-1, max-image-preview:large',
+  keywords,
+  geoRegion,
+  jsonLd,
+  locale = 'en',
+} = Astro.props;
 const siteUrl = 'https://shutdownassistant.com';
 const route = routeFor(Astro.url.pathname);
 const canonical = siteUrl + route.path;
 const alternateUrl = route.es;
 const fullTitle = `${title} | Shutdown Assistant`;
 const ogImg = ogImage || `${siteUrl}/og-default.png`;
+const structuredData =
+  jsonLd ||
+  jsonLdGraph(
+    [
+      webpageJsonLd({
+        path: route.path,
+        title: fullTitle,
+        description,
+        locale: 'en',
+        dateModified: SITE_VERIFIED_DATE,
+      }),
+    ],
+    'en',
+  );
 ---
 
 <!doctype html>
@@ -29,17 +59,26 @@ const ogImg = ogImage || `${siteUrl}/og-default.png`;
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    <meta name="robots" content={robots} />
+    <meta name="author" content={EDITORIAL_AUTHOR.en} />
+    {keywords && <meta name="keywords" content={keywords} />}
+    {geoRegion && <meta name="geo.region" content={geoRegion} />}
     <link rel="canonical" href={canonical} />
     <link rel="alternate" hreflang="en" href={siteUrl + route.en} />
     {route.es && <link rel="alternate" hreflang="es" href={siteUrl + route.es} />}
     <link rel="alternate" hreflang="x-default" href={siteUrl + route.en} />
 
     <!-- OG -->
-    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Shutdown Assistant" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImg} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content="en_US" />
+    {route.es && <meta property="og:locale:alternate" content="es_US" />}
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -55,18 +94,7 @@ const ogImg = ogImage || `${siteUrl}/og-default.png`;
     <OpenPanelAnalytics />
 
     <!-- JSON-LD -->
-    <script type="application/ld+json" set:html={JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Shutdown Assistant",
-      "url": siteUrl,
-      "description": "State filing guides and local steps for closing a business in the United States.",
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": `${siteUrl}/states/{search_term_string}`,
-        "query-input": "required name=search_term_string"
-      }
-    })} />
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData).replaceAll('<', '\\u003c')} />
   </head>
   <body class="min-h-screen bg-paper text-ink font-sans antialiased">
     <nav class="sticky top-0 z-50 border-b-2 border-ink bg-paper/95 backdrop-blur-sm">
@@ -129,6 +157,7 @@ const ogImg = ogImage || `${siteUrl}/og-default.png`;
             <h4 class="mb-3 font-mono text-xs font-bold uppercase tracking-wider text-ink">Legal & Support</h4>
             <ul class="space-y-2 text-sm text-muted">
               <li><a href="/about/" class="hover:text-crimson hover:underline">About</a></li>
+              <li><a href="/editorial-standards/" class="hover:text-crimson hover:underline">Editorial Standards</a></li>
               <li><a href="/terms/" class="hover:text-crimson hover:underline">Terms of Service</a></li>
               <li><a href="/privacy/" class="hover:text-crimson hover:underline">Privacy Policy</a></li>
               <li><a href="/privacy/#posthog-choice" class="hover:text-crimson hover:underline">PostHog analytics choice</a></li>
