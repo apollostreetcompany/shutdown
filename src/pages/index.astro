@@ -1,8 +1,46 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PricingCard from '../components/PricingCard.astro';
 import DirectoryIntro from '../components/DirectoryIntro.astro';
+import PricingCard from '../components/PricingCard.astro';
+import UsShutdownMap from '../components/UsShutdownMap';
+import { mapStatesData } from '../lib/map-data';
 import { states } from '../lib/data/state-view';
+
+const mapStates = mapStatesData();
+const phases = [
+  {
+    num: '01',
+    img: '/images/birds/01-contract.webp',
+    title: 'Authorize & record the vote',
+    desc: 'Follow your operating agreement or corporate bylaws to approve dissolution and keep signed minutes for the IRS and state record.',
+  },
+  {
+    num: '02',
+    img: '/images/birds/02-button.webp',
+    title: 'Clear taxes & state gates',
+    desc: 'Check whether your state requires a tax clearance certificate, consent letter, or current franchise tax payments before filing.',
+  },
+  {
+    num: '03',
+    img: '/images/birds/03-envelope.webp',
+    title: 'File state & local notices',
+    desc: 'Submit Articles of Dissolution or Cancellation to the state, then cancel city or county business licenses and DBA registrations.',
+  },
+  {
+    num: '04',
+    img: '/images/birds/04-drive.webp',
+    title: 'Close IRS & final accounts',
+    desc: 'File final federal returns, submit IRS Form 966 for corporations, mail the IRS business account closure letter (the EIN stays assigned), and check when your state allows ending your registered agent.',
+  },
+];
+
+const annotatedShowcase = [
+  { code: 'CA', slug: 'california', form: 'Form LLC-4/7', note: '$0 online/mail filing, Item 3 vote box, Item 4 FTB statement' },
+  { code: 'DE', slug: 'delaware', form: 'Sec. 275', note: '$224 standard / $50 short form, franchise tax prerequisite' },
+  { code: 'TX', slug: 'texas', form: 'Form 05-359', note: 'Comptroller clearance request & PDF email delivery box' },
+  { code: 'FL', slug: 'florida', form: 'CR2E048', note: '$25 LLC dissolution & 90-day delayed effective date cap' },
+  { code: 'NY', slug: 'new-york', form: 'DOS-1337-f', note: 'NYS DTF + NYC Finance written tax consents & $60 fee' },
+];
 ---
 
 <BaseLayout
@@ -12,149 +50,173 @@ import { states } from '../lib/data/state-view';
 >
   <DirectoryIntro locale="en" />
 
-  <!-- How It Works -->
-  <section class="px-4 py-16">
-    <div class="mx-auto max-w-4xl">
-      <h2 class="mb-12 text-center text-3xl font-bold text-slate-900">How Business Shutdown Works</h2>
-      <div class="grid gap-6 md:grid-cols-3">
-        <div class="rounded-xl bg-white p-6 shadow-sm border border-slate-200">
-          <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-red-100 text-lg font-bold text-red-600">1</div>
-          <h3 class="mb-2 font-bold text-slate-900">Find Your State</h3>
-          <p class="text-sm text-slate-500">Choose your state and business type to find the filing office, forms and fees.</p>
-        </div>
-        <div class="rounded-xl bg-white p-6 shadow-sm border border-slate-200">
-          <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-red-100 text-lg font-bold text-red-600">2</div>
-          <h3 class="mb-2 font-bold text-slate-900">Follow the Checklist</h3>
-          <p class="text-sm text-slate-500">Use the free guide to review state filings and taxes. Check local accounts separately with the city or county that issued your license.</p>
-        </div>
-        <div class="rounded-xl bg-white p-6 shadow-sm border border-slate-200">
-          <div class="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-red-100 text-lg font-bold text-red-600">3</div>
-          <h3 class="mb-2 font-bold text-slate-900">Or Let Us Handle It</h3>
-          <p class="text-sm text-slate-500">Review the $1,000 Shutdown Agent service to see which filings and notifications it covers and what you’ll need to sign.</p>
-        </div>
+  <!-- Interactive Geographic Map + State Directory -->
+  <section id="states" class="scroll-mt-20 px-4 py-16 sm:px-6 lg:py-20">
+    <div class="mx-auto max-w-6xl">
+      <div class="mb-10 max-w-2xl">
+        <h2 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Choose your state manual</h2>
+        <p class="mt-3 text-base text-muted">
+          Click any state on the map or directory below to see verified filing forms, official fees, tax clearance rules, and local closeout steps.
+        </p>
+      </div>
+      <UsShutdownMap client:load states={mapStates} locale="en" />
+    </div>
+  </section>
+
+  <!-- 4-Step Visual Sequence (Audubon Copperplate Style A) -->
+  <section class="border-y-2 border-ink bg-sheet px-4 py-16 sm:px-6 lg:py-20">
+    <div class="mx-auto max-w-6xl">
+      <div class="mb-12 max-w-2xl">
+        <h2 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">How a clean shutdown works</h2>
+        <p class="mt-3 text-base text-muted">
+          State rules vary, but every clean closeout follows four plain stages in order.
+        </p>
+      </div>
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+        {phases.map((p) => (
+          <div class="flex flex-col border-2 border-ink bg-paper p-6">
+            <div class="mb-4 flex items-center justify-between">
+              <span class="step-stamp">{p.num}</span>
+            </div>
+            <div class="mb-5 flex aspect-[3/2] items-center justify-center border-b border-rule pb-4">
+              <img class="audubon-art max-h-40 w-auto object-contain" src={p.img} alt="" width="480" height="320" loading="lazy" />
+            </div>
+            <h3 class="text-lg font-bold tracking-tight text-ink">{p.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">{p.desc}</p>
+          </div>
+        ))}
       </div>
     </div>
   </section>
 
-  <!-- State Grid -->
-  <section id="states" class="scroll-mt-20 bg-white px-4 py-16">
+  <!-- Annotated Official Forms Callout -->
+  <section class="px-4 py-16 sm:px-6 lg:py-20">
     <div class="mx-auto max-w-6xl">
-      <h2 class="mb-2 text-center text-3xl font-bold text-slate-900">Choose Your State</h2>
-      <p class="mb-12 text-center text-slate-500">Select your state to review the filing steps for your business type.</p>
-
-      <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-10">
-        {states.map(s => (
-          <a
-            href={`/states/${s.slug}/`}
-            class="group flex flex-col items-center rounded-lg border border-slate-200 bg-slate-50 p-3 text-center transition hover:border-red-300 hover:bg-red-50 hover:shadow-sm"
-          >
-            <span class="text-lg font-bold text-slate-700 group-hover:text-red-600">{s.code}</span>
-            <span class="text-xs text-slate-500 group-hover:text-red-500">{s.name}</span>
+      <div class="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div class="max-w-2xl">
+          <h2 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Annotated official .gov forms</h2>
+          <p class="mt-3 text-base text-muted">
+            We mark the exact fee boxes, tax statements, and checkboxes on real government PDFs so you know what trips founders up before you sign.
+          </p>
+        </div>
+        <a href="/states/" class="font-semibold text-slatebrand underline underline-offset-4 hover:text-crimson">
+          Browse {states.length} jurisdictions →
+        </a>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        {annotatedShowcase.map((item) => (
+          <a href={`/states/${item.slug}/#annotated-form`} class="group flex flex-col justify-between border-2 border-ink bg-sheet p-5 transition hover:shadow-arch-sm">
+            <div>
+              <div class="mb-3 flex items-center justify-between">
+                <span class="font-mono text-lg font-bold text-ink group-hover:text-crimson">{item.code}</span>
+                <span class="border border-ink bg-paper px-2 py-0.5 font-mono text-[11px] font-bold text-ink">{item.form}</span>
+              </div>
+              <p class="text-sm leading-snug text-muted">{item.note}</p>
+            </div>
+            <span class="mt-4 inline-block font-mono text-xs font-bold text-crimson group-hover:underline">Inspect PDF →</span>
           </a>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- Pricing -->
-  <section id="pricing" class="px-4 py-16">
-    <div class="mx-auto max-w-5xl">
-      <h2 class="mb-2 text-center text-3xl font-bold text-slate-900">Simple, Transparent Pricing</h2>
-      <p class="mb-12 text-center text-slate-500">Free guides for every state. Paid options for when you need more.</p>
+  <!-- Honest Offer Ladder -->
+  <section id="pricing" class="border-t-2 border-ink bg-sheet px-4 py-16 sm:px-6 lg:py-20">
+    <div class="mx-auto max-w-6xl">
+      <div class="mb-12 max-w-2xl">
+        <h2 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Start free. Pay only if you want a structured guide or filing execution.</h2>
+        <p class="mt-3 text-base text-muted">
+          Every jurisdiction manual and printable US Letter closeout checklist is free. Upgrade when you want a packaged state guide or hands-off filing coordination.
+        </p>
+      </div>
 
       <div class="grid gap-8 md:grid-cols-3">
         <PricingCard
-          title="Free State Guide"
+          title="Free State Manual"
           price="$0"
-          description="Essential shutdown steps for any state."
+          priceSuffix="always free"
+          description="Official forms and filing portals, fees, tax traps, IRS steps, city closeouts, and a printable checklist."
           features={[
-            'Step-by-step overview',
-            'Key forms identified',
-            'Fee schedule',
-            'Official website links',
-            'Basic timeline',
+            'Verified official forms & filing portal links',
+            'LLC, corporation, nonprofit & foreign routes',
+            'City & county local license closeout steps',
+            'Federal IRS Form 966 & business account closure rules',
+            'B&W US Letter printable closeout sheet',
           ]}
-          cta="Browse States"
+          cta="Browse Free Manuals"
           ctaUrl="#states"
         />
         <PricingCard
-          title="Detailed Guide"
+          title="State Action Kit"
           price="$49"
-          description="Complete playbook for your specific state."
+          priceSuffix="one-time"
+          badge="Self-File Upgrade"
+          description="Structured single-jurisdiction filing sequence covering fees, tax clearance gates, statutory notices, and federal closeout."
           features={[
-            'Everything in Free, plus:',
-            'Form-by-form instructions',
-            'Notification letter templates',
-            'Tax clearance walkthrough',
-            'Post-dissolution checklist',
-            'Common mistakes to avoid',
-            'Expedited filing guide',
+            'Everything in the Free State Manual',
+            'Organized filing order for your selected state',
+            'Fee, expedite, and tax clearance breakdown',
+            'Statutory creditor & employee notice requirements',
+            'Federal IRS final return & account closure steps',
           ]}
-          cta="Get Your State Guide"
-          ctaUrl="https://buy.stripe.com/14A00jdmt51r6xFfh2co007"
+          cta="Choose Your State First"
+          ctaUrl="#states"
           highlighted={true}
         />
         <PricingCard
           title="Shutdown Agent"
           price="$1,000"
-          description="We handle everything. You just sign."
+          priceSuffix="flat fee"
+          description="Full filing preparation and closeout coordination. You review and sign; our team handles the filings."
           features={[
-            'Everything in Detailed Guide, plus:',
-            'Complete filing execution',
-            'Tax clearance coordination',
-            'Creditor notifications sent',
-            'IRS EIN closure',
-            'License cancellations',
+            'State dissolution filing prepared & submitted',
+            'State tax clearance coordination',
+            'Creditor notice preparation & dispatch',
+            'IRS business account closure letter & state tax closures',
             '90-day post-shutdown monitoring',
           ]}
-          cta="Hire an Agent"
+          cta="Review Shutdown Agent"
           ctaUrl="/shutdown-agent/"
         />
       </div>
-    </div>
-  </section>
 
-  <!-- State and local filing questions -->
-  <section class="bg-white px-4 py-16">
-    <div class="mx-auto max-w-3xl">
-      <h2 class="mb-8 text-center text-3xl font-bold text-slate-900">Frequently Asked Questions</h2>
-      <div class="space-y-6">
-        <div class="rounded-xl border border-slate-200 p-6">
-          <h3 class="mb-2 font-bold text-slate-900">How much does it cost to dissolve a business?</h3>
-          <p class="text-sm text-slate-600">Check the filing fee for your business type in the <a class="font-semibold text-red-700 underline" href="/states/">state directory</a>. A $0 filing fee covers that filing only. Check for unpaid taxes, local bills and any extra charge for faster processing.</p>
+      <div class="mt-10 flex flex-col items-start justify-between gap-4 border-2 border-ink bg-paper p-6 sm:flex-row sm:items-center">
+        <div>
+          <h3 class="text-lg font-bold text-ink">Multi-State &amp; Advisor Pass ($99 one-time)</h3>
+          <p class="mt-1 text-sm text-muted">
+            For founders and advisors managing closures in multiple jurisdictions.
+          </p>
         </div>
-        <div class="rounded-xl border border-slate-200 p-6">
-          <h3 class="mb-2 font-bold text-slate-900">How long does it take to shut down a business?</h3>
-          <p class="text-sm text-slate-600">Your state’s processing time covers the filing. Allow separate time to get any required tax clearance, notify creditors and close local accounts. Check the dates on your final bills and returns.</p>
-        </div>
-        <div class="rounded-xl border border-slate-200 p-6">
-          <h3 class="mb-2 font-bold text-slate-900">Do I need tax clearance to dissolve my business?</h3>
-          <p class="text-sm text-slate-600">It depends on your state and business type. Check your state guide for whether you need a certificate or consent before filing. Review the <a class="font-semibold text-red-700 underline" href="https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business">IRS final return instructions</a> separately.</p>
-        </div>
-        <div class="rounded-xl border border-slate-200 p-6">
-          <h3 class="mb-2 font-bold text-slate-900">What happens if I just stop operating without formally dissolving?</h3>
-          <p class="text-sm text-slate-600">Your business registration and local accounts may remain active after your last sale. Check your state filing status and look up the <a class="font-semibold text-red-700 underline" href="/cities/">city or county offices</a> that issued your licenses or opened your accounts.</p>
-        </div>
-        <div class="rounded-xl border border-slate-200 p-6">
-          <h3 class="mb-2 font-bold text-slate-900">Can I dissolve a business that owes money?</h3>
-          <p class="text-sm text-slate-600">Make a list of creditors, debts and available assets. Ask an attorney about notice requirements, personal guarantees and the order of payments before distributing assets to owners.</p>
-        </div>
+        <a href="/pricing/#advisor-pass" class="arch-btn-ink shrink-0">View Advisor Pass →</a>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="bg-gradient-to-r from-red-600 to-red-700 px-4 py-16 text-white">
-    <div class="mx-auto max-w-3xl text-center">
-      <h2 class="mb-4 text-3xl font-bold">Ready to Close Your Business?</h2>
-      <p class="mb-8 text-red-100">Start with your state’s free guide or review the filing service.</p>
-      <div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
-        <a href="#states" class="rounded-lg bg-white px-8 py-3 text-sm font-bold text-red-600 hover:bg-red-50">
-          Free State Guide
-        </a>
-        <a href="/shutdown-agent/" class="rounded-lg border-2 border-white px-8 py-3 text-sm font-bold text-white hover:bg-white/10">
-          Hire a Shutdown Agent
-        </a>
+  <!-- Plainspoken FAQ -->
+  <section class="border-t-2 border-ink bg-paper px-4 py-16 sm:px-6 lg:py-20">
+    <div class="mx-auto max-w-3xl">
+      <h2 class="mb-8 text-3xl font-bold tracking-tight text-ink">Common questions</h2>
+      <div class="divide-y-2 divide-ink border-y-2 border-ink bg-sheet">
+        <div class="p-6">
+          <h3 class="font-bold text-ink">How much does it cost to dissolve a business?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">Check the filing fee for your entity in the <a class="font-semibold text-slatebrand underline hover:text-crimson" href="/states/">state directory</a>. A $0 filing fee covers that form only — check for unpaid franchise taxes, local bills, and any expedite fee separately.</p>
+        </div>
+        <div class="p-6">
+          <h3 class="font-bold text-ink">How long does a business shutdown take?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">State processing covers the dissolution form alone. Allow extra time for any tax clearance certificate, creditor notices, and local city or county license cancellations.</p>
+        </div>
+        <div class="p-6">
+          <h3 class="font-bold text-ink">Do I need tax clearance before dissolving?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">It depends on your state and entity type. Check your state manual to see whether a clearance certificate or consent letter is required before filing, and review the <a class="font-semibold text-slatebrand underline hover:text-crimson" href="https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business">IRS closing a business instructions</a> for federal returns.</p>
+        </div>
+        <div class="p-6">
+          <h3 class="font-bold text-ink">What happens if I just stop operating without dissolving?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">Your state registration, annual report obligations, minimum franchise taxes, and local business licenses remain active until formally closed. Check your state manual and the <a class="font-semibold text-slatebrand underline hover:text-crimson" href="/cities/">city or county directory</a>.</p>
+        </div>
+        <div class="p-6">
+          <h3 class="font-bold text-ink">Can I dissolve a business that still owes money?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">List every creditor, unpaid tax, and remaining asset first. Ask an attorney about statutory notice periods, personal guarantees, and payout priority before distributing funds to owners.</p>
+        </div>
       </div>
     </div>
   </section>

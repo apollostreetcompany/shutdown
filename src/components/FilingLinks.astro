@@ -7,20 +7,22 @@ const es = locale === 'es';
 const url = filingUrl(filing);
 const online = filing.onlineFiling && filing.onlineFilingUrl;
 ---
-<div class="space-y-2 text-sm text-slate-600">
-  <p>{filing.fee.basis}</p>
-  {url && (
-    <a class="block text-red-700 underline" href={url}>
-      {filing.formUrl
-        ? (es ? 'Abrir formulario oficial' : 'Open official form')
-        : (es ? 'Abrir página de trámites' : 'Open filing page')}
-      {filing.formNumber && <> · {filing.formNumber}</>}
-      {!filing.formUrl && <> · {filing.portalInstruction}</>}
-    </a>
-  )}
-  {online && online !== url && (
-    <a class="block text-red-700 underline" href={online}>
-      {es ? 'Trámite en línea' : 'Online filing'}
-    </a>
-  )}
+<div class="space-y-3 border-b border-rule pb-5 text-sm text-muted">
+  <p class="leading-relaxed text-muted">{filing.fee.basis}</p>
+  <div class="flex flex-wrap gap-3">
+    {url && (
+      <a class="inline-flex min-h-[44px] items-center border-2 border-ink bg-sheet px-4 py-2 font-semibold text-slatebrand transition hover:bg-ink hover:text-white" href={url}>
+        {filing.formUrl
+          ? (es ? 'Abrir formulario oficial' : 'Open official form')
+          : (es ? 'Abrir página de trámites' : 'Open filing page')}
+        {filing.formNumber && <> · {filing.formNumber}</>}
+        {!filing.formUrl && <> · {filing.portalInstruction}</>} ↗
+      </a>
+    )}
+    {online && online !== url && (
+      <a class="inline-flex min-h-[44px] items-center border-2 border-ink bg-paper px-4 py-2 font-semibold text-ink transition hover:bg-crimson hover:text-white" href={online}>
+        {es ? 'Trámite en línea ↗' : 'Online filing ↗'}
+      </a>
+    )}
+  </div>
 </div>

@@ -10,10 +10,10 @@ const states = comparisonView();
   title="Compare State Dissolution Requirements"
   description="Compare business shutdown requirements, fees, and timelines across US states. Side-by-side comparison of dissolution processes."
 >
-  <section class="px-4 py-12">
+  <section class="px-4 py-14 sm:px-6">
     <div class="mx-auto max-w-6xl">
-      <h1 class="mb-2 text-3xl font-bold text-slate-900">Compare State Dissolution Requirements</h1>
-      <p class="mb-8 text-slate-500">Select up to 5 states to compare their business shutdown processes side by side.</p>
+      <h1 class="mb-3 text-3xl font-bold tracking-tight text-ink sm:text-4xl">Compare State Dissolution Requirements</h1>
+      <p class="mb-8 text-base text-muted">Select up to 5 states to compare filing fees, tax clearance gates, and processing times side by side.</p>
       <StateComparisonTable client:load states={states} />
     </div>
   </section>

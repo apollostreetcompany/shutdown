@@ -5,82 +5,128 @@ import PricingCard from '../components/PricingCard.astro';
 
 <BaseLayout
   title="Pricing"
-  description="Simple pricing for business shutdown guides and services. Free state guides, $49 detailed guides, or $1,000 full-service shutdown agent."
+  description="Transparent pricing for free dissolution manuals, single-jurisdiction Action Kits, Multi-State Advisor Pass, and full-service Shutdown Agent."
   locale="en"
 >
-  <section class="px-4 py-16">
-    <div class="mx-auto max-w-5xl">
-      <h1 class="mb-2 text-center text-4xl font-bold text-slate-900">Pricing</h1>
-      <p class="mb-12 text-center text-lg text-slate-500">Choose how much help you need shutting down your business.</p>
+  <section class="px-4 py-16 sm:px-6 lg:py-20">
+    <div class="mx-auto max-w-6xl">
+      <div class="mb-14 max-w-2xl">
+        <h1 class="text-4xl font-bold tracking-tight text-ink sm:text-5xl">Simple, transparent pricing</h1>
+        <p class="mt-4 text-lg text-muted">
+          Every jurisdiction manual and printable checklist is free. Upgrade only if you want a packaged dissolution guide, multi-jurisdiction access, or hands-off filing execution.
+        </p>
+      </div>
 
       <div class="grid gap-8 md:grid-cols-3">
         <PricingCard
-          title="Free State Guide"
+          title="Free State Manual"
           price="$0"
-          description="Essential overview for any state."
+          priceSuffix="always free"
+          description="Official forms and filing portals, fees, tax rules, IRS closeout steps, and local license links."
           features={[
-            'Step-by-step dissolution overview',
-            'Key forms identified with links',
-            'Filing fee schedule',
-            'Official Secretary of State links',
-            'Basic processing timeline',
-            'Tax clearance requirements noted',
+            'Official forms and filing portal links',
+            'LLC, corporation, nonprofit, and foreign withdrawal rules',
+            'State tax clearance and final return notes',
+            'City and county license cancellation directory',
+            'Federal IRS Form 966 and business account closure rules',
+            'Printable B&W US Letter closeout checklist',
           ]}
-          cta="Browse Free Guides"
+          cta="Browse Free Manuals"
           ctaUrl="/states/"
         />
         <PricingCard
-          title="Detailed State Guide"
+          title="State Action Kit"
           price="$49"
-          description="The complete playbook for your state."
+          priceSuffix="one-time"
+          badge="Self-File Upgrade"
+          description="Structured single-state dissolution guide organized in filing order for founders handling their own closeout."
           features={[
-            'Everything in Free Guide, plus:',
-            'Form-by-form filling instructions',
-            'Creditor notification letter templates',
-            'Employee notification templates',
-            'Tax clearance step-by-step walkthrough',
-            'Complete post-dissolution checklist',
-            'Common mistakes and how to avoid them',
-            'Expedited filing options and tips',
-            'Multi-entity shutdown coordination',
-            'IRS EIN closure instructions',
+            'Everything in the Free State Manual',
+            'Filing sequence organized by entity type',
+            'State fee schedule and optional expedite options',
+            'Tax clearance and final return coordination notes',
+            'Statutory creditor and employee notice obligations',
+            'Common state filing traps to review before submission',
+            'Federal IRS final return and business account closure steps',
+            'For a state-specific order, select your state first in the directory',
           ]}
-          cta="Get Your State Guide"
+          cta="Checkout State Guide ($49)"
           ctaUrl="https://buy.stripe.com/14A00jdmt51r6xFfh2co007"
           highlighted={true}
         />
         <PricingCard
           title="Shutdown Agent"
           price="$1,000"
-          description="We handle everything. Flat fee."
+          priceSuffix="flat fee"
+          description="Done-for-you filing preparation and agency coordination for one entity in its home state."
           features={[
-            'Everything in Detailed Guide, plus:',
-            'Complete dissolution filing by our team',
-            'Tax clearance coordination with state',
-            'All creditor notifications sent for you',
-            'IRS EIN closure filed',
-            'State tax account closures',
-            'Business license cancellations',
-            'Certificate of Dissolution obtained',
-            '90-day post-shutdown monitoring',
-            'Dedicated shutdown coordinator',
+            'Everything in the State Action Kit',
+            'Dissolution filing prepared and submitted for you',
+            'State tax clearance coordination',
+            'Creditor notifications prepared and sent',
+            'IRS business account deactivation letter submitted',
+            'State tax account closure workflow',
+            'Business license cancellation support',
+            'Certificate of Dissolution tracked to completion',
+            '90-day post-shutdown agency mail monitoring',
           ]}
-          cta="Start Shutdown"
+          cta="Review Shutdown Agent"
           ctaUrl="/shutdown-agent/"
         />
       </div>
 
-      <!-- Bundle -->
-      <div class="mt-12 rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm">
-        <h3 class="mb-2 text-xl font-bold text-slate-900">Professional Bundle: All 50 States</h3>
-        <p class="mb-4 text-slate-500">For attorneys, CPAs, and business consultants who handle shutdowns for clients.</p>
-        <div class="mb-4">
-          <span class="text-4xl font-bold text-slate-900">$99</span>
-          <span class="text-sm text-slate-500"> one-time</span>
+      <p class="mt-6 text-sm text-muted">
+        Ordering a single-state $49 guide? <a href="/states/" class="font-semibold text-slatebrand underline hover:text-crimson">Choose your state in the directory first</a> so checkout passes your state and language automatically. Questions about scope before purchase? Email <a href="mailto:apollostreetcompany@gmail.com" class="font-semibold text-slatebrand underline hover:text-crimson">apollostreetcompany@gmail.com</a>.
+      </p>
+
+      <!-- Repositioned $99 Multi-State & Advisor Pass -->
+      <div id="advisor-pass" class="mt-12 scroll-mt-24 border-2 border-ink bg-sheet p-8 shadow-arch sm:p-10">
+        <div class="grid gap-8 lg:grid-cols-[1.45fr_1fr] lg:items-center">
+          <div>
+            <div class="mb-3 inline-block border border-ink bg-paper px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-ink">
+              Multi-State &amp; Advisors
+            </div>
+            <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-3xl">Multi-State &amp; Advisor Pass</h2>
+            <p class="mt-3 text-base text-muted">
+              For founders and advisors managing closures in multiple jurisdictions. One-time purchase covering multi-state dissolution and foreign-withdrawal planning for founders, CPAs, bookkeepers, and attorneys.
+            </p>
+            <ul class="mt-5 grid gap-2.5 text-sm text-ink sm:grid-cols-2">
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Multi-jurisdiction dissolution reference access</span></li>
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Domestic + foreign withdrawal sequencing</span></li>
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Federal IRS Form 966 &amp; account closure checklist</span></li>
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>One-time fee, no recurring subscription</span></li>
+            </ul>
+          </div>
+          <div class="border-t-2 border-ink pt-6 lg:border-l-2 lg:border-t-0 lg:pl-8 lg:pt-0">
+            <div class="font-mono text-4xl font-bold text-ink">$99</div>
+            <p class="mt-1 text-sm text-muted">One-time purchase · Multi-state &amp; advisor use</p>
+            <a href="https://buy.stripe.com/9B67sLdmtbpPg8fgl6co008" class="arch-btn-ink mt-6 w-full">
+              Get the Multi-State &amp; Advisor Pass
+            </a>
+            <p class="mt-3 text-xs text-muted">
+              Secure checkout via Stripe. Confirm jurisdiction coverage or fulfillment details before buying at <a href="mailto:apollostreetcompany@gmail.com" class="underline hover:text-crimson">apollostreetcompany@gmail.com</a>.
+            </p>
+          </div>
         </div>
-        <a href="https://buy.stripe.com/9B67sLdmtbpPg8fgl6co008" class="inline-block rounded-lg bg-slate-900 px-8 py-3 text-sm font-bold text-white hover:bg-slate-800">
-          Get All 50 State Guides
-        </a>
+      </div>
+
+      <!-- Honest Who Should Pick What -->
+      <div class="mt-14 border-2 border-ink bg-paper p-8">
+        <h2 class="text-xl font-bold tracking-tight text-ink">Which option fits your business?</h2>
+        <div class="mt-6 grid gap-6 md:grid-cols-3">
+          <div>
+            <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-ink">Stay on $0 if</h3>
+            <p class="mt-2 text-sm text-muted">You ran a simple single-member LLC with no employees or creditors and just need the official forms, filing portals, fees, and printable checklist.</p>
+          </div>
+          <div>
+            <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-crimson">Pick $49 or $99 if</h3>
+            <p class="mt-2 text-sm text-muted">You are filing yourself across one or more jurisdictions and want a structured sequence covering tax clearance gates, statutory notices, and federal closeout.</p>
+          </div>
+          <div>
+            <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-slatebrand">Pick $1,000 if</h3>
+            <p class="mt-2 text-sm text-muted">You would rather hand off form preparation, tax clearance chasing, and agency follow-ups so you only review and sign.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>

@@ -29,24 +29,24 @@ export default function StateComparisonTable({ states }: Props) {
   return (
     <div>
       {/* State Picker */}
-      <div className="mb-6">
-        <p className="mb-2 text-sm font-medium text-slate-700">Select up to 5 states to compare:</p>
+      <div className="mb-8 border-2 border-ink bg-sheet p-6">
+        <p className="mb-3 font-mono text-xs font-bold uppercase tracking-wider text-muted">Select up to 5 states to compare:</p>
         <input
           type="text"
           placeholder="Search states..."
           value={search}
           onChange={e => setSearch(e.target.value)}
-          className="mb-3 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
+          className="mb-4 h-12 w-full border-2 border-ink bg-paper px-4 text-sm font-medium text-ink"
         />
         <div className="flex flex-wrap gap-2">
           {filteredStates.slice(0, 20).map(s => (
             <button
               key={s.code}
               onClick={() => toggleState(s.code)}
-              className={`rounded-lg px-3 py-1 text-xs font-medium transition ${
+              className={`min-h-[40px] border-2 border-ink px-3 py-1.5 font-mono text-xs font-bold transition ${
                 selected.includes(s.code)
-                  ? 'bg-red-600 text-white'
-                  : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                  ? 'bg-crimson text-white'
+                  : 'bg-paper text-ink hover:bg-ink hover:text-white'
               }`}
             >
               {s.code} - {s.name}
@@ -57,91 +57,91 @@ export default function StateComparisonTable({ states }: Props) {
 
       {/* Comparison Table */}
       {comparedStates.length > 0 && (
-        <div className="overflow-x-auto rounded-xl border border-slate-200">
+        <div className="overflow-x-auto border-2 border-ink bg-sheet shadow-arch">
           <table className="w-full text-sm">
             <thead>
-              <tr className="border-b border-slate-200 bg-slate-50">
-                <th className="px-4 py-3 text-left font-medium text-slate-600">Feature</th>
+              <tr className="border-b-2 border-ink bg-paper">
+                <th className="px-4 py-3.5 text-left font-mono text-xs font-bold uppercase tracking-wider text-muted">Feature</th>
                 {comparedStates.map(s => (
-                  <th key={s.code} className="px-4 py-3 text-center font-bold text-slate-900">
-                    <a href={`/states/${s.slug}/`} className="text-red-600 hover:underline">{s.name}</a>
+                  <th key={s.code} className="px-4 py-3.5 text-center font-bold text-ink">
+                    <a href={`/states/${s.slug}/`} className="text-crimson underline hover:text-ink">{s.name}</a>
                   </th>
                 ))}
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-100">
+            <tbody className="divide-y divide-rule">
               <tr>
-                <td className="px-4 py-3 font-medium text-slate-600">LLC Dissolution Fee</td>
+                <td className="px-4 py-3.5 font-bold text-ink">LLC Dissolution Fee</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center">
-                    {money(s.entities.llc.fee)}
-                    {s.entities.llc.basis && <small className="mt-1 block text-slate-600">{s.entities.llc.basis}</small>}
+                  <td key={s.code} className="px-4 py-3.5 text-center">
+                    <span className="font-mono font-bold text-ink">{money(s.entities.llc.fee)}</span>
+                    {s.entities.llc.basis && <small className="mt-1 block text-xs text-muted">{s.entities.llc.basis}</small>}
                   </td>
                 ))}
               </tr>
               <tr>
-                <td className="px-4 py-3 font-medium text-slate-600">Corp Dissolution Fee</td>
+                <td className="px-4 py-3.5 font-bold text-ink">Corp Dissolution Fee</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center">
-                    {money(s.entities.corporation.fee)}
-                    {s.entities.corporation.basis && <small className="mt-1 block text-slate-600">{s.entities.corporation.basis}</small>}
+                  <td key={s.code} className="px-4 py-3.5 text-center">
+                    <span className="font-mono font-bold text-ink">{money(s.entities.corporation.fee)}</span>
+                    {s.entities.corporation.basis && <small className="mt-1 block text-xs text-muted">{s.entities.corporation.basis}</small>}
                   </td>
                 ))}
               </tr>
               <tr>
-                <td className="px-4 py-3 font-medium text-slate-600">LLC online filing</td>
+                <td className="px-4 py-3.5 font-bold text-ink">LLC online filing</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center">
+                  <td key={s.code} className="px-4 py-3.5 text-center">
                     {s.entities?.llc?.onlineFiling ? (
-                      <span className="text-green-600">Yes</span>
+                      <span className="font-bold text-slatebrand">Yes</span>
                     ) : (
-                      <span className="text-slate-600">Check instructions</span>
+                      <span className="text-muted">Check instructions</span>
                     )}
                   </td>
                 ))}
               </tr>
               <tr>
-                <td className="px-4 py-3 font-medium text-slate-600">Tax Clearance Required</td>
+                <td className="px-4 py-3.5 font-bold text-ink">Tax Clearance Required</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center">
+                  <td key={s.code} className="px-4 py-3.5 text-center text-ink">
                     {s.clearanceLabel}
                   </td>
                 ))}
               </tr>
               <tr>
-                <td className="px-4 py-3 font-medium text-slate-600">Processing Time</td>
+                <td className="px-4 py-3.5 font-bold text-ink">Processing Time</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center">{s.timeline?.standardProcessingDays ?? '—'}</td>
+                  <td key={s.code} className="px-4 py-3.5 text-center text-ink">{s.timeline?.standardProcessingDays ?? '—'}</td>
                 ))}
               </tr>
               <tr>
-                <td className="px-4 py-3 font-medium text-slate-600">Expedited Available</td>
+                <td className="px-4 py-3.5 font-bold text-ink">Expedited Available</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center">
+                  <td key={s.code} className="px-4 py-3.5 text-center">
                     {s.timeline?.expeditedAvailable == null ? 'Not verified' : s.timeline.expeditedAvailable ? (
-                      <span className="text-green-600">Yes</span>
+                      <span className="font-bold text-slatebrand">Yes</span>
                     ) : (
-                      <span className="text-slate-400">No</span>
+                      <span className="text-muted">No</span>
                     )}
                   </td>
                 ))}
               </tr>
               <tr>
-                <td className="px-4 py-3 font-medium text-slate-600">Publication Required</td>
+                <td className="px-4 py-3.5 font-bold text-ink">Publication Required</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center">
+                  <td key={s.code} className="px-4 py-3.5 text-center">
                     {s.requirements?.publicationRequired == null ? 'Not verified' : s.requirements.publicationRequired ? (
-                      <span className="text-amber-600">Yes</span>
+                      <span className="font-bold text-crimson">Yes</span>
                     ) : (
-                      <span className="text-green-600">No</span>
+                      <span className="font-bold text-slatebrand">No</span>
                     )}
                   </td>
                 ))}
               </tr>
               <tr>
-                <td className="px-4 py-3 font-medium text-slate-600">LLC Form</td>
+                <td className="px-4 py-3.5 font-bold text-ink">LLC Form</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center text-xs">{s.entities?.llc?.formName ?? '—'}</td>
+                  <td key={s.code} className="px-4 py-3.5 text-center text-xs text-ink">{s.entities?.llc?.formName ?? '—'}</td>
                 ))}
               </tr>
             </tbody>
@@ -150,7 +150,7 @@ export default function StateComparisonTable({ states }: Props) {
       )}
 
       {comparedStates.length === 0 && (
-        <div className="rounded-xl border border-dashed border-slate-300 bg-slate-50 p-8 text-center text-sm text-slate-500">
+        <div className="border-2 border-dashed border-ink bg-sheet p-10 text-center text-sm text-muted">
           Select states above to compare dissolution requirements side by side.
         </div>
       )}

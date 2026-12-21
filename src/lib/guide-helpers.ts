@@ -1,4 +1,5 @@
 import { money } from './data/money';
+import { inPlace } from './place-grammar';
 
 /**
  * Helper functions that derive sales-page display data from state JSON.
@@ -26,7 +27,7 @@ export interface RelatedState {
 // Region mapping for related-state suggestions
 const REGIONS: Record<string, string[]> = {
   west: ['CA', 'OR', 'WA', 'NV', 'AZ', 'UT', 'CO', 'NM', 'HI', 'AK'],
-  south: ['TX', 'FL', 'GA', 'NC', 'SC', 'VA', 'TN', 'AL', 'MS', 'LA', 'AR', 'KY', 'WV', 'OK', 'MD', 'DE'],
+  south: ['TX', 'FL', 'GA', 'NC', 'SC', 'VA', 'TN', 'AL', 'MS', 'LA', 'AR', 'KY', 'WV', 'OK', 'MD', 'DE', 'DC'],
   midwest: ['OH', 'MI', 'IN', 'IL', 'WI', 'MN', 'IA', 'MO', 'ND', 'SD', 'NE', 'KS'],
   northeast: ['NY', 'NJ', 'PA', 'CT', 'MA', 'RI', 'VT', 'NH', 'ME'],
   mountain: ['MT', 'ID', 'WY'],
@@ -34,7 +35,7 @@ const REGIONS: Record<string, string[]> = {
 
 const STATE_NAMES: Record<string, string> = {
   AL: 'Alabama', AK: 'Alaska', AZ: 'Arizona', AR: 'Arkansas', CA: 'California',
-  CO: 'Colorado', CT: 'Connecticut', DE: 'Delaware', FL: 'Florida', GA: 'Georgia',
+  CO: 'Colorado', CT: 'Connecticut', DC: 'District of Columbia', DE: 'Delaware', FL: 'Florida', GA: 'Georgia',
   HI: 'Hawaii', ID: 'Idaho', IL: 'Illinois', IN: 'Indiana', IA: 'Iowa',
   KS: 'Kansas', KY: 'Kentucky', LA: 'Louisiana', ME: 'Maine', MD: 'Maryland',
   MA: 'Massachusetts', MI: 'Michigan', MN: 'Minnesota', MS: 'Mississippi', MO: 'Missouri',
@@ -213,7 +214,7 @@ export function buildCostCategories(s: any, locale: 'en' | 'es' = 'en') {
     {
       name: isEs ? 'Tarifas de presentación' : 'Filing fees',
       items: [filing('llc', 'LLC'), filing('corporation', isEs ? 'Corporación' : 'Corporation')],
-      color: '#E91E8C',
+      color: '#B8292F',
     },
     {
       name: isEs ? 'Obligaciones fiscales' : 'Tax obligations',
@@ -222,18 +223,18 @@ export function buildCostCategories(s: any, locale: 'en' | 'es' = 'en') {
         `${isEs ? 'Declaración final' : 'Final return'} · ${s.finalReturnLabel}`,
         ...(taxNote ? [taxNote] : []),
       ],
-      color: '#FF6B35',
+      color: '#2E5378',
     },
   ];
   if (speed.length) result.push({
     name: isEs ? 'Tramitación acelerada opcional' : 'Optional expedited service',
-    items: speed, color: '#7B2D8E',
+    items: speed, color: '#151515',
   });
   if (s.stateTraps?.length) result.push({
     name: isEs ? 'Antes de presentar' : 'Before you file',
     items: s.stateTraps.map((t: { description: string; deadline: string | null }) =>
       [t.description, t.deadline].filter(Boolean).join(' ')),
-    color: '#2D8E3B',
+    color: '#525252',
   });
   return result;
 }
@@ -244,11 +245,12 @@ export function buildCostCategories(s: any, locale: 'en' | 'es' = 'en') {
 export function buildGuideContents(s: any, locale: 'en' | 'es' = 'en'): Array<{ text: string; hot: boolean }> {
   const items: Array<{ text: string; hot: boolean }> = [];
   const isEs = locale === 'es';
+  const where = inPlace(s.code, s.name, locale);
 
   items.push({
     text: isEs
-      ? `Disoluci\u00F3n de LLC Paso a Paso en ${s.name}: ${s.entities?.llc?.formName || 'Articles of Dissolution'}`
-      : `Step-by-Step LLC Dissolution in ${s.name}: ${s.entities?.llc?.formName || 'Articles of Dissolution'}`,
+      ? `Disoluci\u00F3n de LLC Paso a Paso ${where}: ${s.entities?.llc?.formName || 'Articles of Dissolution'}`
+      : `Step-by-Step LLC Dissolution ${where}: ${s.entities?.llc?.formName || 'Articles of Dissolution'}`,
     hot: true,
   });
   items.push({
@@ -263,20 +265,20 @@ export function buildGuideContents(s: any, locale: 'en' | 'es' = 'en'): Array<{ 
         ? `Liquidaci\u00F3n Fiscal de la ${s.tax.taxAgency}: Requisitos, Plazos y Errores Comunes`
         : `Tax Clearance from ${s.tax.taxAgency}: Requirements, Timeline & Common Pitfalls`)
       : (isEs
-        ? `Obligaciones Fiscales en ${s.name}: Lo Que Debes Presentar Antes y Despu\u00E9s de la Disoluci\u00F3n`
+        ? `Obligaciones Fiscales ${where}: Lo Que Debes Presentar Antes y Despu\u00E9s de la Disoluci\u00F3n`
         : `${s.name} Tax Obligations: What You Must File Before and After Dissolution`),
     hot: s.tax?.clearanceRequired || false,
   });
   items.push({
     text: isEs
-      ? `Tarifas y opciones de presentación en ${s.name}`
+      ? `Tarifas y opciones de presentación ${where}`
       : `${s.name} filing fees and filing options`,
     hot: false,
   });
   items.push({
     text: isEs
-      ? `Requisitos de Notificaci\u00F3n a Acreedores en ${s.name}: Plantillas y Plazos Legales`
-      : `Creditor Notification Requirements in ${s.name}: Templates & Legal Deadlines`,
+      ? `Requisitos de Notificaci\u00F3n a Acreedores ${where}: Aviso Legal y Plazos`
+      : `Creditor Notification Requirements ${where}: Statutory Notice & Legal Deadlines`,
     hot: true,
   });
   items.push({
@@ -293,20 +295,20 @@ export function buildGuideContents(s: any, locale: 'en' | 'es' = 'en'): Array<{ 
   });
   items.push({
     text: isEs
-      ? `Cumplimiento Post-Disoluci\u00F3n: Agente Registrado, Cuentas Bancarias y Cierre de EIN del IRS`
-      : `Post-Dissolution Compliance: Registered Agent, Bank Accounts & IRS EIN Closure`,
+      ? `Pasos Post-Disoluci\u00F3n: Agente Registrado, Cuentas Bancarias y Cierre de Cuenta Comercial del IRS`
+      : `Post-Dissolution Steps: Registered Agent, Bank Accounts & Closing Your IRS Business Account`,
     hot: false,
   });
   items.push({
     text: isEs
-      ? `Errores Comunes en ${s.name} que Generan Auditor\u00EDas, Multas y Responsabilidad Personal`
+      ? `Errores Comunes ${where} que Generan Auditor\u00EDas, Multas y Responsabilidad Personal`
       : `${s.name} Common Mistakes That Trigger Audits, Penalties & Personal Liability`,
     hot: false,
   });
   items.push({
     text: isEs
-      ? `Cronograma Completo: Desde el Voto para Disolver Hasta el Certificado de Disoluci\u00F3n en ${s.name}`
-      : `Complete Timeline: From Vote to Dissolve Through Certificate of Dissolution in ${s.name}`,
+      ? `Cronograma Completo: Desde el Voto para Disolver Hasta el Certificado de Disoluci\u00F3n ${where}`
+      : `Complete Timeline: From Vote to Dissolve Through Certificate of Dissolution ${where}`,
     hot: false,
   });
 

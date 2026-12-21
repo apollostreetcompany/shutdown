@@ -7,7 +7,7 @@ import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
   description="Política de privacidad de Shutdown Assistant. Cómo recopilamos, usamos y protegemos tu información."
 >
   <section class="px-4 py-16">
-    <div class="mx-auto max-w-3xl prose prose-slate">
+    <div class="mx-auto max-w-3xl border-2 border-ink bg-sheet p-8 shadow-arch space-y-4 text-sm leading-relaxed text-ink [&_h1]:text-3xl [&_h1]:font-bold [&_h2]:pt-4 [&_h2]:text-lg [&_h2]:font-bold [&_ul]:list-disc [&_ul]:pl-5">
       <h1>Política de Privacidad</h1>
       <p class="text-sm text-slate-500">Última actualización: Septiembre 2026</p>
 
@@ -41,12 +41,12 @@ import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
       <p>OpenPanel también cuenta visitas de página en las mismas rutas públicas de producción. Respeta esta preferencia de PostHog, Do Not Track y Global Privacy Control; no recibe consultas, fragmentos, referentes ni títulos de página. No registra clics ni grabaciones de sesión.</p>
       <p>Datafast es independiente: su cargador existente mide visitas de página y objetivos de conversión, incluidas interacciones con enlaces y desplazamiento y su contexto de página o enlace. Cloudflare también registra solicitudes en su red, incluidos bots y navegadores sin JavaScript. La preferencia de PostHog siguiente no desactiva Datafast ni los registros de Cloudflare. Estas mediciones son estimaciones, no personas verificadas.</p>
 
-      <div id="posthog-choice" class="not-prose my-8 scroll-mt-24 rounded-xl border border-slate-300 bg-white p-6 text-slate-900">
+      <div id="posthog-choice" class="not-prose my-8 scroll-mt-24 border-2 border-ink bg-sheet p-6 text-ink shadow-arch">
         <h2 class="mb-3 text-xl font-bold">Tu preferencia de PostHog</h2>
-        <p class="mb-4 text-sm leading-6">Desactiva las visitas de PostHog y OpenPanel en este navegador. Guardamos solo esta preferencia en el almacenamiento local de este host; se aplica a las páginas en inglés y español del mismo host. No se aplica a otros navegadores, dispositivos o hosts. Borrar el almacenamiento del sitio elimina la elección guardada. Si el almacenamiento no está disponible o es de solo lectura, PostHog permanece desactivado.</p>
-        <button type="button" data-posthog-opt-out disabled class="rounded-lg bg-red-600 px-4 py-3 font-bold text-white hover:bg-red-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-600 disabled:cursor-default disabled:bg-slate-600">Desactivar PostHog y OpenPanel en este navegador</button>
-        <p data-posthog-status role="status" aria-live="polite" class="mt-4 text-sm leading-6">PostHog no se ha iniciado. Se necesita JavaScript para guardar tu elección.</p>
-        <noscript><p class="mt-4 text-sm">PostHog no se carga mientras JavaScript esté desactivado.</p></noscript>
+        <p class="mb-4 text-sm leading-6 text-muted">Desactiva las visitas de PostHog y OpenPanel en este navegador. Guardamos solo esta preferencia en el almacenamiento local de este host; se aplica a las páginas en inglés y español del mismo host. No se aplica a otros navegadores, dispositivos o hosts. Borrar el almacenamiento del sitio elimina la elección guardada. Si el almacenamiento no está disponible o es de solo lectura, PostHog permanece desactivado.</p>
+        <button type="button" data-posthog-opt-out disabled class="border-2 border-ink bg-crimson px-5 py-3 font-bold text-white hover:bg-crimsonhover disabled:cursor-default disabled:bg-muted">Desactivar PostHog y OpenPanel en este navegador</button>
+        <p data-posthog-status role="status" aria-live="polite" class="mt-4 text-sm leading-6 text-muted">PostHog no se ha iniciado. Se necesita JavaScript para guardar tu elección.</p>
+        <noscript><p class="mt-4 text-sm text-muted">PostHog no se carga mientras JavaScript esté desactivado.</p></noscript>
       </div>
 
       <h2>Compartir Información</h2>

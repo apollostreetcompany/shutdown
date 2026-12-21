@@ -14,29 +14,29 @@ interface Props {
 const { code, name, slug, agency, llcFee, corpFee, taxClearance, processingTime } = Astro.props;
 ---
 
-<a href={`/states/${slug}/`} class="group block rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-red-300 hover:shadow-md">
-  <div class="mb-3 flex items-center justify-between">
-    <span class="text-2xl font-bold text-slate-900 group-hover:text-red-600">{code}</span>
+<a href={`/states/${slug}/`} class="group block border-2 border-ink bg-sheet p-5 transition hover:shadow-arch-sm">
+  <div class="mb-3 flex items-center justify-between gap-2">
+    <span class="font-mono text-xl font-bold text-ink group-hover:text-crimson">{code}</span>
     {taxClearance && (
-      <span class="rounded-full bg-amber-100 px-2 py-0.5 text-xs font-medium text-amber-700">Tax Clearance Req.</span>
+      <span class="border border-crimson bg-tintwarn px-2 py-0.5 font-mono text-[10px] font-bold uppercase text-crimson">Tax Clearance</span>
     )}
   </div>
-  <h3 class="mb-1 text-lg font-semibold text-slate-800">{name}</h3>
-  <p class="mb-4 text-xs text-slate-500">{agency}</p>
+  <h3 class="mb-1 text-lg font-bold text-ink">{name}</h3>
+  <p class="mb-4 text-xs text-muted">{agency}</p>
 
-  <div class="mb-4 grid grid-cols-2 gap-3">
-    <div class="rounded-lg bg-slate-50 p-2 text-center">
-      <div class="text-xs text-slate-500">LLC</div>
-      <div class="text-sm font-bold text-slate-900">{money(llcFee)}</div>
+  <div class="mb-4 grid grid-cols-2 gap-2.5 border-y border-rule py-3">
+    <div>
+      <div class="font-mono text-[11px] uppercase text-muted">LLC</div>
+      <div class="font-mono text-sm font-bold text-ink">{money(llcFee)}</div>
     </div>
-    <div class="rounded-lg bg-slate-50 p-2 text-center">
-      <div class="text-xs text-slate-500">Corp</div>
-      <div class="text-sm font-bold text-slate-900">{money(corpFee)}</div>
+    <div>
+      <div class="font-mono text-[11px] uppercase text-muted">Corp</div>
+      <div class="font-mono text-sm font-bold text-ink">{money(corpFee)}</div>
     </div>
   </div>
 
-  <div class="flex items-center justify-between text-xs text-slate-500">
-    <span>{processingTime}</span>
-    <span class="font-medium text-red-600 group-hover:underline">View Guide &rarr;</span>
+  <div class="flex items-center justify-between text-xs text-muted">
+    <span class="truncate pr-2">{processingTime}</span>
+    <span class="shrink-0 font-bold text-crimson group-hover:underline">Manual &rarr;</span>
   </div>
 </a>

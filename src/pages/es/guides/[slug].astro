@@ -1,9 +1,11 @@
 ---
+import '../../../styles/brand.css';
 import { stateView, stateData, guideView } from '../../../lib/data/state-view';
 import DataFastAnalytics from '../../../components/DataFastAnalytics.astro';
 import PostHogAnalytics from '../../../components/PostHogAnalytics.astro';
 import OpenPanelAnalytics from '../../../components/OpenPanelAnalytics.astro';
 import { ES } from '../../../lib/guide-translations';
+import { inPlace } from '../../../lib/place-grammar';
 import { StateGuidePage } from '../../../components/StateGuidePage';
 
 export function getStaticPaths() {
@@ -18,8 +20,9 @@ const s = stateView(code, 'es');
 const siteUrl = 'https://shutdownassistant.com';
 const canonicalUrl = `${siteUrl}/es/guides/${s.slug}/`;
 const alternateEnUrl = `${siteUrl}/guides/${s.slug}/`;
-const seoTitle = ES.seoTitleTemplate.replace('{state}', s.name);
-const seoDesc = ES.seoDescriptionTemplate.replace(/\{state\}/g, s.name).replace(/\{agency\}/g, s.agency);
+const inState = inPlace(s.code, s.name, 'es');
+const seoTitle = ES.seoTitleTemplate.replace('{inState}', inState).replace('{state}', s.name);
+const seoDesc = ES.seoDescriptionTemplate.replace(/\{inState\}/g, inState).replace(/\{state\}/g, s.name).replace(/\{agency\}/g, s.agency);
 
 const priceValidUntil = new Date(Date.now() + 90 * 86400000).toISOString().slice(0, 10);
 const jsonLd = {
@@ -27,7 +30,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Product",
-      "name": `Guía de Disolución de Negocios en ${s.name}`,
+      "name": `Guía de Disolución de Negocios ${inState}`,
       "description": seoDesc,
       "offers": {
         "@type": "Offer",
@@ -51,7 +54,7 @@ const jsonLd = {
 ---
 
 <!doctype html>
-<html lang="es" class="scroll-smooth">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />

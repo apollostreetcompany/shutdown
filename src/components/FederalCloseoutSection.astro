@@ -1,0 +1,155 @@
+---
+import federal from '../../data/federal-closeout.json';
+import type { Locale } from '../lib/data/state-view';
+
+interface Props {
+  locale: Locale;
+}
+
+const es = Astro.props.locale === 'es';
+const closingUrl = 'https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business';
+const form966Url = federal.form966.formUrl;
+const einUrl = federal.einLetter.instructionsUrl;
+const deadlineDays = federal.form966.deadlineDays;
+const finalReturns = [
+  {
+    entity: es ? 'Propietario único / LLC unipersonal' : 'Sole proprietor / disregarded LLC',
+    form: es ? 'Anexo C' : federal.finalReturns.soleProprietor.form,
+  },
+  {
+    entity: es ? 'Sociedad colectiva / LLC multi-miembro' : 'Partnership / multi-member LLC',
+    form: es ? 'Formulario 1065' : federal.finalReturns.partnership.form,
+  },
+  {
+    entity: es ? 'Corporación C' : 'C Corporation',
+    form: es ? 'Formulario 1120' : federal.finalReturns.cCorporation.form,
+  },
+  {
+    entity: es ? 'Corporación S' : 'S Corporation',
+    form: es ? 'Formulario 1120-S' : federal.finalReturns.sCorporation.form,
+  },
+];
+const employerForms = federal.employerForms.forms.join(', ');
+const contractorForm = federal.contractorForms.form;
+---
+
+<section id="federal" class="mb-14 scroll-mt-24">
+  <div class="mb-4 flex flex-wrap items-baseline justify-between gap-2">
+    <h2 class="text-2xl font-bold tracking-tight text-ink">
+      {es ? 'Cierre federal ante el IRS' : 'Federal IRS Closeout'}
+    </h2>
+    <span class="font-mono text-xs text-muted">
+      {es ? 'Verificado al' : 'Verified'} {federal.provenance.oldestFactDate}
+    </span>
+  </div>
+  <p class="mb-6 text-sm leading-relaxed text-muted">
+    {es
+      ? 'Disolver tu entidad con el estado no cierra tu cuenta ante el IRS. Completa estos pasos federales por separado.'
+      : 'Dissolving your entity with the state does not close your IRS business account. Complete these federal steps separately.'}
+  </p>
+
+  <div class="arch-box divide-y-2 divide-ink">
+    <!-- Form 966 30-day rule -->
+    <div class="bg-tintwarn p-6">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h3 class="text-base font-bold text-ink">
+          {es
+            ? `Corporaciones: presenta el Formulario 966 dentro de los ${deadlineDays} días`
+            : `Corporations: file Form 966 within ${deadlineDays} days`}
+        </h3>
+        <span class="border border-crimson bg-sheet px-2 py-0.5 font-mono text-xs font-bold text-crimson">
+          {deadlineDays} {es ? 'días' : 'days'}
+        </span>
+      </div>
+      <p class="mt-2 text-sm leading-relaxed text-ink">
+        {es
+          ? `Aplica a corporaciones que adoptan una resolución o plan de disolución o liquidación de acciones. Adjunta una copia certificada de la resolución (exentas: organizaciones exentas de impuestos y subsidiarias S calificadas).`
+          : `${federal.form966.appliesTo} ${federal.form966.attachment} Exceptions: ${federal.form966.exceptions.join('; ')}.`}
+      </p>
+      <a
+        href={form966Url}
+        target="_blank"
+        rel="noopener"
+        class="mt-3 inline-flex min-h-[44px] items-center font-semibold text-crimson underline underline-offset-4 hover:text-ink"
+      >
+        {es ? 'Abrir Formulario 966 oficial (IRS PDF) ↗' : 'Open official Form 966 (IRS PDF) ↗'}
+      </a>
+    </div>
+
+    <!-- Final Income Returns -->
+    <div class="p-6">
+      <h3 class="mb-3 text-base font-bold text-ink">
+        {es ? 'Declaración final de impuestos federales' : 'Final federal income tax return'}
+      </h3>
+      <p class="mb-4 text-sm text-muted">
+        {es
+          ? 'Marca la casilla de declaración final según la clasificación fiscal federal de tu entidad.'
+          : federal.llc}
+      </p>
+      <div class="grid gap-3 sm:grid-cols-2">
+        {finalReturns.map((row) => (
+          <div class="border border-rule bg-paper p-3.5">
+            <div class="text-xs text-muted">{row.entity}</div>
+            <div class="mt-1 font-mono text-sm font-bold text-ink">{row.form}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <!-- Payroll & Contractors -->
+    <div class="grid gap-6 p-6 md:grid-cols-2">
+      <div>
+        <h3 class="text-base font-bold text-ink">
+          {es ? 'Nómina y empleados' : 'Payroll & employees'}
+        </h3>
+        <p class="mt-1.5 font-mono text-xs font-bold text-slatebrand">{employerForms}</p>
+        <p class="mt-2 text-sm leading-relaxed text-muted">
+          {es
+            ? 'Realiza los depósitos finales de nómina, marca las declaraciones finales de empleo y entrega los comprobantes salariales.'
+            : federal.employerForms.instruction}
+        </p>
+      </div>
+      <div>
+        <h3 class="text-base font-bold text-ink">
+          {es ? 'Contratistas independientes' : 'Independent contractors'}
+        </h3>
+        <p class="mt-1.5 font-mono text-xs font-bold text-slatebrand">{contractorForm}</p>
+        <p class="mt-2 text-sm leading-relaxed text-muted">
+          {es
+            ? 'Reporta los pagos elegibles realizados a contratistas independientes durante el último año fiscal.'
+            : federal.contractorForms.instruction}
+        </p>
+      </div>
+    </div>
+
+    <!-- EIN Deactivation Letter -->
+    <div class="p-6">
+      <h3 class="text-base font-bold text-ink">
+        {es ? 'Carta de cierre de cuenta comercial (EIN)' : 'IRS business account & EIN deactivation letter'}
+      </h3>
+      <p class="mt-2 text-sm leading-relaxed text-muted">
+        {es
+          ? 'El IRS no cancela permanentemente el EIN, pero desactiva tu cuenta comercial cuando envías una carta con tu nombre legal, EIN, dirección comercial, motivo de cierre y copia de la carta de asignación (si la tienes), tras presentar todas las declaraciones y pagar los impuestos pendientes.'
+          : `${federal.einLetter.action} Include: ${federal.einLetter.contents.join(', ')}. ${federal.einLetter.prerequisites}`}
+      </p>
+      <div class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+        <a
+          href={einUrl}
+          target="_blank"
+          rel="noopener"
+          class="inline-flex min-h-[44px] items-center font-semibold text-slatebrand underline underline-offset-4 hover:text-crimson"
+        >
+          {es ? 'Instrucciones vigentes del IRS para cerrar la cuenta comercial (EIN) ↗' : 'Current IRS business account / EIN deactivation instructions ↗'}
+        </a>
+        <a
+          href={closingUrl}
+          target="_blank"
+          rel="noopener"
+          class="inline-flex min-h-[44px] items-center font-semibold text-slatebrand underline underline-offset-4 hover:text-crimson"
+        >
+          {es ? 'Guía oficial del IRS: Closing a business ↗' : 'Official IRS Closing a Business guide ↗'}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

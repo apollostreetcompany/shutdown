@@ -6,48 +6,66 @@ import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
   title="Servicio de Agente de Cierre"
   description="Nos encargamos del cierre completo de tu negocio por $1,000. Cada formulario, cada presentación, cada plazo. Tú firmas, nosotros ejecutamos."
 >
-  <!-- Hero -->
-  <section class="bg-gradient-to-br from-slate-900 via-slate-800 to-red-900 px-4 py-20 text-white">
-    <div class="mx-auto max-w-4xl text-center">
-      <div class="mb-4 inline-block rounded-full bg-red-600/20 px-4 py-1 text-sm font-medium text-red-300">
-        Disolución de Servicio Completo
+  <!-- Architectural Hero -->
+  <section class="border-b-2 border-ink bg-paper px-4 py-16 sm:px-6 lg:py-20">
+    <div class="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[1.25fr_1fr] lg:items-center">
+      <div>
+        <div class="mb-4 inline-block border-2 border-ink bg-sheet px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-crimson">
+          Disolución de Servicio Completo
+        </div>
+        <h1 class="text-4xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
+          Preparamos y presentamos tu cierre. Tú revisas y firmas.
+        </h1>
+        <p class="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
+          Presentar los documentos de disolución es solo el primer paso. La liquidación fiscal, las notificaciones a acreedores, el cierre de tu cuenta comercial ante el IRS y la cancelación de licencias locales son donde los negocios se atoran. Nuestro equipo coordina todo por una tarifa fija.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center gap-6 border-y-2 border-ink bg-sheet px-6 py-5">
+          <div>
+            <div class="font-mono text-4xl font-bold text-ink">$1,000</div>
+            <div class="text-xs font-medium text-muted">Tarifa fija · estado de origen</div>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://buy.stripe.com/9B6cN53LT1PfbRZc4Qco009" class="arch-btn-primary">
+              Iniciar Tu Cierre — $1,000
+            </a>
+            <a href="#proceso" class="arch-btn-secondary">Cómo funciona</a>
+          </div>
+        </div>
       </div>
-      <h1 class="mb-6 text-4xl font-bold leading-tight md:text-5xl">
-        Cerramos Tu Negocio.<br />
-        <span class="text-red-400">Tú Solo Firmas.</span>
-      </h1>
-      <p class="mx-auto mb-6 max-w-2xl text-lg text-slate-300">
-        Presentar los documentos de disolución es la parte fácil. Liquidación fiscal, notificaciones a acreedores, cierre de EIN, cancelación de licencias, declaraciones finales -- ahí es donde los negocios se atoran. Nosotros nos encargamos de todo.
-      </p>
-      <div class="mb-8 text-5xl font-bold">$1,000<span class="text-lg font-normal text-slate-400"> tarifa fija</span></div>
-      <a href="#comenzar" class="inline-block rounded-lg bg-red-600 px-8 py-4 text-lg font-bold text-white shadow-lg hover:bg-red-700">
-        Comenzar Ahora
-      </a>
+      <div class="flex justify-center">
+        <img
+          class="audubon-art w-full max-w-md"
+          src="/images/birds/04-drive.webp"
+          alt=""
+          width="960"
+          height="640"
+        />
+      </div>
     </div>
   </section>
 
   <!-- What's Included -->
-  <section class="px-4 py-16">
-    <div class="mx-auto max-w-4xl">
-      <h2 class="mb-12 text-center text-3xl font-bold text-slate-900">Todo lo que está incluido</h2>
-      <div class="grid gap-6 md:grid-cols-2">
+  <section class="px-4 py-16 sm:px-6 lg:py-20">
+    <div class="mx-auto max-w-5xl">
+      <h2 class="mb-10 text-3xl font-bold tracking-tight text-ink">Todo lo incluido por $1,000</h2>
+      <div class="grid gap-5 md:grid-cols-2">
         {[
-          { title: 'Presentación de la disolución estatal', desc: 'Preparamos y presentamos tus Artículos de Disolución o Certificado de Cancelación ante tu estado.' },
-          { title: 'Coordinación de liquidación fiscal', desc: 'Trabajamos con la agencia fiscal de tu estado para obtener las cartas de autorización requeridas antes de presentar.' },
-          { title: 'Orientación para la declaración final', desc: 'Te guiamos paso a paso para presentar las declaraciones fiscales federales y estatales finales con la casilla "declaración final" marcada.' },
-          { title: 'Notificación a acreedores', desc: 'Redactamos y enviamos las notificaciones requeridas a los acreedores según los requisitos legales de tu estado.' },
-          { title: 'Notificación a empleados', desc: 'Verificación de cumplimiento de la Ley WARN y plantillas de notificación a empleados adaptadas a tu situación.' },
-          { title: 'Cierre de EIN ante el IRS', desc: 'Enviamos la carta al IRS para cerrar tu Número de Identificación del Empleador.' },
-          { title: 'Cierre de cuentas fiscales estatales', desc: 'Cerramos tus cuentas fiscales estatales (ingresos, ventas, retenciones) para que no se esperen más presentaciones.' },
-          { title: 'Cancelación de licencias comerciales', desc: 'Identificamos y cancelamos todas las licencias y permisos comerciales estatales y locales.' },
-          { title: 'Terminación del agente registrado', desc: 'Coordinamos la terminación del servicio de agente registrado una vez completada la disolución.' },
-          { title: 'Certificado de disolución', desc: 'Obtenemos tu certificado de disolución oficial del estado como prueba del cierre completado.' },
-          { title: 'Monitoreo post-cierre', desc: '90 días de monitoreo de correspondencia estatal o problemas de cumplimiento después de la disolución.' },
-          { title: 'Lista de verificación de activos digitales', desc: 'Transferencias de dominio, cancelación de hosting, reenvío de correo y cierre de suscripciones SaaS.' },
+          { title: 'Presentación de disolución estatal', desc: 'Preparamos y presentamos tus Artículos de Disolución o Certificado de Cancelación ante la agencia estatal.' },
+          { title: 'Coordinación de liquidación fiscal', desc: 'Coordinamos con la agencia fiscal de tu estado para solicitar y dar seguimiento a cualquier carta o consentimiento requerido.' },
+          { title: 'Lista para declaración final', desc: 'Lista estructurada para tu contador cubriendo declaraciones finales federales y estatales y el plazo del Formulario 966.' },
+          { title: 'Notificación a acreedores', desc: 'Redactamos y enviamos las notificaciones a acreedores conforme a los requisitos legales de tu estado.' },
+          { title: 'Apoyo en notificaciones a empleados', desc: 'Revisión de aplicabilidad de la Ley WARN y orientación sobre avisos legales a empleados según tu fecha de cierre.' },
+          { title: 'Carta de cierre de cuenta comercial ante el IRS', desc: 'Preparamos y enviamos la carta al IRS para solicitar la desactivación de tu cuenta comercial (el EIN permanece asignado permanentemente a la entidad).' },
+          { title: 'Cierre de cuentas fiscales estatales', desc: 'Cerramos tus cuentas estatales de ingresos, ventas, retenciones y desempleo para evitar futuros avisos.' },
+          { title: 'Cancelación de licencias comerciales', desc: 'Identificamos y cancelamos licencias y permisos comerciales vigentes ante el estado, ciudad o condado.' },
+          { title: 'Terminación del agente registrado', desc: 'Verificamos las reglas y plazos de tu estado para coordinar la baja del agente registrado cuando corresponda tras la disolución.' },
+          { title: 'Certificado oficial de disolución', desc: 'Damos seguimiento hasta obtener la constancia oficial de disolución para tus archivos bancarios y fiscales.' },
+          { title: '90 días de monitoreo post-cierre', desc: 'Durante 90 días después de presentar, vigilamos correspondencia estatal o avisos de rechazo para resolverlos.' },
+          { title: 'Lista de cierre digital y proveedores', desc: 'Lista ordenada para transferir dominios, cancelar alojamiento, correo y suscripciones de software.' },
         ].map(item => (
-          <div class="rounded-xl border border-slate-200 bg-white p-6">
-            <h3 class="mb-2 font-bold text-slate-900">{item.title}</h3>
-            <p class="text-sm text-slate-500">{item.desc}</p>
+          <div class="border-2 border-ink bg-sheet p-6">
+            <h3 class="font-bold text-ink">{item.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">{item.desc}</p>
           </div>
         ))}
       </div>
@@ -55,22 +73,22 @@ import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
   </section>
 
   <!-- Process -->
-  <section class="bg-white px-4 py-16">
-    <div class="mx-auto max-w-3xl">
-      <h2 class="mb-12 text-center text-3xl font-bold text-slate-900">Cómo Funciona</h2>
-      <div class="space-y-8">
+  <section id="proceso" class="border-y-2 border-ink bg-sheet px-4 py-16 sm:px-6 lg:py-20">
+    <div class="mx-auto max-w-4xl">
+      <h2 class="mb-10 text-3xl font-bold tracking-tight text-ink">Cómo funciona</h2>
+      <div class="space-y-5">
         {[
-          { step: '1', title: 'Registro', desc: 'Cuéntanos tu estado, tipo de entidad y situación actual. Identificamos exactamente lo que hay que hacer.' },
-          { step: '2', title: 'Auditoría', desc: 'Verificamos tu situación con el estado, identificamos presentaciones pendientes y creamos tu plan de cierre personalizado.' },
-          { step: '3', title: 'Ejecución', desc: 'Preparamos todos los formularios, obtenemos la liquidación fiscal, presentamos la disolución y enviamos las notificaciones requeridas.' },
-          { step: '4', title: 'Verificación', desc: 'Confirmamos la disolución con el estado, obtenemos tu certificado y cerramos todas las cuentas pendientes.' },
-          { step: '5', title: 'Monitoreo', desc: 'Durante 90 días después de la disolución, vigilamos cualquier correspondencia estatal y resolvemos los problemas que surjan.' },
+          { step: '01', title: 'Registro', desc: 'Indícanos tu estado, tipo de entidad y situación actual. Verificamos qué trámites siguen pendientes.' },
+          { step: '02', title: 'Auditoría estatal y fiscal', desc: 'Revisamos tu estatus con el estado, informes pendientes y requisitos de autorización fiscal para trazar tu plan.' },
+          { step: '03', title: 'Preparación y envío', desc: 'Preparamos cada formulario, tramitamos la autorización fiscal si aplica, presentamos la disolución y enviamos avisos.' },
+          { step: '04', title: 'Verificación y cierre de cuentas', desc: 'Confirmamos la disolución oficial, entregamos tu certificado y cerramos las cuentas estatales y locales.' },
+          { step: '05', title: 'Monitoreo de 90 días', desc: 'Vigilamos cualquier carta de las agencias durante 90 días después de la presentación.' },
         ].map(item => (
-          <div class="flex gap-4">
-            <div class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-red-600 text-sm font-bold text-white">{item.step}</div>
+          <div class="flex gap-5 border-2 border-ink bg-paper p-5">
+            <span class="step-stamp shrink-0">{item.step}</span>
             <div>
-              <h3 class="font-bold text-slate-900">{item.title}</h3>
-              <p class="text-sm text-slate-500">{item.desc}</p>
+              <h3 class="text-lg font-bold text-ink">{item.title}</h3>
+              <p class="mt-1 text-sm leading-relaxed text-muted">{item.desc}</p>
             </div>
           </div>
         ))}
@@ -79,36 +97,36 @@ import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
   </section>
 
   <!-- FAQ -->
-  <section class="px-4 py-16">
+  <section class="px-4 py-16 sm:px-6 lg:py-20">
     <div class="mx-auto max-w-3xl">
-      <h2 class="mb-8 text-center text-3xl font-bold text-slate-900">Preguntas Frecuentes del Servicio</h2>
-      <div class="space-y-4">
-        <div class="rounded-xl border border-slate-200 bg-white p-6">
-          <h3 class="mb-2 font-bold text-slate-900">¿Esto es asesoramiento legal?</h3>
-          <p class="text-sm text-slate-500">No. Somos un servicio de presentación y cumplimiento normativo. Preparamos y enviamos los formularios según los requisitos de tu estado. Para preguntas legales sobre responsabilidad, deudas o disputas, consulta a un abogado.</p>
+      <h2 class="mb-8 text-3xl font-bold tracking-tight text-ink">Preguntas frecuentes del servicio</h2>
+      <div class="divide-y-2 divide-ink border-y-2 border-ink bg-sheet">
+        <div class="p-6">
+          <h3 class="font-bold text-ink">¿Esto es asesoramiento legal o contable?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">No. Somos un servicio de preparación y ejecución de trámites de cierre. Preparamos y enviamos formularios según las reglas oficiales de cada estado. Para disputas legales, deudas controvertidas o declaraciones fiscales, trabaja con un abogado o contador.</p>
         </div>
-        <div class="rounded-xl border border-slate-200 bg-white p-6">
-          <h3 class="mb-2 font-bold text-slate-900">¿Qué pasa si mi negocio tiene deudas pendientes?</h3>
-          <p class="text-sm text-slate-500">Aún podemos ayudar con el proceso de presentación, pero necesitarás trabajar con los acreedores o un abogado para resolver las deudas. Nosotros nos encargamos de los requisitos de notificación a acreedores según la ley de tu estado.</p>
+        <div class="p-6">
+          <h3 class="font-bold text-ink">¿Qué pasa si mi negocio tiene deudas pendientes?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">Igual nos encargamos de las presentaciones estatales y avisos legales a acreedores, mientras tú acuerdas con tus acreedores o un abogado la liquidación de los saldos.</p>
         </div>
-        <div class="rounded-xl border border-slate-200 bg-white p-6">
-          <h3 class="mb-2 font-bold text-slate-900">¿Cuánto tiempo toma todo el proceso?</h3>
-          <p class="text-sm text-slate-500">Normalmente entre 30 y 90 días, dependiendo de tu estado. La liquidación fiscal suele ser el paso más largo. Comenzamos las presentaciones dentro de las 48 horas de recibir tu autorización firmada.</p>
+        <div class="p-6">
+          <h3 class="font-bold text-ink">¿Cuánto tiempo toma el proceso completo?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">La mayoría de los cierres toma entre 30 y 90 días, según el estado y si se exige certificado de liquidación fiscal. Comenzamos la preparación dentro de las 48 horas posteriores a recibir tu autorización firmada.</p>
         </div>
-        <div class="rounded-xl border border-slate-200 bg-white p-6">
-          <h3 class="mb-2 font-bold text-slate-900">¿Qué pasa si estoy registrado en varios estados?</h3>
-          <p class="text-sm text-slate-500">La tarifa de $1,000 cubre tu estado de origen. Cada estado adicional donde estés registrado como entidad foránea tiene un costo de $250 por la presentación de retiro.</p>
+        <div class="p-6">
+          <h3 class="font-bold text-ink">¿Qué pasa si estoy registrado en varios estados?</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">La tarifa fija de $1,000 cubre tu estado de origen. Cada estado adicional donde estés registrado como entidad foránea tiene un cargo de $250 por la presentación de retiro. Las tarifas gubernamentales se pagan por separado al costo.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section id="comenzar" class="bg-gradient-to-r from-red-600 to-red-700 px-4 py-16 text-white">
+  <!-- Bottom CTA -->
+  <section id="comenzar" class="border-t-2 border-ink bg-ink px-4 py-16 text-white sm:px-6">
     <div class="mx-auto max-w-2xl text-center">
-      <h2 class="mb-4 text-3xl font-bold">¿Listo para Cerrar?</h2>
-      <p class="mb-8 text-red-100">$1,000 tarifa fija. Sin costos ocultos. Cada presentación resuelta. Cada plazo cumplido.</p>
-      <a href="https://buy.stripe.com/9B6cN53LT1PfbRZc4Qco009" class="inline-block rounded-lg bg-white px-8 py-4 text-lg font-bold text-red-600 shadow-lg hover:bg-red-50">
+      <h2 class="text-3xl font-bold tracking-tight">¿Listo para cerrar sin pendientes?</h2>
+      <p class="mt-3 text-base text-rule">$1,000 tarifa fija para tu estado de origen. ¿Preguntas antes de empezar? Escribe a <a href="mailto:apollostreetcompany@gmail.com" class="underline hover:text-white">apollostreetcompany@gmail.com</a>.</p>
+      <a href="https://buy.stripe.com/9B6cN53LT1PfbRZc4Qco009" class="mt-8 inline-flex min-h-[54px] items-center justify-center border-2 border-white bg-crimson px-8 py-4 text-base font-bold text-white transition hover:bg-crimsonhover">
         Iniciar Tu Cierre — $1,000
       </a>
     </div>
