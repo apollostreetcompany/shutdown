@@ -169,6 +169,11 @@ function localizedFilings(row: WaveState, locale: Locale) {
   };
 }
 
+export function dedupeOfficialSources<T extends { url: string; agency: string }>(sources: T[]): T[] {
+  return sources.filter((source, index, all) =>
+    all.findIndex(item => item.url === source.url && item.agency === source.agency) === index);
+}
+
 export function stateView(code: string, locale: Locale = 'en') {
   const row = rows[code];
   if (!row) throw new Error('Unknown jurisdiction ' + code);
@@ -198,6 +203,9 @@ export function stateView(code: string, locale: Locale = 'en') {
     expedite: localized?.expedite ?? [],
     stateTraps: localized?.stateTraps ?? [],
     sources: v2?.sources.map(({ id, url, agency, title, retrievedAt }) => ({ id, url, agency, title, retrievedAt })) ?? [],
+    officialSources: dedupeOfficialSources(
+      v2?.sources.map(({ id, url, agency, title, retrievedAt }) => ({ id, url, agency, title, retrievedAt })) ?? []
+    ),
   };
 }
 export type StateView = ReturnType<typeof stateView>;
