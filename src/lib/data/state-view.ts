@@ -76,6 +76,7 @@ interface DirectoryEntry {
   };
 }
 interface Spanish {
+  name?: string;
   llc_steps: string[]; corp_steps: string[]; llc_notes: string | null; corp_notes: string | null;
   tax_notes: string | null; publicationDetails?: string | null; creditorNotification?: string | null;
   employeeNotification?: string | null; boardOrMemberApproval?: string | null; windingUpPeriod?: string | null;
@@ -138,6 +139,9 @@ function normalize(row: Input) {
 const rows = registry as Record<string, Input>;
 export const stateData = Object.fromEntries(Object.entries(rows).map(([code, row]) => [code, normalize(row)]));
 export const states = Object.values(stateData).sort((a, b) => a.name.localeCompare(b.name));
+export function jurisdictionName(state: Pick<typeof states[number], 'name' | 'es'>, locale: Locale) {
+  return locale === 'es' ? state.es.name ?? state.name : state.name;
+}
 export const formLinkCount = new Set(Object.values(rows).flatMap(row =>
   Object.values(row.entities).map(filingUrl).filter(Boolean))).size;
 
@@ -177,7 +181,7 @@ export function stateView(code: string, locale: Locale = 'en') {
   const yesNo = (value: boolean | null) => value == null ? (spanish ? 'Sin verificar' : 'Not verified')
     : value ? (spanish ? 'Sí' : 'Yes') : 'No';
   return {
-    ...state, locale,
+    ...state, locale, name: jurisdictionName(state, locale),
     clearanceLabel: gates && gates.llc !== gates.corporation
       ? `LLC ${yesNo(gates.llc)} · ${spanish ? 'Sociedades anónimas' : 'Corporation'} ${yesNo(gates.corporation)}`
       : yesNo(gates?.llc ?? state.tax.clearanceRequired),

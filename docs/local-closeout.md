@@ -10,7 +10,7 @@ Several cities can share a five-digit metro code (`cbsa`). Each location has its
 
 The current pair of Census releases yields 717 principal places in 387 metros. Public CI checks these totals even without access to the original files. Evidence verification compares every place and metro to the two source files. When adopting a newer Census release, review any geographic changes and update the source digests, totals and affected entries together.
 
-Give each action an issuing jurisdiction and agency, a topic, and corresponding English and Spanish eligibility and instructions. Keep official field names recognizable. The state registry supplies the links back to state guides. Washington, DC has local entries only.
+Give each action an issuing jurisdiction and agency, a topic, and corresponding English and Spanish eligibility and instructions. Keep official field names recognizable. Every place links back to its jurisdiction’s manual. Washington, DC links to `district-of-columbia` in both languages. Its license and tax steps remain separate from the District’s entity filings.
 
 Use a current agency page or official form that a departing owner can use. Read the surrounding text and the actual form, including table headings, effective periods, exceptions and signature requirements. If a source describes starting service, confirm that its stop procedure covers the same kind of account. A buyer application alone cannot establish an obligation for a seller. Hold disputed amounts or instructions out of the directory until resolved.
 

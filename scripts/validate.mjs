@@ -35,9 +35,12 @@ function warn(msg) {
 
 console.log('Validating state data registry...\n');
 
-// Check count
-if (states.filter(s => s.code !== "DC").length < 50) {
-  error(`Only ${states.length}/50 states present`);
+const stateCount = states.filter(s => s.code !== 'DC').length;
+if (stateCount !== 50) {
+  error(`Expected 50 states, found ${stateCount}`);
+}
+if (registry.DC?.code !== 'DC' || registry.DC.schemaVersion !== 2 || registry.DC.slug !== 'district-of-columbia') {
+  error('Missing or invalid District of Columbia guide');
 }
 
 for (const s of states) {
@@ -110,7 +113,7 @@ for (const s of states) {
 
 console.log(`\n${'='.repeat(50)}`);
 console.log(`Results: ${errors} errors, ${warnings} warnings`);
-console.log(`States: ${states.length - Number(Boolean(registry.DC))}/50${registry.DC ? " + DC" : ""}`);
+console.log(`States: ${stateCount}/50${registry.DC ? " + DC" : ""}`);
 
 if (errors > 0) {
   console.log('\n✗ Validation FAILED');

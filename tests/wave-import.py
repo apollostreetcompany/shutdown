@@ -232,3 +232,24 @@ for code in ("MS", "NM"):
 for code, kind in (("WV", "corporation"), ("LA", "foreignEntity")):
     assert states[code]["entities"][kind]["taxGate"]["type"] == "agency_release_after_application"
 print("State routes verified for filing fees, handling charges, tax requests and agency releases.")
+
+# The District uses separate forms and schedules. The $220 rate here applies
+# to a foreign LLC, not a domestic dissolution or a foreign nonprofit.
+dc = states["DC"]
+assert dc["name"] == "District of Columbia" and dc["es"]["name"] == "Distrito de Columbia"
+assert dc["slug"] == "district-of-columbia" and dc["schemaVersion"] == 2
+dc_sources = {s["id"]: s for s in dc["sources"]}
+for kind, form, fee, fee_row in (
+    ("llc", "DLC-8", 5, "Domestic Limited Liability Company"),
+    ("corporation", "DBU-7", 5, "Domestic Business Corporation"),
+    ("nonprofit", "DNP-6", 5, "Domestic Nonprofit Corporation"),
+    ("foreignEntity", "FN-3", 220, "Foreign Limited Liability Company"),
+):
+    filing = dc["entities"][kind]
+    assert filing["formNumber"] == form and form in filing["formUrl"]
+    assert filing["onlineFiling"] and filing["onlineFilingUrl"] == "https://boss.dc.gov/"
+    assert filing["fee"]["amount"] == fee and fee_row in dc_sources[filing["fee"]["sourceId"]]["quote"]
+assert [t["fee"] for t in dc["expedite"]] == [50, 100]
+assert any(s["url"] == "https://oag.dc.gov/nonprofits" and "two weeks" in s["quote"]
+           for s in dc["sources"] if s["id"] in dc["entities"]["nonprofit"]["sourceIds"])
+print("District filings verified for the four fee rows, online portal and charitable notice.")

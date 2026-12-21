@@ -1,6 +1,6 @@
 // Build-time only. Never use a metro boundary as the reach of a local rule.
 import local from '../../../data/local-closeout.json';
-import { states, type Locale } from './state-view';
+import { jurisdictionName, stateData, type Locale } from './state-view';
 
 const topics = {
   'business-license': ['Business license', 'Licencia comercial'],
@@ -19,7 +19,7 @@ export const locations = local.places.map(place => ({
   ...place,
   anchor: place.city.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f']/g, '')
     .replace(/[^a-z0-9]+/g, '-') + '-' + place.state.toLowerCase(),
-  region: states.find(s => s.code === place.state),
+  region: stateData[place.state],
 }));
 
 export function localDirectory(locale: Locale) {
@@ -35,11 +35,10 @@ export function localDirectory(locale: Locale) {
       dateLabel: dates.format(new Date(a.source.retrievedAt)),
       support: ('support' in a ? a.support as { url: string } | undefined : undefined)?.url,
     }));
-    const name = region?.name ?? (es ? 'Distrito de Columbia' : 'District of Columbia');
     return {
-      city, state, name, anchor, entries,
+      city, state, name: jurisdictionName(region, locale), anchor, entries,
       topics: Array.from(new Set(entries.map(e => e.topic))).join(' · '),
-      guide: region ? `${es ? '/es' : ''}/states/${region.slug}/` : null,
+      guide: `${es ? '/es' : ''}/states/${region.slug}/`,
     };
   });
 }

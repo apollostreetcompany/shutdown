@@ -47,6 +47,15 @@ try {
       assert.ok((await panel.innerText()).includes(item[locale].action));
     }
     assert.ok(await panel.locator('.references a').first().isVisible());
+    const districtName = locale === 'es' ? 'Distrito de Columbia' : 'District of Columbia';
+    await noJS.locator('#washington-dc summary').click();
+    const manual = noJS.locator('#washington-dc a.state');
+    const districtPhrase = locale === 'es' ? 'del Distrito de Columbia' : 'for the District of Columbia';
+    assert.ok((await manual.innerText()).includes(districtPhrase));
+    await manual.click();
+    assert.equal(noJS.url(), origin + prefix + 'states/district-of-columbia/');
+    assert.ok((await noJS.locator('h1').innerText()).includes(districtName));
+    assert.equal(await noJS.locator('#local a').getAttribute('href'), prefix + 'cities/#washington-dc');
     await noJS.close();
 
     for (const width of [390, 768, 1280]) {
