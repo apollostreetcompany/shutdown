@@ -1,48 +1,10 @@
 import { money } from '../lib/data/money';
 import { useState } from 'react';
 
-interface StateData {
-  code: string;
-  name: string;
-  slug: string;
-  agency: string;
-  website: string;
-  phone: string;
-  entities: {
-    llc?: {
-      formName: string;
-      fee: number | null;
-      taxGate?: { type: string };
-      onlineFiling: boolean;
-      steps: string[];
-    };
-    corporation?: {
-      formName: string;
-      fee: number | null;
-      taxGate?: { type: string };
-      onlineFiling: boolean;
-      steps: string[];
-    };
-  };
-  tax: {
-    clearanceRequired: boolean | null;
-    taxAgency: string;
-    taxAgencyUrl: string;
-    notes: string;
-  };
-  timeline: {
-    standardProcessingDays: string;
-    expeditedAvailable: boolean;
-  };
-  requirements: {
-    publicationRequired: boolean | null;
-    creditorNotification: string;
-    employeeNotification: string;
-  };
-}
+import type { WizardStates } from '../lib/data/state-view';
 
 interface Props {
-  states: Record<string, StateData>;
+  states: WizardStates;
 }
 
 type Step = 'state' | 'entity' | 'details' | 'plan';
@@ -58,9 +20,7 @@ export default function ShutdownWizard({ states }: Props) {
   const stateList = Object.values(states).sort((a, b) => a.name.localeCompare(b.name));
   const stateData = selectedState ? states[selectedState] : null;
   const entityData = stateData?.entities?.[entityType];
-  const clearanceRequired = entityData?.taxGate
-    ? ['certificate_before_filing', 'consent_with_filing'].includes(entityData.taxGate.type)
-    : stateData?.tax.clearanceRequired;
+  const clearanceRequired = entityData?.clearance;
 
   return (
     <div className="mx-auto max-w-2xl">
@@ -174,31 +134,32 @@ export default function ShutdownWizard({ states }: Props) {
           {/* Summary Card */}
           <div className="mb-6 rounded-xl border border-slate-200 bg-white p-6">
             <div className="grid grid-cols-2 gap-4 text-sm">
-              <div>
-                <div className="text-slate-500">Form Required</div>
-                <div className="font-bold text-slate-900">{entityData.formName}</div>
+              <div className="col-span-full">
+                <div className="text-slate-500">State filing</div>
+                <div className="font-semibold text-slate-900">{entityData.formName}</div>
               </div>
-              <div>
+              <div className="col-span-full">
                 <div className="text-slate-500">Filing Fee</div>
                 <div className="font-bold text-slate-900">{money(entityData.fee)}</div>
+                {entityData.basis && <p className="mt-1 text-slate-600">{entityData.basis}</p>}
               </div>
               <div>
                 <div className="text-slate-500">Tax Clearance</div>
-                <div className={`font-bold ${clearanceRequired ? 'text-amber-600' : 'text-green-600'}`}>
-                  {clearanceRequired ? 'Required' : 'Not Required'}
+                <div className={`font-bold ${clearanceRequired === false ? 'text-green-600' : 'text-amber-700'}`}>
+                  {clearanceRequired == null ? 'Not verified' : clearanceRequired ? 'Required' : 'Not required'}
                 </div>
               </div>
               <div>
-                <div className="text-slate-500">Processing Time</div>
-                <div className="font-bold text-slate-900">{stateData.timeline.standardProcessingDays}</div>
-              </div>
-              <div>
                 <div className="text-slate-500">Online Filing</div>
-                <div className="font-bold text-slate-900">{entityData.onlineFiling ? 'Available' : 'Mail Only'}</div>
+                <div className="font-bold text-slate-900">{entityData.onlineFiling ? 'Available' : 'Check instructions'}</div>
               </div>
-              <div>
+              <div className="col-span-full">
+                <div className="text-slate-500">Processing Time</div>
+                <div className="text-slate-900">{stateData.timeline.standardProcessingDays}</div>
+              </div>
+              <div className="col-span-full">
                 <div className="text-slate-500">Filing Agency</div>
-                <div className="font-bold text-slate-900">{stateData.agency}</div>
+                <div className="font-semibold text-slate-900">{stateData.agency}</div>
               </div>
             </div>
           </div>
@@ -212,22 +173,24 @@ export default function ShutdownWizard({ states }: Props) {
                 <span className="text-sm text-slate-700">{s}</span>
               </div>
             ))}
-            {clearanceRequired && (
+            {entityData.notes && <p className="text-sm text-slate-700">{entityData.notes}</p>}
+            {entityData.url && <a className="block text-sm text-red-700 underline" href={entityData.url}>Open official filing instructions</a>}
+            {stateData.tax.notes && (
               <div className="flex gap-3 rounded-lg border border-amber-200 bg-amber-50 p-3">
                 <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-amber-200 text-xs font-bold text-amber-700">!</span>
-                <span className="text-sm text-amber-800">Tax clearance required from {stateData.tax.taxAgency}. {stateData.tax.notes}</span>
+                <span className="text-sm text-amber-800">{stateData.tax.notes}</span>
               </div>
             )}
             {hasEmployees && (
               <div className="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 p-3">
                 <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-blue-200 text-xs font-bold text-blue-700">i</span>
-                <span className="text-sm text-blue-800">{stateData.requirements.employeeNotification}</span>
+                <span className="text-sm text-blue-800">{stateData.requirements.employeeNotification || 'Check payroll and unemployment reporting before closing your employer accounts.'}</span>
               </div>
             )}
             {hasDebts && (
               <div className="flex gap-3 rounded-lg border border-blue-200 bg-blue-50 p-3">
                 <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-blue-200 text-xs font-bold text-blue-700">i</span>
-                <span className="text-sm text-blue-800">{stateData.requirements.creditorNotification}</span>
+                <span className="text-sm text-blue-800">{stateData.requirements.creditorNotification || 'Check notice rules for creditors before distributing business assets.'}</span>
               </div>
             )}
           </div>
@@ -235,8 +198,8 @@ export default function ShutdownWizard({ states }: Props) {
           {/* Contact */}
           <div className="mb-6 rounded-xl border border-slate-200 bg-slate-50 p-4">
             <h3 className="mb-2 text-sm font-bold text-slate-700">Contact</h3>
-            <p className="text-sm text-slate-600">{stateData.agency}: {stateData.phone}</p>
-            <a href={stateData.website} className="text-sm text-red-600 hover:underline" target="_blank" rel="noopener">{stateData.website}</a>
+            <p className="text-sm text-slate-600">{stateData.agency} {stateData.phone}</p>
+            <a href={stateData.website} className="break-all text-sm text-red-600 hover:underline" target="_blank" rel="noopener">{stateData.website}</a>
           </div>
 
           {/* CTA */}

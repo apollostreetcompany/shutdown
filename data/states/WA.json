@@ -504,7 +504,23 @@
         "fee": 100,
         "sourceId": "speed"
       }
-    ]
+    ],
+    "llc_feeBasis": "Tarifa base, sin servicios opcionales ni impuestos",
+    "corp_feeBasis": "Tarifa base, sin servicios opcionales ni impuestos",
+    "nonprofit_feeBasis": "Tarifa base, sin servicios opcionales ni impuestos",
+    "foreignEntity_feeBasis": "Tarifa base, sin servicios opcionales ni impuestos",
+    "nonprofit_steps": [
+      "Usa el formulario 31 0037 para solicitar el certificado al DOR y espera a que lo emita.",
+      "Adjunta el certificado a los artículos de disolución antes de presentarlos.",
+      "Cierra la cuenta de impuestos especiales en My DOR y presenta la declaración final."
+    ],
+    "nonprofit_notes": "Comprueba la fecha de entrada en vigor antes de firmar.",
+    "foreignEntity_steps": [
+      "Usa el formulario 31 0037 para solicitar el certificado al DOR y espera a que lo emita.",
+      "Adjunta el certificado a la declaración de retiro de la corporación de otra jurisdicción.",
+      "Cierra la cuenta de impuestos especiales en My DOR y presenta la declaración final."
+    ],
+    "foreignEntity_notes": "Comprueba la fecha de entrada en vigor antes de firmar."
   },
   "provenance": {
     "oldestFactDate": "2026-12-17",

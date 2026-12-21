@@ -1,80 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "ND",
   "name": "North Dakota",
   "slug": "north-dakota",
-  "agency": "North Dakota Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.nd.gov/business/business-services",
-  "onlinePortal": "https://firststop.sos.nd.gov/",
-  "phone": "(701) 328-2900",
-  "address": "600 East Boulevard Avenue, Department 108, Bismarck, ND 58505-0500",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Business/Professional/Farm Limited Liability Company Articles of Dissolution",
-      "formNumber": "SFN 58762",
-      "formUrl": "https://www.nd.gov/eforms/Doc/sfn58762.pdf",
-      "fee": 20,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://firststop.sos.nd.gov/",
-      "steps": [
-        "Vote to dissolve according to your operating agreement or by majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "Notify all known creditors in writing",
-        "File final tax returns with the ND Office of State Tax Commissioner",
-        "File Articles of Dissolution (Form SFN 58762) with the Secretary of State ($20 fee)",
-        "Cancel any business licenses, permits, and trade names"
-      ],
-      "notes": "North Dakota allows filing by mail, fax, in person, or online through the FirstStop portal. Credit card payment is accepted for fax and in-person filings."
-    },
-    "corporation": {
-      "formName": "Business/Professional/Farm Corporation Articles of Dissolution",
-      "formNumber": "SFN 13005",
-      "formUrl": "https://firststop.sos.nd.gov/forms",
-      "fee": 20,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://firststop.sos.nd.gov/",
-      "steps": [
-        "Board of directors adopts a resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "File Statement of Intent to Dissolve (Form SFN 13006) with the Secretary of State ($10 fee)",
-        "Notify all known creditors in writing",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final tax returns with the ND Office of State Tax Commissioner",
-        "File Articles of Dissolution (Form SFN 13005) with the Secretary of State ($20 fee)",
-        "Cancel all business licenses and permits"
-      ],
-      "notes": "Corporations must file a Statement of Intent to Dissolve (SFN 13006, $10 additional fee) before filing Articles of Dissolution. Use Form SFN 13004 if dissolving before shares have been issued ($20)."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "North Dakota Office of State Tax Commissioner",
-    "taxAgencyUrl": "https://www.tax.nd.gov/",
-    "taxAgencyPhone": "(701) 328-1247",
-    "notes": "North Dakota does not require formal tax clearance for dissolution. However, you must file all final income tax returns and settle any outstanding tax obligations with the Office of State Tax Commissioner before dissolving."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "1-2 business days",
-    "expeditedFee": 50,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must comply with federal WARN Act for layoffs of 100+ employees. Provide final paychecks by next regular payday.",
-    "creditorNotification": "Must notify all known creditors in writing with a deadline of at least 120 days to submit claims",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete and all affairs are wound up",
-    "windingUpPeriod": "Entity continues to exist for purposes of winding up after dissolution is filed",
-    "boardOrMemberApproval": "LLCs require member vote per operating agreement. Corporations require board resolution and shareholder majority approval, plus a Statement of Intent to Dissolve."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -88,41 +16,679 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver según su Acuerdo Operativo o por voto mayoritario de los miembros",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Notificar por escrito a todos los acreedores conocidos",
-      "Presentar las declaraciones de impuestos finales ante el ND Office of State Tax Commissioner",
-      "Presentar los artículos de disolución (Formulario SFN 58762) ante la Secretaría de Estado (tarifa de presentación de $20)",
-      "Cancelar cualquier licencia comercial, permiso y nombre comercial"
-    ],
-    "llc_notes": "Dakota del Norte permite la presentación por correo postal, fax, en persona o en línea a través del portal FirstStop. Se acepta el pago con tarjeta de crédito para presentaciones por fax y en persona.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución que recomienda la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Presentar la Declaración de Intención de Disolver (Formulario SFN 13006) ante la Secretaría de Estado (tarifa de presentación de $10)",
-      "Notificar por escrito a todos los acreedores conocidos",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Presentar las declaraciones de impuestos finales ante el ND Office of State Tax Commissioner",
-      "Presentar los artículos de disolución (Formulario SFN 13005) ante la Secretaría de Estado (tarifa de presentación de $20)",
-      "Cancelar todas las licencias y permisos comerciales"
-    ],
-    "corp_notes": "Las Corporaciones deben presentar una Declaración de Intención de Disolver (SFN 13006, tarifa adicional de $10) antes de presentar los artículos de disolución. Use el formulario SFN 13004 si se disuelve antes de que se hayan emitido acciones ($20).",
-    "tax_notes": "Dakota del Norte no requiere Liquidación Fiscal formal para la disolución. Sin embargo, debe presentar todas las declaraciones de impuestos sobre ingresos finales y liquidar cualquier obligación fiscal pendiente con el Office of State Tax Commissioner antes de disolver.",
-    "employeeNotification": "Debe cumplir con la ley federal WARN Act para despidos masivos de 100 o más empleados. Entregue los cheques finales en la próxima fecha regular de pago.",
-    "creditorNotification": "Debe notificar por escrito a todos los acreedores conocidos con un plazo de al menos 120 días para presentar reclamaciones",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa y todos los asuntos hayan sido liquidados",
-    "windingUpPeriod": "La entidad continúa existiendo para los propósitos del proceso de liquidación después de que se presenta la disolución",
-    "boardOrMemberApproval": "Las LLC requieren el voto de los miembros según el acuerdo operativo. Las Corporaciones requieren resolución de la junta directiva, aprobación por voto mayoritario de los accionistas, más una Declaración de Intención de Disolver.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "portal",
+      "agency": "North Dakota Secretary of State",
+      "title": "Business search",
+      "url": "https://firststop.sos.nd.gov/",
+      "retrievedAt": "2026-12-19T14:26:15+00:00",
+      "quote": "Secretary of State",
+      "coversFields": [
+        "onlinePortal",
+        "entities.llc.onlineFilingUrl",
+        "entities.corporation.onlineFilingUrl",
+        "entities.nonprofit.onlineFilingUrl",
+        "entities.foreignEntity.onlineFilingUrl",
+        "entities.llc.portalUrl",
+        "entities.corporation.portalUrl",
+        "entities.nonprofit.portalUrl",
+        "entities.foreignEntity.portalUrl"
+      ],
+      "snapshot": "state_portal.html",
+      "sha256": "51b11352fa4b92b3fd31a787d6520efac02e7cdafc581ce7382213c74f390401",
+      "httpStatus": 200
+    },
+    {
+      "id": "close",
+      "agency": "North Dakota Secretary of State",
+      "title": "Maintain registration",
+      "url": "https://www.sos.nd.gov/business/business-services/maintain-registration",
+      "retrievedAt": "2026-12-19T14:26:13+00:00",
+      "quote": "FirstStop Portal",
+      "coversFields": [
+        "website",
+        "filingChannel",
+        "onlinePortal"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "6e73bc7801050d9602646bfdd20ecd363d41d0b656ff4ea06b650b7f1dde19d7",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "North Dakota Office of State Tax Commissioner",
+      "title": "Closing a withholding account",
+      "url": "https://www.tax.nd.gov/sites/www/files/documents/guidelines/business/it-withhold/income-tax-withholding-information-returns-guideline.pdf",
+      "retrievedAt": "2026-12-19T14:27:40+00:00",
+      "quote": "the employer must notify the Office of State Tax Commissioner to close the\nwithholding account.",
+      "coversFields": [
+        "taxAccounts.payrollWithholding",
+        "tax.notes",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "state_tax.pdf",
+      "sha256": "956c259c4a2ef69abb29d72fb7691f2894d854f4b88bbaf48cd42efc8c6b4ecc",
+      "httpStatus": 200
+    },
+    {
+      "id": "income",
+      "agency": "North Dakota Office of State Tax Commissioner",
+      "title": "Corporation income tax",
+      "url": "https://www.tax.nd.gov/corporate-income-tax",
+      "retrievedAt": "2026-12-19T14:27:47+00:00",
+      "quote": "must file a Form 40 – Corporation Income Tax Return.",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_income.html",
+      "sha256": "6f25876fcb7d4eb4ebe8a0ea3cc10db113fa098d39ece49f746207bc7065331c",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "North Dakota Office of State Tax Commissioner",
+      "title": "Sales and use tax",
+      "url": "https://www.tax.nd.gov/sales-and-use-tax",
+      "retrievedAt": "2026-12-19T14:27:39+00:00",
+      "quote": "to submit any sales and use tax you owe when you file your return",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_sales.html",
+      "sha256": "23c35ccf094548411156ec9f2f9643ad5228acad331cc7a3a2b822208b39d2ca",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui2",
+      "agency": "North Dakota Legislative Assembly",
+      "title": "Employer reporting",
+      "url": "https://ndlegis.gov/cencode/t52c04.pdf",
+      "retrievedAt": "2026-12-19T14:28:17+00:00",
+      "quote": "Electronic filing of contribution and wage reports",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui2.pdf",
+      "sha256": "68c11efcfa9595e198c9674eba7c59e3da8d5c15bea69f1f14022f29c278bd0f",
+      "httpStatus": 200
+    },
+    {
+      "id": "intent",
+      "agency": "North Dakota Secretary of State",
+      "title": "Intent for issued shares",
+      "url": "https://www.sos.nd.gov/business/business-services/business-structures/corporation",
+      "retrievedAt": "2026-12-19T14:26:13+00:00",
+      "quote": "Intent to Dissolve (domestic; if shares have been issued) - $10",
+      "coversFields": [
+        "entities.corporation.fee.basis",
+        "entities.corporation.steps.1",
+        "stateTraps.0.amount",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_corp.html",
+      "sha256": "bb461b745733c9da8275dc02564530840f04d924e283381b2a7deb6610cf8bc4",
+      "httpStatus": 200
+    },
+    {
+      "id": "npintent",
+      "agency": "North Dakota Secretary of State",
+      "title": "Nonprofit intent",
+      "url": "https://www.sos.nd.gov/sites/www/files/documents/business/nonprofit-guide.pdf",
+      "retrievedAt": "2026-12-19T14:26:16+00:00",
+      "quote": "Intent to Dissolve\n\n$10",
+      "coversFields": [
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_nonprofit.pdf",
+      "sha256": "662fd70fbba137e21e6bf7c05eb06cb3ed795b48d7c80d1b2772dc9638f82917",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag",
+      "agency": "North Dakota Legislative Assembly",
+      "title": "Attorney General notice",
+      "url": "https://ndlegis.gov/cencode/t10c33.pdf",
+      "retrievedAt": "2026-12-19T14:25:57+00:00",
+      "quote": "If applicable, notify the attorney general under section 10-33-122.",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_lawn.pdf",
+      "sha256": "0f563db0ab22cb0ba2a551ba4b09e63e349203bedacaf7d765052745b0a31926",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcfee",
+      "agency": "North Dakota Secretary of State",
+      "title": "Articles of Dissolution and Termination",
+      "url": "https://www.sos.nd.gov/business/business-services/business-structures/limited-liability-company-llc",
+      "retrievedAt": "2026-12-19T14:26:16+00:00",
+      "quote": "Dissolution/Termination (domestic) - $20",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_llc.html",
+      "sha256": "a9037721084cc3d812a75b6013f12689b3bc6953bc87d2b323873baf218bf8cf",
+      "httpStatus": 200
+    },
+    {
+      "id": "llclaw",
+      "agency": "North Dakota Legislative Assembly",
+      "title": "Articles of Dissolution and Termination – authorization",
+      "url": "https://ndlegis.gov/cencode/t10c32-1.pdf",
+      "retrievedAt": "2026-12-19T14:25:54+00:00",
+      "quote": "The consent of all the members;",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "entities.llc.taxGate.type",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_laws.pdf",
+      "sha256": "55cf07391aec6f62f6b84dc632c2c0c97caa3b8dd0282f3c3e67c28d9afecaa1",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporationfee",
+      "agency": "North Dakota Secretary of State",
+      "title": "Articles of Dissolution",
+      "url": "https://www.sos.nd.gov/business/business-services/business-structures/corporation",
+      "retrievedAt": "2026-12-19T14:26:13+00:00",
+      "quote": "Dissolution (domestic) - $20",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_corp.html",
+      "sha256": "bb461b745733c9da8275dc02564530840f04d924e283381b2a7deb6610cf8bc4",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporationlaw",
+      "agency": "North Dakota Legislative Assembly",
+      "title": "Articles of Dissolution – authorization",
+      "url": "https://ndlegis.gov/cencode/t10c19-1.pdf",
+      "retrievedAt": "2026-12-19T14:25:53+00:00",
+      "quote": "affirmative vote of the holders of a majority of the voting power of all shares",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "entities.corporation.taxGate.type",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_lawc.pdf",
+      "sha256": "ea1f366461c2492edb09cf447cdbbef23cd97ca793def80daf6cd9b9ea0318cb",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitfee",
+      "agency": "North Dakota Secretary of State",
+      "title": "Articles of Dissolution",
+      "url": "https://www.sos.nd.gov/sites/www/files/documents/business/nonprofit-guide.pdf",
+      "retrievedAt": "2026-12-19T14:26:16+00:00",
+      "quote": "Articles of Dissolution\n\n$20",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_nonprofit.pdf",
+      "sha256": "662fd70fbba137e21e6bf7c05eb06cb3ed795b48d7c80d1b2772dc9638f82917",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitlaw",
+      "agency": "North Dakota Legislative Assembly",
+      "title": "Articles of Dissolution – authorization",
+      "url": "https://ndlegis.gov/cencode/t10c33.pdf",
+      "retrievedAt": "2026-12-19T14:25:57+00:00",
+      "quote": "affirmative vote of a majority of all directors.",
+      "coversFields": [
+        "entities.nonprofit.steps.0",
+        "entities.nonprofit.taxGate.type",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_lawn.pdf",
+      "sha256": "0f563db0ab22cb0ba2a551ba4b09e63e349203bedacaf7d765052745b0a31926",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntityfee",
+      "agency": "North Dakota Secretary of State",
+      "title": "Application for Withdrawal",
+      "url": "https://www.sos.nd.gov/business/business-services/business-structures/limited-liability-company-llc",
+      "retrievedAt": "2026-12-19T14:26:16+00:00",
+      "quote": "Withdrawal (foreign) - $20",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_llc.html",
+      "sha256": "a9037721084cc3d812a75b6013f12689b3bc6953bc87d2b323873baf218bf8cf",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntitylaw",
+      "agency": "North Dakota Legislative Assembly",
+      "title": "Application for Withdrawal – authorization",
+      "url": "https://ndlegis.gov/cencode/t10c32-1.pdf",
+      "retrievedAt": "2026-12-19T14:25:54+00:00",
+      "quote": "That the foreign limited liability company is not transacting business in this state;",
+      "coversFields": [
+        "entities.foreignEntity.steps.0",
+        "entities.foreignEntity.taxGate.type",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_laws.pdf",
+      "sha256": "55cf07391aec6f62f6b84dc632c2c0c97caa3b8dd0282f3c3e67c28d9afecaa1",
+      "httpStatus": 200
+    },
+    {
+      "id": "termination",
+      "agency": "North Dakota Legislative Assembly",
+      "title": "LLC filing",
+      "url": "https://ndlegis.gov/cencode/t10c32-1.pdf",
+      "retrievedAt": "2026-12-19T14:25:54+00:00",
+      "quote": "File with the secretary of state articles of dissolution and termination stating",
+      "coversFields": [
+        "entities.llc.formName",
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_laws.pdf",
+      "sha256": "55cf07391aec6f62f6b84dc632c2c0c97caa3b8dd0282f3c3e67c28d9afecaa1",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag0",
+      "agency": "North Dakota Legislative Assembly",
+      "title": "Charitable transfers and notice",
+      "url": "https://ndlegis.gov/cencode/t10c33.pdf",
+      "retrievedAt": "2026-12-19T14:25:57+00:00",
+      "quote": "A corporation that holds assets for a charitable purpose.",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_lawn.pdf",
+      "sha256": "0f563db0ab22cb0ba2a551ba4b09e63e349203bedacaf7d765052745b0a31926",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag1",
+      "agency": "North Dakota Legislative Assembly",
+      "title": "Charitable transfers and notice",
+      "url": "https://ndlegis.gov/cencode/t10c33.pdf",
+      "retrievedAt": "2026-12-19T14:25:57+00:00",
+      "quote": "transfer\nof assets to an organization exempt under section 501(c)(3)",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_lawn.pdf",
+      "sha256": "0f563db0ab22cb0ba2a551ba4b09e63e349203bedacaf7d765052745b0a31926",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag2",
+      "agency": "North Dakota Legislative Assembly",
+      "title": "Charitable transfers and notice",
+      "url": "https://ndlegis.gov/cencode/t10c33.pdf",
+      "retrievedAt": "2026-12-19T14:25:57+00:00",
+      "quote": "until forty-five days after it has given written notice to the\nattorney general, unless the attorney general waives",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_lawn.pdf",
+      "sha256": "0f563db0ab22cb0ba2a551ba4b09e63e349203bedacaf7d765052745b0a31926",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag3",
+      "agency": "North Dakota Legislative Assembly",
+      "title": "Charitable transfers and notice",
+      "url": "https://ndlegis.gov/cencode/t10c33.pdf",
+      "retrievedAt": "2026-12-19T14:25:57+00:00",
+      "quote": "The attorney general may extend the waiting period under subsection 3 for one\nadditional thirty-day period",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_lawn.pdf",
+      "sha256": "0f563db0ab22cb0ba2a551ba4b09e63e349203bedacaf7d765052745b0a31926",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag4",
+      "agency": "North Dakota Legislative Assembly",
+      "title": "Charitable transfers and notice",
+      "url": "https://ndlegis.gov/cencode/t10c33.pdf",
+      "retrievedAt": "2026-12-19T14:25:57+00:00",
+      "quote": "The list must include the addresses of each person who\nreceived assets and show what assets the person received.",
+      "coversFields": [
+        "entities.nonprofit.steps.3"
+      ],
+      "snapshot": "state_lawn.pdf",
+      "sha256": "0f563db0ab22cb0ba2a551ba4b09e63e349203bedacaf7d765052745b0a31926",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "North Dakota Secretary of State",
+      "title": "Closing a business",
+      "url": "https://www.sos.nd.gov/business/business-services/maintain-registration",
+      "retrievedAt": "2026-12-19T14:26:13+00:00",
+      "quote": "Business Services team. You’re also welcome to call (701) 328-2900",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "6e73bc7801050d9602646bfdd20ecd363d41d0b656ff4ea06b650b7f1dde19d7",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "North Dakota Secretary of State",
+  "agencyAbbr": "ND SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.sos.nd.gov/business/business-services/maintain-registration",
+  "phone": "(701) 328-2900",
+  "onlinePortal": "https://firststop.sos.nd.gov/",
+  "officialHosts": [
+    "firststop.sos.nd.gov",
+    "ndlegis.gov",
+    "www.sos.nd.gov",
+    "www.tax.nd.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Dissolution and Termination",
+      "formNumber": null,
+      "formUrl": null,
+      "onlineFilingUrl": "https://firststop.sos.nd.gov/",
+      "onlineFiling": true,
+      "fee": {
+        "amount": 20,
+        "basis": "Final document only.",
+        "sourceId": "llcfee"
+      },
+      "sourceIds": [
+        "llcfee",
+        "llclaw",
+        "close",
+        "portal",
+        "termination"
+      ],
+      "steps": [
+        "Record unanimous member consent for this route and wind up the LLC, including settling debts.",
+        "File Articles of Dissolution and Termination with the Secretary of State. State the LLC name and confirm termination."
+      ],
+      "notes": "Use the combined domestic filing for the LLC.",
+      "fieldTraps": [
+        "Use the combined domestic filing for the LLC."
+      ],
+      "taxGate": {
+        "type": "none",
+        "agency": "North Dakota Office of State Tax Commissioner",
+        "form": null,
+        "typicalWait": null
+      },
+      "portalUrl": "https://firststop.sos.nd.gov/",
+      "portalInstruction": "Secretary of State"
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": null,
+      "onlineFilingUrl": "https://firststop.sos.nd.gov/",
+      "onlineFiling": true,
+      "fee": {
+        "amount": 20,
+        "basis": "Final document only. Separate paid intent filing required on this route.",
+        "sourceId": "corporationfee"
+      },
+      "sourceIds": [
+        "corporationfee",
+        "corporationlaw",
+        "close",
+        "intent",
+        "portal"
+      ],
+      "steps": [
+        "With outstanding shares, notify all shareholders in writing of the dissolution meeting. Obtain a majority of all voting power entitled to vote.",
+        "Pay $10 to file Notice of Intent to Dissolve with the Secretary of State.",
+        "Complete winding up under the applicable creditor notice procedure and file Articles of Dissolution."
+      ],
+      "notes": "Check whether shares were ever issued before choosing the route.",
+      "fieldTraps": [
+        "Check whether shares were ever issued before choosing the route."
+      ],
+      "taxGate": {
+        "type": "none",
+        "agency": "North Dakota Office of State Tax Commissioner",
+        "form": null,
+        "typicalWait": null
+      },
+      "portalUrl": "https://firststop.sos.nd.gov/",
+      "portalInstruction": "Secretary of State"
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": null,
+      "onlineFilingUrl": "https://firststop.sos.nd.gov/",
+      "onlineFiling": true,
+      "fee": {
+        "amount": 20,
+        "basis": "Final document only. Separate paid intent filing required on this route.",
+        "sourceId": "nonprofitfee"
+      },
+      "sourceIds": [
+        "nonprofitfee",
+        "nonprofitlaw",
+        "close",
+        "npintent",
+        "ag",
+        "portal",
+        "ag0",
+        "ag1",
+        "ag2",
+        "ag3",
+        "ag4"
+      ],
+      "steps": [
+        "Obtain approval from a majority of all directors for the resolution and distribution plan. Submit it to voting members for approval if any.",
+        "Pay $10 to file Notice of Intent to Dissolve. If the corporation holds charitable assets or has 501(c)(3) status, check the exception for transfers to a 501(c)(3) organization under 10-33-122(7).",
+        "When covered, give signed written notice to the Attorney General. Wait forty-five days before transfers unless waived in whole or part. A written extension can add one thirty-day period.",
+        "Provide for liabilities, follow applicable creditor procedures and distribute assets under the plan. After transferring all or substantially all assets, a covered board must report recipients, addresses and assets received to the Attorney General. File Articles of Dissolution."
+      ],
+      "notes": "The distribution plan must account for creditors before beneficiaries.",
+      "fieldTraps": [
+        "The distribution plan must account for creditors before beneficiaries."
+      ],
+      "taxGate": {
+        "type": "none",
+        "agency": "North Dakota Office of State Tax Commissioner",
+        "form": null,
+        "typicalWait": null
+      },
+      "portalUrl": "https://firststop.sos.nd.gov/",
+      "portalInstruction": "Secretary of State"
+    },
+    "foreignEntity": {
+      "formName": "Application for Withdrawal",
+      "formNumber": null,
+      "formUrl": null,
+      "onlineFilingUrl": "https://firststop.sos.nd.gov/",
+      "onlineFiling": true,
+      "fee": {
+        "amount": 20,
+        "basis": "Final document only.",
+        "sourceId": "foreignEntityfee"
+      },
+      "sourceIds": [
+        "foreignEntityfee",
+        "foreignEntitylaw",
+        "close",
+        "portal"
+      ],
+      "steps": [
+        "Authorize withdrawal of the foreign LLC and stop transacting business in North Dakota.",
+        "Apply to the Secretary of State for withdrawal with the name, home jurisdiction and mailing address for legal process.",
+        "Keep the certificate of withdrawal."
+      ],
+      "notes": "Withdrawal surrenders North Dakota authority only.",
+      "fieldTraps": [
+        "Withdrawal surrenders North Dakota authority only."
+      ],
+      "taxGate": {
+        "type": "none",
+        "agency": "North Dakota Office of State Tax Commissioner",
+        "form": null,
+        "typicalWait": null
+      },
+      "portalUrl": "https://firststop.sos.nd.gov/",
+      "portalInstruction": "Secretary of State"
+    }
+  },
+  "tax": {
+    "taxAgency": "North Dakota Office of State Tax Commissioner",
+    "taxAgencyPhone": null,
+    "taxAgencyUrl": "https://www.tax.nd.gov/sites/www/files/documents/guidelines/business/it-withhold/income-tax-withholding-information-returns-guideline.pdf",
+    "notes": "Notify the tax office when withholding ends. Check final returns separately from the business filing.",
+    "clearanceRequired": false,
+    "finalReturnRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Confirm current processing time with Business Services.",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Document the LLC member agreement or corporate votes.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Check Form 40 for corporations subject to income tax.",
+    "salesTax": "Submit outstanding sales and use tax in ND TAP.",
+    "payrollWithholding": "Notify the tax office to close withholding through TAP or the final paper Form 306.",
+    "unemploymentSUTA": "Complete outstanding unemployment contribution and wage reports electronically.",
+    "sourceIds": [
+      "income",
+      "sales",
+      "tax",
+      "ui2"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "intent",
+      "amount": 10,
+      "sourceIds": [
+        "intent"
+      ],
+      "title": "Issued shares",
+      "description": "Budget a separate $10 for intent before filing corporate dissolution articles.",
+      "deadline": null,
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "North Dakota Secretary of State",
+    "tax_notes": "Avisa a la oficina tributaria al terminar las retenciones. Revisa las declaraciones finales por separado del trámite mercantil.",
+    "standardProcessingDays": "Consulta el plazo vigente con Business Services.",
+    "expedite": [],
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Documenta el acuerdo de los socios de la LLC o las votaciones corporativas.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null,
+    "llc_steps": [
+      "Para esta vía, registra el consentimiento unánime de los socios y liquida la LLC, incluidas las deudas.",
+      "Presenta Articles of Dissolution and Termination ante el Secretary of State. Indica el nombre de la LLC y confirma la terminación."
+    ],
+    "llc_notes": "Usa el trámite combinado para la LLC local.",
+    "llc_fieldTraps": [
+      "Usa el trámite combinado para la LLC local."
+    ],
+    "llc_feeBasis": "Solo el documento final.",
+    "corp_steps": [
+      "Con acciones en circulación, avisa por escrito a todos los accionistas de la reunión de disolución. Obtén la mayoría del poder de voto total con derecho a votar.",
+      "Paga $10 para presentar Notice of Intent to Dissolve ante el Secretary of State.",
+      "Completa la liquidación según el procedimiento aplicable de aviso a acreedores y presenta Articles of Dissolution."
+    ],
+    "corp_notes": "Comprueba si alguna vez se emitieron acciones antes de elegir el trámite.",
+    "corp_fieldTraps": [
+      "Comprueba si alguna vez se emitieron acciones antes de elegir el trámite."
+    ],
+    "corp_feeBasis": "Solo el documento final. Esta vía requiere un trámite previo de intención con tarifa propia.",
+    "nonprofit_steps": [
+      "Obtén la aprobación de la mayoría de todos los directores para la resolución y el plan de distribución. Somételos a aprobación de los miembros votantes si los hay.",
+      "Paga $10 para presentar Notice of Intent to Dissolve. Si la entidad posee bienes benéficos o está exenta según 501(c)(3), revisa la excepción para transferencias a una organización 501(c)(3) según 10-33-122(7).",
+      "Si corresponde, envía un aviso escrito y firmado al Attorney General. Espera cuarenta y cinco días antes de transferir bienes, salvo dispensa total o parcial. Una prórroga escrita puede añadir un solo período de treinta días.",
+      "Cubre las obligaciones, sigue el procedimiento aplicable para acreedores y distribuye los bienes según el plan. Tras transferir todos o casi todos los bienes, la junta sujeta a la norma debe informar al Attorney General de los destinatarios, sus direcciones y los bienes recibidos. Presenta Articles of Dissolution."
+    ],
+    "nonprofit_notes": "El plan de distribución debe atender a los acreedores antes que a los beneficiarios.",
+    "nonprofit_fieldTraps": [
+      "El plan de distribución debe atender a los acreedores antes que a los beneficiarios."
+    ],
+    "nonprofit_feeBasis": "Solo el documento final. Esta vía requiere un trámite previo de intención con tarifa propia.",
+    "foreignEntity_steps": [
+      "Autoriza el retiro de la LLC extranjera y cesa las operaciones en Dakota del Norte.",
+      "Solicita el retiro al Secretary of State con el nombre, la jurisdicción de origen y la dirección postal para notificaciones judiciales.",
+      "Guarda el certificado de retiro."
+    ],
+    "foreignEntity_notes": "El retiro solo afecta la autorización de Dakota del Norte.",
+    "foreignEntity_fieldTraps": [
+      "El retiro solo afecta la autorización de Dakota del Norte."
+    ],
+    "foreignEntity_feeBasis": "Solo el documento final.",
+    "taxAccounts": {
+      "incomeFranchise": "Revisa el formulario 40 para las corporaciones sujetas al impuesto sobre la renta.",
+      "salesTax": "Paga el impuesto pendiente sobre ventas y uso en ND TAP.",
+      "payrollWithholding": "Avisa a la oficina tributaria para cerrar las retenciones por TAP o mediante el formulario final 306 en papel.",
+      "unemploymentSUTA": "Completa en línea los informes pendientes de contribuciones y salarios del seguro de desempleo.",
+      "sourceIds": [
+        "income",
+        "sales",
+        "tax",
+        "ui2"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "intent",
+        "amount": 10,
+        "sourceIds": [
+          "intent"
+        ],
+        "title": "Acciones emitidas",
+        "description": "Reserva $10 adicionales para declarar la intención antes de presentar los artículos de disolución.",
+        "deadline": null,
+        "inputs": [],
+        "formula": null
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

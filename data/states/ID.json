@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "ID",
   "name": "Idaho",
   "slug": "idaho",
-  "agency": "Idaho Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://sos.idaho.gov/",
-  "onlinePortal": "https://sosbiz.idaho.gov/",
-  "phone": "(208) 334-2301",
-  "address": "450 N 4th Street, P.O. Box 83720, Boise, ID 83720-0080",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Statement of Dissolution Limited Liability Company",
-      "formNumber": null,
-      "formUrl": "https://sos.idaho.gov/CORP/forms/LLC/LLC%20Dissolution.pdf",
-      "fee": 0,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://sosbiz.idaho.gov/",
-      "steps": [
-        "Vote to dissolve the LLC per your operating agreement",
-        "Wind up business affairs and settle all debts",
-        "File final tax returns with Idaho State Tax Commission",
-        "Complete the Statement of Dissolution form",
-        "File online (no fee) or by mail/in person ($20 manual processing fee)",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and assumed business names"
-      ],
-      "notes": "Online filing has no fee. Paper filing incurs a $20 manual processing fee. Expedited service adds $40; same-day service adds $100."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution",
-      "formNumber": null,
-      "formUrl": "https://sos.idaho.gov/CORP/forms/CORP/Art%20of%20Dissolution%20General.pdf",
-      "fee": 0,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://sosbiz.idaho.gov/",
-      "steps": [
-        "Obtain board of directors resolution authorizing dissolution",
-        "Obtain shareholder approval (majority of outstanding shares)",
-        "Wind up business affairs and settle all obligations",
-        "File final tax returns with Idaho State Tax Commission",
-        "Complete Articles of Dissolution form",
-        "File online (no fee) or by mail/in person ($20 manual processing fee)",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and assumed business names"
-      ],
-      "notes": "There is also a form for Articles of Dissolution prior to issuing shares. Paper filings require an additional $20 manual processing fee."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Idaho State Tax Commission",
-    "taxAgencyUrl": "https://tax.idaho.gov/",
-    "taxAgencyPhone": "(208) 334-7660",
-    "notes": "File final income tax return (Form 41 for corporations, Form 65 for partnerships/LLCs). Check the 'final return' box. No formal tax clearance certificate is required but all taxes must be current."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "1-2 business days",
-    "expeditedFee": 40,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Provide WARN Act notice if applicable (60 days for 50+ employees)",
-    "creditorNotification": "Must notify known creditors in writing with deadline for submitting claims",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is finalized with the Secretary of State",
-    "windingUpPeriod": "Reasonable period to wind up affairs; entity continues to exist for purpose of winding up",
-    "boardOrMemberApproval": "LLC: Majority vote of members or per operating agreement. Corporation: Board resolution followed by majority shareholder vote."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,42 +16,544 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución de la LLC según su Acuerdo Operativo",
-      "Liquidar los asuntos comerciales y saldar todas las deudas",
-      "Presentar las declaraciones de impuestos finales ante el Idaho State Tax Commission",
-      "Completar el formulario de Declaración de disolución",
-      "Presentar en línea (sin tarifa) o por correo/en persona (tarifa de procesamiento manual de $20)",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial asumido"
-    ],
-    "llc_notes": "La presentación en línea no tiene tarifa. La presentación en papel genera una tarifa de procesamiento manual de $20. El servicio de procesamiento acelerado añade $40; el servicio en el mismo día añade $100.",
-    "corp_steps": [
-      "Obtener la resolución de la junta directiva que autoriza la disolución",
-      "Obtener la aprobación de los accionistas (mayoría de acciones en circulación)",
-      "Liquidar los asuntos comerciales y saldar todas las obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Idaho State Tax Commission",
-      "Completar el formulario de Artículos de disolución",
-      "Presentar en línea (sin tarifa) o por correo/en persona (tarifa de procesamiento manual de $20)",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial asumido"
-    ],
-    "corp_notes": "También existe un formulario para Artículos de disolución previo a la emisión de acciones. Las presentaciones en papel requieren una tarifa adicional de procesamiento manual de $20.",
-    "tax_notes": "Presente la declaración final de impuestos sobre la renta (Formulario 41 para corporaciones, Formulario 65 para sociedades/LLCs). Marque la casilla de 'declaración final'. No se requiere un certificado formal de liquidación fiscal, pero todos los impuestos deben estar al corriente.",
-    "employeeNotification": "Proporcionar aviso de la Ley WARN si corresponde (60 días para 50 o más empleados)",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos con fecha límite para presentar reclamaciones",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución sea finalizada ante la Secretaría de Estado",
-    "windingUpPeriod": "Período razonable para liquidar los asuntos; la entidad continúa existiendo con el propósito de llevar a cabo el proceso de liquidación",
-    "boardOrMemberApproval": "LLC: Voto mayoritario de los miembros o según el acuerdo operativo. Corporación: Resolución de la junta directiva seguida del voto mayoritario de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "forms",
+      "agency": "Idaho Secretary of State",
+      "title": "Business Forms",
+      "url": "https://sos.idaho.gov/business-forms/",
+      "retrievedAt": "2026-12-19T14:27:05+00:00",
+      "quote": "Paper submissions require an additional $20 manual processing fee and forms submitted without the fee will be rejected.",
+      "coversFields": [
+        "website",
+        "stateTraps.0.amount",
+        "stateTraps.0.description",
+        "filingChannel"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "1f73795034a9d6b90f7c950dc0a8c22f22d087d5caf158cba394cee1871c10c7",
+      "httpStatus": 200
+    },
+    {
+      "id": "online",
+      "agency": "Idaho Secretary of State",
+      "title": "Online business filings",
+      "url": "https://sos.idaho.gov/business-forms/",
+      "retrievedAt": "2026-12-19T14:27:05+00:00",
+      "quote": "Most business filings can be completed online",
+      "coversFields": [
+        "onlinePortal"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "1f73795034a9d6b90f7c950dc0a8c22f22d087d5caf158cba394cee1871c10c7",
+      "httpStatus": 200
+    },
+    {
+      "id": "portal",
+      "agency": "Idaho Secretary of State",
+      "title": "SOSBiz",
+      "url": "https://sosbiz.idaho.gov/forms/business/",
+      "retrievedAt": "2026-12-19T14:28:07+00:00",
+      "quote": "Secretary of State",
+      "coversFields": [
+        "onlinePortal"
+      ],
+      "snapshot": "state_portal.html",
+      "sha256": "37fa4218e359a5830caa74bcbfd348dae9284e2f07c8913b1d3c8939fef62a27",
+      "httpStatus": 200
+    },
+    {
+      "id": "faq",
+      "agency": "Idaho Secretary of State",
+      "title": "Processing times",
+      "url": "https://sos.idaho.gov/business-resources/business-faq/",
+      "retrievedAt": "2026-12-19T14:27:29+00:00",
+      "quote": "Processing times vary based on filing volume and the type of service selected.",
+      "coversFields": [
+        "timeline.standardProcessingDays"
+      ],
+      "snapshot": "state_faq.html",
+      "sha256": "23ce30d2d9d3cd2b97b06bc926fc100d0a902483670618e7f47ab94e3f8cf7bf",
+      "httpStatus": 200
+    },
+    {
+      "id": "self",
+      "agency": "Idaho State Tax Commission",
+      "title": "Business Self-Service",
+      "url": "https://tax.idaho.gov/online-services/business-self-service/",
+      "retrievedAt": "2026-12-19T14:28:09+00:00",
+      "quote": "Cancel your permit/account when filing your return",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_self.html",
+      "sha256": "4d32d8d2eaac81e9fe0fe541c33caa2f1817693706d0983118a5d6ac9ec5f39a",
+      "httpStatus": 200
+    },
+    {
+      "id": "close",
+      "agency": "Business.Idaho.gov",
+      "title": "Closing or selling a business",
+      "url": "https://business.idaho.gov/assistance-resources/business-closure/?sbdcrw=5501b5f83a9fc7a6bf6cde429cdc5bd5",
+      "retrievedAt": "2026-12-19T14:27:49+00:00",
+      "quote": "withholding accounts closed or transferred and a final tax return filed",
+      "coversFields": [
+        "tax.notes",
+        "tax.finalReturnRequired",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "72c541d4a4bb7d596737fedbefb5d927e7a254f2357f50c1bb9f7f2694c84c42",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Business.Idaho.gov",
+      "title": "Employer unemployment accounts",
+      "url": "https://business.idaho.gov/assistance-resources/business-closure/?sbdcrw=5501b5f83a9fc7a6bf6cde429cdc5bd5",
+      "retrievedAt": "2026-12-19T14:27:49+00:00",
+      "quote": "Close or transfer your unemployment account.",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "72c541d4a4bb7d596737fedbefb5d927e7a254f2357f50c1bb9f7f2694c84c42",
+      "httpStatus": 200
+    },
+    {
+      "id": "vote",
+      "agency": "Idaho Secretary of State",
+      "title": "Shareholder action",
+      "url": "https://archive.sos.idaho.gov/CORP/forms/CORP/Art%20of%20Dissolution%20General.pdf",
+      "retrievedAt": "2026-12-19T14:27:30+00:00",
+      "quote": "The dissolution was approved by the shareholders as follows:",
+      "coversFields": [
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "6d0d20680862b265ea486020ea6905b7174ffb3573b8440c1d8fa836a3f25eb2",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Idaho Secretary of State",
+      "title": "Statement of Dissolution",
+      "url": "https://archive.sos.idaho.gov/CORP/forms/LLC/LLC%20Dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:27:31+00:00",
+      "quote": "Base Filing fee: $0.00 + $20.00 for manual processing (form must be typed).",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.formName",
+        "entities.llc.formUrl",
+        "entities.llc.taxGate.type",
+        "entities.llc.steps.0",
+        "entities.llc.steps.1",
+        "entities.llc.notes",
+        "entities.llc.handlingFee.amount",
+        "stateTraps.0.description",
+        "stateTraps.0.amount"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "a0d5a8c33d4b01fb031b21058dc0a32af13490deffbe655741ec3995e08af895",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "Idaho Secretary of State",
+      "title": "Articles of Dissolution",
+      "url": "https://archive.sos.idaho.gov/CORP/forms/CORP/Art%20of%20Dissolution%20General.pdf",
+      "retrievedAt": "2026-12-19T14:27:30+00:00",
+      "quote": "Base Filing fee: $0.00 + $20.00 for manual processing (form must be typed).",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.formName",
+        "entities.corporation.formUrl",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.steps.0",
+        "entities.corporation.steps.1",
+        "entities.corporation.notes",
+        "entities.corporation.handlingFee.amount"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "6d0d20680862b265ea486020ea6905b7174ffb3573b8440c1d8fa836a3f25eb2",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "Idaho Secretary of State",
+      "title": "Articles of Dissolution",
+      "url": "https://archive.sos.idaho.gov/CORP/forms/CORP/Art%20of%20Dissolution%20Nonprofit.pdf",
+      "retrievedAt": "2026-12-19T14:27:31+00:00",
+      "quote": "Base Filing fee: $0.00 + $20.00 for manual processing (form must be typed).",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.steps.0",
+        "entities.nonprofit.steps.1",
+        "entities.nonprofit.notes",
+        "entities.nonprofit.handlingFee.amount"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "b3ea912e805d7f6a4f43f33fa6d02f92dafef08879002bb8f10b082fab7e6337",
+      "httpStatus": 200
+    },
+    {
+      "id": "fl",
+      "agency": "Idaho Secretary of State",
+      "title": "Withdrawal of Foreign Registration Statement",
+      "url": "https://archive.sos.idaho.gov/CORP/forms/FOREIGN/Foreign%20Withdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:27:48+00:00",
+      "quote": "Base Filing fee: $20.00 + $20.00 for manual processing (form must be typed).",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.steps.0",
+        "entities.foreignEntity.steps.1",
+        "entities.foreignEntity.notes",
+        "entities.foreignEntity.handlingFee.amount"
+      ],
+      "snapshot": "state_fl.pdf",
+      "sha256": "80609defd3a7d4d933920b2cd8cb4eede5c3ad65fd8ac7d3e8597fcb6e1ccc11",
+      "httpStatus": 200
+    },
+    {
+      "id": "fast0",
+      "agency": "Idaho Secretary of State",
+      "title": "Optional processing fees",
+      "url": "https://archive.sos.idaho.gov/CORP/forms/LLC/LLC%20Dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:27:31+00:00",
+      "quote": "If expedited service is requested, add an additional $40.00 to the filing fee.",
+      "coversFields": [
+        "expedite.0.fee",
+        "timeline.expeditedFee"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "a0d5a8c33d4b01fb031b21058dc0a32af13490deffbe655741ec3995e08af895",
+      "httpStatus": 200
+    },
+    {
+      "id": "fast1",
+      "agency": "Idaho Secretary of State",
+      "title": "Optional processing fees",
+      "url": "https://archive.sos.idaho.gov/CORP/forms/LLC/LLC%20Dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:27:31+00:00",
+      "quote": "If 'same day' service is requested, add $100.00 to the filing fee.",
+      "coversFields": [
+        "expedite.1.fee"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "a0d5a8c33d4b01fb031b21058dc0a32af13490deffbe655741ec3995e08af895",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Idaho Secretary of State",
+  "agencyAbbr": "ID SOS",
+  "address": "PO Box 83720, Boise, ID 83720-0080",
+  "email": null,
+  "website": "https://sos.idaho.gov/business-forms/",
+  "phone": "(208) 334-2301",
+  "onlinePortal": "https://sosbiz.idaho.gov/forms/business/",
+  "officialHosts": [
+    "archive.sos.idaho.gov",
+    "business.idaho.gov",
+    "sos.idaho.gov",
+    "sosbiz.idaho.gov",
+    "tax.idaho.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Statement of Dissolution",
+      "formNumber": null,
+      "formUrl": "https://archive.sos.idaho.gov/CORP/forms/LLC/LLC%20Dissolution.pdf",
+      "fee": {
+        "amount": 0,
+        "basis": "Domestic LLC. Paper forms incur an additional $20 processing fee.",
+        "sourceId": "llc"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Idaho Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://sosbiz.idaho.gov/forms/business/",
+      "sourceIds": [
+        "llc",
+        "forms",
+        "online"
+      ],
+      "steps": [
+        "After dissolution, enter the exact LLC name and original organization filing date.",
+        "Use SOSBiz if the filing is available there, or send the typed form with payment."
+      ],
+      "notes": "A manager, member or authorized person signs.",
+      "fieldTraps": [],
+      "handlingFee": {
+        "amount": 20,
+        "basis": "Additional manual processing fee for paper filings only",
+        "sourceId": "llc"
+      }
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": "https://archive.sos.idaho.gov/CORP/forms/CORP/Art%20of%20Dissolution%20General.pdf",
+      "fee": {
+        "amount": 0,
+        "basis": "Business corporation with shareholders. Paper forms incur an additional $20 processing fee.",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Idaho Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://sosbiz.idaho.gov/forms/business/",
+      "sourceIds": [
+        "corp",
+        "forms",
+        "online"
+      ],
+      "steps": [
+        "Enter the authorization date and share counts entitled to vote, for and against.",
+        "Use SOSBiz if the filing is available there, or send the typed form with payment."
+      ],
+      "notes": "Use the shareholder form for a shareholder-approved dissolution.",
+      "fieldTraps": [],
+      "handlingFee": {
+        "amount": 20,
+        "basis": "Additional manual processing fee for paper filings only",
+        "sourceId": "corp"
+      }
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": "https://archive.sos.idaho.gov/CORP/forms/CORP/Art%20of%20Dissolution%20Nonprofit.pdf",
+      "fee": {
+        "amount": 0,
+        "basis": "Domestic nonprofit corporation. Paper forms incur an additional $20 processing fee.",
+        "sourceId": "np"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Idaho Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://sosbiz.idaho.gov/forms/business/",
+      "sourceIds": [
+        "np",
+        "forms",
+        "online"
+      ],
+      "steps": [
+        "Select the applicable board, incorporator or member approval and report any required vote counts.",
+        "Use SOSBiz if the filing is available there, or send the typed form with payment."
+      ],
+      "notes": "Enter the date dissolution was authorized.",
+      "fieldTraps": [],
+      "handlingFee": {
+        "amount": 20,
+        "basis": "Additional manual processing fee for paper filings only",
+        "sourceId": "np"
+      }
+    },
+    "foreignEntity": {
+      "formName": "Withdrawal of Foreign Registration Statement",
+      "formNumber": null,
+      "formUrl": "https://archive.sos.idaho.gov/CORP/forms/FOREIGN/Foreign%20Withdrawal.pdf",
+      "fee": {
+        "amount": 20,
+        "basis": "Foreign LLC withdrawal. Paper forms incur an additional $20 processing fee.",
+        "sourceId": "fl"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Idaho Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://sosbiz.idaho.gov/forms/business/",
+      "sourceIds": [
+        "fl",
+        "forms",
+        "online"
+      ],
+      "steps": [
+        "After Idaho business ends, give the formation jurisdiction and address for legal process.",
+        "Use SOSBiz if the filing is available there, or send the typed form with payment."
+      ],
+      "notes": "Notify the Secretary of State of address changes after withdrawal.",
+      "fieldTraps": [],
+      "handlingFee": {
+        "amount": 20,
+        "basis": "Additional manual processing fee for paper filings only",
+        "sourceId": "fl"
+      }
+    }
+  },
+  "tax": {
+    "taxAgency": "Idaho State Tax Commission",
+    "taxAgencyUrl": "https://tax.idaho.gov/online-services/business-self-service/",
+    "taxAgencyPhone": null,
+    "notes": "File the final state return and cancel or transfer applicable permits and withholding accounts.",
+    "clearanceRequired": false,
+    "finalReturnRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Check the SOSBiz Processed Through Date for the current queue.",
+    "expeditedAvailable": true,
+    "expeditedProcessingDays": null,
+    "expeditedFee": 40
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Record applicable authorizations and vote totals before signing.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File the required final state tax return.",
+    "salesTax": "Cancel or transfer sales tax permits.",
+    "payrollWithholding": "Close or transfer withholding accounts.",
+    "unemploymentSUTA": "Close or transfer the unemployment account with the Department of Labor.",
+    "sourceIds": [
+      "self",
+      "close",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "paper",
+      "title": "Paper processing fee",
+      "description": "The state adds $20 for manual processing of paper forms. Type the form before mailing it.",
+      "deadline": "With the paper submission",
+      "amount": 20,
+      "inputs": [],
+      "formula": null,
+      "sourceIds": [
+        "llc",
+        "forms"
+      ]
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Expedited review",
+      "turnaround": "Check current processing estimates",
+      "fee": 40,
+      "sourceId": "fast0"
+    },
+    {
+      "tier": "Same day",
+      "turnaround": "Same day",
+      "fee": 100,
+      "sourceId": "fast1"
+    }
+  ],
+  "es": {
+    "agency": "Idaho Secretary of State",
+    "expedite": [
+      {
+        "tier": "Revisión acelerada",
+        "turnaround": "Consulta los plazos actuales",
+        "fee": 40,
+        "sourceId": "fast0"
+      },
+      {
+        "tier": "Mismo día",
+        "turnaround": "Mismo día",
+        "fee": 100,
+        "sourceId": "fast1"
+      }
+    ],
+    "llc_steps": [
+      "Tras la disolución, indica el nombre exacto de la LLC y la fecha de registro original.",
+      "Usa SOSBiz si el trámite está disponible allí o envía el formulario escrito a máquina con el pago."
+    ],
+    "llc_notes": "Firma un administrador, miembro o persona autorizada.",
+    "llc_feeBasis": "LLC de Idaho. El trámite en papel tiene un recargo de $20.",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Indica la fecha de autorización y el número de acciones con derecho a voto, a favor y en contra.",
+      "Usa SOSBiz si el trámite está disponible allí o envía el formulario escrito a máquina con el pago."
+    ],
+    "corp_notes": "Usa el formulario para accionistas si aprobaron la disolución.",
+    "corp_feeBasis": "Sociedad con accionistas. El trámite en papel tiene un recargo de $20.",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Selecciona la aprobación aplicable de la junta, los fundadores o los miembros e indica los votos requeridos.",
+      "Usa SOSBiz si el trámite está disponible allí o envía el formulario escrito a máquina con el pago."
+    ],
+    "nonprofit_notes": "Indica la fecha en que se autorizó la disolución.",
+    "nonprofit_feeBasis": "Entidad sin fines de lucro de Idaho. El trámite en papel tiene un recargo de $20.",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Al cesar las operaciones en Idaho, indica la jurisdicción de constitución y la dirección para notificaciones legales.",
+      "Usa SOSBiz si el trámite está disponible allí o envía el formulario escrito a máquina con el pago."
+    ],
+    "foreignEntity_notes": "Informa al Secretario de Estado de los cambios de dirección tras el retiro.",
+    "foreignEntity_feeBasis": "Retiro de LLC extranjera. El trámite en papel tiene un recargo de $20.",
+    "foreignEntity_fieldTraps": [],
+    "boardOrMemberApproval": "Documenta las autorizaciones y los votos aplicables antes de firmar.",
+    "tax_notes": "Presenta la declaración estatal final y cancela o transfiere los permisos y cuentas de retención aplicables.",
+    "standardProcessingDays": "Consulta Processed Through Date en SOSBiz para conocer el avance actual.",
+    "stateTraps": [
+      {
+        "id": "paper",
+        "title": "Cargo por trámite en papel",
+        "description": "El estado añade $20 por procesar manualmente los formularios en papel. Rellena el formulario a máquina antes de enviarlo.",
+        "deadline": "Al presentar el formulario en papel",
+        "amount": 20,
+        "inputs": [],
+        "formula": null,
+        "sourceIds": [
+          "llc",
+          "forms"
+        ]
+      }
+    ],
+    "taxAccounts": {
+      "incomeFranchise": "Presenta la declaración estatal final correspondiente.",
+      "salesTax": "Cancela o transfiere los permisos del impuesto sobre ventas.",
+      "payrollWithholding": "Cierra o transfiere las cuentas de retención.",
+      "unemploymentSUTA": "Cierra o transfiere la cuenta de desempleo con el Department of Labor.",
+      "sourceIds": [
+        "self",
+        "close",
+        "ui"
+      ]
+    }
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

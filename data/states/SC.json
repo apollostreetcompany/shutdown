@@ -1,79 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "SC",
   "name": "South Carolina",
   "slug": "south-carolina",
-  "agency": "South Carolina Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://sos.sc.gov/",
-  "onlinePortal": "https://businessfilings.sc.gov/",
-  "phone": "(803) 734-2158",
-  "address": "1205 Pendleton Street, Suite 525, Columbia, SC 29201",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Articles of Termination",
-      "formNumber": "Form F0108",
-      "formUrl": "https://businessfilings.sc.gov/BusinessFiling/Home/DownloadForms?pdfCategoryId=5",
-      "fee": 10,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://businessfilings.sc.gov/",
-      "steps": [
-        "Vote to dissolve according to your operating agreement or by majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "Notify all known creditors in writing",
-        "File final tax returns with the SC Department of Revenue",
-        "File Articles of Termination (Form F0108) with the Secretary of State ($10 fee)",
-        "Cancel any business licenses, permits, and trade names"
-      ],
-      "notes": "South Carolina uses 'Articles of Termination' rather than 'Articles of Dissolution' for LLCs per SC Code 33-44-805. Tax clearance is not required for voluntary dissolution. Online filing is available through the Business Entities Online system."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution",
-      "formNumber": "Form F0049",
-      "formUrl": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?formName=F0049&entityType=1&filingType=Articles+of+Dissolution",
-      "fee": 10,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://businessfilings.sc.gov/",
-      "steps": [
-        "Board of directors adopts a resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote per SC Code 33-14-102",
-        "Notify all known creditors and claimants in writing",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final tax returns with the SC Department of Revenue",
-        "File Articles of Dissolution (Form F0049) with the Secretary of State ($10 fee)",
-        "Cancel all business licenses and permits"
-      ],
-      "notes": "Tax clearance is not required for voluntary dissolution. However, if the corporation was administratively dissolved and is seeking reinstatement, a Tax Compliance Certificate from the Department of Revenue is required ($60 fee, Form C-268)."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "South Carolina Department of Revenue",
-    "taxAgencyUrl": "https://dor.sc.gov/",
-    "taxAgencyPhone": "(803) 898-5000",
-    "notes": "Tax clearance is not required for voluntary dissolution. However, you must file all final tax returns for income, sales, and withholding taxes. If administratively dissolved, a Tax Compliance Certificate (Form C-268, $60 fee) from the Department of Revenue is required for reinstatement. Use the SC Business One Stop (scbos.sc.gov) to close business tax registrations."
-  },
-  "timeline": {
-    "standardProcessingDays": "2-5 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "24 hours",
-    "expeditedFee": 50,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must comply with federal WARN Act for layoffs of 100+ employees. Provide final paychecks within 48 hours of termination.",
-    "creditorNotification": "Must notify all known creditors and claimants in writing with a deadline of at least 120 days to submit claims per SC Code 33-14-106",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete and all affairs are wound up",
-    "windingUpPeriod": "Entity continues to exist for purposes of winding up after dissolution is filed per SC Code 33-14-105",
-    "boardOrMemberApproval": "LLCs require member vote per operating agreement per SC Code 33-44-801. Corporations require board resolution and shareholder majority approval per SC Code 33-14-102."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -87,40 +16,702 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver según su Acuerdo Operativo o por voto mayoritario de los miembros",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Notificar por escrito a todos los acreedores conocidos",
-      "Presentar las declaraciones de impuestos finales ante el SC Department of Revenue",
-      "Presentar los artículos de Terminación (Formulario F0108) ante la Secretaría de Estado (tarifa de presentación de $10)",
-      "Cancelar cualquier licencia comercial, permiso y nombre comercial"
-    ],
-    "llc_notes": "Carolina del Sur utiliza 'Artículos de Terminación' en lugar de 'Artículos de disolución' para las LLC según SC Code 33-44-805. No se requiere Liquidación Fiscal para la disolución voluntaria. La Presentación en línea está disponible a través del sistema Business Entities Online.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución que recomienda la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario según SC Code 33-14-102",
-      "Notificar por escrito a todos los acreedores y reclamantes conocidos",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Presentar las declaraciones de impuestos finales ante el SC Department of Revenue",
-      "Presentar los artículos de disolución (Formulario F0049) ante la Secretaría de Estado (tarifa de presentación de $10)",
-      "Cancelar todas las licencias y permisos comerciales"
-    ],
-    "corp_notes": "No se requiere Liquidación Fiscal para la disolución voluntaria. Sin embargo, si la corporación fue disuelta administrativamente y busca la reincorporación, se requiere un Certificado de Cumplimiento Fiscal del Department of Revenue (tarifa de $60, Formulario C-268).",
-    "tax_notes": "No se requiere Liquidación Fiscal para la disolución voluntaria. Sin embargo, debe presentar todas las declaraciones de impuestos finales de ingresos, ventas y retenciones. Si fue disuelta administrativamente, se requiere un Certificado de Cumplimiento Fiscal (Formulario C-268, tarifa de $60) del Department of Revenue para la reincorporación. Use el SC Business One Stop (scbos.sc.gov) para cerrar los registros de impuestos comerciales.",
-    "employeeNotification": "Debe cumplir con la ley federal WARN Act para despidos masivos de 100 o más empleados. Entregue los cheques finales dentro de las 48 horas posteriores a la terminación.",
-    "creditorNotification": "Debe notificar por escrito a todos los acreedores y reclamantes conocidos con un plazo de al menos 120 días para presentar reclamaciones según SC Code 33-14-106",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa y todos los asuntos hayan sido liquidados",
-    "windingUpPeriod": "La entidad continúa existiendo para los propósitos del proceso de liquidación después de que se presenta la disolución según SC Code 33-14-105",
-    "boardOrMemberApproval": "Las LLC requieren el voto de los miembros según el acuerdo operativo conforme a SC Code 33-44-801. Las Corporaciones requieren resolución de la junta directiva y aprobación por voto mayoritario de los accionistas según SC Code 33-14-102.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "online",
+      "agency": "South Carolina Secretary of State",
+      "title": "Downloadable Paper Forms",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Home/DownloadForms?category=Termination+%2F+Dissolution+%2F+Cancellation&pdfCategoryId=5",
+      "retrievedAt": "2026-12-19T14:24:12+00:00",
+      "quote": "Online filing provides faster processing time",
+      "coversFields": [
+        "onlinePortal",
+        "website",
+        "filingChannel"
+      ],
+      "snapshot": "state_index.html",
+      "sha256": "2133092f725eb51d371a26d485a3c7f856bc12c9f484b3605f489d94acba664a",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_fee",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0045 — Articles of Termination",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=2&filingType=Articles+of+Termination&formName=F0045",
+      "retrievedAt": "2026-12-19T14:24:17+00:00",
+      "quote": "$10.00 made payable to the Secretary of State’s Office",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "32b9db4ac017e4b928f43573f6ea01e91ccbef82e11245681de7c3ee206ec13d",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_detail0",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0045 — filing instructions",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=2&filingType=Articles+of+Termination&formName=F0045",
+      "retrievedAt": "2026-12-19T14:24:17+00:00",
+      "quote": "having dissolved and completed its winding up",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "entities.llc.formName",
+        "entities.llc.formNumber",
+        "entities.llc.formUrl",
+        "entities.llc.taxGate.type",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "32b9db4ac017e4b928f43573f6ea01e91ccbef82e11245681de7c3ee206ec13d",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_detail1",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0045 — filing instructions",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=2&filingType=Articles+of+Termination&formName=F0045",
+      "retrievedAt": "2026-12-19T14:24:17+00:00",
+      "quote": "The date the articles of organization were filed is",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "32b9db4ac017e4b928f43573f6ea01e91ccbef82e11245681de7c3ee206ec13d",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_detail2",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0045 — filing instructions",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=2&filingType=Articles+of+Termination&formName=F0045",
+      "retrievedAt": "2026-12-19T14:24:17+00:00",
+      "quote": "The date of the dissolution of this limited liability company was",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "32b9db4ac017e4b928f43573f6ea01e91ccbef82e11245681de7c3ee206ec13d",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_fee",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0049 — Articles of Dissolution",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=1&filingType=ARTICLES+OF+DISSOLUTION&formName=F0049",
+      "retrievedAt": "2026-12-19T14:25:05+00:00",
+      "quote": "Filing fees (payable to the Secretary of State at the time of filing this document) - $10.00",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "8a8c567690bc14374fdfa356152c9024c3aac0780043701d84c898138945b05a",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_detail0",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0049 — filing instructions",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=1&filingType=ARTICLES+OF+DISSOLUTION&formName=F0049",
+      "retrievedAt": "2026-12-19T14:25:05+00:00",
+      "quote": "The dissolution was approved by the corporation’s shareholders",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.formUrl",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "8a8c567690bc14374fdfa356152c9024c3aac0780043701d84c898138945b05a",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_detail1",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0049 — filing instructions",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=1&filingType=ARTICLES+OF+DISSOLUTION&formName=F0049",
+      "retrievedAt": "2026-12-19T14:25:05+00:00",
+      "quote": "The names and addresses of the corporation’s directors",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "8a8c567690bc14374fdfa356152c9024c3aac0780043701d84c898138945b05a",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_fee",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0112 — Articles of Dissolution",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=6&filingType=Articles+of+Dissolution&formName=F0112",
+      "retrievedAt": "2026-12-19T14:24:55+00:00",
+      "quote": "A filing fee of $10.00, payable to the Secretary of State, must accompany this form.",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "adf825a434a49f2ac4edd264931c3df6955a519fe2c054da05022dacfb98f922",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_detail0",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0112 — filing instructions",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=6&filingType=Articles+of+Dissolution&formName=F0112",
+      "retrievedAt": "2026-12-19T14:24:55+00:00",
+      "quote": "If approval by third person(s) other than the members, directors, or incorporators was required",
+      "coversFields": [
+        "entities.nonprofit.steps.0",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "adf825a434a49f2ac4edd264931c3df6955a519fe2c054da05022dacfb98f922",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_detail1",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0112 — filing instructions",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=6&filingType=Articles+of+Dissolution&formName=F0112",
+      "retrievedAt": "2026-12-19T14:24:55+00:00",
+      "quote": "A nonprofit corporation is required to provide notice of intent to dissolve to the Attorney General",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "adf825a434a49f2ac4edd264931c3df6955a519fe2c054da05022dacfb98f922",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_detail2",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0112 — filing instructions",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=6&filingType=Articles+of+Dissolution&formName=F0112",
+      "retrievedAt": "2026-12-19T14:24:55+00:00",
+      "quote": "affidavit must be notarized prior to submitting this form",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "adf825a434a49f2ac4edd264931c3df6955a519fe2c054da05022dacfb98f922",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_fee",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0031 — Application for Surrender of Authority to Do Business",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=1&filingType=Application+for+Surrender+of+Authority+to+Do+Business&formName=F0031",
+      "retrievedAt": "2026-12-19T14:25:05+00:00",
+      "quote": "Filing Fee (payable at the time of filing this document) - $10.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "730bc88c7f38c8c775e6e961a6543354f48e6a03504899a49df038a7ff041e40",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_detail0",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0031 — filing instructions",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=1&filingType=Application+for+Surrender+of+Authority+to+Do+Business&formName=F0031",
+      "retrievedAt": "2026-12-19T14:25:05+00:00",
+      "quote": "The corporation is no longer transacting business in South Carolina.",
+      "coversFields": [
+        "entities.foreignEntity.steps.0",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "730bc88c7f38c8c775e6e961a6543354f48e6a03504899a49df038a7ff041e40",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_detail1",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0031 — filing instructions",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=1&filingType=Application+for+Surrender+of+Authority+to+Do+Business&formName=F0031",
+      "retrievedAt": "2026-12-19T14:25:05+00:00",
+      "quote": "The corporation hereby agrees to notify the Secretary of State of any change in this mailing address.",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "730bc88c7f38c8c775e6e961a6543354f48e6a03504899a49df038a7ff041e40",
+      "httpStatus": 200
+    },
+    {
+      "id": "plan",
+      "agency": "South Carolina Secretary of State",
+      "title": "F0112 — attorney general notice attachments",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=6&filingType=Articles+of+Dissolution&formName=F0112",
+      "retrievedAt": "2026-12-19T14:24:55+00:00",
+      "quote": "including a copy or summary of the plan of dissolution",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "adf825a434a49f2ac4edd264931c3df6955a519fe2c054da05022dacfb98f922",
+      "httpStatus": 200
+    },
+    {
+      "id": "sequence",
+      "agency": "South Carolina Department of Revenue",
+      "title": "Corporate account closing",
+      "url": "https://dor.sc.gov/business-income-taxes/corporate/corporate-faqs",
+      "retrievedAt": "2026-12-19T14:23:24+00:00",
+      "quote": "Do not file the final return with SCDOR until the corporation has been dissolved or withdrawn with the SCSOS.",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "tax.notes",
+        "tax.finalReturnRequired",
+        "taxAccounts.incomeFranchise",
+        "entities.corporation.steps.1",
+        "stateTraps.0.deadline",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "e51b7b08b5c789b393d443be4ef520ad889da117957487be0784f190a6f04ee2",
+      "httpStatus": 200
+    },
+    {
+      "id": "paper",
+      "agency": "South Carolina Department of Revenue",
+      "title": "C-278 discontinued",
+      "url": "https://dor.sc.gov/withholding/withholding-forms",
+      "retrievedAt": "2026-12-19T14:24:29+00:00",
+      "quote": "The SCDOR no longer accepts paper copies of the Account Closing Form.",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_wh.html",
+      "sha256": "ac6be770d95309d5bb566ee4a6a78bf60fb879aba69d8517aee4bf79e7fac49d",
+      "httpStatus": 200
+    },
+    {
+      "id": "digital",
+      "agency": "South Carolina Department of Revenue",
+      "title": "MyDORWAY account closing",
+      "url": "https://dor.sc.gov/withholding/withholding-forms",
+      "retrievedAt": "2026-12-19T14:24:29+00:00",
+      "quote": "Close a Tax Account",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_wh.html",
+      "sha256": "ac6be770d95309d5bb566ee4a6a78bf60fb879aba69d8517aee4bf79e7fac49d",
+      "httpStatus": 200
+    },
+    {
+      "id": "wages",
+      "agency": "South Carolina Department of Employment and Workforce",
+      "title": "Quarterly wage reporting",
+      "url": "https://dew.sc.gov/unemployment-tax-information/file-wage-report",
+      "retrievedAt": "2026-12-19T14:24:54+00:00",
+      "quote": "Employers must file a quarterly&nbsp;wage report each quarter.",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui.html",
+      "sha256": "f0189efc47ef7a9845be40b8ae25de340149c7648306e46e255ea9d00da23340",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "South Carolina Secretary of State",
+      "title": "Business Entities Online — filing questions",
+      "url": "https://businessfilings.sc.gov/BusinessFiling/Home/DownloadForms?category=Termination+%2F+Dissolution+%2F+Cancellation&pdfCategoryId=5",
+      "retrievedAt": "2026-12-19T14:24:12+00:00",
+      "quote": "For filing questions please contact us at <strong class=\"nowrap\">803-734-2158",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_index.html",
+      "sha256": "2133092f725eb51d371a26d485a3c7f856bc12c9f484b3605f489d94acba664a",
+      "httpStatus": 200
+    },
+    {
+      "id": "salesmenu",
+      "agency": "South Carolina Department of Revenue",
+      "title": "Sales tax · Closing a business tax account",
+      "url": "https://dor.sc.gov/sales-use-tax-index/sales-tax",
+      "retrievedAt": "2026-12-19T18:08:40+00:00",
+      "quote": "select the More tab, and click Close a Tax Account",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_scsales.html",
+      "sha256": "889c75c321d93f5a554548cf92d8f90eea9e7d657801654579d2f8d263b77e6e",
+      "httpStatus": 200
+    },
+    {
+      "id": "salesreturn",
+      "agency": "South Carolina Department of Revenue",
+      "title": "Sales tax · Closing a business tax account",
+      "url": "https://dor.sc.gov/sales-use-tax-index/sales-tax",
+      "retrievedAt": "2026-12-19T18:08:40+00:00",
+      "quote": "\"Has the business been permanently closed?\" and typing in the closed date.",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_scsales.html",
+      "sha256": "889c75c321d93f5a554548cf92d8f90eea9e7d657801654579d2f8d263b77e6e",
+      "httpStatus": 200
+    },
+    {
+      "id": "surrender",
+      "agency": "South Carolina Department of Revenue",
+      "title": "Sales and Use Tax Manual · Chapter 23, question 8",
+      "url": "https://dor.sc.gov/sites/dor/files/Documents/Policy%20Manuals/SC%20Sales%20Tax%20Manual.pdf",
+      "retrievedAt": "2026-12-19T18:08:41+00:00",
+      "quote": "must surrender the retail license to the Department\nimmediately upon closing the business.",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_scclosing.pdf",
+      "sha256": "3bf56fac13e9c60df18860d194a36269847e10cd44c360c4780a95cefc138ee3",
+      "httpStatus": 200
+    },
+    {
+      "id": "salesdate",
+      "agency": "South Carolina Department of Revenue",
+      "title": "ST-3 sales and use tax return",
+      "url": "https://www.dor.sc.gov/sites/dor/files/forms/ST3.pdf",
+      "retrievedAt": "2026-12-19T18:08:42+00:00",
+      "quote": "postmarked after the 20th day following the close of the period.",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_scst3.pdf",
+      "sha256": "b238940b5f63f637a295370a940568c40db43b4abfb29c0bfbac4b5605e6399c",
+      "httpStatus": 200
+    },
+    {
+      "id": "lastpay",
+      "agency": "South Carolina Department of Revenue",
+      "title": "Withholding FAQs · Closing an account",
+      "url": "https://dor.sc.gov/withholding/withholding-faqs-refund-procedures",
+      "retrievedAt": "2026-12-19T18:08:42+00:00",
+      "quote": "provide the date of last payroll",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_scwhclose.html",
+      "sha256": "cba4848b24b6bc3618737cff05865526671038762a49187f627f22f784bfe134",
+      "httpStatus": 200
+    },
+    {
+      "id": "partial",
+      "agency": "South Carolina Department of Revenue",
+      "title": "Withholding FAQs · Closing an account",
+      "url": "https://dor.sc.gov/withholding/withholding-faqs-refund-procedures",
+      "retrievedAt": "2026-12-19T18:08:42+00:00",
+      "quote": "required if a withholding account is open for any portion of the year",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_scwhclose.html",
+      "sha256": "cba4848b24b6bc3618737cff05865526671038762a49187f627f22f784bfe134",
+      "httpStatus": 200
+    },
+    {
+      "id": "annual",
+      "agency": "South Carolina Department of Revenue",
+      "title": "Withholding · Fourth quarter and annual return dates",
+      "url": "https://dor.sc.gov/withholding",
+      "retrievedAt": "2026-12-19T18:08:41+00:00",
+      "quote": "due by January 31",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_scwhdates.html",
+      "sha256": "85d2168e7d9cd5450df7159dc72e4890ffeab5b17838ce191197ca6184f61a15",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "South Carolina Secretary of State",
+  "agencyAbbr": "SC SOS",
+  "address": null,
+  "email": null,
+  "website": "https://businessfilings.sc.gov/BusinessFiling/Home/DownloadForms?category=Termination+%2F+Dissolution+%2F+Cancellation&pdfCategoryId=5",
+  "phone": "803-734-2158",
+  "onlinePortal": "https://businessfilings.sc.gov/BusinessFiling/Home/DownloadForms?category=Termination+%2F+Dissolution+%2F+Cancellation&pdfCategoryId=5",
+  "officialHosts": [
+    "businessfilings.sc.gov",
+    "dew.sc.gov",
+    "dor.sc.gov",
+    "www.dor.sc.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Termination",
+      "formNumber": "F0045",
+      "formUrl": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=2&filingType=Articles+of+Termination&formName=F0045",
+      "fee": {
+        "amount": 10,
+        "basis": "Base filing fee",
+        "sourceId": "llc_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "South Carolina Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Finish winding up the dissolved LLC.",
+        "Enter the organization filing date and dissolution date on F0045 and submit it."
+      ],
+      "notes": "Use this route for a domestic LLC after winding up.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://businessfilings.sc.gov/BusinessFiling/Home/DownloadForms?category=Termination+%2F+Dissolution+%2F+Cancellation&pdfCategoryId=5",
+      "sourceIds": [
+        "llc_detail0",
+        "llc_fee",
+        "llc_detail1",
+        "llc_detail2"
+      ]
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "F0049",
+      "formUrl": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=1&filingType=ARTICLES+OF+DISSOLUTION&formName=F0049",
+      "fee": {
+        "amount": 10,
+        "basis": "Base filing fee",
+        "sourceId": "corp_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "South Carolina Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Record the shareholder vote for this dissolution route.",
+        "List the directors and addresses on F0049 and file before the final corporate tax return."
+      ],
+      "notes": "For a South Carolina corporation using shareholder approval.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://businessfilings.sc.gov/BusinessFiling/Home/DownloadForms?category=Termination+%2F+Dissolution+%2F+Cancellation&pdfCategoryId=5",
+      "sourceIds": [
+        "corp_detail0",
+        "corp_fee",
+        "corp_detail1",
+        "sequence"
+      ]
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "F0112",
+      "formUrl": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=6&filingType=Articles+of+Dissolution&formName=F0112",
+      "fee": {
+        "amount": 10,
+        "basis": "Base filing fee",
+        "sourceId": "np_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "South Carolina Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Document the applicable director, member and third-party approvals.",
+        "Notify the Attorney General and attach copies of the notice documents, including the plan or summary.",
+        "Have the authority affidavit notarized and submit it with F0112."
+      ],
+      "notes": "For a domestic nonprofit corporation.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://businessfilings.sc.gov/BusinessFiling/Home/DownloadForms?category=Termination+%2F+Dissolution+%2F+Cancellation&pdfCategoryId=5",
+      "sourceIds": [
+        "np_detail0",
+        "np_fee",
+        "np_detail1",
+        "np_detail2",
+        "plan"
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Application for Surrender of Authority to Do Business",
+      "formNumber": "F0031",
+      "formUrl": "https://businessfilings.sc.gov/BusinessFiling/Entity/DownloadForm?entityType=1&filingType=Application+for+Surrender+of+Authority+to+Do+Business&formName=F0031",
+      "fee": {
+        "amount": 10,
+        "basis": "Base filing fee",
+        "sourceId": "foreign_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "South Carolina Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm South Carolina operations have stopped before filing F0031.",
+        "Keep the mailing address current with the Secretary of State."
+      ],
+      "notes": "For a foreign business corporation surrendering its South Carolina authority.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://businessfilings.sc.gov/BusinessFiling/Home/DownloadForms?category=Termination+%2F+Dissolution+%2F+Cancellation&pdfCategoryId=5",
+      "sourceIds": [
+        "foreign_detail0",
+        "foreign_fee",
+        "foreign_detail1"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "South Carolina Department of Revenue",
+    "taxAgencyUrl": "https://dor.sc.gov/business-income-taxes/corporate/corporate-faqs",
+    "taxAgencyPhone": null,
+    "clearanceRequired": false,
+    "finalReturnRequired": true,
+    "notes": "File the final corporate return after dissolution or withdrawal with the Secretary of State."
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current turnaround before filing.",
+    "expeditedAvailable": null,
+    "expeditedFee": null,
+    "expeditedProcessingDays": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Confirm state dissolution or withdrawal before filing the final return.",
+    "salesTax": "Surrender your retail license to SCDOR immediately when you close. In MyDORWAY, choose More → Close a Tax Account, or check “Has the business been permanently closed?” on the final sales return and enter the date. File by the 20th of the month after the reporting period.",
+    "payrollWithholding": "Close the account in MyDORWAY or select Close Withholding Account on the final return and give your last payroll date. SCDOR no longer accepts paper C-278. If the account was open at any time during the year, file the fourth-quarter and annual reconciliation (WH-1606) by January 31 of the following year.",
+    "unemploymentSUTA": "Check quarterly wage reports with DEW.",
+    "sourceIds": [
+      "sequence",
+      "paper",
+      "digital",
+      "wages",
+      "salesmenu",
+      "salesreturn",
+      "surrender",
+      "salesdate",
+      "lastpay",
+      "partial",
+      "annual"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "sequence",
+      "sourceIds": [
+        "sequence"
+      ],
+      "amount": null,
+      "title": "Corporate filing order",
+      "description": "The revenue department requires the recorded dissolution or withdrawal before it accepts a corporate return as final.",
+      "deadline": "Complete the state filing before the final corporate return",
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "South Carolina Secretary of State",
+    "standardProcessingDays": "Consulta el plazo vigente antes de presentar la solicitud.",
+    "expedite": [],
+    "stateTraps": [
+      {
+        "id": "sequence",
+        "sourceIds": [
+          "sequence"
+        ],
+        "amount": null,
+        "title": "Orden de presentación societaria",
+        "description": "El departamento de ingresos exige que se registre la disolución o el retiro antes de aceptar la declaración societaria como final.",
+        "deadline": "Completa el trámite estatal antes de la declaración societaria final",
+        "inputs": [],
+        "formula": null
+      }
+    ],
+    "llc_steps": [
+      "Concluye la liquidación de la LLC disuelta.",
+      "Indica la fecha de inscripción y la fecha de disolución en F0045 y preséntalo."
+    ],
+    "llc_notes": "Usa esta vía para una LLC local tras su liquidación.",
+    "llc_feeBasis": "Tarifa básica de presentación",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Documenta el voto de los accionistas para esta vía de disolución.",
+      "Enumera los directores y sus direcciones en F0049 y preséntalo antes de la declaración fiscal final."
+    ],
+    "corp_notes": "Para una sociedad de Carolina del Sur con aprobación de los accionistas.",
+    "corp_feeBasis": "Tarifa básica de presentación",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Documenta las aprobaciones correspondientes de directores, miembros y terceros.",
+      "Notifica al fiscal general y adjunta copias de los documentos de aviso, incluido el plan o su resumen.",
+      "Haz notarizar la declaración de autoridad y preséntala junto con F0112."
+    ],
+    "nonprofit_notes": "Para una sociedad local sin fines de lucro.",
+    "nonprofit_feeBasis": "Tarifa básica de presentación",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Confirma el cese de operaciones en Carolina del Sur antes de presentar F0031.",
+      "Mantén actualizada la dirección postal ante la Secretaría de Estado."
+    ],
+    "foreignEntity_notes": "Para una sociedad mercantil de otra jurisdicción que renuncia a su autorización en Carolina del Sur.",
+    "foreignEntity_feeBasis": "Tarifa básica de presentación",
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Presenta la declaración societaria final después de la disolución o el retiro ante la Secretaría de Estado.",
+    "taxAccounts": {
+      "incomeFranchise": "Confirma la disolución o el retiro estatal antes de presentar la declaración final.",
+      "salesTax": "Devuelve la licencia de venta minorista al SCDOR en cuanto cierres. En MyDORWAY, elige More → Close a Tax Account, o marca “Has the business been permanently closed?” en la declaración final de ventas e indica la fecha. Preséntala a más tardar el día 20 del mes siguiente al período declarado.",
+      "payrollWithholding": "Cierra la cuenta en MyDORWAY o selecciona Close Withholding Account en la declaración final e indica la fecha de la última nómina. El SCDOR ya no acepta el C-278 en papel. Si la cuenta estuvo abierta en algún momento del año, presenta la conciliación del cuarto trimestre y del año (WH-1606) a más tardar el 31 de enero del año siguiente.",
+      "unemploymentSUTA": "Revisa los informes trimestrales de salarios ante DEW.",
+      "sourceIds": [
+        "sequence",
+        "paper",
+        "digital",
+        "wages",
+        "salesmenu",
+        "salesreturn",
+        "surrender",
+        "salesdate",
+        "lastpay",
+        "partial",
+        "annual"
+      ]
+    }
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T18:14:51+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review.",
+    "waveId": "wave2"
   }
 }

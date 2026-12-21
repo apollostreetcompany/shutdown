@@ -1,78 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "MT",
   "name": "Montana",
   "slug": "montana",
-  "agency": "Montana Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://sosmt.gov",
-  "onlinePortal": "https://sosmt.gov/business/",
-  "phone": "(406) 444-3665",
-  "address": "P.O. Box 202801, Helena, MT 59620-2801",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Articles of Termination (Domestic LLC)",
-      "formNumber": null,
-      "formUrl": "https://sosmt.gov/business/fees/",
-      "fee": 0,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://sosmt.gov/business/",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File Articles of Termination with Secretary of State (no filing fee)",
-        "File final Montana state tax returns",
-        "Close all tax accounts with the Montana Department of Revenue",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "Montana charges no filing fee for Articles of Termination for LLCs, making it one of the least expensive states for LLC dissolution."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution (Domestic Profit Corporation)",
-      "formNumber": null,
-      "formUrl": "https://sosmt.gov/business/fees/",
-      "fee": 0,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://sosmt.gov/business/",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File Articles of Dissolution with Secretary of State (no filing fee)",
-        "File final Montana state tax returns",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "Montana charges no filing fee for Articles of Dissolution for corporations."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Montana Department of Revenue",
-    "taxAgencyUrl": "https://mtrevenue.gov",
-    "taxAgencyPhone": "(406) 444-6900",
-    "notes": "File final Montana corporate income tax return and mark as final. Close all tax accounts with the Department of Revenue. Montana has no sales tax, but business income tax obligations must be settled."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": false,
-    "expeditedProcessingDays": null,
-    "expeditedFee": null,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing; unknown creditors may be notified by publication",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Reasonable time to wind up affairs after dissolution",
-    "boardOrMemberApproval": "LLCs require majority vote of members. Corporations require board resolution and majority shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -86,39 +16,963 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución según el acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar los artículos de Terminación ante la Secretaría de Estado (sin tarifa de presentación)",
-      "Presentar las declaraciones de impuestos finales del estado de Montana",
-      "Cerrar todas las cuentas tributarias con el Montana Department of Revenue",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "llc_notes": "Montana no cobra tarifa de presentación por los artículos de Terminación de LLC, lo que lo convierte en uno de los estados menos costosos para la disolución de LLC.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar deudas",
-      "Presentar los artículos de disolución ante la Secretaría de Estado (sin tarifa de presentación)",
-      "Presentar las declaraciones de impuestos finales del estado de Montana",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "corp_notes": "Montana no cobra tarifa de presentación por los artículos de disolución para Corporaciones.",
-    "tax_notes": "Presentar la declaración final del impuesto sobre la renta corporativa de Montana y marcarla como final. Cerrar todas las cuentas tributarias con el Department of Revenue. Montana no tiene impuesto sobre las ventas, pero las obligaciones del impuesto sobre la renta empresarial deben ser saldadas.",
-    "employeeNotification": "Seguir la Ley WARN federal si hay 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; los acreedores desconocidos pueden ser notificados mediante publicación",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "Tiempo razonable para liquidar los asuntos después de la disolución",
-    "boardOrMemberApproval": "Las LLC requieren voto mayoritario de los miembros. Las Corporaciones requieren resolución de la junta directiva y aprobación mayoritaria de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "portal",
+      "agency": "Montana Secretary of State",
+      "title": "Business search",
+      "url": "https://biz.sosmt.gov/",
+      "retrievedAt": "2026-12-19T14:27:04+00:00",
+      "quote": "Secretary of State",
+      "coversFields": [
+        "onlinePortal",
+        "entities.llc.onlineFilingUrl",
+        "entities.corporation.onlineFilingUrl",
+        "entities.nonprofit.onlineFilingUrl",
+        "entities.foreignEntity.onlineFilingUrl"
+      ],
+      "snapshot": "state_portal.html",
+      "sha256": "c5fcacb4afeda17764d2108ad5e11c6ad36830051ffd0ebd6dfdaedf29661f9f",
+      "httpStatus": 200
+    },
+    {
+      "id": "close",
+      "agency": "Montana Secretary of State",
+      "title": "Business fees",
+      "url": "https://sosmt.gov/Business/fees/",
+      "retrievedAt": "2026-12-19T14:26:28+00:00",
+      "quote": "Articles Of Termination",
+      "coversFields": [
+        "website"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "179fa2bb93e50cd636331fe56158adab366337903a8c051274edbcde2887048d",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms",
+      "agency": "Montana Secretary of State",
+      "title": "Closing a business registration",
+      "url": "https://help.sosmt.gov/en-us/article/cancel-withdraw-or-terminate-a-business-registration-1k1n93r/",
+      "retrievedAt": "2026-12-19T14:26:01+00:00",
+      "quote": "Go to the Filing Actions button and choose the applicable form.",
+      "coversFields": [
+        "filingChannel",
+        "onlinePortal"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "1b0d29ad997b4288dffa4bab6adeb017f9c7e59849642c98b6f9c3cbd7c12b02",
+      "httpStatus": 200
+    },
+    {
+      "id": "timing",
+      "agency": "Montana Secretary of State",
+      "title": "Email confirmation",
+      "url": "https://help.sosmt.gov/en-us/article/cancel-withdraw-or-terminate-a-business-registration-1k1n93r/",
+      "retrievedAt": "2026-12-19T14:26:01+00:00",
+      "quote": "When the application is approved, the system will send you an email.",
+      "coversFields": [
+        "timeline.standardProcessingDays"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "1b0d29ad997b4288dffa4bab6adeb017f9c7e59849642c98b6f9c3cbd7c12b02",
+      "httpStatus": 200
+    },
+    {
+      "id": "gate",
+      "agency": "Montana Secretary of State",
+      "title": "Tax certificate requirements",
+      "url": "https://help.sosmt.gov/en-us/article/is-title-15-or-is-a-tax-certificate-needed-15l225q/",
+      "retrievedAt": "2026-12-19T14:30:52+00:00",
+      "quote": "Filings that require submitting a Tax Certificate (Title 15) document are reinstatements, withdrawals, and active-suspended (/tax-related).",
+      "coversFields": [
+        "tax.clearanceRequired",
+        "tax.notes",
+        "entities.llc.taxGate.type",
+        "entities.corporation.taxGate.type",
+        "entities.nonprofit.taxGate.type",
+        "entities.foreignEntity.taxGate.type"
+      ],
+      "snapshot": "state_gate.html",
+      "sha256": "078e4b0d61ff656fffef8878f4318ab92edecfab08e853603f022d8a2e8e6e84",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Montana Department of Revenue",
+      "title": "Request purpose",
+      "url": "https://revenue.mt.gov/taxes/tax-certificates",
+      "retrievedAt": "2026-12-19T14:27:19+00:00",
+      "quote": "Voluntarily withdrawing or dissolving with Secretary of State",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "2819deb2efc6fa90b8fee157996fb20373a3d13bda1033397ff6f67435c004d9",
+      "httpStatus": 200
+    },
+    {
+      "id": "cert",
+      "agency": "Montana Department of Revenue",
+      "title": "Request for a tax certificate",
+      "url": "https://tap.dor.mt.gov/WebFiles/PortalX/TAP_CRT.pdf",
+      "retrievedAt": "2026-12-19T14:28:18+00:00",
+      "quote": "The Form CR-T is used to request a Tax\nCertificate from the Department of Revenue.",
+      "coversFields": [
+        "entities.foreignEntity.taxGate.form",
+        "entities.foreignEntity.taxGate.formUrl",
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_cert.pdf",
+      "sha256": "4499954f9e5ecf4e1ee9f4279524304031dc2ee6a87ea047e0da9f0c84d61739",
+      "httpStatus": 200
+    },
+    {
+      "id": "expiry",
+      "agency": "Montana Department of Revenue",
+      "title": "Certificate expiration",
+      "url": "https://tap.dor.mt.gov/WebFiles/PortalX/TAP_CRT.pdf",
+      "retrievedAt": "2026-12-19T14:28:18+00:00",
+      "quote": "Tax Certificates expire six months from the date\nthey were issued.",
+      "coversFields": [
+        "stateTraps.0.description",
+        "stateTraps.0.deadline"
+      ],
+      "snapshot": "state_cert.pdf",
+      "sha256": "4499954f9e5ecf4e1ee9f4279524304031dc2ee6a87ea047e0da9f0c84d61739",
+      "httpStatus": 200
+    },
+    {
+      "id": "income",
+      "agency": "Montana Department of Revenue",
+      "title": "Corporate income tax",
+      "url": "https://revenue.mt.gov/taxes/corporate-income-tax",
+      "retrievedAt": "2026-12-19T14:31:21+00:00",
+      "quote": "Montana Corporate Income Tax Return (Form CIT)",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_income.html",
+      "sha256": "682bdf0ba1c1ff80fab6e6e36039c327bd207a71d8aadea07fa8430979e79b85",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales2",
+      "agency": "Montana Department of Revenue",
+      "title": "General sales tax",
+      "url": "https://revenue.mt.gov/taxes/general-sales-tax",
+      "retrievedAt": "2026-12-19T14:31:32+00:00",
+      "quote": "Montana does not have a general sales tax.",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_sales2.html",
+      "sha256": "abb39d1213f2e3f76ede38adede98460168b2e43a8bf69cd2a6275b1c99e3d35",
+      "httpStatus": 200
+    },
+    {
+      "id": "payroll",
+      "agency": "Montana Department of Revenue",
+      "title": "Final withholding return",
+      "url": "https://revenue.mt.gov/taxes/withholding-tax/accounts",
+      "retrievedAt": "2026-12-19T14:27:20+00:00",
+      "quote": "The Montana Annual W-2/1099 Withholding Tax Reconciliation Return (Form MW-3) and corresponding W-2s or 1099s are due <strong>within 30 days of your cease date",
+      "coversFields": [
+        "taxAccounts.payrollWithholding",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "state_payroll.html",
+      "sha256": "ebb261664ffb9da9b5e6b8a3e3691c065a1b2e394e8349fe0f2c1ec21ce8f348",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Montana Department of Labor and Industry",
+      "title": "Quarterly reporting",
+      "url": "https://uid.dli.mt.gov/employer-handbook.pdf",
+      "retrievedAt": "2026-12-19T14:27:26+00:00",
+      "quote": "you must keep payroll records, file UI quarterly wage reports",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui.pdf",
+      "sha256": "a8d1d8d7aadd93d8ba85a3b87c5bc6bce8b4a852c163b660b55062334a1dcc90",
+      "httpStatus": 200
+    },
+    {
+      "id": "npa",
+      "agency": "Montana Legislature",
+      "title": "Notice to Attorney General",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0020/part_0070/section_0220/0350-0020-0070-0220.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "shall give the attorney general written notice that it intends to dissolve at or before the time it delivers articles of dissolution",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npa.html",
+      "sha256": "5ca2c9cc4d47512ad4c6e32eb12ce43d3742bdbd3a85781277bb15f56abdbb28",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcfee",
+      "agency": "Montana Secretary of State",
+      "title": "Articles Of Termination",
+      "url": "https://sosmt.gov/Business/fees/",
+      "retrievedAt": "2026-12-19T14:26:28+00:00",
+      "quote": "Articles Of Termination</td>\n<td>NO FEE</td>",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "179fa2bb93e50cd636331fe56158adab366337903a8c051274edbcde2887048d",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Montana Legislature",
+      "title": "Articles of Termination",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0090/section_0060/0350-0080-0090-0060.html",
+      "retrievedAt": "2026-12-19T14:29:35+00:00",
+      "quote": "the company's business has been wound up",
+      "coversFields": [
+        "entities.llc.formName",
+        "entities.llc.steps",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_llc.html",
+      "sha256": "40f8b6961f033f230eecde508f233b8652518c91ef4b39ba89e64153775fc479",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcvote",
+      "agency": "Montana Legislature",
+      "title": "Articles of Termination authorization",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0090/section_0010/0350-0080-0090-0010.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "consent of the number or percentage of members specified in the operating agreement",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_llca.html",
+      "sha256": "d5165fe2e938c3230ea32252cb285d7042ed3ae43c7cd27ab6b943b39ffab0b2",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpfee",
+      "agency": "Montana Secretary of State",
+      "title": "Articles Of Dissolution",
+      "url": "https://sosmt.gov/Business/fees/",
+      "retrievedAt": "2026-12-19T14:26:28+00:00",
+      "quote": "Articles Of Dissolution</td>\n<td>NO FEE</td>",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "179fa2bb93e50cd636331fe56158adab366337903a8c051274edbcde2887048d",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "Montana Legislature",
+      "title": "Articles of Dissolution",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0140/part_0140/section_0030/0350-0140-0140-0030.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "the date that dissolution was authorized",
+      "coversFields": [
+        "entities.corporation.formName",
+        "entities.corporation.steps",
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_corp.html",
+      "sha256": "4d50aafc91fab1338e7c3ee08a40ccffb93a8c786f95f7148674df1c386183c8",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpvote",
+      "agency": "Montana Legislature",
+      "title": "Articles of Dissolution authorization",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0140/part_0140/section_0020/0350-0140-0140-0020.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "it must then be approved by the shareholders",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_corpa.html",
+      "sha256": "fae34ea5be04b86173fe921f8f2b59cff24580085613ff80c6823c7dc0fde68d",
+      "httpStatus": 200
+    },
+    {
+      "id": "npfee",
+      "agency": "Montana Secretary of State",
+      "title": "Articles Of Dissolution",
+      "url": "https://sosmt.gov/Business/fees/",
+      "retrievedAt": "2026-12-19T14:26:28+00:00",
+      "quote": "Articles Of Dissolution</td>\n<td>NO FEE</td>",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "179fa2bb93e50cd636331fe56158adab366337903a8c051274edbcde2887048d",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "Montana Legislature",
+      "title": "Articles of Dissolution",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0020/part_0070/section_0230/0350-0020-0070-0230.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "a statement that dissolution was approved by a sufficient vote of the board",
+      "coversFields": [
+        "entities.nonprofit.formName",
+        "entities.nonprofit.steps",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_np.html",
+      "sha256": "9a775b9055ea4a173c46c2f7d2d74d06c06dd56dfc20ead8439bf6f55cc712b8",
+      "httpStatus": 200
+    },
+    {
+      "id": "npvote",
+      "agency": "Montana Legislature",
+      "title": "Articles of Dissolution authorization",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0020/part_0070/section_0210/0350-0020-0070-0210.html",
+      "retrievedAt": "2026-12-19T14:30:53+00:00",
+      "quote": "dissolution must be approved by a vote of a majority of the directors in office",
+      "coversFields": [
+        "entities.nonprofit.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_vote.html",
+      "sha256": "f0ac54598785d7ebac7f3e4b8c92d99603e737c77092ae238adcc9108c78dbf1",
+      "httpStatus": 200
+    },
+    {
+      "id": "forefee",
+      "agency": "Montana Secretary of State",
+      "title": "Certificate Of Withdrawal",
+      "url": "https://sosmt.gov/Business/fees/",
+      "retrievedAt": "2026-12-19T14:26:28+00:00",
+      "quote": "Certificate Of Withdrawal</td>\n<td>NO FEE</td>",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "179fa2bb93e50cd636331fe56158adab366337903a8c051274edbcde2887048d",
+      "httpStatus": 200
+    },
+    {
+      "id": "fore",
+      "agency": "Montana Legislature",
+      "title": "Application for Certificate of Withdrawal",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0100/section_0100/0350-0080-0100-0100.html",
+      "retrievedAt": "2026-12-19T14:30:52+00:00",
+      "quote": "supported by a certificate by the department of revenue to be attached to the application",
+      "coversFields": [
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.steps",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_fore.html",
+      "sha256": "5a37746e02ea2a19644d97dcb6c303914c02816e3f93e73a0c121df7c8af4710",
+      "httpStatus": 200
+    },
+    {
+      "id": "forevote",
+      "agency": "Montana Legislature",
+      "title": "Application for Certificate of Withdrawal authorization",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0100/section_0100/0350-0080-0100-0100.html",
+      "retrievedAt": "2026-12-19T14:30:52+00:00",
+      "quote": "it is not transacting business in this state and that it surrenders its authority",
+      "coversFields": [
+        "entities.foreignEntity.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_fore.html",
+      "sha256": "5a37746e02ea2a19644d97dcb6c303914c02816e3f93e73a0c121df7c8af4710",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed0",
+      "agency": "Montana Secretary of State",
+      "title": "24 Hour Priority handling",
+      "url": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf",
+      "retrievedAt": "2026-12-19T14:26:18+00:00",
+      "quote": "24 Hour Priority handling for all documents ........................................... $20.00",
+      "coversFields": [
+        "expedite.0.fee",
+        "expedite.0.turnaround"
+      ],
+      "snapshot": "state_fees.pdf",
+      "sha256": "e1faa12f634c3cbc2796658e2407dd05a923b1bf75dd8715b85f564d2432b3e5",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed1",
+      "agency": "Montana Secretary of State",
+      "title": "1 Hour Expedite filing",
+      "url": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf",
+      "retrievedAt": "2026-12-19T14:26:18+00:00",
+      "quote": "1 Hour Expedite filing for all documents ................................................ $100.00",
+      "coversFields": [
+        "expedite.1.fee",
+        "expedite.1.turnaround"
+      ],
+      "snapshot": "state_fees.pdf",
+      "sha256": "e1faa12f634c3cbc2796658e2407dd05a923b1bf75dd8715b85f564d2432b3e5",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice0",
+      "agency": "Montana Legislature",
+      "title": "Nonprofit asset transfer restrictions",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0020/part_0070/section_0220/0350-0020-0070-0220.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "until 20 days after it has given the written notice required by subsection (1) to the attorney general",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_npa.html",
+      "sha256": "5ca2c9cc4d47512ad4c6e32eb12ce43d3742bdbd3a85781277bb15f56abdbb28",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice1",
+      "agency": "Montana Legislature",
+      "title": "Nonprofit asset transfer restrictions",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0020/part_0070/section_0220/0350-0020-0070-0220.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "the attorney general has consented in writing to the dissolution or indicated in writing that the attorney general will not take action",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_npa.html",
+      "sha256": "5ca2c9cc4d47512ad4c6e32eb12ce43d3742bdbd3a85781277bb15f56abdbb28",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice2",
+      "agency": "Montana Legislature",
+      "title": "Nonprofit asset transfer restrictions",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0020/part_0070/section_0220/0350-0020-0070-0220.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "the board shall deliver to the attorney general a list showing those, other than creditors, to whom the assets were transferred or conveyed.",
+      "coversFields": [
+        "entities.nonprofit.steps.4"
+      ],
+      "snapshot": "state_npa.html",
+      "sha256": "5ca2c9cc4d47512ad4c6e32eb12ce43d3742bdbd3a85781277bb15f56abdbb28",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice3",
+      "agency": "Montana Legislature",
+      "title": "Nonprofit asset transfer restrictions",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0020/part_0070/section_0220/0350-0020-0070-0220.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "A public benefit corporation or religious corporation that is considered a nonprofit health entity",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npa.html",
+      "sha256": "5ca2c9cc4d47512ad4c6e32eb12ce43d3742bdbd3a85781277bb15f56abdbb28",
+      "httpStatus": 200
+    },
+    {
+      "id": "health",
+      "agency": "Montana Legislature",
+      "title": "Special rules for nonprofit health entities",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0020/part_0070/section_0220/0350-0020-0070-0220.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "is subject to the provisions of Title 50, chapter 4, part 7.",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npa.html",
+      "sha256": "5ca2c9cc4d47512ad4c6e32eb12ce43d3742bdbd3a85781277bb15f56abdbb28",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Montana Secretary of State",
+      "title": "Business Services processing updates",
+      "url": "https://help.sosmt.gov/en-us/article/i-paid-for-24-hour-processing-but-i-have-not-received-a-response-from-your-office-spfw5s/",
+      "retrievedAt": "2026-12-19T14:33:43+00:00",
+      "quote": "Business Services can provide updates at 406-444-3665.",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_time.html",
+      "sha256": "af65ca8b6f50c91038ea6d48e5894a14c44677cabb86a2fe6e54ad20dcc637e0",
+      "httpStatus": 200
+    },
+    {
+      "id": "agent_post",
+      "agency": "Montana Legislature",
+      "title": "Articles of Termination",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0090/section_0060/0350-0080-0090-0060.html",
+      "retrievedAt": "2026-12-19T14:29:35+00:00",
+      "quote": "agent or agents authorized to receive service of process after dissolution",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_llc.html",
+      "sha256": "40f8b6961f033f230eecde508f233b8652518c91ef4b39ba89e64153775fc479",
+      "httpStatus": 200
+    },
+    {
+      "id": "signers",
+      "agency": "Montana Legislature",
+      "title": "Articles of Termination",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0090/section_0060/0350-0080-0090-0060.html",
+      "retrievedAt": "2026-12-19T14:29:35+00:00",
+      "quote": "authorized to wind up the business and authorized to execute documents",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_llc.html",
+      "sha256": "40f8b6961f033f230eecde508f233b8652518c91ef4b39ba89e64153775fc479",
+      "httpStatus": 200
+    },
+    {
+      "id": "date_certain",
+      "agency": "Montana Legislature",
+      "title": "Articles of Termination",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0090/section_0060/0350-0080-0090-0060.html",
+      "retrievedAt": "2026-12-19T14:29:35+00:00",
+      "quote": "the effective date of the articles of termination, which must be a date certain",
+      "coversFields": [
+        "entities.llc.notes",
+        "entities.llc.fieldTraps.0"
+      ],
+      "snapshot": "state_llc.html",
+      "sha256": "40f8b6961f033f230eecde508f233b8652518c91ef4b39ba89e64153775fc479",
+      "httpStatus": 200
+    },
+    {
+      "id": "agent_withdraw",
+      "agency": "Montana Legislature",
+      "title": "Application for Certificate of Withdrawal",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0100/section_0100/0350-0080-0100-0100.html",
+      "retrievedAt": "2026-12-19T14:30:52+00:00",
+      "quote": "appoints the secretary of state as its agent for service of process",
+      "coversFields": [
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_fore.html",
+      "sha256": "5a37746e02ea2a19644d97dcb6c303914c02816e3f93e73a0c121df7c8af4710",
+      "httpStatus": 200
+    },
+    {
+      "id": "update",
+      "agency": "Montana Legislature",
+      "title": "Application for Certificate of Withdrawal",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0080/part_0100/section_0100/0350-0080-0100-0100.html",
+      "retrievedAt": "2026-12-19T14:30:52+00:00",
+      "quote": "a commitment to notify the secretary of state in the future of any change in its mailing address",
+      "coversFields": [
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_fore.html",
+      "sha256": "5a37746e02ea2a19644d97dcb6c303914c02816e3f93e73a0c121df7c8af4710",
+      "httpStatus": 200
+    },
+    {
+      "id": "meeting_notice",
+      "agency": "Montana Legislature",
+      "title": "Articles of Dissolution authorization",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0140/part_0140/section_0020/0350-0140-0140-0020.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "notify each shareholder, regardless of whether entitled to vote",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corpa.html",
+      "sha256": "fae34ea5be04b86173fe921f8f2b59cff24580085613ff80c6823c7dc0fde68d",
+      "httpStatus": 200
+    },
+    {
+      "id": "approval",
+      "agency": "Montana Legislature",
+      "title": "Articles of Dissolution authorization",
+      "url": "https://mca.legmt.gov/bills/mca/title_0350/chapter_0140/part_0140/section_0020/0350-0140-0140-0020.html",
+      "retrievedAt": "2026-12-19T14:29:36+00:00",
+      "quote": "a majority of the votes entitled to be cast on the dissolution",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corpa.html",
+      "sha256": "fae34ea5be04b86173fe921f8f2b59cff24580085613ff80c6823c7dc0fde68d",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Montana Secretary of State",
+  "agencyAbbr": "MT SOS",
+  "address": null,
+  "email": null,
+  "website": "https://sosmt.gov/Business/fees/",
+  "phone": "406-444-3665",
+  "onlinePortal": "https://biz.sosmt.gov/",
+  "officialHosts": [
+    "biz.sosmt.gov",
+    "help.sosmt.gov",
+    "mca.legmt.gov",
+    "revenue.mt.gov",
+    "sosmt.gov",
+    "tap.dor.mt.gov",
+    "uid.dli.mt.gov"
+  ],
+  "filingChannel": "online_only",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Termination",
+      "formNumber": null,
+      "formUrl": null,
+      "onlineFilingUrl": "https://biz.sosmt.gov/",
+      "onlineFiling": true,
+      "fee": {
+        "amount": 0,
+        "basis": "Standard online filing without priority service",
+        "sourceId": "llcfee"
+      },
+      "sourceIds": [
+        "llc",
+        "llcvote",
+        "llcfee",
+        "forms",
+        "gate",
+        "portal",
+        "agent_post",
+        "signers",
+        "date_certain"
+      ],
+      "steps": [
+        "Obtain member consent under the operating agreement. Dissolve and complete winding up.",
+        "Give the LLC name, dissolution date and reason for filing. Name the agents for legal papers after dissolution and identify who can wind up and sign documents for the LLC. Confirm that winding up is complete and legal existence has ended.",
+        "Sign in, search for the business and select Articles Of Termination under Filing Actions. Submit online."
+      ],
+      "notes": "Termination takes effect when the articles are filed unless you specify a later date.",
+      "fieldTraps": [
+        "For a delayed effective date, give an exact date."
+      ],
+      "taxGate": {
+        "type": "none",
+        "agency": "Montana Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "portalUrl": "https://biz.sosmt.gov/",
+      "portalInstruction": "Secretary of State"
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": null,
+      "onlineFilingUrl": "https://biz.sosmt.gov/",
+      "onlineFiling": true,
+      "fee": {
+        "amount": 0,
+        "basis": "Standard online filing without priority service",
+        "sourceId": "corpfee"
+      },
+      "sourceIds": [
+        "corp",
+        "corpvote",
+        "corpfee",
+        "forms",
+        "gate",
+        "portal",
+        "meeting_notice",
+        "approval"
+      ],
+      "steps": [
+        "After the board adopts a proposal to dissolve, submit it to shareholders. For a meeting, notify every shareholder, including nonvoters, that dissolution is on the agenda.",
+        "Unless the articles of incorporation provide otherwise, obtain a majority of all votes entitled to be cast and a majority in each group entitled to vote separately. Include the authorization date and statement of approval.",
+        "Sign in, search for the business and select Articles Of Dissolution under Filing Actions. Submit online."
+      ],
+      "notes": "Use the authorization date in the articles.",
+      "fieldTraps": [
+        "Use the authorization date in the articles."
+      ],
+      "taxGate": {
+        "type": "none",
+        "agency": "Montana Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "portalUrl": "https://biz.sosmt.gov/",
+      "portalInstruction": "Secretary of State"
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": null,
+      "onlineFilingUrl": "https://biz.sosmt.gov/",
+      "onlineFiling": true,
+      "fee": {
+        "amount": 0,
+        "basis": "Standard online filing without priority service",
+        "sourceId": "npfee"
+      },
+      "sourceIds": [
+        "np",
+        "npvote",
+        "npfee",
+        "forms",
+        "gate",
+        "npa",
+        "portal",
+        "notice0",
+        "notice1",
+        "notice2",
+        "notice3",
+        "health"
+      ],
+      "steps": [
+        "Approve a dissolution plan. With no members, obtain a majority of directors in office. Otherwise check member voting rules and any additional consents.",
+        "Public benefit and religious corporations that qualify as nonprofit health entities must follow Title 50, chapter 4, part 7. Other public benefit and religious corporations must send the Attorney General written notice with the plan or summary by the time they file.",
+        "If the notice rule applies, the 20 days run from written notice to the Montana Attorney General. Keep the assets until that period ends unless the Attorney General gives written consent to dissolution or confirms in writing that no action will be taken on the transfer.",
+        "Sign in, search for the business and select Articles Of Dissolution under Filing Actions. Submit online.",
+        "Under this notice rule, after transferring all or substantially all assets, the public benefit board reports recipients other than creditors, their addresses and assets received to the Attorney General."
+      ],
+      "notes": "Report required approvals and applicable Attorney General notice.",
+      "fieldTraps": [
+        "Report required approvals and applicable Attorney General notice."
+      ],
+      "taxGate": {
+        "type": "none",
+        "agency": "Montana Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "portalUrl": "https://biz.sosmt.gov/",
+      "portalInstruction": "Secretary of State"
+    },
+    "foreignEntity": {
+      "formName": "Application for Certificate of Withdrawal",
+      "formNumber": null,
+      "formUrl": null,
+      "onlineFilingUrl": "https://biz.sosmt.gov/",
+      "onlineFiling": true,
+      "fee": {
+        "amount": 0,
+        "basis": "Standard online filing without priority service",
+        "sourceId": "forefee"
+      },
+      "sourceIds": [
+        "fore",
+        "forevote",
+        "forefee",
+        "forms",
+        "gate",
+        "tax",
+        "cert",
+        "expiry",
+        "portal",
+        "agent_withdraw",
+        "update"
+      ],
+      "steps": [
+        "Authorize foreign LLC withdrawal and stop doing business in Montana.",
+        "File missing returns and pay outstanding taxes. Request the voluntary withdrawal certificate via Form CR-T in TAP. Wait for issuance.",
+        "In the application, revoke the registered agent’s authority to receive legal papers and appoint the Secretary of State for claims arising while the LLC was authorized in Montana. Give a forwarding address, agree to report changes and upload the issued tax certificate.",
+        "Sign in, search for the business and select Certificate Of Withdrawal under Filing Actions. Submit online."
+      ],
+      "notes": "The application alone cannot replace the issued certificate. Keep the service address current.",
+      "fieldTraps": [
+        "The application alone cannot replace the issued certificate. Keep the service address current."
+      ],
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "Montana Department of Revenue",
+        "form": "Form CR-T",
+        "typicalWait": null,
+        "formUrl": "https://tap.dor.mt.gov/WebFiles/PortalX/TAP_CRT.pdf"
+      },
+      "portalUrl": "https://biz.sosmt.gov/",
+      "portalInstruction": "Secretary of State"
+    }
+  },
+  "tax": {
+    "taxAgency": "Montana Department of Revenue",
+    "taxAgencyPhone": null,
+    "taxAgencyUrl": "https://revenue.mt.gov/taxes/tax-certificates",
+    "notes": "A foreign LLC needs a tax certificate for withdrawal. Check tax suspensions separately. File applicable final returns.",
+    "clearanceRequired": false,
+    "finalReturnRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Check standard processing time before filing. Approval is sent by email.",
+    "expeditedAvailable": true,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Document LLC consent or applicable corporate approvals.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Check Form CIT for taxable corporations.",
+    "salesTax": "Montana has no general sales tax. Check specific tax accounts.",
+    "payrollWithholding": "File final MW-3 and corresponding wage or information forms within 30 days of cessation.",
+    "unemploymentSUTA": "Complete quarterly unemployment wage reports.",
+    "sourceIds": [
+      "income",
+      "sales2",
+      "payroll",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "expiry",
+      "amount": null,
+      "sourceIds": [
+        "expiry",
+        "cert",
+        "fore"
+      ],
+      "title": "Foreign LLC tax certificate",
+      "description": "Upload the issued certificate before it expires. The request itself is insufficient.",
+      "deadline": "Within six months of issue",
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Optional priority service",
+      "turnaround": "24 hours",
+      "fee": 20,
+      "sourceId": "speed0"
+    },
+    {
+      "tier": "Optional priority service",
+      "turnaround": "1 hour",
+      "fee": 100,
+      "sourceId": "speed1"
+    }
+  ],
+  "es": {
+    "agency": "Montana Secretary of State",
+    "tax_notes": "Una LLC extranjera necesita un certificado fiscal para retirarse. Revisa por separado las suspensiones fiscales. Presenta las declaraciones finales que correspondan.",
+    "standardProcessingDays": "Consulta el plazo ordinario antes de presentar la solicitud. La aprobación llega por correo electrónico.",
+    "expedite": [
+      {
+        "tier": "Servicio prioritario opcional",
+        "turnaround": "24 horas",
+        "fee": 20,
+        "sourceId": "speed0"
+      },
+      {
+        "tier": "Servicio prioritario opcional",
+        "turnaround": "1 hora",
+        "fee": 100,
+        "sourceId": "speed1"
+      }
+    ],
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Documenta el consentimiento de la LLC o las aprobaciones corporativas correspondientes.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null,
+    "llc_steps": [
+      "Obtén el consentimiento de los socios según el acuerdo operativo. Disuelve y completa la liquidación.",
+      "Indica el nombre de la LLC, la fecha de disolución y el motivo de la presentación. Identifica a los agentes que recibirán notificaciones tras la disolución y a quienes pueden liquidar y firmar por la LLC. Declara que concluyó la liquidación y terminó la existencia jurídica de la LLC.",
+      "Inicia sesión, busca la empresa y elige Articles Of Termination en Filing Actions. Presenta la solicitud en línea."
+    ],
+    "llc_notes": "La terminación surte efecto al presentar los artículos, salvo que indiques una fecha posterior.",
+    "llc_fieldTraps": [
+      "Si aplazas la fecha de efecto, indica la fecha exacta."
+    ],
+    "llc_feeBasis": "Presentación ordinaria en línea sin servicio prioritario",
+    "corp_steps": [
+      "Una vez que la junta adopte la propuesta de disolución, sométela a los accionistas. Si hay asamblea, avisa a todos los accionistas, incluso a quienes no tienen voto, que se tratará la disolución.",
+      "Salvo que el acta constitutiva disponga otra cosa, obtén la mayoría de todos los votos con derecho a emitirse y la mayoría en cada grupo con voto separado. Incluye la fecha de autorización y la declaración de aprobación.",
+      "Inicia sesión, busca la empresa y elige Articles Of Dissolution en Filing Actions. Presenta la solicitud en línea."
+    ],
+    "corp_notes": "Indica la fecha de autorización en el documento.",
+    "corp_fieldTraps": [
+      "Indica la fecha de autorización en el documento."
+    ],
+    "corp_feeBasis": "Presentación ordinaria en línea sin servicio prioritario",
+    "nonprofit_steps": [
+      "Aprueba el plan de disolución. Sin miembros, obtén la mayoría de los directores en funciones. En otros casos, comprueba los votos de miembros y demás consentimientos.",
+      "Las corporaciones religiosas y de beneficio público que sean entidades sanitarias sin fines de lucro deben seguir el título 50, capítulo 4, parte 7. Las demás corporaciones religiosas y de beneficio público deben avisar por escrito al Attorney General con el plan o resumen a más tardar al presentar el documento.",
+      "Si corresponde el aviso, los 20 días cuentan desde la notificación escrita al fiscal general de Montana. Conserva los bienes durante ese plazo, salvo que el fiscal general autorice por escrito la disolución o confirme por escrito que no tomará medidas sobre la transferencia.",
+      "Inicia sesión, busca la empresa y elige Articles Of Dissolution en Filing Actions. Presenta la solicitud en línea.",
+      "Según esta regla de aviso, tras transferir todos o casi todos los bienes, la junta de la corporación de beneficio público informa al Attorney General de los destinatarios que no sean acreedores, sus direcciones y los bienes recibidos."
+    ],
+    "nonprofit_notes": "Indica las aprobaciones requeridas y el aviso al Attorney General cuando corresponda.",
+    "nonprofit_fieldTraps": [
+      "Indica las aprobaciones requeridas y el aviso al Attorney General cuando corresponda."
+    ],
+    "nonprofit_feeBasis": "Presentación ordinaria en línea sin servicio prioritario",
+    "foreignEntity_steps": [
+      "Autoriza el retiro de la LLC extranjera y cesa las operaciones en Montana.",
+      "Presenta las declaraciones pendientes y paga los impuestos. Solicita el certificado para retiro voluntario con Form CR-T en TAP. Espera la emisión.",
+      "En la solicitud, revoca la facultad del agente registrado de recibir notificaciones judiciales y designa a la Secretaría de Estado para las reclamaciones surgidas mientras la LLC tenía autorización en Montana. Indica una dirección postal, comprométete a informar de los cambios y adjunta el certificado fiscal emitido.",
+      "Inicia sesión, busca la empresa y elige Certificate Of Withdrawal en Filing Actions. Presenta la solicitud en línea."
+    ],
+    "foreignEntity_notes": "La solicitud por sí sola no sustituye el certificado emitido. Actualiza la dirección de notificaciones.",
+    "foreignEntity_fieldTraps": [
+      "La solicitud por sí sola no sustituye el certificado emitido. Actualiza la dirección de notificaciones."
+    ],
+    "foreignEntity_feeBasis": "Presentación ordinaria en línea sin servicio prioritario",
+    "taxAccounts": {
+      "incomeFranchise": "Revisa Form CIT para las corporaciones sujetas a impuestos.",
+      "salesTax": "Montana no tiene impuesto general sobre ventas. Revisa las cuentas específicas.",
+      "payrollWithholding": "Presenta el MW-3 final y los formularios de salarios o información correspondientes dentro de los 30 días del cese.",
+      "unemploymentSUTA": "Completa los informes trimestrales de salarios del seguro de desempleo.",
+      "sourceIds": [
+        "income",
+        "sales2",
+        "payroll",
+        "ui"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "expiry",
+        "amount": null,
+        "sourceIds": [
+          "expiry",
+          "cert",
+          "fore"
+        ],
+        "title": "Certificado fiscal de la LLC extranjera",
+        "description": "Adjunta el certificado emitido antes de que venza. La solicitud por sí sola no basta.",
+        "deadline": "Dentro de los seis meses desde la emisión",
+        "inputs": [],
+        "formula": null
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T18:39:38+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

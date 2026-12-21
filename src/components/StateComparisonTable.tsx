@@ -1,21 +1,10 @@
 import { money } from '../lib/data/money';
 import { useState } from 'react';
 
-interface StateData {
-  code: string;
-  name: string;
-  slug: string;
-  entities?: {
-    llc?: { fee: number | null; onlineFiling: boolean; formName: string };
-    corporation?: { fee: number | null; onlineFiling: boolean; formName: string };
-  };
-  tax?: { clearanceRequired: boolean | null; gates?: { llc: boolean; corporation: boolean } | null; taxAgency: string };
-  timeline?: { standardProcessingDays: string; expeditedAvailable: boolean };
-  requirements?: { publicationRequired: boolean | null };
-}
+import type { ComparisonState } from '../lib/data/state-view';
 
 interface Props {
-  states: StateData[];
+  states: ComparisonState[];
 }
 
 export default function StateComparisonTable({ states }: Props) {
@@ -84,23 +73,29 @@ export default function StateComparisonTable({ states }: Props) {
               <tr>
                 <td className="px-4 py-3 font-medium text-slate-600">LLC Dissolution Fee</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center">{money(s.entities?.llc?.fee)}</td>
+                  <td key={s.code} className="px-4 py-3 text-center">
+                    {money(s.entities.llc.fee)}
+                    {s.entities.llc.basis && <small className="mt-1 block text-slate-600">{s.entities.llc.basis}</small>}
+                  </td>
                 ))}
               </tr>
               <tr>
                 <td className="px-4 py-3 font-medium text-slate-600">Corp Dissolution Fee</td>
                 {comparedStates.map(s => (
-                  <td key={s.code} className="px-4 py-3 text-center">{money(s.entities?.corporation?.fee)}</td>
+                  <td key={s.code} className="px-4 py-3 text-center">
+                    {money(s.entities.corporation.fee)}
+                    {s.entities.corporation.basis && <small className="mt-1 block text-slate-600">{s.entities.corporation.basis}</small>}
+                  </td>
                 ))}
               </tr>
               <tr>
-                <td className="px-4 py-3 font-medium text-slate-600">Online Filing</td>
+                <td className="px-4 py-3 font-medium text-slate-600">LLC online filing</td>
                 {comparedStates.map(s => (
                   <td key={s.code} className="px-4 py-3 text-center">
                     {s.entities?.llc?.onlineFiling ? (
                       <span className="text-green-600">Yes</span>
                     ) : (
-                      <span className="text-slate-400">No</span>
+                      <span className="text-slate-600">Check instructions</span>
                     )}
                   </td>
                 ))}
@@ -109,12 +104,7 @@ export default function StateComparisonTable({ states }: Props) {
                 <td className="px-4 py-3 font-medium text-slate-600">Tax Clearance Required</td>
                 {comparedStates.map(s => (
                   <td key={s.code} className="px-4 py-3 text-center">
-                    {s.tax?.gates && s.tax.gates.llc !== s.tax.gates.corporation
-                      ? `LLC ${s.tax.gates.llc ? 'Yes' : 'No'} · Corporation ${s.tax.gates.corporation ? 'Yes' : 'No'}` : s.tax?.clearanceRequired ? (
-                      <span className="text-amber-600">Yes</span>
-                    ) : (
-                      <span className="text-green-600">No</span>
-                    )}
+                    {s.clearanceLabel}
                   </td>
                 ))}
               </tr>
@@ -128,7 +118,7 @@ export default function StateComparisonTable({ states }: Props) {
                 <td className="px-4 py-3 font-medium text-slate-600">Expedited Available</td>
                 {comparedStates.map(s => (
                   <td key={s.code} className="px-4 py-3 text-center">
-                    {s.timeline?.expeditedAvailable ? (
+                    {s.timeline?.expeditedAvailable == null ? 'Not verified' : s.timeline.expeditedAvailable ? (
                       <span className="text-green-600">Yes</span>
                     ) : (
                       <span className="text-slate-400">No</span>

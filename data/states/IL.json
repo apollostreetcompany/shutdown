@@ -1,83 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "IL",
   "name": "Illinois",
   "slug": "illinois",
-  "agency": "Illinois Secretary of State, Business Services Department",
-  "agencyAbbr": "SoS",
-  "website": "https://www.ilsos.gov/",
-  "onlinePortal": "https://www.ilsos.gov/corporatellc/",
-  "phone": "(217) 524-8008",
-  "address": "501 S. Second Street, Suite 328, Springfield, IL 62756",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Articles of Dissolution",
-      "formNumber": "LLC-35.15",
-      "formUrl": "https://www.ilsos.gov/publications/pdf_publications/llc3515.pdf",
-      "fee": 5,
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
-      "steps": [
-        "Vote to dissolve the LLC per your operating agreement",
-        "Wind up business affairs and settle all debts and obligations",
-        "File final tax returns with Illinois Department of Revenue",
-        "Obtain tax clearance from Illinois Department of Revenue",
-        "Complete Form LLC-35.15 (Articles of Dissolution)",
-        "File in duplicate with the Secretary of State with $5 filing fee",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and assumed business names"
-      ],
-      "notes": "Filing fee is $5. Expedited 24-hour processing available for an additional $100 (in person at Springfield or Chicago offices only)."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution",
-      "formNumber": "BCA 12.20",
-      "formUrl": "https://www.ilsos.gov/content/dam/publications/pdf_publications/bca1220.pdf",
-      "fee": 5,
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
-      "steps": [
-        "Obtain board of directors resolution authorizing dissolution",
-        "Obtain shareholder approval of dissolution",
-        "Wind up business affairs and settle all obligations",
-        "File final tax returns with Illinois Department of Revenue",
-        "Obtain tax clearance from Illinois Department of Revenue",
-        "Complete Form BCA 12.20 (Articles of Dissolution)",
-        "File in duplicate with the Secretary of State with $5 filing fee",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and assumed business names"
-      ],
-      "notes": "Filing fee is $5. Expedited 24-hour processing available for an additional $100 at Springfield or Chicago offices. Cash not accepted; make checks payable to Illinois Secretary of State."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Illinois Department of Revenue",
-    "taxAgencyUrl": "https://tax.illinois.gov/",
-    "taxAgencyPhone": "(217) 782-3336",
-    "notes": "Must obtain a Letter of Good Standing or tax clearance from the Illinois Department of Revenue before filing dissolution. File final income tax return, sales tax return, and withholding tax returns."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "24 hours",
-    "expeditedFee": 100,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": true,
-    "publicationDetails": "Must publish dissolution notice once per week for three consecutive weeks in a newspaper in the county of the registered office.",
-    "employeeNotification": "Illinois WARN Act requires 60 days notice for mass layoffs (75+ employees)",
-    "creditorNotification": "Must notify known creditors in writing with deadline for submitting claims",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete and all annual reports are current",
-    "windingUpPeriod": "Entity continues to exist for purpose of winding up after dissolution",
-    "boardOrMemberApproval": "LLC: Majority vote of members or per operating agreement. Corporation: Board resolution followed by two-thirds shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -91,44 +16,1033 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución de la LLC según su acuerdo operativo",
-      "Liquidar los asuntos comerciales y saldar todas las deudas y obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Illinois Department of Revenue",
-      "Obtener la liquidación fiscal del Illinois Department of Revenue",
-      "Completar el formulario LLC-35.15 (Artículos de disolución)",
-      "Presentar en duplicado ante la Secretaría de Estado con tarifa de presentación de $5",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial asumido"
-    ],
-    "llc_notes": "La tarifa de presentación es de $5. Procesamiento acelerado en 24 horas disponible por $100 adicionales (solo en persona en las oficinas de Springfield o Chicago).",
-    "corp_steps": [
-      "Obtener la resolución de la junta directiva que autoriza la disolución",
-      "Obtener la aprobación de los accionistas para la disolución",
-      "Liquidar los asuntos comerciales y saldar todas las obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Illinois Department of Revenue",
-      "Obtener la liquidación fiscal del Illinois Department of Revenue",
-      "Completar el formulario BCA 12.20 (Artículos de disolución)",
-      "Presentar en duplicado ante la Secretaría de Estado con tarifa de presentación de $5",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial asumido"
-    ],
-    "corp_notes": "La tarifa de presentación es de $5. Procesamiento acelerado en 24 horas disponible por $100 adicionales en las oficinas de Springfield o Chicago. No se acepta efectivo; los cheques deben ser a nombre de Illinois Secretary of State.",
-    "tax_notes": "Se debe obtener una Carta de Buena Posición o liquidación fiscal del Illinois Department of Revenue antes de presentar la disolución. Presente la declaración final de impuestos sobre la renta, la declaración de impuestos sobre ventas y las declaraciones de retención de impuestos.",
-    "employeeNotification": "La Ley WARN de Illinois requiere 60 días de aviso para despidos masivos (75 o más empleados)",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos con fecha límite para presentar reclamaciones",
-    "registeredAgentNotes": "El agente registrado debe mantenerse hasta que la disolución esté completa y todos los informes anuales estén al corriente",
-    "windingUpPeriod": "La entidad continúa existiendo con el propósito de llevar a cabo el proceso de liquidación después de la disolución",
-    "boardOrMemberApproval": "LLC: Voto mayoritario de los miembros o según el acuerdo operativo. Corporación: Resolución de la junta directiva seguida de la aprobación de dos tercios de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "llc",
+      "agency": "Illinois Secretary of State",
+      "title": "LLC-35.15 · Statement of Termination",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/llc3515.pdf",
+      "retrievedAt": "2026-12-19T14:12:47+00:00",
+      "quote": "Filing Fee:     $5",
+      "coversFields": [
+        "entities.llc.fee.amount"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "395a3dce0b8f680ce6f5313749cff9fef582588b4ca1047cce621a303d35f815",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_form",
+      "agency": "Illinois Secretary of State",
+      "title": "LLC-35.15 · Paper filing",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/llc3515.pdf",
+      "retrievedAt": "2026-12-19T14:12:47+00:00",
+      "quote": "LLC-35.15",
+      "coversFields": [
+        "entities.llc.formNumber",
+        "entities.llc.formUrl",
+        "entities.llc.steps"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "395a3dce0b8f680ce6f5313749cff9fef582588b4ca1047cce621a303d35f815",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "Illinois Secretary of State",
+      "title": "BCA 12.20 · Articles of Dissolution",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/bca1220.pdf",
+      "retrievedAt": "2026-12-19T14:12:58+00:00",
+      "quote": "Filing Fee: $5",
+      "coversFields": [
+        "entities.corporation.fee.amount"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "19431554b3b6f75e60729dbb07955729a5c6cfb56c3c820a2570df8abcd848da",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_form",
+      "agency": "Illinois Secretary of State",
+      "title": "BCA 12.20 · Paper filing",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/bca1220.pdf",
+      "retrievedAt": "2026-12-19T14:12:58+00:00",
+      "quote": "BCA 12.20",
+      "coversFields": [
+        "entities.corporation.formNumber",
+        "entities.corporation.formUrl",
+        "entities.corporation.steps"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "19431554b3b6f75e60729dbb07955729a5c6cfb56c3c820a2570df8abcd848da",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "Illinois Secretary of State",
+      "title": "NFP 112.20 · Articles of Dissolution",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/nfp11220.pdf",
+      "retrievedAt": "2026-12-19T14:12:48+00:00",
+      "quote": "Filing Fee: $5",
+      "coversFields": [
+        "entities.nonprofit.fee.amount"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "b7a3ea4746810a0b51d0899f127e8df7ce5db9d9328ee47e24b55ac96289b7e5",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_form",
+      "agency": "Illinois Secretary of State",
+      "title": "NFP 112.20 · Paper filing",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/nfp11220.pdf",
+      "retrievedAt": "2026-12-19T14:12:48+00:00",
+      "quote": "NFP 112.20",
+      "coversFields": [
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.steps"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "b7a3ea4746810a0b51d0899f127e8df7ce5db9d9328ee47e24b55ac96289b7e5",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign",
+      "agency": "Illinois Secretary of State",
+      "title": "LLC-45.40 · Application for Withdrawal",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/llc4540.pdf",
+      "retrievedAt": "2026-12-19T14:12:47+00:00",
+      "quote": "Filing Fee:     $5",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "836fcd6320474aa3ab9f0f6047df98a7d5a1db2e983515ef738851d9d29281fa",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_form",
+      "agency": "Illinois Secretary of State",
+      "title": "LLC-45.40 · Paper filing",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/llc4540.pdf",
+      "retrievedAt": "2026-12-19T14:12:47+00:00",
+      "quote": "LLC-45.40",
+      "coversFields": [
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.steps"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "836fcd6320474aa3ab9f0f6047df98a7d5a1db2e983515ef738851d9d29281fa",
+      "httpStatus": 200
+    },
+    {
+      "id": "decision",
+      "agency": "Illinois General Assembly",
+      "title": "LLC Act · Events causing dissolution",
+      "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/080501800K35-1.htm",
+      "retrievedAt": "2026-12-19T14:20:01+00:00",
+      "quote": "The consent of all members.",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_decidez.html",
+      "sha256": "f79c5ee58f3dae4514ad7a8852ced3cef415bc7120af6c843b2238e9c2cb6107",
+      "httpStatus": 200
+    },
+    {
+      "id": "operating",
+      "agency": "Illinois General Assembly",
+      "title": "LLC Act · Operating agreement",
+      "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/080501800K35-1.htm",
+      "retrievedAt": "2026-12-19T14:20:01+00:00",
+      "quote": "express terms of the operating agreement.",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_decidez.html",
+      "sha256": "f79c5ee58f3dae4514ad7a8852ced3cef415bc7120af6c843b2238e9c2cb6107",
+      "httpStatus": 200
+    },
+    {
+      "id": "statement",
+      "agency": "Illinois General Assembly",
+      "title": "LLC Act · Statement of termination",
+      "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/080501800K35-15.htm",
+      "retrievedAt": "2026-12-19T14:20:03+00:00",
+      "quote": "company has been wound up, a statement of termination shall be executed in\r\nduplicate",
+      "coversFields": [
+        "entities.llc.steps.2",
+        "requirements.windingUpPeriod"
+      ],
+      "snapshot": "state_statz.html",
+      "sha256": "82a99d434b7d05406de07d2673793deac0c377d3136258583940a70a35e255e9",
+      "httpStatus": 200
+    },
+    {
+      "id": "debts",
+      "agency": "Illinois General Assembly",
+      "title": "LLC Act · Distribution in winding up",
+      "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/080501800K35-10.htm",
+      "retrievedAt": "2026-12-19T14:20:47+00:00",
+      "quote": "company must be applied to discharge its obligations to creditors",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_debtsz.html",
+      "sha256": "ecde506d4a8a71b7b6360b633e6bfeeedbe73ed70714a113ddf042e86170d04f",
+      "httpStatus": 200
+    },
+    {
+      "id": "known",
+      "agency": "Illinois General Assembly",
+      "title": "LLC Act · Known claims",
+      "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/080501800K25-45.htm",
+      "retrievedAt": "2026-12-19T14:20:47+00:00",
+      "quote": "A dissolved limited liability company shall notify its known claimants",
+      "coversFields": [
+        "requirements.creditorNotification",
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_known.html",
+      "sha256": "9511610f225eae62d0e982fac320ec1cca320edd0b4bf710b3a63ade70538636",
+      "httpStatus": 200
+    },
+    {
+      "id": "receipt",
+      "agency": "Illinois General Assembly",
+      "title": "LLC Act · Claim deadline",
+      "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/080501800K25-45.htm",
+      "retrievedAt": "2026-12-19T14:20:47+00:00",
+      "quote": "may not be less than 120 days after the date the written notice is received by the claimant",
+      "coversFields": [
+        "requirements.creditorNoticePeriod",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_known.html",
+      "sha256": "9511610f225eae62d0e982fac320ec1cca320edd0b4bf710b3a63ade70538636",
+      "httpStatus": 200
+    },
+    {
+      "id": "other",
+      "agency": "Illinois General Assembly",
+      "title": "LLC Act · Other claims",
+      "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/080501800K25-50.htm",
+      "retrievedAt": "2026-12-19T14:20:47+00:00",
+      "quote": "A dissolved limited liability company may publish notice of its",
+      "coversFields": [
+        "requirements.publicationDetails"
+      ],
+      "snapshot": "state_unknown.html",
+      "sha256": "e3fb001c1ede8563457d45c02ded132ca0953610d4421221e612c87b13fce3af",
+      "httpStatus": 200
+    },
+    {
+      "id": "portal",
+      "agency": "Illinois Secretary of State",
+      "title": "Online LLC termination and withdrawal",
+      "url": "https://www.ilsos.gov/departments/business-services/termination/llcinstructions.html",
+      "retrievedAt": "2026-12-19T14:12:50+00:00",
+      "quote": "The LLC must be in good standing. An LLC cannot terminate or withdraw if the company has been administratively dissolved",
+      "coversFields": [
+        "entities.llc.onlineFilingUrl",
+        "entities.foreignEntity.onlineFilingUrl",
+        "onlinePortal",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_portal.html",
+      "sha256": "f242e86aa963dc50a0a432ef991f9a7959fc28ef9d5942ee844552b15b27b169",
+      "httpStatus": 200
+    },
+    {
+      "id": "processor",
+      "agency": "Illinois Secretary of State",
+      "title": "Online card processing charge",
+      "url": "https://www.ilsos.gov/departments/business-services/termination/llcinstructions.html",
+      "retrievedAt": "2026-12-19T14:12:50+00:00",
+      "quote": "A payment processor fee will be assessed for all transactions.",
+      "coversFields": [
+        "entities.llc.notes",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_portal.html",
+      "sha256": "f242e86aa963dc50a0a432ef991f9a7959fc28ef9d5942ee844552b15b27b169",
+      "httpStatus": 200
+    },
+    {
+      "id": "sign",
+      "agency": "Illinois Secretary of State",
+      "title": "Who can sign for the LLC",
+      "url": "https://www.ilsos.gov/departments/business-services/termination/llcinstructions.html",
+      "retrievedAt": "2026-12-19T14:12:50+00:00",
+      "quote": "The termination must be executed by a manager or other person authorized by the company.",
+      "coversFields": [
+        "entities.llc.steps.2"
+      ],
+      "snapshot": "state_portal.html",
+      "sha256": "f242e86aa963dc50a0a432ef991f9a7959fc28ef9d5942ee844552b15b27b169",
+      "httpStatus": 200
+    },
+    {
+      "id": "address",
+      "agency": "Illinois Secretary of State",
+      "title": "LLC mailing address",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/llc3515.pdf",
+      "retrievedAt": "2026-12-19T14:12:47+00:00",
+      "quote": "Post Office address to which a copy of any process",
+      "coversFields": [
+        "entities.llc.steps.2"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "395a3dce0b8f680ce6f5313749cff9fef582588b4ca1047cce621a303d35f815",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_authority",
+      "agency": "Illinois Secretary of State",
+      "title": "Corporate approvals · Notes",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/bca1220.pdf",
+      "retrievedAt": "2026-12-19T14:12:58+00:00",
+      "quote": "Directors are authorized to dissolve a corporation ONLY before any shares have been issued.",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "entities.corporation.notes",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "19431554b3b6f75e60729dbb07955729a5c6cfb56c3c820a2570df8abcd848da",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_rule",
+      "agency": "Illinois General Assembly",
+      "title": "Business Corporation Act · Articles",
+      "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/080500050K12.20.htm",
+      "retrievedAt": "2026-12-19T14:20:47+00:00",
+      "quote": "A statement of the amount of paid-in capital",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corpsz.html",
+      "sha256": "a4d9363353c0d210e2bbfce1872ac8ed7240a294ce876fa46cf9c2cd0dbd3967",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_shares",
+      "agency": "Illinois Secretary of State",
+      "title": "Disclose changes to issued shares",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/bca1220.pdf",
+      "retrievedAt": "2026-12-19T14:12:58+00:00",
+      "quote": "List all cancellations of shares not previously reported",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "19431554b3b6f75e60729dbb07955729a5c6cfb56c3c820a2570df8abcd848da",
+      "httpStatus": 200
+    },
+    {
+      "id": "capital",
+      "agency": "Illinois Secretary of State",
+      "title": "Capital changes · Note 4",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/bca1220.pdf",
+      "retrievedAt": "2026-12-19T14:12:58+00:00",
+      "quote": "In the event of an increase in paid-in capital, all applicable franchise taxes, penalties and interest must be paid",
+      "coversFields": [
+        "entities.corporation.taxGate",
+        "entities.corporation.steps.2",
+        "stateTraps.1.description"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "19431554b3b6f75e60729dbb07955729a5c6cfb56c3c820a2570df8abcd848da",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_vote",
+      "agency": "Illinois Secretary of State",
+      "title": "Not-for-profit member authorization",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/nfp11220.pdf",
+      "retrievedAt": "2026-12-19T14:12:48+00:00",
+      "quote": "Members may authorize dissolution by their unanimous written consent.",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "b7a3ea4746810a0b51d0899f127e8df7ce5db9d9328ee47e24b55ac96289b7e5",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_officer",
+      "agency": "Illinois Secretary of State",
+      "title": "Not-for-profit signatures",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/nfp11220.pdf",
+      "retrievedAt": "2026-12-19T14:12:48+00:00",
+      "quote": "If there are no officers and the dissolution is authorized by the board of directors",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "b7a3ea4746810a0b51d0899f127e8df7ce5db9d9328ee47e24b55ac96289b7e5",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_stop",
+      "agency": "Illinois Secretary of State",
+      "title": "Withdrawal of Illinois admission",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/llc4540.pdf",
+      "retrievedAt": "2026-12-19T14:12:47+00:00",
+      "quote": "The company is not transacting business in Illinois.",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "836fcd6320474aa3ab9f0f6047df98a7d5a1db2e983515ef738851d9d29281fa",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_agent",
+      "agency": "Illinois Secretary of State",
+      "title": "Service after withdrawal",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/llc4540.pdf",
+      "retrievedAt": "2026-12-19T14:12:47+00:00",
+      "quote": "The company revokes the authority of its registered agent in Illinois",
+      "coversFields": [
+        "entities.foreignEntity.notes",
+        "requirements.registeredAgentNotes"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "836fcd6320474aa3ab9f0f6047df98a7d5a1db2e983515ef738851d9d29281fa",
+      "httpStatus": 200
+    },
+    {
+      "id": "dup",
+      "agency": "Illinois Secretary of State",
+      "title": "Paper copies · LLC-35.15",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/llc3515.pdf",
+      "retrievedAt": "2026-12-19T14:12:47+00:00",
+      "quote": "SUBMIT IN DUPLICATE",
+      "coversFields": [
+        "entities.llc.steps"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "395a3dce0b8f680ce6f5313749cff9fef582588b4ca1047cce621a303d35f815",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_dup",
+      "agency": "Illinois Secretary of State",
+      "title": "Paper copies · BCA 12.20",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/bca1220.pdf",
+      "retrievedAt": "2026-12-19T14:12:58+00:00",
+      "quote": "Submit in duplicate",
+      "coversFields": [
+        "entities.corporation.steps"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "19431554b3b6f75e60729dbb07955729a5c6cfb56c3c820a2570df8abcd848da",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_dup",
+      "agency": "Illinois Secretary of State",
+      "title": "Paper copies · NFP 112.20",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/nfp11220.pdf",
+      "retrievedAt": "2026-12-19T14:12:48+00:00",
+      "quote": "Submit in duplicate",
+      "coversFields": [
+        "entities.nonprofit.steps"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "b7a3ea4746810a0b51d0899f127e8df7ce5db9d9328ee47e24b55ac96289b7e5",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_dup",
+      "agency": "Illinois Secretary of State",
+      "title": "Paper copies · LLC-45.40",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/llc4540.pdf",
+      "retrievedAt": "2026-12-19T14:12:47+00:00",
+      "quote": "SUBMIT IN DUPLICATE",
+      "coversFields": [
+        "entities.foreignEntity.steps"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "836fcd6320474aa3ab9f0f6047df98a7d5a1db2e983515ef738851d9d29281fa",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Illinois Department of Revenue",
+      "title": "Closing your business",
+      "url": "https://tax.illinois.gov/businesses/close.html",
+      "retrievedAt": "2026-12-19T14:12:38+00:00",
+      "quote": "you must contact the Illinois Department of Revenue regarding your tax liabilities",
+      "coversFields": [
+        "tax.notes",
+        "tax.taxAgencyUrl",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "d0eb40e6dd0f0a5066cdf3a8680bfdffb543f234461cdc8311f1c215fdb3e4bd",
+      "httpStatus": 200
+    },
+    {
+      "id": "final",
+      "agency": "Illinois Department of Revenue",
+      "title": "Reporting final tax returns",
+      "url": "https://tax.illinois.gov/businesses/close.html",
+      "retrievedAt": "2026-12-19T14:12:38+00:00",
+      "quote": "please indicate it is your final return by checking the box on the form.",
+      "coversFields": [
+        "tax.finalReturnRequired",
+        "tax.notes",
+        "taxAccounts.payrollWithholding",
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "d0eb40e6dd0f0a5066cdf3a8680bfdffb543f234461cdc8311f1c215fdb3e4bd",
+      "httpStatus": 200
+    },
+    {
+      "id": "end",
+      "agency": "Illinois Department of Revenue",
+      "title": "Discontinue an Illinois business",
+      "url": "https://tax.illinois.gov/questionsandanswers/answer.510.html",
+      "retrievedAt": "2026-12-19T14:12:38+00:00",
+      "quote": "most account types currently in MyTax Illinois can be closed electronically",
+      "coversFields": [
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_end.html",
+      "sha256": "803bf68dc43e0b214164e53c548b4711807f87b9017f05acf6f9f3abebc0f2b2",
+      "httpStatus": 200
+    },
+    {
+      "id": "mytax",
+      "agency": "Illinois Department of Revenue",
+      "title": "MyTax Illinois · Account maintenance",
+      "url": "https://tax.illinois.gov/programs/mytax/help/using-mytax-illinois.html",
+      "retrievedAt": "2026-12-19T14:12:38+00:00",
+      "quote": "under the “Account Maintenance” panel, choose “Request to close account.”",
+      "coversFields": [
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_mytax.html",
+      "sha256": "eddf709c0c6fbedffd56ad227b062381d55553fc8fc518813311c999bf2d9e40",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Illinois Department of Employment Security",
+      "title": "Employer changes in MyTax Illinois",
+      "url": "https://ides.illinois.gov/employer-resources/mytaxillinois/business-updates.html",
+      "retrievedAt": "2026-12-19T14:13:37+00:00",
+      "quote": "Request to Close UI Account",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui.html",
+      "sha256": "c73e14b28a0eba84bcf76093a089df75fce2936b3c686af8f4fca8fe949584c0",
+      "httpStatus": 200
+    },
+    {
+      "id": "rush",
+      "agency": "Illinois Secretary of State",
+      "title": "Expedited service locations",
+      "url": "https://www.ilsos.gov/publications/business-services/llc.html",
+      "retrievedAt": "2026-12-19T14:12:50+00:00",
+      "quote": "must be made in person, not by mail",
+      "coversFields": [
+        "expedite.0.turnaround",
+        "expedite.1.turnaround",
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "state_llcfees.html",
+      "sha256": "d247a58d7bd33c1a41d02dec7c10fe4400b7ddb71097c05ea1e5f16229fc5276",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcfees165008",
+      "agency": "Illinois Secretary of State",
+      "title": "Filing schedule · LLC 35.15",
+      "url": "https://www.ilsos.gov/publications/business-services/llc.html",
+      "retrievedAt": "2026-12-19T14:12:50+00:00",
+      "quote": "LLC 35.15",
+      "coversFields": [
+        "expedite.0.tier"
+      ],
+      "snapshot": "state_llcfees.html",
+      "sha256": "d247a58d7bd33c1a41d02dec7c10fe4400b7ddb71097c05ea1e5f16229fc5276",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcfees191805",
+      "agency": "Illinois Secretary of State",
+      "title": "Filing schedule · LLC 45.40",
+      "url": "https://www.ilsos.gov/publications/business-services/llc.html",
+      "retrievedAt": "2026-12-19T14:12:50+00:00",
+      "quote": "LLC 45.40",
+      "coversFields": [
+        "expedite.0.tier"
+      ],
+      "snapshot": "state_llcfees.html",
+      "sha256": "d247a58d7bd33c1a41d02dec7c10fe4400b7ddb71097c05ea1e5f16229fc5276",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcfees",
+      "agency": "Illinois Secretary of State",
+      "title": "Additional expedited charge · LLC 35.15",
+      "url": "https://www.ilsos.gov/publications/business-services/llc.html",
+      "retrievedAt": "2026-12-19T14:12:50+00:00",
+      "quote": "$50",
+      "coversFields": [
+        "expedite.0.fee"
+      ],
+      "snapshot": "state_llcfees.html",
+      "sha256": "d247a58d7bd33c1a41d02dec7c10fe4400b7ddb71097c05ea1e5f16229fc5276",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpfees162372",
+      "agency": "Illinois Secretary of State",
+      "title": "Filing schedule · BCA 12.20",
+      "url": "https://www.ilsos.gov/publications/business-services/dfc.html",
+      "retrievedAt": "2026-12-19T14:12:50+00:00",
+      "quote": "BCA 12.20",
+      "coversFields": [
+        "expedite.1.tier"
+      ],
+      "snapshot": "state_corpfees.html",
+      "sha256": "9cd1655d44a7d1ecc5fe65bcf89af129481ad639c8abb47f0908ff6d8eacfe1c",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpfees",
+      "agency": "Illinois Secretary of State",
+      "title": "Additional expedited charge · BCA 12.20",
+      "url": "https://www.ilsos.gov/publications/business-services/dfc.html",
+      "retrievedAt": "2026-12-19T14:12:50+00:00",
+      "quote": "$50",
+      "coversFields": [
+        "expedite.1.fee"
+      ],
+      "snapshot": "state_corpfees.html",
+      "sha256": "9cd1655d44a7d1ecc5fe65bcf89af129481ad639c8abb47f0908ff6d8eacfe1c",
+      "httpStatus": 200
+    },
+    {
+      "id": "npfees150879",
+      "agency": "Illinois Secretary of State",
+      "title": "Filing schedule · NFP 112.20",
+      "url": "https://www.ilsos.gov/publications/business-services/nfp.html",
+      "retrievedAt": "2026-12-19T14:12:51+00:00",
+      "quote": "NFP 112.20",
+      "coversFields": [
+        "expedite.2.tier"
+      ],
+      "snapshot": "state_npfees.html",
+      "sha256": "ea722dcd7265f56df1ed21ee2fa88b3734bbbc97613aa0e7bf16a0b5e794f8ce",
+      "httpStatus": 200
+    },
+    {
+      "id": "npfees",
+      "agency": "Illinois Secretary of State",
+      "title": "Additional expedited charge · NFP 112.20",
+      "url": "https://www.ilsos.gov/publications/business-services/nfp.html",
+      "retrievedAt": "2026-12-19T14:12:51+00:00",
+      "quote": "$25",
+      "coversFields": [
+        "expedite.2.fee"
+      ],
+      "snapshot": "state_npfees.html",
+      "sha256": "ea722dcd7265f56df1ed21ee2fa88b3734bbbc97613aa0e7bf16a0b5e794f8ce",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_phone",
+      "agency": "Illinois Secretary of State",
+      "title": "Limited Liability Division",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/llc3515.pdf",
+      "retrievedAt": "2026-12-19T14:12:47+00:00",
+      "quote": "217-524-8008",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "395a3dce0b8f680ce6f5313749cff9fef582588b4ca1047cce621a303d35f815",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_phone",
+      "agency": "Illinois Secretary of State",
+      "title": "Business corporation filings",
+      "url": "https://www.ilsos.gov/content/dam/publications/pdf_publications/bca1220.pdf",
+      "retrievedAt": "2026-12-19T14:12:58+00:00",
+      "quote": "217-782-6961",
+      "coversFields": [
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "19431554b3b6f75e60729dbb07955729a5c6cfb56c3c820a2570df8abcd848da",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Illinois Secretary of State",
+  "agencyAbbr": "SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.ilsos.gov/publications/business-services/llc.html",
+  "phone": "217-524-8008",
+  "onlinePortal": "https://www.ilsos.gov/departments/business-services/termination/llcinstructions.html",
+  "officialHosts": [
+    "ides.illinois.gov",
+    "tax.illinois.gov",
+    "www.ilga.gov",
+    "www.ilsos.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Statement of Termination",
+      "formNumber": "LLC-35.15",
+      "formUrl": "https://www.ilsos.gov/content/dam/publications/pdf_publications/llc3515.pdf",
+      "fee": {
+        "amount": 5,
+        "basis": "Domestic LLC, before any card processing fee",
+        "sourceId": "llc"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": null,
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Check the operating agreement for an event that dissolves the LLC, or record the consent of all members.",
+        "Notify known claimants in writing. Apply assets to debts before distributing a surplus to members.",
+        "Finish winding up. Give a mailing address for legal papers on LLC-35.15 and have an authorized person sign.",
+        "Submit two copies to the Limited Liability Division or use the online service if the LLC qualifies. Save the filed statement."
+      ],
+      "fieldTraps": [],
+      "sourceIds": [
+        "llc",
+        "llc_form",
+        "decision",
+        "operating",
+        "known",
+        "debts",
+        "statement",
+        "portal",
+        "processor",
+        "address",
+        "sign",
+        "dup"
+      ],
+      "notes": "The online service requires good standing and adds a payment processing fee.",
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.ilsos.gov/departments/business-services/termination/llcinstructions.html"
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "BCA 12.20",
+      "formUrl": "https://www.ilsos.gov/content/dam/publications/pdf_publications/bca1220.pdf",
+      "fee": {
+        "amount": 5,
+        "basis": "Illinois business corporation, excluding amounts due on capital changes",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "Illinois Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Check whether the corporation issued shares. If so, record shareholder approval and enter its date on BCA 12.20.",
+        "List unreported share issues and cancellations, then reconcile issued shares and paid-in capital.",
+        "If paid-in capital increased, pay the applicable franchise tax, penalties and interest before acceptance.",
+        "Enter a mailing address for service, sign in black ink and send two copies to Business Services."
+      ],
+      "fieldTraps": [],
+      "sourceIds": [
+        "corp",
+        "corp_form",
+        "corp_authority",
+        "capital",
+        "corp_rule",
+        "corp_shares",
+        "corp_dup",
+        "corp_phone"
+      ],
+      "notes": "The form has separate signature rules for incorporators and directors when no shares have been issued. For corporation filings, call 217-782-6961.",
+      "onlineFiling": false,
+      "onlineFilingUrl": null
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "NFP 112.20",
+      "formUrl": "https://www.ilsos.gov/content/dam/publications/pdf_publications/nfp11220.pdf",
+      "fee": {
+        "amount": 5,
+        "basis": "Illinois not-for-profit corporation",
+        "sourceId": "np"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": null,
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Check whether there are voting members. On NFP 112.20, identify the applicable authorization and its date.",
+        "Give a mailing address for service. Secure the required signatures and send two copies to Business Services."
+      ],
+      "fieldTraps": [],
+      "sourceIds": [
+        "np",
+        "np_form",
+        "np_vote",
+        "np_officer",
+        "np_dup"
+      ],
+      "notes": "If there are no officers and the board authorized dissolution, check the director signature instructions on the reverse.",
+      "onlineFiling": false,
+      "onlineFilingUrl": null
+    },
+    "foreignEntity": {
+      "formName": "Application for Withdrawal",
+      "formNumber": "LLC-45.40",
+      "formUrl": "https://www.ilsos.gov/content/dam/publications/pdf_publications/llc4540.pdf",
+      "fee": {
+        "amount": 5,
+        "basis": "Foreign LLC withdrawing its Illinois admission",
+        "sourceId": "foreign"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": null,
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm the foreign LLC has stopped doing business in Illinois. Identify its home jurisdiction on LLC-45.40.",
+        "Provide a street address for future legal papers. Send two signed copies to the Limited Liability Division or check online eligibility."
+      ],
+      "fieldTraps": [],
+      "sourceIds": [
+        "foreign",
+        "foreign_form",
+        "foreign_stop",
+        "foreign_agent",
+        "foreign_dup",
+        "portal",
+        "processor"
+      ],
+      "notes": "Withdrawal surrenders Illinois authority and revokes the Illinois registered agent’s authority.",
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://www.ilsos.gov/departments/business-services/termination/llcinstructions.html"
+    }
+  },
+  "tax": {
+    "taxAgency": "Illinois Department of Revenue",
+    "taxAgencyUrl": "https://tax.illinois.gov/businesses/close.html",
+    "taxAgencyPhone": "217-785-3707",
+    "clearanceRequired": false,
+    "finalReturnRequired": true,
+    "notes": "Contact the Illinois Department of Revenue about outstanding balances. Mark each last return as final when the form has that box."
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current turnaround with Business Services.",
+    "expeditedFee": null,
+    "expeditedProcessingDays": null,
+    "expeditedAvailable": true
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "employeeNotification": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null,
+    "publicationDetails": "A dissolved LLC can publish notice for other claims under the Illinois LLC Act.",
+    "creditorNotification": "Send known LLC claimants written notice explaining what to submit, where to send it, the deadline and what happens if they miss it.",
+    "creditorNoticePeriod": "Allow at least 120 days from receipt of the written LLC notice.",
+    "registeredAgentNotes": "A foreign LLC revokes the Illinois agent’s authority in its withdrawal application.",
+    "windingUpPeriod": "Finish winding up the Illinois LLC before signing its statement of termination.",
+    "boardOrMemberApproval": "For an LLC, check the operating agreement or document unanimous consent. For a business corporation, check whether shares were ever issued."
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Ask IDOR about remaining liabilities and file the last applicable income tax return.",
+    "salesTax": "Open the sales tax account in MyTax Illinois. Under Account Maintenance, select Request to close account.",
+    "payrollWithholding": "Check the withholding account separately in MyTax Illinois and identify the last return as final where possible.",
+    "unemploymentSUTA": "For an employer account, use the IDES option Request to Close UI Account in MyTax Illinois.",
+    "sourceIds": [
+      "tax",
+      "final",
+      "mytax",
+      "end",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "received",
+      "amount": null,
+      "deadline": null,
+      "formula": null,
+      "inputs": [],
+      "sourceIds": [
+        "known",
+        "receipt"
+      ],
+      "title": "Count from receipt of the LLC notice",
+      "description": "Give known claimants at least 120 days from the date they receive written notice. Keep proof of delivery with the claim file."
+    },
+    {
+      "id": "capital",
+      "amount": null,
+      "deadline": null,
+      "formula": null,
+      "inputs": [],
+      "sourceIds": [
+        "capital"
+      ],
+      "title": "Reconcile paid-in capital",
+      "description": "If the corporation’s paid-in capital increased, settle the related franchise tax, penalties and interest before the state can accept the filing."
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "LLC termination or withdrawal",
+      "fee": 50,
+      "turnaround": "Request in person in Chicago or Springfield. Confirm the pickup time there.",
+      "sourceId": "llcfees"
+    },
+    {
+      "tier": "Business corporation",
+      "fee": 50,
+      "turnaround": "Request in person in Chicago or Springfield. Confirm the pickup time there.",
+      "sourceId": "corpfees"
+    },
+    {
+      "tier": "Not-for-profit corporation",
+      "fee": 25,
+      "turnaround": "Request in person in Chicago or Springfield. Confirm the pickup time there.",
+      "sourceId": "npfees"
+    }
+  ],
+  "es": {
+    "agency": "Illinois Secretary of State",
+    "llc_steps": [
+      "Comprueba si se ha producido una causa de disolución prevista en el acuerdo operativo o documenta el consentimiento de todos los miembros.",
+      "Avisa por escrito a quienes tengan reclamaciones conocidas. Paga las deudas antes de repartir el excedente entre los miembros.",
+      "Concluye la liquidación. En el formulario LLC-35.15, indica una dirección postal para notificaciones judiciales y pide a una persona autorizada que firme.",
+      "Envía dos ejemplares a la Limited Liability Division o usa el servicio en línea si la LLC cumple los requisitos. Guarda la declaración presentada."
+    ],
+    "llc_notes": "El servicio en línea exige que la LLC esté al día con el estado y añade un cargo por procesar el pago.",
+    "llc_feeBasis": "LLC de Illinois, sin el cargo del procesador de pagos",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Comprueba si la corporación emitió acciones. Si las emitió, documenta la aprobación de los accionistas e indica la fecha en el formulario BCA 12.20.",
+      "Detalla las emisiones y cancelaciones de acciones sin declarar y concilia las acciones emitidas y el capital aportado.",
+      "Si aumentó el capital aportado, paga el impuesto de franquicia, las multas y los intereses aplicables para que acepten el trámite.",
+      "Indica una dirección postal para notificaciones, firma con tinta negra y envía dos ejemplares a Business Services."
+    ],
+    "corp_notes": "Si no se han emitido acciones, el formulario establece reglas de firma distintas para los fundadores y los directores. Para trámites de corporaciones, llama al 217-782-6961.",
+    "corp_feeBasis": "Corporación mercantil de Illinois, sin los importes adeudados por cambios de capital",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Comprueba si hay miembros con derecho a voto. Indica el tipo de autorización y su fecha en el formulario NFP 112.20.",
+      "Indica una dirección postal para notificaciones. Obtén las firmas requeridas y envía dos ejemplares a Business Services."
+    ],
+    "nonprofit_notes": "Si no hay funcionarios y la junta autorizó la disolución, consulta al dorso las instrucciones para las firmas de los directores.",
+    "nonprofit_feeBasis": "Corporación sin fines de lucro de Illinois",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Confirma que la LLC de otra jurisdicción ha dejado de operar en Illinois. Indica la jurisdicción de origen en el formulario LLC-45.40.",
+      "Proporciona una dirección física para futuras notificaciones judiciales. Envía dos ejemplares firmados a la Limited Liability Division o verifica si puedes presentar la solicitud en línea."
+    ],
+    "foreignEntity_notes": "El retiro pone fin al permiso de operar en Illinois y revoca la autoridad del agente registrado en ese estado.",
+    "foreignEntity_feeBasis": "Retiro de la autorización de una LLC de otra jurisdicción en Illinois",
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Consulta los saldos pendientes con el Departamento de Ingresos de Illinois. En la última declaración de cada impuesto, marca la casilla de declaración final si existe.",
+    "taxAccounts": {
+      "incomeFranchise": "Consulta las deudas pendientes con el IDOR y presenta la última declaración aplicable del impuesto sobre la renta.",
+      "salesTax": "Abre la cuenta del impuesto sobre las ventas en MyTax Illinois. En Account Maintenance, elige Request to close account.",
+      "payrollWithholding": "Revisa por separado la cuenta de retenciones en MyTax Illinois y marca la última declaración como final si existe la casilla.",
+      "unemploymentSUTA": "Para la cuenta del empleador, usa la opción del IDES Request to Close UI Account en MyTax Illinois.",
+      "sourceIds": [
+        "tax",
+        "final",
+        "mytax",
+        "end",
+        "ui"
+      ]
+    },
+    "publicationDetails": "La ley de Illinois permite a una LLC disuelta publicar un aviso para otras reclamaciones.",
+    "creditorNotification": "Informa por escrito a quienes tengan reclamaciones conocidas contra la LLC de qué deben presentar, dónde enviarlo, el plazo y las consecuencias de incumplirlo.",
+    "creditorNoticePeriod": "Concede al menos 120 días a partir de la recepción del aviso escrito de la LLC.",
+    "registeredAgentNotes": "Al solicitar el retiro, la LLC de otra jurisdicción revoca la autoridad del agente de Illinois.",
+    "windingUpPeriod": "Termina de liquidar la LLC de Illinois antes de firmar la declaración de terminación.",
+    "boardOrMemberApproval": "Para una LLC, revisa el acuerdo operativo o documenta el consentimiento unánime. Para una corporación mercantil, comprueba si alguna vez emitió acciones.",
+    "stateTraps": [
+      {
+        "id": "received",
+        "amount": null,
+        "deadline": null,
+        "formula": null,
+        "inputs": [],
+        "sourceIds": [
+          "known",
+          "receipt"
+        ],
+        "title": "Cuenta desde la recepción del aviso de la LLC",
+        "description": "Da a cada reclamante conocido al menos 120 días desde la recepción del aviso escrito. Guarda el comprobante de entrega con el expediente."
+      },
+      {
+        "id": "capital",
+        "amount": null,
+        "deadline": null,
+        "formula": null,
+        "inputs": [],
+        "sourceIds": [
+          "capital"
+        ],
+        "title": "Concilia el capital aportado",
+        "description": "Si aumentó el capital aportado de la corporación, liquida el impuesto de franquicia, las multas y los intereses aplicables para que el estado acepte la solicitud."
+      }
+    ],
+    "standardProcessingDays": "Consulta el plazo vigente con Business Services.",
+    "expedite": [
+      {
+        "tier": "LLC · terminación o retiro",
+        "fee": 50,
+        "turnaround": "Solicita el trámite en persona en Chicago o Springfield y confirma allí la hora de recogida.",
+        "sourceId": "llcfees"
+      },
+      {
+        "tier": "Corporación mercantil",
+        "fee": 50,
+        "turnaround": "Solicita el trámite en persona en Chicago o Springfield y confirma allí la hora de recogida.",
+        "sourceId": "corpfees"
+      },
+      {
+        "tier": "Corporación sin fines de lucro",
+        "fee": 25,
+        "turnaround": "Solicita el trámite en persona en Chicago o Springfield y confirma allí la hora de recogida.",
+        "sourceId": "npfees"
+      }
+    ]
+  },
+  "provenance": {
+    "waveId": "wave1",
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

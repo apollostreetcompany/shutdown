@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "NM",
   "name": "New Mexico",
   "slug": "new-mexico",
-  "agency": "New Mexico Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.nm.gov/business-services/",
-  "onlinePortal": "https://enterprise.sos.nm.gov/",
-  "phone": "(505) 827-3600",
-  "address": "325 Don Gaspar, Suite 300, Santa Fe, NM 87501",
-  "email": "Business.Services@sos.nm.gov",
-  "entities": {
-    "llc": {
-      "formName": "Domestic Limited Liability Company Articles of Dissolution",
-      "formNumber": null,
-      "formUrl": "https://enterprise.sos.nm.gov/forms/business",
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://enterprise.sos.nm.gov/",
-      "steps": [
-        "Vote to dissolve according to your operating agreement",
-        "Settle all debts and obligations and wind up business affairs",
-        "File final tax returns with the NM Taxation and Revenue Department",
-        "Request a Corporate Certificate of No Tax Due from the Taxation and Revenue Department",
-        "File Articles of Dissolution with the Secretary of State ($25 fee)",
-        "Cancel any licenses, permits, and DBAs",
-        "Close your business tax accounts via the Taxpayer Access Point (TAP)"
-      ],
-      "notes": "New Mexico requires filing through the online portal at enterprise.sos.nm.gov. Processing typically takes 10-15 business days."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution",
-      "formNumber": null,
-      "formUrl": "https://enterprise.sos.nm.gov/forms/business",
-      "fee": 50,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://enterprise.sos.nm.gov/",
-      "steps": [
-        "Board of directors adopts a resolution to dissolve",
-        "Shareholders approve the dissolution by majority vote",
-        "File a Statement of Intent to Dissolve with the Secretary of State",
-        "Notify all known creditors and claimants",
-        "Settle all debts, obligations, and distribute remaining assets",
-        "File final tax returns with the NM Taxation and Revenue Department",
-        "Obtain a Corporate Certificate of No Tax Due",
-        "File Articles of Dissolution with the Secretary of State ($50 fee)"
-      ],
-      "notes": "Corporation dissolution fee is $50, which covers the Statement of Intent to Dissolve and Articles of Dissolution filings."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "New Mexico Taxation and Revenue Department",
-    "taxAgencyUrl": "https://www.tax.newmexico.gov/",
-    "taxAgencyPhone": "(866) 285-2996",
-    "notes": "You must request a Corporate Certificate of No Tax Due from the Taxation and Revenue Department before dissolving. Close your business tax accounts through the Taxpayer Access Point (TAP) at tap.state.nm.us. File form ACD-31015 to close your business tax registration."
-  },
-  "timeline": {
-    "standardProcessingDays": "10-15 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "1-3 business days",
-    "expeditedFee": 100,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must comply with federal WARN Act for layoffs of 100+ employees. Provide final paychecks within 5 days of termination.",
-    "creditorNotification": "Must notify all known creditors in writing and publish notice of dissolution for unknown claimants",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete and all affairs are wound up",
-    "windingUpPeriod": "Reasonable time to wind up affairs after filing",
-    "boardOrMemberApproval": "LLCs require member vote per operating agreement. Corporations require board resolution and shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,42 +16,970 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver según su Acuerdo Operativo",
-      "Liquide todas las deudas y obligaciones y realice el proceso de liquidación de los asuntos del negocio",
-      "Presentar las declaraciones de impuestos finales ante el NM Taxation and Revenue Department",
-      "Solicite un Certificado Corporativo de No Adeudo Fiscal al Taxation and Revenue Department",
-      "Presentar los artículos de disolución ante la Secretaría de Estado (tarifa de presentación de $25)",
-      "Cancelar cualquier licencia, permiso y nombre comercial (DBA)",
-      "Cierre sus cuentas de impuestos comerciales a través del Taxpayer Access Point (TAP)"
-    ],
-    "llc_notes": "New Mexico requiere la presentación a través del portal en línea en enterprise.sos.nm.gov. El procesamiento generalmente toma de 10 a 15 días hábiles.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución para disolver",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Presentar una Declaración de Intención de Disolver ante la Secretaría de Estado",
-      "Notificar a todos los acreedores y reclamantes conocidos",
-      "Liquidar todas las deudas y obligaciones y distribuir los activos restantes",
-      "Presentar las declaraciones de impuestos finales ante el NM Taxation and Revenue Department",
-      "Obtener un Certificado Corporativo de No Adeudo Fiscal",
-      "Presentar los artículos de disolución ante la Secretaría de Estado (tarifa de presentación de $50)"
-    ],
-    "corp_notes": "La tarifa de disolución de Corporación es de $50, que cubre las presentaciones de la Declaración de Intención de Disolver y los artículos de disolución.",
-    "tax_notes": "Debe solicitar un Certificado Corporativo de No Adeudo Fiscal al Taxation and Revenue Department antes de disolver. Cierre sus cuentas de impuestos comerciales a través del Taxpayer Access Point (TAP) en tap.state.nm.us. Presente el formulario ACD-31015 para cerrar su registro de impuestos comerciales.",
-    "employeeNotification": "Debe cumplir con la ley federal WARN Act para despidos masivos de 100 o más empleados. Entregue los cheques finales dentro de los 5 días posteriores a la terminación.",
-    "creditorNotification": "Debe notificar por escrito a todos los acreedores conocidos y publicar un aviso de disolución para reclamantes desconocidos",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa y todos los asuntos hayan sido liquidados",
-    "windingUpPeriod": "Tiempo razonable para liquidar los asuntos del negocio después de la presentación",
-    "boardOrMemberApproval": "Las LLC requieren el voto de los miembros según el acuerdo operativo. Las Corporaciones requieren resolución de la junta directiva y aprobación de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "sos",
+      "agency": "New Mexico Secretary of State",
+      "title": "Business Services",
+      "url": "https://www.sos.nm.gov/business-services/",
+      "retrievedAt": "2026-12-19T14:29:05+00:00",
+      "quote": "All business filings have moved to online process. We will no longer accept paper filings for any business applications.",
+      "coversFields": [
+        "website",
+        "filingChannel"
+      ],
+      "snapshot": "state_sos.html",
+      "sha256": "017422da08f81b1a3acd0acea0a3a803eb1113977ef5670220f160f4954b9606",
+      "httpStatus": 200
+    },
+    {
+      "id": "portal",
+      "agency": "New Mexico Secretary of State",
+      "title": "Business Services",
+      "url": "https://www.sos.nm.gov/business-services/",
+      "retrievedAt": "2026-12-19T14:29:05+00:00",
+      "quote": "under the tab labeled &#8220;Forms&#8221;.",
+      "coversFields": [
+        "onlinePortal",
+        "entities.corporation.steps.4",
+        "entities.nonprofit.steps.4",
+        "entities.foreignEntity.steps.4",
+        "entities.llc.portalInstruction",
+        "entities.corporation.portalInstruction",
+        "entities.nonprofit.portalInstruction",
+        "entities.foreignEntity.portalInstruction"
+      ],
+      "snapshot": "state_sos.html",
+      "sha256": "017422da08f81b1a3acd0acea0a3a803eb1113977ef5670220f160f4954b9606",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms",
+      "agency": "New Mexico Secretary of State",
+      "title": "Secretary of State",
+      "url": "https://enterprise.sos.nm.gov/",
+      "retrievedAt": "2026-12-19T14:29:00+00:00",
+      "quote": "Secretary of State",
+      "coversFields": [
+        "onlinePortal"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "85f7c637209ae3efbfb830afe5441ebcf2d2bd58cce9329781bff3d4bf87afe1",
+      "httpStatus": 200
+    },
+    {
+      "id": "close",
+      "agency": "New Mexico Taxation and Revenue Department",
+      "title": "Close My Business",
+      "url": "https://www.tax.newmexico.gov/businesses/close-my-business/",
+      "retrievedAt": "2026-12-19T14:28:41+00:00",
+      "quote": "you must request a Corporate Certificate of No Tax Due from the New Mexico Taxation and Revenue Department.",
+      "coversFields": [
+        "tax.notes",
+        "entities.corporation.taxGate.unverifiedReason",
+        "entities.nonprofit.taxGate.unverifiedReason",
+        "entities.foreignEntity.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "8b77f94094784b8dc708314b08a61a9129b1c4f91425e75439dee1fbfe15c63c",
+      "httpStatus": 200
+    },
+    {
+      "id": "current",
+      "agency": "New Mexico Taxation and Revenue Department",
+      "title": "Close My Business",
+      "url": "https://www.tax.newmexico.gov/businesses/close-my-business/",
+      "retrievedAt": "2026-12-19T14:28:41+00:00",
+      "quote": "Tax filings must be up to date prior to closing a business.",
+      "coversFields": [
+        "taxAccounts.incomeFranchise",
+        "entities.llc.taxGate.type"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "8b77f94094784b8dc708314b08a61a9129b1c4f91425e75439dee1fbfe15c63c",
+      "httpStatus": 200
+    },
+    {
+      "id": "gross",
+      "agency": "New Mexico Taxation and Revenue Department",
+      "title": "Close My Business",
+      "url": "https://www.tax.newmexico.gov/businesses/close-my-business/",
+      "retrievedAt": "2026-12-19T14:28:41+00:00",
+      "quote": "You must file a return even if there are no gross receipts to report",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "8b77f94094784b8dc708314b08a61a9129b1c4f91425e75439dee1fbfe15c63c",
+      "httpStatus": 200
+    },
+    {
+      "id": "cert",
+      "agency": "New Mexico Taxation and Revenue Department",
+      "title": "ACD-31096 Tax Clearance Request",
+      "url": "https://www.tax.newmexico.gov/wp-content/uploads/2022/11/acd-31096.pdf",
+      "retrievedAt": "2026-12-19T14:31:51+00:00",
+      "quote": "Corporate Withdrawal/Dissolution",
+      "coversFields": [
+        "entities.corporation.steps.2",
+        "entities.nonprofit.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_cert.pdf",
+      "sha256": "65f836adac90f934365543a665a4c159874bb63adbdef5e8c3eadb23075196d0",
+      "httpStatus": 200
+    },
+    {
+      "id": "uc",
+      "agency": "New Mexico Department of Workforce Solutions",
+      "title": "Unemployment Insurance Employer Handbook",
+      "url": "https://www.dws.nm.gov/Portals/0/NM_UI_Employer_Handbook.pdf?ver=mVqeVSz9Sx8Z5aze0yGwwQ%3D%3D",
+      "retrievedAt": "2026-12-19T14:30:59+00:00",
+      "quote": "Unless an employer account is suspended,",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_uc.pdf",
+      "sha256": "f0ae29a4c2edb5bfea711db863c4ed00308778d40e14653fc85293edb4907dc8",
+      "httpStatus": 200
+    },
+    {
+      "id": "agent",
+      "agency": "New Mexico Legislature",
+      "title": "SB 162, dissolution and withdrawal filings",
+      "url": "https://www.nmlegis.gov/Sessions/19%20Regular/final/SB0162.pdf",
+      "retrievedAt": "2026-12-19T14:29:59+00:00",
+      "quote": "company has resigned as a registered agent or is not",
+      "coversFields": [
+        "stateTraps.0.description",
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_senate.pdf",
+      "sha256": "41d4ae2aa42c991515b9ae1e8df4c90e2377d9f15b1191079f7559c55d84d82b",
+      "httpStatus": 200
+    },
+    {
+      "id": "consent",
+      "agency": "New Mexico Legislature",
+      "title": "SB 331, shareholder consent",
+      "url": "https://www.nmlegis.gov/sessions/01%20Regular/FinalVersions/SB0331FV.html",
+      "retrievedAt": "2026-12-19T14:30:57+00:00",
+      "quote": "the written consent of all of its shareholders.",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_act2.html",
+      "sha256": "ed7bad7f0807a57f9f4b57de986866568423b9a791fd74ae1db37bacf59bebf2",
+      "httpStatus": 200
+    },
+    {
+      "id": "intent",
+      "agency": "New Mexico Legislature",
+      "title": "HB 287, fees in sections 1, 8 and 11",
+      "url": "https://www.nmlegis.gov/Sessions/15%20Regular/final/HB0287.PDF",
+      "retrievedAt": "2026-12-19T14:31:00+00:00",
+      "quote": "filing a statement of intent to\n\ndissolve, a statement of revocation of voluntary dissolution\n\nproceedings or articles of dissolution, a fee of fifty dollars\n\n($50.00);",
+      "coversFields": [
+        "entities.corporation.notes",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_house.pdf",
+      "sha256": "8de2c7965e14e91cac5581a805e92d69ac6ba60e8c5aab8da21c65458893e202",
+      "httpStatus": 200
+    },
+    {
+      "id": "officers",
+      "agency": "New Mexico Legislature",
+      "title": "SB 162, dissolution and withdrawal filings",
+      "url": "https://www.nmlegis.gov/Sessions/19%20Regular/final/SB0162.pdf",
+      "retrievedAt": "2026-12-19T14:29:59+00:00",
+      "quote": "corporation by two authorized officers of the corporation,",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_senate.pdf",
+      "sha256": "41d4ae2aa42c991515b9ae1e8df4c90e2377d9f15b1191079f7559c55d84d82b",
+      "httpStatus": 200
+    },
+    {
+      "id": "enacted",
+      "agency": "New Mexico Legislature",
+      "title": "HB 287 legislative history",
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legNo=287&legType=B&year=15",
+      "retrievedAt": "2026-12-19T14:31:31+00:00",
+      "quote": "Signed by Governor - Chapter 66",
+      "coversFields": [
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_hbstatus.html",
+      "sha256": "8230e18eabc04281d6aef816314c9d9bd32dcf3e9919235f662cd39a3f6e28f4",
+      "httpStatus": 200
+    },
+    {
+      "id": "enacted2",
+      "agency": "New Mexico Legislature",
+      "title": "SB 162 legislative history",
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legNo=162&legType=B&year=19",
+      "retrievedAt": "2026-12-19T14:30:59+00:00",
+      "quote": "Signed by Governor - Chapter 159",
+      "coversFields": [
+        "requirements.registeredAgentNotes"
+      ],
+      "snapshot": "state_status.html",
+      "sha256": "ca4d7593cd5e16b91ca661e6ae232a9f7ab4d5b2a11295b6d4fa01ad2471cbed",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcrule",
+      "agency": "New Mexico Legislature",
+      "title": "SB 162, dissolution and withdrawal filings",
+      "url": "https://www.nmlegis.gov/Sessions/19%20Regular/final/SB0162.pdf",
+      "retrievedAt": "2026-12-19T14:29:59+00:00",
+      "quote": "the event causing the dissolution",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "entities.llc.formName"
+      ],
+      "snapshot": "state_senate.pdf",
+      "sha256": "41d4ae2aa42c991515b9ae1e8df4c90e2377d9f15b1191079f7559c55d84d82b",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "New Mexico Legislature",
+      "title": "HB 287, fees in sections 1, 8 and 11",
+      "url": "https://www.nmlegis.gov/Sessions/15%20Regular/final/HB0287.PDF",
+      "retrievedAt": "2026-12-19T14:31:00+00:00",
+      "quote": "for filing articles of dissolution or\n\nrevocation of dissolution, twenty-five dollars ($25.00);",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_house.pdf",
+      "sha256": "8de2c7965e14e91cac5581a805e92d69ac6ba60e8c5aab8da21c65458893e202",
+      "httpStatus": 200
+    },
+    {
+      "id": "corprule",
+      "agency": "New Mexico Legislature",
+      "title": "SB 162, dissolution and withdrawal filings",
+      "url": "https://www.nmlegis.gov/Sessions/19%20Regular/final/SB0162.pdf",
+      "retrievedAt": "2026-12-19T14:29:59+00:00",
+      "quote": "previously filed a statement of intent to dissolve the",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "entities.corporation.formName"
+      ],
+      "snapshot": "state_senate.pdf",
+      "sha256": "41d4ae2aa42c991515b9ae1e8df4c90e2377d9f15b1191079f7559c55d84d82b",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "New Mexico Legislature",
+      "title": "HB 287, fees in sections 1, 8 and 11",
+      "url": "https://www.nmlegis.gov/Sessions/15%20Regular/final/HB0287.PDF",
+      "retrievedAt": "2026-12-19T14:31:00+00:00",
+      "quote": "proceedings or articles of dissolution, a fee of fifty dollars\n\n($50.00);",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_house.pdf",
+      "sha256": "8de2c7965e14e91cac5581a805e92d69ac6ba60e8c5aab8da21c65458893e202",
+      "httpStatus": 200
+    },
+    {
+      "id": "nprule",
+      "agency": "New Mexico Legislature",
+      "title": "SB 162, dissolution and withdrawal filings",
+      "url": "https://www.nmlegis.gov/Sessions/19%20Regular/final/SB0162.pdf",
+      "retrievedAt": "2026-12-19T14:29:59+00:00",
+      "quote": "adopted by a consent in writing signed by all members",
+      "coversFields": [
+        "entities.nonprofit.steps.0",
+        "entities.nonprofit.formName"
+      ],
+      "snapshot": "state_senate.pdf",
+      "sha256": "41d4ae2aa42c991515b9ae1e8df4c90e2377d9f15b1191079f7559c55d84d82b",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "New Mexico Legislature",
+      "title": "HB 287, fees in sections 1, 8 and 11",
+      "url": "https://www.nmlegis.gov/Sessions/15%20Regular/final/HB0287.PDF",
+      "retrievedAt": "2026-12-19T14:31:00+00:00",
+      "quote": "filing articles of dissolution, ten dollars\n\n($10.00);",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_house.pdf",
+      "sha256": "8de2c7965e14e91cac5581a805e92d69ac6ba60e8c5aab8da21c65458893e202",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignrule",
+      "agency": "New Mexico Legislature",
+      "title": "SB 162, dissolution and withdrawal filings",
+      "url": "https://www.nmlegis.gov/Sessions/19%20Regular/final/SB0162.pdf",
+      "retrievedAt": "2026-12-19T14:29:59+00:00",
+      "quote": "an address to which the secretary of",
+      "coversFields": [
+        "entities.foreignEntity.steps.0",
+        "entities.foreignEntity.formName"
+      ],
+      "snapshot": "state_senate.pdf",
+      "sha256": "41d4ae2aa42c991515b9ae1e8df4c90e2377d9f15b1191079f7559c55d84d82b",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign",
+      "agency": "New Mexico Legislature",
+      "title": "HB 287, fees in sections 1, 8 and 11",
+      "url": "https://www.nmlegis.gov/Sessions/15%20Regular/final/HB0287.PDF",
+      "retrievedAt": "2026-12-19T14:31:00+00:00",
+      "quote": "a foreign corporation and issuing a certificate of withdrawal,\n\na fee of fifty dollars ($50.00);",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_house.pdf",
+      "sha256": "8de2c7965e14e91cac5581a805e92d69ac6ba60e8c5aab8da21c65458893e202",
+      "httpStatus": 200
+    },
+    {
+      "id": "suits",
+      "agency": "New Mexico Legislature",
+      "title": "SB 162, dissolution and withdrawal filings",
+      "url": "https://www.nmlegis.gov/Sessions/19%20Regular/final/SB0162.pdf",
+      "retrievedAt": "2026-12-19T14:29:59+00:00",
+      "quote": "made for the satisfaction of any judgment, order or decree",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_senate.pdf",
+      "sha256": "41d4ae2aa42c991515b9ae1e8df4c90e2377d9f15b1191079f7559c55d84d82b",
+      "httpStatus": 200
+    },
+    {
+      "id": "authority",
+      "agency": "New Mexico Legislature",
+      "title": "SB 162, dissolution and withdrawal filings",
+      "url": "https://www.nmlegis.gov/Sessions/19%20Regular/final/SB0162.pdf",
+      "retrievedAt": "2026-12-19T14:29:59+00:00",
+      "quote": "filed, only a person named in the articles of dissolution as",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_senate.pdf",
+      "sha256": "41d4ae2aa42c991515b9ae1e8df4c90e2377d9f15b1191079f7559c55d84d82b",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "New Mexico Secretary of State",
+      "title": "Business Services Division contact directory",
+      "url": "https://www.sos.nm.gov/contact-us/",
+      "retrievedAt": "2026-12-19T14:36:53+00:00",
+      "quote": "Business Services Division</h4>\n<p><strong>Phone Numbers:<br /></strong>800-477-3632 or<br /><span>505-827-3600",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_advisor.html",
+      "sha256": "c02ce82b8b47431fdee9e29c0cde2cee72998398ff3021d6e4b9268cada8cfa4",
+      "httpStatus": 200
+    },
+    {
+      "id": "clearance",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "secretary of state shall not issue any certificate of\ndissolution to any taxpayer",
+      "coversFields": [
+        "tax.notes",
+        "entities.corporation.steps.3",
+        "entities.nonprofit.steps.3",
+        "entities.foreignEntity.steps.3",
+        "entities.corporation.taxGate.unverifiedReason",
+        "entities.nonprofit.taxGate.unverifiedReason",
+        "entities.foreignEntity.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "withdrawal",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "or allow any corporate taxpayer to\nwithdraw from the state until",
+      "coversFields": [
+        "tax.notes",
+        "entities.corporation.steps.3",
+        "entities.nonprofit.steps.3",
+        "entities.foreignEntity.steps.3",
+        "entities.corporation.taxGate.unverifiedReason",
+        "entities.nonprofit.taxGate.unverifiedReason",
+        "entities.foreignEntity.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "file_clearance",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "the taxpayer files with the secretary of state\n\na certificate signed by the secretary of taxation and revenue",
+      "coversFields": [
+        "tax.notes",
+        "entities.corporation.steps.3",
+        "entities.nonprofit.steps.3",
+        "entities.foreignEntity.steps.3",
+        "entities.corporation.taxGate.unverifiedReason",
+        "entities.nonprofit.taxGate.unverifiedReason",
+        "entities.foreignEntity.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "statement",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "has not engaged in business after the date above specified.",
+      "coversFields": [
+        "tax.notes",
+        "entities.corporation.steps.3",
+        "entities.nonprofit.steps.3",
+        "entities.foreignEntity.steps.3",
+        "entities.corporation.taxGate.unverifiedReason",
+        "entities.nonprofit.taxGate.unverifiedReason",
+        "entities.foreignEntity.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "signer",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "a statement verified by a responsible\nofficial of the corporation",
+      "coversFields": [
+        "tax.notes",
+        "entities.corporation.steps.3",
+        "entities.nonprofit.steps.3",
+        "entities.foreignEntity.steps.3",
+        "entities.corporation.taxGate.unverifiedReason",
+        "entities.nonprofit.taxGate.unverifiedReason",
+        "entities.foreignEntity.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "security",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "satisfactory security for payment of the taxes",
+      "coversFields": [
+        "tax.notes"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "successor",
+      "agency": "New Mexico Legislature",
+      "title": "Tax Administration Act 7-1-80 · Corporate dissolution and withdrawal",
+      "url": "https://www.nmlegis.gov/sessions/13%20Regular/final/HB0046.pdf",
+      "retrievedAt": "2026-12-19T18:04:10+00:00",
+      "quote": "binding agreement by provision of which the successor assumes\nfull liability",
+      "coversFields": [
+        "tax.notes"
+      ],
+      "snapshot": "state_exit2013.pdf",
+      "sha256": "2ec5a8b0428d5125ad10b4358869ff9087d2f5b9b5cb5053c9c2a74278e2df96",
+      "httpStatus": 200
+    },
+    {
+      "id": "enacted_clearance",
+      "agency": "New Mexico Legislature",
+      "title": "Chapter 75 · Enactment of 2013 HB 46",
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legno=46&legtype=B&year=13",
+      "retrievedAt": "2026-12-19T18:03:54+00:00",
+      "quote": "Signed by Governor - Chapter 75",
+      "coversFields": [
+        "tax.notes"
+      ],
+      "snapshot": "state_chapter75.html",
+      "sha256": "0a5be2d09ca9f5ada10c59dc5e075cfef0bc92ed13494643757d4c8687b11424",
+      "httpStatus": 200
+    },
+    {
+      "id": "lead",
+      "agency": "New Mexico Taxation and Revenue Department",
+      "title": "ACD-31096 Tax Clearance Request",
+      "url": "https://www.tax.newmexico.gov/wp-content/uploads/2022/11/acd-31096.pdf",
+      "retrievedAt": "2026-12-19T14:31:51+00:00",
+      "quote": "Please allow at least 45 days",
+      "coversFields": [
+        "entities.corporation.steps.2",
+        "entities.nonprofit.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_cert.pdf",
+      "sha256": "65f836adac90f934365543a665a4c159874bb63adbdef5e8c3eadb23075196d0",
+      "httpStatus": 200
+    },
+    {
+      "id": "domestic_contributions",
+      "agency": "New Mexico Legislature",
+      "title": "Business Corporation Act 53-16-12 and 53-17-16 · Final acceptance",
+      "url": "https://www.nmlegis.gov/sessions/03%20Regular/FinalVersions/SB0379.pdf",
+      "retrievedAt": "2026-12-19T18:03:54+00:00",
+      "quote": "corporation has complied with the Tax Administration Act and has paid all contributions",
+      "coversFields": [
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_exit2003.pdf",
+      "sha256": "be728ee85cc7958e6f8252b876d07cf629649f0a0e123990042ab2fb492d9d4c",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_contributions",
+      "agency": "New Mexico Legislature",
+      "title": "Business Corporation Act 53-16-12 and 53-17-16 · Final acceptance",
+      "url": "https://www.nmlegis.gov/sessions/03%20Regular/FinalVersions/SB0379.pdf",
+      "retrievedAt": "2026-12-19T18:03:54+00:00",
+      "quote": "and has paid all contributions required by the Unemployment Compensation Law",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_exit2003.pdf",
+      "sha256": "be728ee85cc7958e6f8252b876d07cf629649f0a0e123990042ab2fb492d9d4c",
+      "httpStatus": 200
+    },
+    {
+      "id": "enacted_exit",
+      "agency": "New Mexico Legislature",
+      "title": "Chapter 318 · Enactment of 2003 SB 379",
+      "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legno=379&legtype=B&year=03",
+      "retrievedAt": "2026-12-19T18:03:58+00:00",
+      "quote": "Signed by Governor - Chapter 318",
+      "coversFields": [
+        "entities.corporation.notes",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_chapter318.html",
+      "sha256": "7e20232982c9f59e563fc972717949b6e46212b6fa2dfe85df2c1d4580b4a6ac",
+      "httpStatus": 200
+    },
+    {
+      "id": "compliance",
+      "agency": "New Mexico Department of Workforce Solutions",
+      "title": "Tax Clearance Request · Corporate dissolution or withdrawal",
+      "url": "https://www.dws.nm.gov/Portals/0/DM/UI/NM_Tax_Clearance_Request.pdf",
+      "retrievedAt": "2026-12-19T18:03:58+00:00",
+      "quote": "file missing reports, and request suspension before a Notice of Compliance can be requested.",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_dwsnotice.pdf",
+      "sha256": "4a86280092796539e95816e21daed048ecd338883ca23d69de051a7061009e07",
+      "httpStatus": 200
+    },
+    {
+      "id": "suspend",
+      "agency": "New Mexico Department of Workforce Solutions",
+      "title": "Tax Clearance Request · Corporate dissolution or withdrawal",
+      "url": "https://www.dws.nm.gov/Portals/0/DM/UI/NM_Tax_Clearance_Request.pdf",
+      "retrievedAt": "2026-12-19T18:03:58+00:00",
+      "quote": "straight delinquency (missing wage reports), and account must be suspended",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_dwsnotice.pdf",
+      "sha256": "4a86280092796539e95816e21daed048ecd338883ca23d69de051a7061009e07",
+      "httpStatus": 200
+    },
+    {
+      "id": "corporate_return",
+      "agency": "New Mexico Taxation and Revenue Department",
+      "title": "Register or close a corporation",
+      "url": "https://www.tax.newmexico.gov/businesses/register-close-your-corporation/",
+      "retrievedAt": "2026-12-19T18:03:50+00:00",
+      "quote": "file a final corporate income tax return with Taxation and Revenue when your annual income tax return is due",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_trdclose.html",
+      "sha256": "9b0eb816a07b0a6b34983764b03fc33fc45eade87e9b3d4eeeb6075ac97ee4b1",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "New Mexico Secretary of State",
+  "agencyAbbr": "NM SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.sos.nm.gov/business-services/",
+  "phone": "505-827-3600",
+  "onlinePortal": "https://enterprise.sos.nm.gov/",
+  "officialHosts": [
+    "enterprise.sos.nm.gov",
+    "www.dws.nm.gov",
+    "www.nmlegis.gov",
+    "www.sos.nm.gov",
+    "www.tax.newmexico.gov"
+  ],
+  "filingChannel": "online_only",
+  "entities": {
+    "llc": {
+      "formNumber": null,
+      "formName": "Articles of Dissolution",
+      "formUrl": null,
+      "fee": {
+        "amount": 25,
+        "basis": "LLC articles only",
+        "sourceId": "llc"
+      },
+      "taxGate": {
+        "type": "taxes_current_no_certificate",
+        "agency": "New Mexico Taxation and Revenue Department",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://enterprise.sos.nm.gov/",
+      "steps": [
+        "Record the dissolution event and confirm who has winding-up authority.",
+        "Identify those people and their addresses. Have the authorized parties sign the articles.",
+        "Sign in to the Secretary of State portal and open Forms to file online."
+      ],
+      "notes": "Include formation and amendment dates and any delayed effective date. Indicate court supervision, if applicable. Only the named people may act for the LLC after filing.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llc",
+        "llcrule",
+        "agent",
+        "portal",
+        "sos",
+        "current",
+        "authority"
+      ],
+      "portalUrl": "https://www.sos.nm.gov/business-services/",
+      "portalInstruction": "Forms"
+    },
+    "corporation": {
+      "formNumber": null,
+      "formName": "Articles of Dissolution",
+      "formUrl": null,
+      "fee": {
+        "amount": 50,
+        "basis": "Business corporation articles only, excluding the separate intent filing",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": null,
+        "agency": "New Mexico Taxation and Revenue Department",
+        "form": null,
+        "typicalWait": null,
+        "unverifiedReason": "The corporate taxpayer must satisfy the statutory condition for final approval. The reviewed sources do not fix the upload deadline for the first online submission."
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://enterprise.sos.nm.gov/",
+      "steps": [
+        "For the unanimous consent route, obtain written consent from every shareholder and file the statement of intent first.",
+        "Provide for debts, distribute remaining assets and have an officer sign articles stating the intent filing date. State in the articles that no suits are pending or that adequate provision covers any resulting judgment, order or decree.",
+        "Request the Corporate Certificate of No Tax Due on ACD-31096. For an ordinary corporate exit, allow at least 45 days for processing.",
+        "Before filing online, ask the Secretary of State when to upload the certificate. For the ordinary corporate taxpayer route, file the signed certificate with the Secretary of State. Include a statement verified by a responsible corporate official that the corporation did no business after the certificate date.",
+        "Sign in to the Secretary of State portal and open Forms to file online."
+      ],
+      "notes": "The statement of intent costs a separate $50. Final acceptance requires tax compliance and payment of all required unemployment contributions.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corp",
+        "corprule",
+        "agent",
+        "portal",
+        "sos",
+        "current",
+        "cert",
+        "close",
+        "consent",
+        "intent",
+        "suits",
+        "clearance",
+        "withdrawal",
+        "file_clearance",
+        "statement",
+        "signer",
+        "lead",
+        "domestic_contributions",
+        "enacted_exit"
+      ],
+      "portalUrl": "https://www.sos.nm.gov/business-services/",
+      "portalInstruction": "Forms"
+    },
+    "nonprofit": {
+      "formNumber": null,
+      "formName": "Articles of Dissolution",
+      "formUrl": null,
+      "fee": {
+        "amount": 10,
+        "basis": "Nonprofit articles only",
+        "sourceId": "np"
+      },
+      "taxGate": {
+        "type": null,
+        "agency": "New Mexico Taxation and Revenue Department",
+        "form": null,
+        "typicalWait": null,
+        "unverifiedReason": "The corporate taxpayer must satisfy the statutory condition for final approval. The reviewed sources do not fix the upload deadline for the first online submission. Confirm that the nonprofit is a taxpayer before applying this condition."
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://enterprise.sos.nm.gov/",
+      "steps": [
+        "For the written consent route, collect signatures from every voting member. Without voting members, document majority approval by directors in office.",
+        "Have two authorized officers execute the nonprofit articles. State in the articles that no suits are pending or that adequate provision covers any resulting judgment, order or decree.",
+        "Confirm the nonprofit’s taxpayer status with the Taxation and Revenue Department. If this requirement applies, request the Corporate Certificate of No Tax Due on ACD-31096. For an ordinary corporate exit, allow at least 45 days for processing.",
+        "Before filing online, ask the Secretary of State when to upload the certificate. For the ordinary corporate taxpayer route, file the signed certificate with the Secretary of State. Include a statement verified by a responsible corporate official that the corporation did no business after the certificate date.",
+        "Sign in to the Secretary of State portal and open Forms to file online."
+      ],
+      "notes": "Settle debts or set aside enough to pay them. Distribute assets under the nonprofit rules. Confirm whether the taxpayer requirement applies to the organization.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "np",
+        "nprule",
+        "agent",
+        "portal",
+        "sos",
+        "current",
+        "cert",
+        "close",
+        "officers",
+        "suits",
+        "clearance",
+        "withdrawal",
+        "file_clearance",
+        "statement",
+        "signer",
+        "lead"
+      ],
+      "portalUrl": "https://www.sos.nm.gov/business-services/",
+      "portalInstruction": "Forms"
+    },
+    "foreignEntity": {
+      "formNumber": null,
+      "formName": "Application for Withdrawal",
+      "formUrl": null,
+      "fee": {
+        "amount": 50,
+        "basis": "Foreign business corporation application and certificate",
+        "sourceId": "foreign"
+      },
+      "taxGate": {
+        "type": null,
+        "agency": "New Mexico Taxation and Revenue Department",
+        "form": null,
+        "typicalWait": null,
+        "unverifiedReason": "The corporate taxpayer must satisfy the statutory condition for final approval. The reviewed sources do not fix the upload deadline for the first online submission."
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://enterprise.sos.nm.gov/",
+      "steps": [
+        "Confirm local business has ended and authorize an officer to apply.",
+        "Provide share details and a forwarding address for process through the Secretary of State.",
+        "Request the Corporate Certificate of No Tax Due on ACD-31096. For an ordinary corporate exit, allow at least 45 days for processing.",
+        "Before filing online, ask the Secretary of State when to upload the certificate. For the ordinary corporate taxpayer route, file the signed certificate with the Secretary of State. Include a statement verified by a responsible corporate official that the corporation did no business after the certificate date.",
+        "Sign in to the Secretary of State portal and open Forms to file online."
+      ],
+      "notes": "This withdrawal ends only the foreign business corporation’s New Mexico authority. Final acceptance requires tax compliance and payment of all required unemployment contributions.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "foreign",
+        "foreignrule",
+        "agent",
+        "portal",
+        "sos",
+        "current",
+        "cert",
+        "close",
+        "clearance",
+        "withdrawal",
+        "file_clearance",
+        "statement",
+        "signer",
+        "lead",
+        "foreign_contributions",
+        "enacted_exit"
+      ],
+      "portalUrl": "https://www.sos.nm.gov/business-services/",
+      "portalInstruction": "Forms"
+    }
+  },
+  "tax": {
+    "taxAgency": "New Mexico Taxation and Revenue Department",
+    "taxAgencyUrl": "https://www.tax.newmexico.gov/businesses/close-my-business/",
+    "taxAgencyPhone": null,
+    "notes": "Corporate taxpayers need clearance before the Secretary of State can complete dissolution or withdrawal. ACD-31096 requests the certificate. In the ordinary case, file the signed certificate and verified statement of no later business. Alternatives require the tax department to certify a binding assumption of all tax liability by an acceptable successor or satisfactory security. Confirm when to upload documents for the first online submission.",
+    "clearanceRequired": null,
+    "finalReturnRequired": null
+  },
+  "timeline": {
+    "standardProcessingDays": "Confirm turnaround with New Mexico Secretary of State",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Distinguish shareholder consent from nonprofit member approval.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Bring returns current through closure and close accounts in TAP. File any required final corporate income tax return when the annual return is due.",
+    "salesTax": "Report gross receipts through closure even for zero periods.",
+    "payrollWithholding": "Check withholding periods under the business tax ID before closing the account.",
+    "unemploymentSUTA": "Continue quarterly wage reports until the account is suspended. A corporate employer seeking a Notice of Compliance must pay amounts due, file missing wage reports and suspend the account before submitting the Department of Workforce Solutions Tax Clearance Request.",
+    "sourceIds": [
+      "current",
+      "gross",
+      "uc",
+      "compliance",
+      "suspend",
+      "corporate_return"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "filing",
+      "title": "Acting as registered agent",
+      "description": "Confirm the closing entity has resigned as registered agent or serves no registered New Mexico entity in that role.",
+      "deadline": "Before filing",
+      "sourceIds": [
+        "agent"
+      ],
+      "amount": null,
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "New Mexico Secretary of State",
+    "standardProcessingDays": "Confirma el plazo con New Mexico Secretary of State",
+    "expedite": [],
+    "llc_steps": [
+      "Documenta el hecho que causa la disolución y confirma quién puede liquidar la LLC.",
+      "Identifica a esas personas con sus direcciones. Los autorizados deben firmar los artículos.",
+      "Inicia sesión en el portal de la Secretaría de Estado y abre Forms para presentar en línea."
+    ],
+    "llc_notes": "Indica las fechas de constitución y enmiendas y cualquier fecha efectiva posterior. Indica si hay supervisión judicial. Solo las personas indicadas podrán actuar por la LLC tras la presentación.",
+    "llc_fieldTraps": [],
+    "llc_feeBasis": "Solo artículos de LLC",
+    "corp_steps": [
+      "Para la vía unánime, obtén consentimiento escrito de todos los accionistas y presenta primero la declaración de intención.",
+      "Cubre las deudas, distribuye los bienes restantes y pide a un directivo que firme los artículos con la fecha de presentación de la intención. Declara en los artículos que no hay demandas pendientes o que hay fondos suficientes para cumplir cualquier sentencia, orden o decreto resultante.",
+      "Solicita el certificado de ausencia de deuda fiscal (Corporate Certificate of No Tax Due) con el ACD-31096. En un cierre ordinario, calcula al menos 45 días para el trámite.",
+      "Antes de iniciar la solicitud en línea, pregunta a la Secretaría de Estado cuándo adjuntar el certificado. En la vía ordinaria para sociedades contribuyentes, presenta el certificado firmado ante la Secretaría de Estado. Incluye una declaración verificada por un responsable de la sociedad que confirme que no hubo actividad comercial después de la fecha del certificado.",
+      "Entra en el portal de la Secretaría de Estado y abre Forms para presentar la solicitud."
+    ],
+    "corp_notes": "La declaración de intención cuesta otros $50. La aceptación final exige cumplir las obligaciones fiscales y pagar las contribuciones de desempleo que correspondan.",
+    "corp_fieldTraps": [],
+    "corp_feeBasis": "Solo artículos de sociedad comercial, sin la declaración de intención",
+    "nonprofit_steps": [
+      "Por la vía escrita, reúne firmas de todos los miembros con voto. Sin miembros con voto, documenta la aprobación mayoritaria de los directores en funciones.",
+      "Dos directivos autorizados deben firmar los artículos sin fines de lucro. Declara en los artículos que no hay demandas pendientes o que hay fondos suficientes para cumplir cualquier sentencia, orden o decreto resultante.",
+      "Confirma con el Departamento de Impuestos e Ingresos si la entidad es contribuyente. Si se aplica este requisito, solicita el certificado de ausencia de deuda fiscal (Corporate Certificate of No Tax Due) con el ACD-31096. En un cierre ordinario, calcula al menos 45 días para el trámite.",
+      "Antes de iniciar la solicitud en línea, pregunta a la Secretaría de Estado cuándo adjuntar el certificado. En la vía ordinaria para sociedades contribuyentes, presenta el certificado firmado ante la Secretaría de Estado. Incluye una declaración verificada por un responsable de la sociedad que confirme que no hubo actividad comercial después de la fecha del certificado.",
+      "Entra en el portal de la Secretaría de Estado y abre Forms para presentar la solicitud."
+    ],
+    "nonprofit_notes": "Paga las deudas o reserva fondos suficientes para cubrirlas. Distribuye los bienes según las normas de las entidades sin fines de lucro. Confirma si el requisito para contribuyentes se aplica a la entidad.",
+    "nonprofit_fieldTraps": [],
+    "nonprofit_feeBasis": "Solo artículos sin fines de lucro",
+    "foreignEntity_steps": [
+      "Confirma el cese local y autoriza a un directivo a solicitar el retiro.",
+      "Indica los datos de las acciones y una dirección para notificaciones por medio de la Secretaría de Estado.",
+      "Solicita el certificado de ausencia de deuda fiscal (Corporate Certificate of No Tax Due) con el ACD-31096. En un cierre ordinario, calcula al menos 45 días para el trámite.",
+      "Antes de iniciar la solicitud en línea, pregunta a la Secretaría de Estado cuándo adjuntar el certificado. En la vía ordinaria para sociedades contribuyentes, presenta el certificado firmado ante la Secretaría de Estado. Incluye una declaración verificada por un responsable de la sociedad que confirme que no hubo actividad comercial después de la fecha del certificado.",
+      "Entra en el portal de la Secretaría de Estado y abre Forms para presentar la solicitud."
+    ],
+    "foreignEntity_notes": "Este retiro solo pone fin a la autorización de la sociedad extranjera en Nuevo México. La aceptación final exige cumplir las obligaciones fiscales y pagar las contribuciones de desempleo que correspondan.",
+    "foreignEntity_fieldTraps": [],
+    "foreignEntity_feeBasis": "Solicitud y certificado de sociedad comercial extranjera",
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Distingue el consentimiento de accionistas de la aprobación de miembros sin fines de lucro.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null,
+    "tax_notes": "Las sociedades contribuyentes necesitan autorización fiscal antes de que la Secretaría de Estado pueda completar la disolución o el retiro. Usa el ACD-31096 para solicitar el certificado. En la vía ordinaria, presenta el certificado firmado y la declaración verificada de que no hubo actividad posterior. Las alternativas exigen que la autoridad fiscal certifique que un sucesor aceptable asumió toda la deuda fiscal mediante un acuerdo vinculante o que se aportó una garantía suficiente. Confirma cuándo adjuntar los documentos en el primer trámite en línea.",
+    "taxAccounts": {
+      "incomeFranchise": "Pon al día las declaraciones hasta el cierre y cierra las cuentas en TAP. Si corresponde una declaración final del impuesto sobre la renta de sociedades, preséntala cuando venza la declaración anual.",
+      "salesTax": "Declara ingresos brutos hasta el cierre incluso en períodos en cero.",
+      "payrollWithholding": "Verifica los períodos de retención bajo el identificador fiscal antes de cerrar la cuenta.",
+      "unemploymentSUTA": "Sigue presentando informes salariales trimestrales hasta que se suspenda la cuenta. Para obtener un aviso de cumplimiento, la sociedad empleadora debe pagar los saldos pendientes, presentar los informes salariales faltantes y suspender la cuenta antes de enviar la solicitud de autorización fiscal (Tax Clearance Request) al Departamento de Soluciones Laborales.",
+      "sourceIds": [
+        "current",
+        "gross",
+        "uc",
+        "compliance",
+        "suspend",
+        "corporate_return"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "filing",
+        "title": "Función de agente registrado",
+        "description": "Confirma que la entidad que cierra renunció a su cargo de agente registrado o no ejerce esa función para ninguna entidad registrada en Nuevo México.",
+        "deadline": "Antes de presentar",
+        "sourceIds": [
+          "agent"
+        ],
+        "amount": null,
+        "inputs": [],
+        "formula": null
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T18:52:27+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

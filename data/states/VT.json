@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "VT",
   "name": "Vermont",
   "slug": "vermont",
-  "agency": "Vermont Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://sos.vermont.gov/business-services/",
-  "onlinePortal": "https://bizfilings.vermont.gov/",
-  "phone": "(802) 828-2386",
-  "address": "128 State Street, Montpelier, VT 05633-1104",
-  "email": "SOS.CorporationsSupport@vermont.gov",
-  "entities": {
-    "llc": {
-      "formName": "Articles of Termination — Domestic LLC",
-      "formNumber": null,
-      "formUrl": "https://sos.vermont.gov/business-services/",
-      "fee": 20,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://bizfilings.vermont.gov/",
-      "steps": [
-        "Vote to dissolve the LLC according to the operating agreement or by member consent",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final state tax returns with the Vermont Department of Taxes",
-        "File Articles of Termination with the Vermont Secretary of State",
-        "Pay the $20 filing fee",
-        "Cancel any licenses, permits, and registrations",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "Filing fee is $20 for LLC termination. The Secretary of State does not accept cash or credit card payments for paper filings; attach a check payable to the Vermont Secretary of State. Online filings can be paid by credit card."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution — Business Corporation",
-      "formNumber": null,
-      "formUrl": "https://sos.vermont.gov/business-services/",
-      "fee": 35,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://bizfilings.vermont.gov/",
-      "steps": [
-        "Hold a board of directors meeting to recommend dissolution",
-        "Obtain shareholder approval for the dissolution",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final state tax returns with the Vermont Department of Taxes",
-        "File Articles of Dissolution with the Vermont Secretary of State",
-        "Pay the $35 filing fee",
-        "Cancel any licenses, permits, and registrations",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "Filing fee is $35 for corporation dissolution. There are two types of Articles of Dissolution: one by incorporators or initial directors (11A V.S.A. section 14.01) and one by board of directors and shareholders (11A V.S.A. section 14.03). Both cost $35."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Vermont Department of Taxes",
-    "taxAgencyUrl": "https://tax.vermont.gov/",
-    "taxAgencyPhone": "(802) 828-2551",
-    "notes": "Vermont does not require a formal tax clearance certificate for dissolution. However, you must file final income tax returns and settle any outstanding tax obligations with the Vermont Department of Taxes before dissolving."
-  },
-  "timeline": {
-    "standardProcessingDays": "3-5 business days",
-    "expeditedAvailable": false,
-    "expeditedProcessingDays": null,
-    "expeditedFee": null,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must provide WARN Act notice (60 days) if 100+ employees",
-    "creditorNotification": "Must notify known creditors of the dissolution and provide a reasonable deadline for claims",
-    "registeredAgentNotes": "Registered agent designation terminates upon dissolution",
-    "windingUpPeriod": null,
-    "boardOrMemberApproval": "LLC: Member vote as specified in operating agreement or by majority consent. Corporation: Board resolution followed by shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,41 +16,575 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución de la LLC de acuerdo con el acuerdo operativo o por consentimiento de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar las declaraciones de impuestos estatales finales ante el Vermont Department of Taxes",
-      "Presentar los artículos de Terminación ante la Secretaría de Estado de Vermont",
-      "Pagar la tarifa de presentación de $20",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "llc_notes": "La tarifa de presentación es de $20 para la terminación de una LLC. La Secretaría de Estado no acepta pagos en efectivo ni con tarjeta de crédito para presentaciones en papel; adjunte un cheque a nombre de la Secretaría de Estado de Vermont. Las presentaciones en línea pueden pagarse con tarjeta de crédito.",
-    "corp_steps": [
-      "Celebrar una reunión de la junta directiva para recomendar la disolución",
-      "Obtener la aprobación de los accionistas para la disolución",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar las declaraciones de impuestos estatales finales ante el Vermont Department of Taxes",
-      "Presentar los artículos de disolución ante la Secretaría de Estado de Vermont",
-      "Pagar la tarifa de presentación de $35",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "corp_notes": "La tarifa de presentación es de $35 para la disolución de una corporación. Existen dos tipos de Artículos de disolución: uno por parte de los incorporadores o directores iniciales (11A V.S.A. sección 14.01) y otro por parte de la junta directiva y los accionistas (11A V.S.A. sección 14.03). Ambos tienen un costo de $35.",
-    "tax_notes": "Vermont no requiere un certificado formal de liquidación fiscal para la disolución. Sin embargo, debe presentar las declaraciones de impuestos sobre la renta finales y liquidar cualquier obligación tributaria pendiente con el Vermont Department of Taxes antes de disolverse.",
-    "employeeNotification": "Debe proporcionar notificación bajo la Ley WARN (60 días) si tiene 100 o más empleados",
-    "creditorNotification": "Debe notificar a los acreedores conocidos sobre la disolución y proporcionar un plazo razonable para presentar reclamaciones",
-    "registeredAgentNotes": "La designación del agente registrado termina al momento de la disolución",
-    "boardOrMemberApproval": "LLC: Voto de los miembros según lo especificado en el acuerdo operativo o por consentimiento mayoritario. Corporación: Resolución de la junta directiva seguida de la aprobación de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "end",
+      "agency": "Vermont Secretary of State",
+      "title": "End a Business Registration",
+      "url": "https://sos.vermont.gov/business-services/business-filings/end-business-registration",
+      "retrievedAt": "2026-12-19T14:29:23+00:00",
+      "quote": "Login to File",
+      "coversFields": [
+        "website",
+        "onlinePortal",
+        "filingChannel",
+        "entities.llc.portalInstruction",
+        "entities.corporation.portalInstruction",
+        "entities.nonprofit.portalInstruction",
+        "entities.foreignEntity.portalInstruction"
+      ],
+      "snapshot": "state_vte.html",
+      "sha256": "c299c8b9bd09dffb86b67525fcb558ca3e13e9bf5280d180cd43338d152d0207",
+      "httpStatus": 200
+    },
+    {
+      "id": "mail",
+      "agency": "Vermont Secretary of State",
+      "title": "Mail processing",
+      "url": "https://sos.vermont.gov/business-services/business-filings/end-business-registration",
+      "retrievedAt": "2026-12-19T14:29:23+00:00",
+      "quote": "Please allow 7-10 business days when processing by mail.",
+      "coversFields": [
+        "timeline.standardProcessingDays"
+      ],
+      "snapshot": "state_vte.html",
+      "sha256": "c299c8b9bd09dffb86b67525fcb558ca3e13e9bf5280d180cd43338d152d0207",
+      "httpStatus": 200
+    },
+    {
+      "id": "paper",
+      "agency": "Vermont Secretary of State",
+      "title": "Paper filings",
+      "url": "https://sos.vermont.gov/business-services/business-filings",
+      "retrievedAt": "2026-12-19T14:29:08+00:00",
+      "quote": "Paper forms are not available online at this time, but are available by request.",
+      "coversFields": [
+        "filingChannel"
+      ],
+      "snapshot": "state_vtp.html",
+      "sha256": "a4163d734c7055f57c701b6f8df8c0af89f11535fc1e17e5644cccc3ee6c03c5",
+      "httpStatus": 200
+    },
+    {
+      "id": "vtll",
+      "agency": "Vermont General Assembly",
+      "title": "LLC termination",
+      "url": "https://legislature.vermont.gov/statutes/section/11/025/04105",
+      "retrievedAt": "2026-12-19T14:28:49+00:00",
+      "quote": "At any time after dissolution and winding up, a limited liability company may terminate",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_vtll.html",
+      "sha256": "da91861dbc4a1f259bc50ff9836628f2c2726dc2dc44e042aa7a002dbd95dbd6",
+      "httpStatus": 200
+    },
+    {
+      "id": "vtcc",
+      "agency": "Vermont General Assembly",
+      "title": "Wage statement",
+      "url": "https://legislature.vermont.gov/statutes/section/11A/014/00014.03",
+      "retrievedAt": "2026-12-19T14:28:49+00:00",
+      "quote": "If a corporation owes unpaid wages to its employees, it shall also file a statement",
+      "coversFields": [
+        "entities.corporation.notes",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_vtcc.html",
+      "sha256": "323b6225996c984e0db16145174242b57218b255d1c0c991fcbcf45d8804d63b",
+      "httpStatus": 200
+    },
+    {
+      "id": "vtn",
+      "agency": "Vermont General Assembly",
+      "title": "Nonprofit approval",
+      "url": "https://legislature.vermont.gov/statutes/fullchapter/11B/014",
+      "retrievedAt": "2026-12-19T14:28:49+00:00",
+      "quote": "a statement that dissolution was approved by a sufficient vote of the board",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_vtn.html",
+      "sha256": "412dae87b199df5fc065c04adabd8a977a3b1ddbf4f1bea2158bdd405095d077",
+      "httpStatus": 200
+    },
+    {
+      "id": "vtw",
+      "agency": "Vermont General Assembly",
+      "title": "Foreign corporate withdrawal",
+      "url": "https://legislature.vermont.gov/statutes/section/11A/015/00015.20",
+      "retrievedAt": "2026-12-19T14:28:50+00:00",
+      "quote": "that it is not transacting business in this State and that it surrenders its authority",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_vtw.html",
+      "sha256": "33f5e1cc27c192e2c5cfbcba20572140f1365b7a1f35ad0ef6b7a4f00d5b1c68",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Vermont Department of Taxes",
+      "title": "Closing business tax accounts",
+      "url": "https://tax.vermont.gov/business-and-corp/close-a-business",
+      "retrievedAt": "2026-12-19T14:28:20+00:00",
+      "quote": "pay any remaining taxes and file all returns due to the Department",
+      "coversFields": [
+        "tax.notes",
+        "tax.taxAgencyUrl",
+        "tax.finalReturnRequired",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_vtt.html",
+      "sha256": "b27d05f6f002f13f5e52bc0790bd77e361204eabcab6857d8fa48508f735fd40",
+      "httpStatus": 200
+    },
+    {
+      "id": "separate",
+      "agency": "Vermont Department of Taxes",
+      "title": "Multiple tax accounts",
+      "url": "https://tax.vermont.gov/business-and-corp/close-a-business",
+      "retrievedAt": "2026-12-19T14:28:20+00:00",
+      "quote": "If you have more than one type of business tax account, you must close each individually.",
+      "coversFields": [
+        "tax.notes",
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_vtt.html",
+      "sha256": "b27d05f6f002f13f5e52bc0790bd77e361204eabcab6857d8fa48508f735fd40",
+      "httpStatus": 200
+    },
+    {
+      "id": "pay",
+      "agency": "Vermont Department of Taxes",
+      "title": "Employer withholding",
+      "url": "https://tax.vermont.gov/business-and-corp/close-a-business",
+      "retrievedAt": "2026-12-19T14:28:20+00:00",
+      "quote": "WHT-434, Annual Withholding Reconciliation",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_vtt.html",
+      "sha256": "b27d05f6f002f13f5e52bc0790bd77e361204eabcab6857d8fa48508f735fd40",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Vermont Department of Labor",
+      "title": "Employer Services",
+      "url": "https://labor.vermont.gov/unemployment-insurance/contact-ui",
+      "retrievedAt": "2026-12-19T14:28:18+00:00",
+      "quote": "Employer Services (Wage and Contribution Information)",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_vtu.html",
+      "sha256": "d334e3282cdd5a4973592bc24096f8874ba18c4cc678e01451644ccf1ee11fda",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcfee",
+      "agency": "Vermont Secretary of State",
+      "title": "Articles of Termination — Domestic LLC after dissolution and winding up",
+      "url": "https://sos.vermont.gov/business-services/fees-statutes",
+      "retrievedAt": "2026-12-19T14:28:20+00:00",
+      "quote": "Articles of Termination</td>\n\t\t\t<td><a href=\"https://legislature.vermont.gov/statutes/section/11/025/04105\" title=\"Vermont Statute\">11 V.S.A. § 4105</a></td>\n\t\t\t<td>$20.00",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_vtc.html",
+      "sha256": "06bc16b0ad02039d0e7e16780f47e5c2ae51805bb2f7362eb8db87d6d9f8a5d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpfee",
+      "agency": "Vermont Secretary of State",
+      "title": "Articles of Dissolution — Domestic business corporation by board and shareholders",
+      "url": "https://sos.vermont.gov/business-services/fees-statutes",
+      "retrievedAt": "2026-12-19T14:28:20+00:00",
+      "quote": "Articles of Dissolution (by board of directors and shareholders)</td>\n\t\t\t<td><a href=\"https://legislature.vermont.gov/statutes/section/11A/014/00014.03\" title=\"Vermont Statute\">11A V.S.A. § 14.03</a></td>\n\t\t\t<td>$35.00",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_vtc.html",
+      "sha256": "06bc16b0ad02039d0e7e16780f47e5c2ae51805bb2f7362eb8db87d6d9f8a5d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitfee",
+      "agency": "Vermont Secretary of State",
+      "title": "Articles of Dissolution — Domestic nonprofit by directors or members",
+      "url": "https://sos.vermont.gov/business-services/fees-statutes",
+      "retrievedAt": "2026-12-19T14:28:20+00:00",
+      "quote": "Articles of Dissolution (by directors or members)</td>\n\t\t\t<td><a href=\"https://legislature.vermont.gov/statutes/section/11B/014/00014.03\" title=\"Vermont Statute\">11B V.S.A. § 14.03</a></td>\n\t\t\t<td>$0.00",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_vtc.html",
+      "sha256": "06bc16b0ad02039d0e7e16780f47e5c2ae51805bb2f7362eb8db87d6d9f8a5d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntityfee",
+      "agency": "Vermont Secretary of State",
+      "title": "Application for Certificate of Withdrawal — Foreign business corporation",
+      "url": "https://sos.vermont.gov/business-services/fees-statutes",
+      "retrievedAt": "2026-12-19T14:28:20+00:00",
+      "quote": "Application for Certificate of Withdrawal</td>\n\t\t\t<td><a href=\"https://legislature.vermont.gov/statutes/section/11A/015/00015.20\" title=\"Vermont Statute\">11A V.S.A. § 15.20</a></td>\n\t\t\t<td>$25.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_vtc.html",
+      "sha256": "06bc16b0ad02039d0e7e16780f47e5c2ae51805bb2f7362eb8db87d6d9f8a5d2",
+      "httpStatus": 200
+    },
+    {
+      "id": "groups",
+      "agency": "Vermont General Assembly",
+      "title": "Wage statement",
+      "url": "https://legislature.vermont.gov/statutes/section/11A/014/00014.03",
+      "retrievedAt": "2026-12-19T14:28:49+00:00",
+      "quote": "separately provided for each voting group entitled to vote separately",
+      "coversFields": [
+        "entities.corporation.steps.2"
+      ],
+      "snapshot": "state_vtcc.html",
+      "sha256": "323b6225996c984e0db16145174242b57218b255d1c0c991fcbcf45d8804d63b",
+      "httpStatus": 200
+    },
+    {
+      "id": "liabilities",
+      "agency": "Vermont General Assembly",
+      "title": "Wage statement",
+      "url": "https://legislature.vermont.gov/statutes/section/11A/014/00014.03",
+      "retrievedAt": "2026-12-19T14:28:49+00:00",
+      "quote": "a statement as to the settlement of debts, the distribution of property, and the status\n            of pending litigation",
+      "coversFields": [
+        "entities.corporation.steps.2"
+      ],
+      "snapshot": "state_vtcc.html",
+      "sha256": "323b6225996c984e0db16145174242b57218b255d1c0c991fcbcf45d8804d63b",
+      "httpStatus": 200
+    },
+    {
+      "id": "plan",
+      "agency": "Vermont General Assembly",
+      "title": "Nonprofit approval",
+      "url": "https://legislature.vermont.gov/statutes/fullchapter/11B/014",
+      "retrievedAt": "2026-12-19T14:28:49+00:00",
+      "quote": "The plan of dissolution shall indicate to whom the assets owned or held by the corporation",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_vtn.html",
+      "sha256": "412dae87b199df5fc065c04adabd8a977a3b1ddbf4f1bea2158bdd405095d077",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice",
+      "agency": "Vermont General Assembly",
+      "title": "Nonprofit approval",
+      "url": "https://legislature.vermont.gov/statutes/fullchapter/11B/014",
+      "retrievedAt": "2026-12-19T14:28:49+00:00",
+      "quote": "the material soliciting the approval shall contain or be accompanied\n            by a copy or summary of the plan of dissolution.",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_vtn.html",
+      "sha256": "412dae87b199df5fc065c04adabd8a977a3b1ddbf4f1bea2158bdd405095d077",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Vermont Secretary of State",
+      "title": "End a Business Registration",
+      "url": "https://sos.vermont.gov/business-services/business-filings/end-business-registration",
+      "retrievedAt": "2026-12-19T14:29:23+00:00",
+      "quote": "802-828-2386",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_vte.html",
+      "sha256": "c299c8b9bd09dffb86b67525fcb558ca3e13e9bf5280d180cd43338d152d0207",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Vermont Secretary of State",
+  "agencyAbbr": "VT SOS",
+  "address": null,
+  "email": null,
+  "website": "https://sos.vermont.gov/business-services/business-filings/end-business-registration",
+  "phone": "802-828-2386",
+  "onlinePortal": "https://sos.vermont.gov/business-services/business-filings/end-business-registration",
+  "officialHosts": [
+    "labor.vermont.gov",
+    "legislature.vermont.gov",
+    "sos.vermont.gov",
+    "tax.vermont.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Termination",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 20,
+        "basis": "Domestic LLC after dissolution and winding up",
+        "sourceId": "llcfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Vermont Department of Taxes",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Complete winding up before terminating the LLC.",
+        "Enter its name and dissolution date and confirm that winding up is complete."
+      ],
+      "notes": "Termination takes effect on filing unless a later date is specified.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llcfee",
+        "vtll",
+        "end",
+        "paper"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://sos.vermont.gov/business-services/business-filings/end-business-registration",
+      "portalUrl": "https://sos.vermont.gov/business-services/business-filings/end-business-registration",
+      "portalInstruction": "Login to File"
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 35,
+        "basis": "Domestic business corporation by board and shareholders",
+        "sourceId": "corpfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Vermont Department of Taxes",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Record the authorization date and shareholder vote.",
+        "State whether the corporation owes unpaid wages in the articles.",
+        "Give results for each separate voting group when required. State how debts were settled, how property was distributed and the status of pending litigation."
+      ],
+      "notes": "Report any unpaid wages separately to the Department of Labor.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corpfee",
+        "vtcc",
+        "end",
+        "paper",
+        "groups",
+        "liabilities"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://sos.vermont.gov/business-services/business-filings/end-business-registration",
+      "portalUrl": "https://sos.vermont.gov/business-services/business-filings/end-business-registration",
+      "portalInstruction": "Login to File"
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 0,
+        "basis": "Domestic nonprofit by directors or members",
+        "sourceId": "nonprofitfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Vermont Department of Taxes",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Identify who will receive assets after creditors are paid in the dissolution plan. Check whose approval is required.",
+        "Include the plan or a summary with the meeting notice or written request for approval.",
+        "Record the authorization date and board approval.",
+        "Report voting results for each applicable member class."
+      ],
+      "notes": "If member approval was unnecessary, say so in the articles.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "nonprofitfee",
+        "vtn",
+        "end",
+        "paper",
+        "plan",
+        "notice"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://sos.vermont.gov/business-services/business-filings/end-business-registration",
+      "portalUrl": "https://sos.vermont.gov/business-services/business-filings/end-business-registration",
+      "portalInstruction": "Login to File"
+    },
+    "foreignEntity": {
+      "formName": "Application for Certificate of Withdrawal",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 25,
+        "basis": "Foreign business corporation",
+        "sourceId": "foreignEntityfee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Vermont Department of Taxes",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm operations in Vermont have ceased and surrender authority.",
+        "Provide the incorporation jurisdiction and address for forwarding legal process."
+      ],
+      "notes": "Withdrawal addresses Vermont registration only.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "foreignEntityfee",
+        "vtw",
+        "end",
+        "paper"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://sos.vermont.gov/business-services/business-filings/end-business-registration",
+      "portalUrl": "https://sos.vermont.gov/business-services/business-filings/end-business-registration",
+      "portalInstruction": "Login to File"
+    }
+  },
+  "tax": {
+    "taxAgency": "Vermont Department of Taxes",
+    "taxAgencyUrl": "https://tax.vermont.gov/business-and-corp/close-a-business",
+    "taxAgencyPhone": null,
+    "finalReturnRequired": true,
+    "notes": "Select Close Account separately for each tax account in myVTax. Without online access, use Form B-2.",
+    "clearanceRequired": false
+  },
+  "timeline": {
+    "standardProcessingDays": "Allow 7-10 business days by mail",
+    "expeditedAvailable": null,
+    "expeditedFee": null,
+    "expeditedProcessingDays": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Settle amounts due and file remaining returns.",
+    "salesTax": "Close the sales account individually in myVTax.",
+    "payrollWithholding": "File final withholding reconciliation on WHT-434.",
+    "unemploymentSUTA": "Check wage and contribution reporting with Employer Services.",
+    "sourceIds": [
+      "tax",
+      "separate",
+      "pay",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "wages",
+      "sourceIds": [
+        "vtcc"
+      ],
+      "title": "Unpaid corporate wages",
+      "description": "A business corporation with unpaid wages must also file a statement with the Department of Labor.",
+      "deadline": null,
+      "amount": null,
+      "formula": null,
+      "inputs": []
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Vermont Secretary of State",
+    "standardProcessingDays": "Calcula 7-10 días hábiles por correo",
+    "expedite": [],
+    "llc_steps": [
+      "Concluye la liquidación antes de extinguir la LLC.",
+      "Indica su nombre y la fecha de disolución y confirma que la liquidación terminó."
+    ],
+    "llc_notes": "La extinción surte efecto al presentar el documento salvo que indiques una fecha posterior.",
+    "llc_feeBasis": "LLC local tras disolución y liquidación",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Indica la fecha de autorización y la votación de los accionistas.",
+      "Declara en el documento si la sociedad adeuda salarios.",
+      "Indica los resultados por grupo cuando se exija votación separada. Explica cómo se pagaron las deudas, cómo se distribuyeron los bienes y el estado de los litigios pendientes."
+    ],
+    "corp_notes": "Informa por separado al Department of Labor si hay salarios pendientes.",
+    "corp_feeBasis": "Sociedad mercantil local por decisión de la junta y los accionistas",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Identifica en el plan de disolución quién recibirá los activos después de pagar a los acreedores. Verifica qué aprobaciones se requieren.",
+      "Incluye el plan o un resumen en la convocatoria o en la solicitud escrita de aprobación.",
+      "Indica la fecha de autorización y la aprobación de la junta.",
+      "Informa los resultados de cada categoría de miembros que deba votar."
+    ],
+    "nonprofit_notes": "Si la aprobación de los miembros era innecesaria, indícalo en el documento.",
+    "nonprofit_feeBasis": "Entidad local sin fines de lucro por decisión de directores o miembros",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Confirma que cesaron las actividades en Vermont y renuncia a la autorización.",
+      "Indica la jurisdicción de constitución y la dirección para recibir notificaciones judiciales."
+    ],
+    "foreignEntity_notes": "El retiro solo afecta al registro en Vermont.",
+    "foreignEntity_feeBasis": "Sociedad mercantil foránea",
+    "foreignEntity_fieldTraps": [],
+    "taxAccounts": {
+      "incomeFranchise": "Paga los saldos y presenta las declaraciones pendientes.",
+      "salesTax": "Cierra la cuenta de ventas por separado en myVTax.",
+      "payrollWithholding": "Presenta la conciliación final de retenciones en WHT-434.",
+      "unemploymentSUTA": "Consulta a Employer Services sobre los informes de salarios y contribuciones.",
+      "sourceIds": [
+        "tax",
+        "separate",
+        "pay",
+        "ui"
+      ]
+    },
+    "tax_notes": "Selecciona Close Account por separado para cada cuenta en myVTax. Si no tienes acceso en línea, usa el formulario B-2.",
+    "stateTraps": [
+      {
+        "id": "wages",
+        "sourceIds": [
+          "vtcc"
+        ],
+        "title": "Salarios pendientes",
+        "description": "Una sociedad mercantil que adeuda salarios debe presentar también una declaración ante el Department of Labor.",
+        "deadline": null,
+        "amount": null,
+        "formula": null,
+        "inputs": []
+      }
+    ]
+  },
+  "provenance": {
+    "waveId": "wave3",
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

@@ -5,6 +5,7 @@ import ast
 import operator
 from collections import Counter
 from datetime import date, datetime, timezone
+from functools import lru_cache
 import hashlib
 from html import unescape
 from html.parser import HTMLParser
@@ -33,6 +34,7 @@ PRIVATE = re.compile(r"/Users[/]|(?:host|proj|thr)[_]|127[.]0[.]0[.]1:|sk[_]live
 FORBIDDEN = re.compile(r"(^|/)(?:\.tastelab|\.mcp\.json|var|db|\.env(?:\..*)?|[^/]+\.sqlite)(?:/|$)|^data/research-runs/|^docs/(PRENTICE-TO-SHUTDOWN-SWARM-PLAN|FABLE-PLAN-REVIEW)\.md$")
 NUMBER = re.compile(r"\d+(?:,\d{3})*(?:\.\d+)?")
 CLAIM = re.compile(r"\$\s*[\d,.]+|§\s*[\d.-]+|\d+(?:[-–]\d+)?[- ](?:business |calendar )?(?:days?|months?|years?|hours?|días?|mes(?:es)?|años?|horas?)\b", re.I)
+CLEARANCE = ("certificate_before_filing", "certificate_before_approval", "consent_with_filing", "agency_release_after_application")
 
 
 def check(ok, gate, message):
@@ -82,9 +84,15 @@ def parity(value):
 
 def language_pairs(row):
     es = row.get("es", {})
-    for key, entity in (("llc", "llc"), ("corp", "corporation")):
+    pairs = [("llc", "llc"), ("corp", "corporation")]
+    if row.get("schemaVersion") == 2:
+        pairs += [("nonprofit", "nonprofit"), ("foreignEntity", "foreignEntity")]
+    for key, entity in pairs:
         for field in ("steps", "notes"):
             yield key + "_" + field, row["entities"][entity].get(field), es.get(key + "_" + field)
+        if row.get("schemaVersion") == 2:
+            yield key + "_feeBasis", row["entities"][entity]["fee"]["basis"], es.get(key + "_feeBasis")
+            yield key + "_fieldTraps", row["entities"][entity]["fieldTraps"], es.get(key + "_fieldTraps", [])
     yield "tax_notes", row["tax"].get("notes"), es.get("tax_notes")
     for key, value in row["requirements"].items():
         if isinstance(value, str):
@@ -93,6 +101,15 @@ def language_pairs(row):
         yield "standardProcessingDays", row["timeline"]["standardProcessingDays"], es.get("standardProcessingDays")
         for key in ("stateTraps", "taxAccounts", "expedite"):
             yield key, row[key], es.get(key)
+
+
+@lru_cache(maxsize=16)
+def pdf_text(body, layout):
+    # Cache the exact verified bytes per extraction mode within this run.
+    # Large statute books can take over 30 seconds on a busy machine.
+    options = ["-layout"] if layout else []
+    return subprocess.check_output(["pdftotext", *options, "-", "-"],
+                                   input=body, timeout=120).decode("utf-8", "replace")
 
 
 def verify_snapshot(source, raw, label):
@@ -112,12 +129,12 @@ def verify_snapshot(source, raw, label):
         return
     quote = source["quote"].strip()
     if body.startswith(b"%PDF-"):
-        # Re-extract from the hashed document. Never trust a sibling text file.
-        texts = [subprocess.check_output(["pdftotext", *options, str(path), "-"], timeout=30)
-                 for options in ([], ["-layout"])]
+        # Fee tables sometimes need layout preservation. Try the second mode
+        # only if the excerpt is absent from ordinary text.
+        found = any(quote in pdf_text(body, layout) for layout in (False, True))
     else:
-        texts = [body]
-    check(quote and any(quote in t.decode("utf-8", "replace") for t in texts), 15, label + " quote absent")
+        found = quote in body.decode("utf-8", "replace")
+    check(quote and found, 15, label + " quote absent")
 
 
 def valid_amount(amount):
@@ -214,7 +231,7 @@ def federal_checks(wave):
 
 def validate_v2(row, wave):
     code = row["code"]
-    check(row["filingChannel"] in ("online_only", "upload_or_mail", "mail_only", "online_or_mail", "in_person", "mail_or_in_person"), 10, code + " filing channel")
+    check(row["filingChannel"] in ("online", "online_only", "upload_or_mail", "mail_only", "online_or_mail", "in_person", "mail_or_in_person"), 10, code + " filing channel")
     sources, urls = verify_sources(row, wave)
     if not sources:
         return
@@ -243,7 +260,7 @@ def validate_v2(row, wave):
                        if (not inherited or i in inherited) and path in s.get("coversFields", [])]
             quote = unescape(" ".join(matched))
             supported = numbers(quote)
-            if re.search(r"\b(?:no|not a) (?:filing )?fee\b|\bfree of charge\b", quote, re.I):
+            if re.search(r"\b(?:no|not a|do not pay a) (?:filing )?fee\b|\b(?:free of charge|no charge)\b", quote, re.I):
                 supported.add(0)
             check(matched and values <= supported, 2, f"{code} {path} untraced value")
     trace(row)
@@ -259,8 +276,20 @@ def validate_v2(row, wave):
         entity = row["entities"][kind]
         label = f"{code} {kind}"
         gate = entity["taxGate"]
-        check(gate["type"] in ("certificate_before_filing", "consent_with_filing", "taxes_current_no_certificate", "none")
-              and all(k in gate for k in ("agency", "form", "typicalWait")), 10, label + " tax gate")
+        if gate["type"] is None:
+            # Withhold a determination when the official instructions don't resolve it.
+            # Require the uncertainty to reach both sets of filing instructions.
+            prefix = "corp" if kind == "corporation" else kind
+            check(isinstance(gate.get("unverifiedReason"), str) and gate["unverifiedReason"].strip()
+                  and gate.get("agency") and gate["form"] is None and gate["typicalWait"] is None
+                  and entity["notes"] and row["es"].get(prefix + "_notes")
+                  and row["tax"]["notes"] and row["es"].get("tax_notes"), 10, label + " undocumented tax uncertainty")
+        else:
+            check(gate["type"] in (*CLEARANCE, "taxes_current_no_certificate", "none")
+                  and all(k in gate for k in ("agency", "form", "typicalWait")), 10, label + " tax gate")
+            if gate["type"] == "certificate_before_approval":
+                check(gate["agency"] and gate["form"] and gate.get("formUrl") in urls,
+                      10, label + " missing certificate issuer or request form")
         check("onlineFilingUrl" in entity and "notes" in entity and isinstance(entity.get("steps"), list)
               and isinstance(entity.get("sourceIds"), list), 10, label + " filing instructions")
         check(entity.get("formName") and "formNumber" in entity and entity.get("steps") and entity.get("sourceIds")
@@ -280,10 +309,13 @@ def validate_v2(row, wave):
                 check(link in urls, 10, label + " alternate form URL not harvested")
         if entity.get("onlineFilingUrl"):
             check(entity["onlineFilingUrl"] in urls, 10, label + " online URL not harvested")
-    gates = {row["entities"][kind]["taxGate"]["type"] in ("certificate_before_filing", "consent_with_filing")
-             for kind in ("llc", "corporation")}
+        if row["filingChannel"] == "online":
+            check(entity["onlineFiling"] and entity["onlineFilingUrl"] in urls and row["onlinePortal"] in urls,
+                  10, label + " missing verified online route")
+    gate_types = (row["entities"][kind]["taxGate"]["type"] for kind in ("llc", "corporation"))
+    gates = {None if key is None else key in CLEARANCE for key in gate_types}
     check(row["tax"]["clearanceRequired"] is (next(iter(gates)) if len(gates) == 1 else None),
-          10, code + " summary must be null for different entity clearance rules")
+          10, code + " summary must be null for different or unverified clearance rules")
     accounts = row["taxAccounts"] if isinstance(row.get("taxAccounts"), dict) else {}
     check(all(accounts.get(key) for key in ("incomeFranchise", "salesTax", "payrollWithholding", "unemploymentSUTA", "sourceIds")), 10, code + " incomplete tax accounts")
     for tier in row["expedite"]:
@@ -300,6 +332,9 @@ def validate_v2(row, wave):
         return
     for key, en, es in language_pairs(row):
         check((not en or es) and parity(en) == parity(es), 11, code + " translation " + key)
+        if key.endswith(("_steps", "_fieldTraps")):
+            check(isinstance(es, list) and len(es) == len(en) and all(isinstance(s, str) and s.strip() for s in es),
+                  11, code + " missing translated steps " + key)
 
 
 def prose_checks(text, label, strict):
@@ -340,7 +375,11 @@ def state_checks(rows, wave):
             prose_checks(text_of(row["es"]), code + " ES", True)
             words = re.findall(r"\w+", prose.lower())
             shingles[code] = set(zip(*(words[i:] for i in range(5))))
-            tokens[code] = {x for e in entities for x in (e["formNumber"], e["formName"], e["taxGate"]["agency"], row["agency"]) if x}
+            # Include the agencies named in the public tax and source sections.
+            # Some states issue unnumbered forms with identical statutory titles.
+            tokens[code] = {x for e in entities for x in (e["formNumber"], e["formName"], e["taxGate"]["agency"]) if x}
+            tokens[code].update([row["agency"], row["tax"]["taxAgency"]])
+            tokens[code].update(s["agency"] for s in row["sources"])
         except (KeyError, ValueError, TypeError, AttributeError, OSError, SyntaxError, ArithmeticError, subprocess.SubprocessError) as error:
             check(False, 10, f"{code} invalid v2 packet or missing evidence: {error}")
     for code, names in tokens.items():
@@ -458,7 +497,9 @@ def built_checks(rows):
         if name not in ("states", "pricing"):
             check(not re.search(r"\b(?:all 50|50 states|50 estados)\b", page.text, re.I), 3, label + " hardcoded count")
         if path in (DIST / "index.html", DIST / "es/index.html"):
-            count = sum(bool(r["entities"][k]["formUrl"]) for r in rows.values() for k in ("llc", "corporation"))
+            filing_links = {e.get("formUrl") or e.get("portalUrl")
+                            for r in rows.values() for e in r["entities"].values()}
+            count = len(filing_links - {None, ""})
             check(f"{len(rows)} " in page.text and f"{count} " in page.text, 3, label + " registry totals")
         check(not re.search(r"order confirmed|pedido confirmado|most popular|más popular|countdown|offer ends|limited time only|testimonial|\$4,200\+|23 (?:states|estados)|payment collected after|pago se cobra después|★\s*verifi|money.back guarantee|\$2,450|oferta termina|por tiempo limitado", page.text, re.I), 4, label + " deceptive copy")
         if guide:
@@ -483,6 +524,22 @@ def built_checks(rows):
             check(not re.search(r'"allStates":\[0,\{|"sourceSnapshotId"|"(?:[A-Z]{2})":\[0,\{"code"', unescape(html)), 4, label + " registry leak")
         for obj in page.schemas:
             schema(obj, page, links, label)
+        if strict:
+            for kind, filing in row["entities"].items():
+                if guide and kind not in ("llc", "corporation"):
+                    continue
+                link = filing["formUrl"] or filing["portalUrl"]
+                check(link in page.anchors, 10, f"{label} missing {kind} filing route")
+                if not guide and not filing["formUrl"]:
+                    hint = " ".join(filing["portalInstruction"].split())
+                    check(hint in page.text, 10, f"{label} missing {kind} portal instructions")
+                if filing["fee"]["amount"] is None:
+                    check(("No publicada" if language == "es" else "Not published") in page.text,
+                          1, f"{label} missing {kind} unpublished fee")
+            if not guide and "print" not in path.parts:
+                for source in row["sources"]:
+                    check(source["url"] in page.anchors and " ".join(source["agency"].split()) in page.text,
+                          10, f"{label} missing official source {source['id']}")
         if row and 'print' not in path.parts:
             rendered[(row["code"], guide, language)] = page
             for entity in ("llc", "corporation"):
@@ -494,7 +551,12 @@ def built_checks(rows):
                     check(expected in page.text, 1, label + " missing fee")
             if strict:
                 check(row["provenance"]["oldestFactDate"] in page.text, 9, label + " date")
-            if guide and row["timeline"]["expeditedAvailable"] and row["timeline"]["expeditedFee"] is None:
+            if guide and strict and row["expedite"]:
+                for tier in row["expedite"]:
+                    fee = tier["fee"]
+                    expected = ("No publicada" if language == "es" else "Not published") if fee is None else f"${fee:,}"
+                    check(expected in page.text, 1, label + " missing expedite tier " + expected)
+            elif guide and row["timeline"]["expeditedAvailable"] and row["timeline"]["expeditedFee"] is None:
                 check(("No publicada" if language == "es" else "Not published") in page.text, 1, label + " unknown expedite fee")
             check(len(re.findall(r"(?:not (?:constitute )?legal advice|no constituye asesoramiento legal)", page.text, re.I)) <= 1, 8, label + " duplicate disclaimer")
             prose_checks(page.text, label, strict)

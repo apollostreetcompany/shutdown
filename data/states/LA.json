@@ -1,82 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "LA",
   "name": "Louisiana",
   "slug": "louisiana",
-  "agency": "Louisiana Secretary of State, Commercial Division",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.la.gov/",
-  "onlinePortal": "https://www.sos.la.gov/BusinessServices/FileBusiness Documents/Pages/default.aspx",
-  "phone": "(225) 925-4704",
-  "address": "P.O. Box 94125, Baton Rouge, LA 70804-9125",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Affidavit to Dissolve Louisiana Limited Liability Company",
-      "formNumber": null,
-      "formUrl": "https://www.sos.la.gov/BusinessServices/PublishedDocuments/368AffidavittoDissolveLouisianaLimitedLiabilityCompany.pdf",
-      "fee": 75,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.la.gov/BusinessServices/HTMLPages/DissolutionFilingInstructions.htm",
-      "steps": [
-        "Vote to dissolve the LLC per your operating agreement",
-        "File all delinquent annual reports and pay outstanding fees",
-        "Wind up business affairs and settle all debts and obligations",
-        "File final tax returns with Louisiana Department of Revenue",
-        "Complete the Affidavit to Dissolve (requires notarization)",
-        "File electronically or by mail with $75 filing fee",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and trade names"
-      ],
-      "notes": "The affidavit requires signatures from all managers or members (depending on management structure) and must be acknowledged (notarized). If any incorporator/shareholder prohibits the dissolution, the affidavit will not be processed."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution",
-      "formNumber": null,
-      "formUrl": null,
-      "fee": 60,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.la.gov/BusinessServices/HTMLPages/DissolutionFilingInstructions.htm",
-      "steps": [
-        "Obtain board of directors resolution authorizing dissolution",
-        "Obtain shareholder approval of dissolution (requires unanimous consent or per charter)",
-        "File all delinquent annual reports and pay outstanding fees",
-        "Wind up business affairs and settle all obligations",
-        "File final tax returns with Louisiana Department of Revenue",
-        "Prepare and file Articles of Dissolution with $60 filing fee",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and trade names"
-      ],
-      "notes": "Corporation dissolution requires filing Articles of Dissolution with the Commercial Division. Louisiana requires all delinquent annual reports to be filed before dissolution will be accepted."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Louisiana Department of Revenue",
-    "taxAgencyUrl": "https://revenue.louisiana.gov/",
-    "taxAgencyPhone": "(855) 307-3893",
-    "notes": "File final corporate income and franchise tax returns with the Louisiana Department of Revenue. Must also file final sales tax returns and withholding returns. Obtain tax clearance before filing dissolution. A corporation must dissolve its charter with the Secretary of State and file its final franchise tax return."
-  },
-  "timeline": {
-    "standardProcessingDays": "7-14 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "1-2 business days",
-    "expeditedFee": 50,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": true,
-    "publicationDetails": "Must publish notice of dissolution at least once in a newspaper of general circulation in the parish where the registered office is located.",
-    "employeeNotification": "Provide WARN Act notice if applicable (60 days for 100+ employees)",
-    "creditorNotification": "Must notify known creditors in writing; Louisiana law requires reasonable notice to creditors",
-    "registeredAgentNotes": "Must be current on all annual reports and filings before dissolution will be accepted",
-    "windingUpPeriod": "Entity continues to exist for purpose of winding up after dissolution",
-    "boardOrMemberApproval": "LLC: All managers or members must sign the affidavit. Corporation: Board resolution followed by shareholder approval per articles of incorporation."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -90,43 +16,754 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución de la LLC según su Acuerdo Operativo",
-      "Presentar todos los informes anuales pendientes y pagar las tarifas adeudadas",
-      "Liquidar los asuntos comerciales y saldar todas las deudas y obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Louisiana Department of Revenue",
-      "Completar la Declaración Jurada de disolución (requiere notarización)",
-      "Presentar electrónicamente o por correo con tarifa de presentación de $75",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial"
-    ],
-    "llc_notes": "La declaración jurada requiere las firmas de todos los gerentes o Miembros (según la estructura de gestión) y debe ser autenticada (notarizada). Si algún incorporador o Accionista prohíbe la disolución, la declaración jurada no será procesada.",
-    "corp_steps": [
-      "Obtener la resolución de la junta directiva que autoriza la disolución",
-      "Obtener la aprobación de los accionistas para la disolución (requiere consentimiento unánime o según los estatutos)",
-      "Presentar todos los informes anuales pendientes y pagar las tarifas adeudadas",
-      "Liquidar los asuntos comerciales y saldar todas las obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Louisiana Department of Revenue",
-      "Preparar y presentar los artículos de disolución con tarifa de presentación de $60",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial"
-    ],
-    "corp_notes": "La disolución de una corporación requiere la presentación de los artículos de disolución ante la Commercial Division. Louisiana exige que todos los informes anuales pendientes sean presentados antes de que se acepte la disolución.",
-    "tax_notes": "Presente las declaraciones finales de impuestos sobre la renta corporativos y de franquicia ante el Louisiana Department of Revenue. También debe presentar las declaraciones finales de impuestos sobre ventas y las declaraciones de retención. Obtenga la liquidación fiscal antes de presentar la disolución. Una Corporación debe disolver su carta constitutiva ante la Secretaría de Estado y presentar su declaración final de impuestos de franquicia.",
-    "employeeNotification": "Proporcionar aviso de la Ley WARN si corresponde (60 días para 100 o más empleados)",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; la ley de Louisiana exige una notificación razonable a los acreedores",
-    "registeredAgentNotes": "Debe estar al corriente en todos los informes anuales y presentaciones antes de que se acepte la disolución",
-    "windingUpPeriod": "La entidad continúa existiendo con el propósito de llevar a cabo el proceso de liquidación después de la disolución",
-    "boardOrMemberApproval": "LLC: Todos los gerentes o Miembros deben firmar la declaración jurada. Corporación: Resolución de la junta directiva seguida de la aprobación de los accionistas conforme a los artículos de incorporación.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "forms",
+      "agency": "Louisiana Secretary of State",
+      "title": "Forms & Fee Schedule",
+      "url": "https://www.sos.la.gov/business-services/forms-fee-schedule",
+      "retrievedAt": "2026-12-19T14:21:05+00:00",
+      "quote": "Affidavit to Dissolve-Louisiana Nonprofit",
+      "coversFields": [
+        "website",
+        "entities.nonprofit.formName"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "c51735d2b6744af6591c8828d21fd39f0971cde216a99752987e4bd705b23723",
+      "httpStatus": 200
+    },
+    {
+      "id": "online",
+      "agency": "Louisiana Secretary of State",
+      "title": "Affidavit to Dissolve Limited Liability Company",
+      "url": "https://www.sos.la.gov/media/1z0p1lga/368-affidavit-to-dissolve-louisiana-limited-liability-company.pdf",
+      "retrievedAt": "2026-12-19T14:21:16+00:00",
+      "quote": "documents online through geauxBIZ: Ascension, Bossier, Caddo, Calcasieu, East Baton",
+      "coversFields": [
+        "filingChannel",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "10d217f6e5b0a8d228afe44d4290b7b8019a373af519d07d3ac0baa06278a9cb",
+      "httpStatus": 200
+    },
+    {
+      "id": "risk",
+      "agency": "Louisiana Legislature",
+      "title": "RS 12:1335.1",
+      "url": "https://www.legis.la.gov/Legis/LawPrint.aspx?d=76289",
+      "retrievedAt": "2026-12-19T14:21:39+00:00",
+      "quote": "shall be personally liable for any debts or other",
+      "coversFields": [
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_statute.html",
+      "sha256": "fb4e0b576b1728c8f500b2ef8e8f08b7fbd9dd2420089f69ed5f4ef4d177d7e8",
+      "httpStatus": 200
+    },
+    {
+      "id": "risknp",
+      "agency": "Louisiana Legislature",
+      "title": "RS 12:250.1",
+      "url": "https://legis.la.gov/legis/LawPrint.aspx?d=76447",
+      "retrievedAt": "2026-12-19T14:21:39+00:00",
+      "quote": "shareholders or the incorporator if no shares have been issued shall be personally liable for",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_statute2.html",
+      "sha256": "2b4677b770b61842f18aae1f9b4405fe1ca5caa2152d5114693215c963bc34b1",
+      "httpStatus": 200
+    },
+    {
+      "id": "assets",
+      "agency": "Louisiana Secretary of State",
+      "title": "How do I dissolve my company?",
+      "url": "https://www.sos.la.gov/business-services/frequently-asked-questions",
+      "retrievedAt": "2026-12-19T14:21:05+00:00",
+      "quote": "owes no debts, has no assets, and has no immovable property",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_faq.html",
+      "sha256": "f5b24064b97fb5fd1d97a325bf771902b25e6d8e853a9d7f057bfcd6939e1ca4",
+      "httpStatus": 200
+    },
+    {
+      "id": "clear",
+      "agency": "Louisiana Secretary of State",
+      "title": "Application to Withdraw Foreign Corporation or Limited Liability Company from the State of Louisiana",
+      "url": "https://www.sos.la.gov/media/bkshhhgy/338-application-to-withdraw-foreign-corporation-and-limited-liability-company.pdf",
+      "retrievedAt": "2026-12-19T14:21:17+00:00",
+      "quote": "A Certificate of Withdrawal shall be issued when all fees, charges, taxes, unemployment",
+      "coversFields": [
+        "entities.foreignEntity.taxGate.type",
+        "taxAccounts.unemploymentSUTA",
+        "tax.notes"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "2df3475e3dc1bd3ba20a570432f778934c273bb57e6f9925b8c5821fed46002d",
+      "httpStatus": 200
+    },
+    {
+      "id": "cert",
+      "agency": "Louisiana Secretary of State",
+      "title": "Application to Withdraw Foreign Corporation or Limited Liability Company from the State of Louisiana",
+      "url": "https://www.sos.la.gov/media/bkshhhgy/338-application-to-withdraw-foreign-corporation-and-limited-liability-company.pdf",
+      "retrievedAt": "2026-12-19T14:21:17+00:00",
+      "quote": "certificates of the Collector of Revenue and the Administrator of the Division of Employment",
+      "coversFields": [
+        "entities.foreignEntity.steps.1",
+        "tax.notes"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "2df3475e3dc1bd3ba20a570432f778934c273bb57e6f9925b8c5821fed46002d",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Louisiana Department of Revenue",
+      "title": "Closing business tax accounts",
+      "url": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/collections/how-do-i-stop-tax-bills-from-being-issued-for-tax-periods-after-my-business-was-closed/",
+      "retrievedAt": "2026-12-19T14:21:05+00:00",
+      "quote": "file a Request to Close Business Tax Accounts, Form R-3406",
+      "coversFields": [
+        "tax.notes"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "73f298dc63b021bb5c0f2ed8c3a126c876f444dafa733cb80a7bd89bf49a424f",
+      "httpStatus": 200
+    },
+    {
+      "id": "accounts",
+      "agency": "Louisiana Department of Revenue",
+      "title": "Business Account Maintenance Center",
+      "url": "https://revenue.louisiana.gov/businesses/general-resources/business-account-maintenance-center/",
+      "retrievedAt": "2026-12-19T14:21:05+00:00",
+      "quote": "file any required final tax returns, and request closure of applicable tax accounts",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_accounts.html",
+      "sha256": "14d08b9f11a8680d05bccf91c33919349362a487a3c83fd1fd59b36f62b8d9f0",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "Louisiana Department of Revenue",
+      "title": "Request to Close Business Tax Accounts",
+      "url": "https://dam.ldr.la.gov/taxforms/3406-4-25-F.pdf",
+      "retrievedAt": "2026-12-19T14:21:45+00:00",
+      "quote": "Sales",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_r.pdf",
+      "sha256": "26097dc38317de63cb14fd85667fea9b2d344dd22f2b8b6090cc1fc464eb806a",
+      "httpStatus": 200
+    },
+    {
+      "id": "with",
+      "agency": "Louisiana Department of Revenue",
+      "title": "Request to Close Business Tax Accounts",
+      "url": "https://dam.ldr.la.gov/taxforms/3406-4-25-F.pdf",
+      "retrievedAt": "2026-12-19T14:21:45+00:00",
+      "quote": "Withholding",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_r.pdf",
+      "sha256": "26097dc38317de63cb14fd85667fea9b2d344dd22f2b8b6090cc1fc464eb806a",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcrule",
+      "agency": "Louisiana Secretary of State",
+      "title": "Affidavit to Dissolve Limited Liability Company",
+      "url": "https://www.sos.la.gov/media/1z0p1lga/368-affidavit-to-dissolve-louisiana-limited-liability-company.pdf",
+      "retrievedAt": "2026-12-19T14:21:16+00:00",
+      "quote": "is no longer doing business, owes no debts and owns no immovable property",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "10d217f6e5b0a8d228afe44d4290b7b8019a373af519d07d3ac0baa06278a9cb",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcnum",
+      "agency": "Louisiana Secretary of State",
+      "title": "Forms & Fee Schedule",
+      "url": "https://www.sos.la.gov/business-services/forms-fee-schedule",
+      "retrievedAt": "2026-12-19T14:21:05+00:00",
+      "quote": "#368",
+      "coversFields": [
+        "entities.llc.formNumber"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "c51735d2b6744af6591c8828d21fd39f0971cde216a99752987e4bd705b23723",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Louisiana Secretary of State",
+      "title": "Affidavit to Dissolve Limited Liability Company",
+      "url": "https://www.sos.la.gov/media/1z0p1lga/368-affidavit-to-dissolve-louisiana-limited-liability-company.pdf",
+      "retrievedAt": "2026-12-19T14:21:16+00:00",
+      "quote": "Enclose $125 filing fee",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "10d217f6e5b0a8d228afe44d4290b7b8019a373af519d07d3ac0baa06278a9cb",
+      "httpStatus": 200
+    },
+    {
+      "id": "corprule",
+      "agency": "Louisiana Secretary of State",
+      "title": "Simplified Articles of Termination",
+      "url": "https://www.sos.la.gov/media/fv0dohe5/1441-simplified-articles-of-termination.pdf",
+      "retrievedAt": "2026-12-19T14:21:16+00:00",
+      "quote": "The termination was authorized by unanimous written consent of the shareholders.",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "c889c0759a6e08ca05dec48385b84ebf716eacbf84115ad3b5db0b2c0288b6ef",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpnum",
+      "agency": "Louisiana Secretary of State",
+      "title": "Forms & Fee Schedule",
+      "url": "https://www.sos.la.gov/business-services/forms-fee-schedule",
+      "retrievedAt": "2026-12-19T14:21:05+00:00",
+      "quote": "#1441",
+      "coversFields": [
+        "entities.corporation.formNumber"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "c51735d2b6744af6591c8828d21fd39f0971cde216a99752987e4bd705b23723",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "Louisiana Secretary of State",
+      "title": "Simplified Articles of Termination",
+      "url": "https://www.sos.la.gov/media/fv0dohe5/1441-simplified-articles-of-termination.pdf",
+      "retrievedAt": "2026-12-19T14:21:16+00:00",
+      "quote": "$95",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "c889c0759a6e08ca05dec48385b84ebf716eacbf84115ad3b5db0b2c0288b6ef",
+      "httpStatus": 200
+    },
+    {
+      "id": "nprule",
+      "agency": "Louisiana Secretary of State",
+      "title": "Affidavit to Dissolve Louisiana Nonprofit Corporation",
+      "url": "https://www.sos.la.gov/media/zahhoyom/339-affidavit-to-dissolve-louisiana-corporation.pdf",
+      "retrievedAt": "2026-12-19T14:21:17+00:00",
+      "quote": "The incorporators of the above named corporation and no shares have been issued.",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "5e67ded466f0e8b02608f230d23f50108322c2f0ae5e4591019c83e0233ee4ba",
+      "httpStatus": 200
+    },
+    {
+      "id": "npnum",
+      "agency": "Louisiana Secretary of State",
+      "title": "Forms & Fee Schedule",
+      "url": "https://www.sos.la.gov/business-services/forms-fee-schedule",
+      "retrievedAt": "2026-12-19T14:21:05+00:00",
+      "quote": "#339",
+      "coversFields": [
+        "entities.nonprofit.formNumber"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "c51735d2b6744af6591c8828d21fd39f0971cde216a99752987e4bd705b23723",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "Louisiana Secretary of State",
+      "title": "Affidavit to Dissolve Louisiana Nonprofit Corporation",
+      "url": "https://www.sos.la.gov/media/zahhoyom/339-affidavit-to-dissolve-louisiana-corporation.pdf",
+      "retrievedAt": "2026-12-19T14:21:17+00:00",
+      "quote": "Enclose $95 filing fee",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "5e67ded466f0e8b02608f230d23f50108322c2f0ae5e4591019c83e0233ee4ba",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignrule",
+      "agency": "Louisiana Secretary of State",
+      "title": "Application to Withdraw Foreign Corporation or Limited Liability Company from the State of Louisiana",
+      "url": "https://www.sos.la.gov/media/bkshhhgy/338-application-to-withdraw-foreign-corporation-and-limited-liability-company.pdf",
+      "retrievedAt": "2026-12-19T14:21:17+00:00",
+      "quote": "this application must be executed in duplicate",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "2df3475e3dc1bd3ba20a570432f778934c273bb57e6f9925b8c5821fed46002d",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignnum",
+      "agency": "Louisiana Secretary of State",
+      "title": "Forms & Fee Schedule",
+      "url": "https://www.sos.la.gov/business-services/forms-fee-schedule",
+      "retrievedAt": "2026-12-19T14:21:05+00:00",
+      "quote": "#338",
+      "coversFields": [
+        "entities.foreignEntity.formNumber"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "c51735d2b6744af6591c8828d21fd39f0971cde216a99752987e4bd705b23723",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign",
+      "agency": "Louisiana Secretary of State",
+      "title": "Application to Withdraw Foreign Corporation or Limited Liability Company from the State of Louisiana",
+      "url": "https://www.sos.la.gov/media/bkshhhgy/338-application-to-withdraw-foreign-corporation-and-limited-liability-company.pdf",
+      "retrievedAt": "2026-12-19T14:21:17+00:00",
+      "quote": "$185 (Limited Liability Company) filing fee",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "2df3475e3dc1bd3ba20a570432f778934c273bb57e6f9925b8c5821fed46002d",
+      "httpStatus": 200
+    },
+    {
+      "id": "orleans",
+      "agency": "Louisiana Secretary of State",
+      "title": "Affidavit to Dissolve Louisiana Nonprofit Corporation",
+      "url": "https://www.sos.la.gov/media/zahhoyom/339-affidavit-to-dissolve-louisiana-corporation.pdf",
+      "retrievedAt": "2026-12-19T14:21:17+00:00",
+      "quote": "must be filed with the recorder of mortgages.",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "5e67ded466f0e8b02608f230d23f50108322c2f0ae5e4591019c83e0233ee4ba",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed0",
+      "agency": "Louisiana Secretary of State",
+      "title": "Forms & Fee Schedule",
+      "url": "https://www.sos.la.gov/business-services/forms-fee-schedule",
+      "retrievedAt": "2026-12-19T14:21:05+00:00",
+      "quote": "Documents processed within 24 hours available for pick-up or mail. Referred to as \"expedite.\"</p></td>\r\n                    <td></td>\r\n                    <td><p>$35",
+      "coversFields": [
+        "expedite.0.turnaround",
+        "expedite.0.fee",
+        "timeline.expeditedFee",
+        "timeline.expeditedProcessingDays"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "c51735d2b6744af6591c8828d21fd39f0971cde216a99752987e4bd705b23723",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed1",
+      "agency": "Louisiana Secretary of State",
+      "title": "Forms & Fee Schedule",
+      "url": "https://www.sos.la.gov/business-services/forms-fee-schedule",
+      "retrievedAt": "2026-12-19T14:21:05+00:00",
+      "quote": "Documents processed while you wait. Referred to as \"priority expedite or waiting.\"</p></td>\r\n                    <td></td>\r\n                    <td><p>$60",
+      "coversFields": [
+        "expedite.1.turnaround",
+        "expedite.1.fee"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "c51735d2b6744af6591c8828d21fd39f0971cde216a99752987e4bd705b23723",
+      "httpStatus": 200
+    },
+    {
+      "id": "cessation",
+      "agency": "Louisiana Secretary of State",
+      "title": "Application to Withdraw Foreign Corporation or Limited Liability Company from the State of Louisiana",
+      "url": "https://www.sos.la.gov/media/bkshhhgy/338-application-to-withdraw-foreign-corporation-and-limited-liability-company.pdf",
+      "retrievedAt": "2026-12-19T14:21:17+00:00",
+      "quote": "is no longer transacting business in",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "2df3475e3dc1bd3ba20a570432f778934c273bb57e6f9925b8c5821fed46002d",
+      "httpStatus": 200
+    },
+    {
+      "id": "priority",
+      "agency": "Louisiana Secretary of State",
+      "title": "Application to Withdraw Foreign Corporation or Limited Liability Company from the State of Louisiana",
+      "url": "https://www.sos.la.gov/media/bkshhhgy/338-application-to-withdraw-foreign-corporation-and-limited-liability-company.pdf",
+      "retrievedAt": "2026-12-19T14:21:17+00:00",
+      "quote": "Priority Expedite $60\n                                 24 hour processing                  2-4 hour processing",
+      "coversFields": [
+        "expedite.1.turnaround",
+        "expedite.1.fee"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "2df3475e3dc1bd3ba20a570432f778934c273bb57e6f9925b8c5821fed46002d",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Louisiana Secretary of State",
+      "title": "Affidavit to Dissolve Limited Liability Company",
+      "url": "https://www.sos.la.gov/media/1z0p1lga/368-affidavit-to-dissolve-louisiana-limited-liability-company.pdf",
+      "retrievedAt": "2026-12-19T14:21:16+00:00",
+      "quote": "Commercial Division\n(225) 925-4704",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "10d217f6e5b0a8d228afe44d4290b7b8019a373af519d07d3ac0baa06278a9cb",
+      "httpStatus": 200
+    },
+    {
+      "id": "release",
+      "agency": "Louisiana Secretary of State",
+      "title": "Withdrawal after agency clearance",
+      "url": "https://www.sos.la.gov/media/bkshhhgy/338-application-to-withdraw-foreign-corporation-and-limited-liability-company.pdf",
+      "retrievedAt": "2026-12-19T14:21:17+00:00",
+      "quote": "certificates of the Collector of Revenue and the Administrator of the Division of Employment",
+      "coversFields": [
+        "entities.foreignEntity.taxGate"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "2df3475e3dc1bd3ba20a570432f778934c273bb57e6f9925b8c5821fed46002d",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Louisiana Secretary of State",
+  "agencyAbbr": "LA SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.sos.la.gov/business-services/forms-fee-schedule",
+  "phone": "(225) 925-4704",
+  "onlinePortal": null,
+  "officialHosts": [
+    "dam.ldr.la.gov",
+    "legis.la.gov",
+    "revenue.louisiana.gov",
+    "www.legis.la.gov",
+    "www.sos.la.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formNumber": "368",
+      "formName": "Affidavit to Dissolve Limited Liability Company",
+      "formUrl": "https://www.sos.la.gov/media/1z0p1lga/368-affidavit-to-dissolve-louisiana-limited-liability-company.pdf",
+      "fee": {
+        "amount": 125,
+        "basis": "LLC affidavit, excluding expedited service",
+        "sourceId": "llc"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Louisiana Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Use the affidavit only after operations stop, debts are paid and no assets remain, including real estate.",
+        "Have all members, or all organizers if no interests were issued, sign before a notary.",
+        "File with the Secretary of State through geauxBIZ where mandatory. Check the parish list before mailing."
+      ],
+      "notes": "Members or organizers can become personally liable for later claims.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llc",
+        "llcrule",
+        "llcnum",
+        "online",
+        "risk",
+        "assets"
+      ]
+    },
+    "corporation": {
+      "formNumber": "1441",
+      "formName": "Simplified Articles of Termination",
+      "formUrl": "https://www.sos.la.gov/media/fv0dohe5/1441-simplified-articles-of-termination.pdf",
+      "fee": {
+        "amount": 95,
+        "basis": "Simplified corporate termination, excluding expedited service",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Louisiana Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "For a corporation with shares, stop business, settle debts, dispose of real estate and distribute remaining net assets.",
+        "Obtain unanimous written shareholder consent and have an officer sign before a notary. The no-shares route uses majority director approval and separate eligibility conditions.",
+        "File with the Secretary of State through geauxBIZ where mandatory. Check the parish list before mailing."
+      ],
+      "notes": "Keep the issued Certificate of Termination.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corp",
+        "corprule",
+        "corpnum",
+        "online"
+      ]
+    },
+    "nonprofit": {
+      "formNumber": "339",
+      "formName": "Affidavit to Dissolve Louisiana Nonprofit Corporation",
+      "formUrl": "https://www.sos.la.gov/media/zahhoyom/339-affidavit-to-dissolve-louisiana-corporation.pdf",
+      "fee": {
+        "amount": 95,
+        "basis": "Nonprofit affidavit, excluding expedited service",
+        "sourceId": "np"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Louisiana Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "For an inactive nonprofit with no debts or assets, verify authorization and have shareholders or, absent issued shares, incorporators sign before a notary.",
+        "File with the Secretary of State through geauxBIZ where mandatory. Check the parish list before mailing.",
+        "File a copy of the issued certificate with the registered office parish clerk of court. In Orleans use the recorder of mortgages."
+      ],
+      "notes": "Signers may face personal liability for claims.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "np",
+        "nprule",
+        "npnum",
+        "online",
+        "risknp",
+        "assets",
+        "orleans"
+      ]
+    },
+    "foreignEntity": {
+      "formNumber": "338",
+      "formName": "Application to Withdraw Foreign Corporation or Limited Liability Company from the State of Louisiana",
+      "formUrl": "https://www.sos.la.gov/media/bkshhhgy/338-application-to-withdraw-foreign-corporation-and-limited-liability-company.pdf",
+      "fee": {
+        "amount": 185,
+        "basis": "Foreign LLC withdrawal, excluding expedited service",
+        "sourceId": "foreign"
+      },
+      "taxGate": {
+        "type": "agency_release_after_application",
+        "agency": "Louisiana Department of Revenue",
+        "form": "Tax and unemployment clearances requested by the Secretary of State",
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Confirm Louisiana operations have ceased and enter the effective date. Have a manager or, for member management, a member execute duplicate applications before a notary.",
+        "Settle outstanding charges. The Secretary of State requests tax and unemployment certificates before issuing the withdrawal.",
+        "File with the Secretary of State through geauxBIZ where mandatory. Check the parish list before mailing."
+      ],
+      "notes": "Foreign LLC only. Louisiana authority ends when the certificate issues.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "foreign",
+        "foreignrule",
+        "foreignnum",
+        "online",
+        "clear",
+        "cert",
+        "cessation",
+        "priority",
+        "release"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Louisiana Department of Revenue",
+    "taxAgencyUrl": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/collections/how-do-i-stop-tax-bills-from-being-issued-for-tax-periods-after-my-business-was-closed/",
+    "taxAgencyPhone": null,
+    "notes": "File R-3406 separately. For foreign withdrawal, the state obtains the clearances after application. No applicant certificate is listed for these domestic routes.",
+    "clearanceRequired": false,
+    "finalReturnRequired": null
+  },
+  "timeline": {
+    "standardProcessingDays": "Confirm turnaround with Louisiana Secretary of State",
+    "expeditedAvailable": true,
+    "expeditedProcessingDays": "Within 24 hours",
+    "expeditedFee": 35
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Match the signers to issued shares or LLC interests.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File applicable final returns and confirm other account documentation with LDR.",
+    "salesTax": "Mark Sales on R-3406 and supply the closing date.",
+    "payrollWithholding": "Select Withholding and identify the account on R-3406.",
+    "unemploymentSUTA": "Resolve unemployment contributions before Louisiana issues the foreign withdrawal.",
+    "sourceIds": [
+      "accounts",
+      "sales",
+      "with",
+      "clear"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "filing",
+      "title": "Parish filing rules",
+      "description": "Owners in listed parishes including Ascension and Caddo must use geauxBIZ for available filings.",
+      "deadline": "Before sending paper forms",
+      "sourceIds": [
+        "online"
+      ],
+      "amount": null,
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Expedite",
+      "turnaround": "Within 24 hours",
+      "fee": 35,
+      "sourceId": "speed0"
+    },
+    {
+      "tier": "Priority expedite",
+      "turnaround": "2–4 hours while you wait",
+      "fee": 60,
+      "sourceId": "priority"
+    }
+  ],
+  "es": {
+    "agency": "Louisiana Secretary of State",
+    "standardProcessingDays": "Confirma el plazo con Louisiana Secretary of State",
+    "expedite": [
+      {
+        "tier": "Trámite acelerado",
+        "turnaround": "Dentro de 24 horas",
+        "fee": 35,
+        "sourceId": "speed0"
+      },
+      {
+        "tier": "Trámite prioritario",
+        "turnaround": "De 2 a 4 horas mientras esperas",
+        "fee": 60,
+        "sourceId": "priority"
+      }
+    ],
+    "llc_steps": [
+      "Usa la declaración jurada solo tras cesar operaciones, pagar deudas y liquidar todos los bienes, incluidos los inmuebles.",
+      "Deben firmar ante notario todos los miembros o, si no se emitieron participaciones, todos los organizadores.",
+      "Presenta el documento ante la Secretaría de Estado por geauxBIZ donde sea obligatorio. Revisa la lista de parroquias antes de usar el correo."
+    ],
+    "llc_notes": "Los miembros u organizadores pueden responder personalmente de reclamaciones posteriores.",
+    "llc_fieldTraps": [],
+    "llc_feeBasis": "Declaración jurada de LLC, sin trámite acelerado",
+    "corp_steps": [
+      "Si se emitieron acciones, cesa operaciones, paga las deudas, transfiere los inmuebles y distribuye el activo neto restante.",
+      "Obtén consentimiento escrito unánime de los accionistas y la firma de un directivo ante notario. Sin acciones emitidas se exige mayoría de directores y condiciones distintas.",
+      "Presenta el documento ante la Secretaría de Estado por geauxBIZ donde sea obligatorio. Revisa la lista de parroquias antes de usar el correo."
+    ],
+    "corp_notes": "Conserva el Certificate of Termination emitido.",
+    "corp_fieldTraps": [],
+    "corp_feeBasis": "Terminación corporativa simplificada, sin trámite acelerado",
+    "nonprofit_steps": [
+      "Para una entidad sin fines de lucro inactiva sin deudas ni activos, verifica la autorización y pide que firmen ante notario los accionistas o, si no se emitieron acciones, los constituyentes.",
+      "Presenta el documento ante la Secretaría de Estado por geauxBIZ donde sea obligatorio. Revisa la lista de parroquias antes de usar el correo.",
+      "Registra una copia del certificado emitido en la secretaría judicial de la parroquia del domicilio registrado. En Orleans acude al registro de hipotecas."
+    ],
+    "nonprofit_notes": "Los firmantes pueden responder personalmente de reclamaciones.",
+    "nonprofit_fieldTraps": [],
+    "nonprofit_feeBasis": "Declaración jurada de entidad sin fines de lucro, sin trámite acelerado",
+    "foreignEntity_steps": [
+      "Confirma el cese de operaciones en Luisiana e indica la fecha efectiva. El gerente o, si administran los miembros, un miembro debe firmar la solicitud por duplicado ante notario.",
+      "Liquida los saldos pendientes. La Secretaría de Estado solicita los certificados fiscales y de desempleo antes de emitir el retiro.",
+      "Presenta el documento ante la Secretaría de Estado por geauxBIZ donde sea obligatorio. Revisa la lista de parroquias antes de usar el correo."
+    ],
+    "foreignEntity_notes": "Solo para LLC extranjeras. La autorización en Luisiana termina al emitirse el certificado.",
+    "foreignEntity_fieldTraps": [],
+    "foreignEntity_feeBasis": "Retiro de LLC extranjera, sin trámite acelerado",
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Verifica quién firma según las acciones o participaciones emitidas.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null,
+    "tax_notes": "Presenta R-3406 por separado. En el retiro extranjero el estado obtiene los certificados tras la solicitud. Estos trámites locales no enumeran un certificado fiscal a cargo del solicitante.",
+    "taxAccounts": {
+      "incomeFranchise": "Presenta las declaraciones finales aplicables y consulta con LDR la documentación de otras cuentas.",
+      "salesTax": "Marca Sales en R-3406 e indica la fecha de cierre.",
+      "payrollWithholding": "Selecciona Withholding e identifica la cuenta en R-3406.",
+      "unemploymentSUTA": "Liquida las contribuciones por desempleo antes de que Luisiana emita el retiro extranjero.",
+      "sourceIds": [
+        "accounts",
+        "sales",
+        "with",
+        "clear"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "filing",
+        "title": "Reglas por parroquia",
+        "description": "En las parroquias enumeradas, como Ascension y Caddo, es obligatorio usar geauxBIZ para los trámites disponibles.",
+        "deadline": "Antes de enviar formularios en papel",
+        "sourceIds": [
+          "online"
+        ],
+        "amount": null,
+        "inputs": [],
+        "formula": null
+      }
+    ],
+    "expeditedProcessingDays": "Dentro de 24 horas"
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

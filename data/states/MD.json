@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "MD",
   "name": "Maryland",
   "slug": "maryland",
-  "agency": "Maryland State Department of Assessments and Taxation",
-  "agencyAbbr": "SDAT",
-  "website": "https://dat.maryland.gov/",
-  "onlinePortal": "https://egov.maryland.gov/BusinessExpress",
-  "phone": "(410) 767-1340",
-  "address": "301 West Preston Street, 8th Floor, Baltimore, MD 21201",
-  "email": "SDAT.charterhelp@maryland.gov",
-  "entities": {
-    "llc": {
-      "formName": "Articles of Cancellation",
-      "formNumber": null,
-      "formUrl": "https://dat.maryland.gov/sdat%20forms/llc-cancel.pdf",
-      "fee": 0,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://egov.maryland.gov/BusinessExpress",
-      "steps": [
-        "Vote to dissolve the LLC per your operating agreement",
-        "Wind up business affairs and settle all debts and obligations",
-        "File final tax returns with Maryland Comptroller of the Treasury",
-        "Complete Articles of Cancellation form",
-        "File online via Maryland Business Express or by mail (no filing fee)",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and trade names"
-      ],
-      "notes": "No filing fee for standard processing (6-8 weeks). Expedited processing costs $50 (7-10 business days). Online filing through Maryland Business Express includes a 3% service fee for electronic payments."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution",
-      "formNumber": null,
-      "formUrl": "https://dat.maryland.gov/sdat%20forms/dissol.pdf",
-      "fee": 0,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://egov.maryland.gov/BusinessExpress",
-      "steps": [
-        "Obtain board of directors resolution authorizing dissolution",
-        "Obtain shareholder approval of dissolution (two-thirds of votes entitled to be cast)",
-        "Wind up business affairs and settle all obligations",
-        "File final tax returns with Maryland Comptroller of the Treasury",
-        "Complete Articles of Dissolution form",
-        "File online via Maryland Business Express or by mail (no filing fee)",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and trade names"
-      ],
-      "notes": "No filing fee for standard processing. Expedited processing available for $50. Maryland uses SDAT (State Department of Assessments and Taxation) rather than a Secretary of State for business filings."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Comptroller of Maryland",
-    "taxAgencyUrl": "https://www.marylandtaxes.gov/",
-    "taxAgencyPhone": "(410) 260-7980",
-    "notes": "File final Maryland corporate income tax return (Form 500) and final personal property return with SDAT. Must obtain tax clearance from the Comptroller. File final sales tax and withholding returns if applicable. SDAT may require all annual reports and personal property returns to be current."
-  },
-  "timeline": {
-    "standardProcessingDays": "42-56 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "7-10 business days",
-    "expeditedFee": 50,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": true,
-    "publicationDetails": "Corporations must publish notice of dissolution in a newspaper of general circulation in the county of the principal office.",
-    "employeeNotification": "Maryland Economic Stabilization Act requires 90 days notice for reductions of 25+ employees",
-    "creditorNotification": "Must notify known creditors in writing with deadline for submitting claims",
-    "registeredAgentNotes": "Resident agent must be maintained until dissolution is complete; all annual reports and personal property returns must be current",
-    "windingUpPeriod": "Entity continues to exist for three years after dissolution for purpose of winding up",
-    "boardOrMemberApproval": "LLC: Majority vote of members or per operating agreement. Corporation: Board resolution followed by two-thirds shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,42 +16,618 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución de la LLC según su Acuerdo Operativo",
-      "Liquidar los asuntos comerciales y saldar todas las deudas y obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Maryland Comptroller of the Treasury",
-      "Completar el formulario de Artículos de cancelación",
-      "Presentar en línea a través de Maryland Business Express o por correo (sin tarifa de presentación)",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial"
-    ],
-    "llc_notes": "Sin tarifa de presentación para el procesamiento estándar (6-8 semanas). El procesamiento acelerado cuesta $50 (7-10 días hábiles). La presentación en línea a través de Maryland Business Express incluye una tarifa de servicio del 3% para pagos electrónicos.",
-    "corp_steps": [
-      "Obtener la resolución de la junta directiva que autoriza la disolución",
-      "Obtener la aprobación de los accionistas para la disolución (dos tercios de los votos con derecho a ser emitidos)",
-      "Liquidar los asuntos comerciales y saldar todas las obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Maryland Comptroller of the Treasury",
-      "Completar el formulario de Artículos de disolución",
-      "Presentar en línea a través de Maryland Business Express o por correo (sin tarifa de presentación)",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial"
-    ],
-    "corp_notes": "Sin tarifa de presentación para el procesamiento estándar. Procesamiento acelerado disponible por $50. Maryland utiliza el SDAT (State Department of Assessments and Taxation) en lugar de una Secretaría de Estado para las presentaciones comerciales.",
-    "tax_notes": "Presente la declaración final de impuestos sobre la renta corporativos de Maryland (Formulario 500) y la declaración final de bienes personales ante el SDAT. Debe obtener la liquidación fiscal del Comptroller. Presente las declaraciones finales de impuestos sobre ventas y retención si corresponde. El SDAT puede exigir que todos los informes anuales y declaraciones de bienes personales estén al corriente.",
-    "employeeNotification": "La Ley de Estabilización Económica de Maryland requiere 90 días de aviso para reducciones de 25 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos con fecha límite para presentar reclamaciones",
-    "registeredAgentNotes": "El agente residente debe mantenerse hasta que la disolución esté completa; todos los informes anuales y declaraciones de bienes personales deben estar al corriente",
-    "windingUpPeriod": "La entidad continúa existiendo durante tres años después de la disolución con el propósito de llevar a cabo el proceso de liquidación",
-    "boardOrMemberApproval": "LLC: Voto mayoritario de los miembros o según el acuerdo operativo. Corporación: Resolución de la junta directiva seguida de la aprobación de dos tercios de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "site",
+      "agency": "Maryland State Department of Assessments and Taxation",
+      "title": "Business Filings (Charter)",
+      "url": "https://dat.maryland.gov/business-services/business-filings-charter",
+      "retrievedAt": "2026-12-19T14:23:53+00:00",
+      "quote": "Business Charter Corporate Filing Forms",
+      "coversFields": [
+        "website",
+        "agency"
+      ],
+      "snapshot": "state_forms2.html",
+      "sha256": "32929a8194357fe5d1768f2f4240f557bf3d5fdd25c66039525a93aa14eb16ea",
+      "httpStatus": 200
+    },
+    {
+      "id": "portal",
+      "agency": "Maryland State Department of Assessments and Taxation",
+      "title": "Maryland Business Express",
+      "url": "https://egov.maryland.gov/businessexpress",
+      "retrievedAt": "2026-12-19T14:18:41+00:00",
+      "quote": "Register Your Business Online",
+      "coversFields": [
+        "onlinePortal",
+        "filingChannel"
+      ],
+      "snapshot": "state_online.html",
+      "sha256": "ac24568972bb2add4abf4724a50f63b0893d44d2aeb3c7e28b105f264405dcf3",
+      "httpStatus": 200
+    },
+    {
+      "id": "dom",
+      "agency": "Maryland State Department of Assessments and Taxation",
+      "title": "Articles of Cancellation",
+      "url": "https://dat.maryland.gov/media/159",
+      "retrievedAt": "2026-12-19T14:26:03+00:00",
+      "quote": "The filing fee for Articles of Cancellation is $0",
+      "coversFields": [
+        "entities.llc.formUrl",
+        "entities.llc.formName",
+        "entities.llc.formNumber",
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.steps",
+        "entities.llc.notes",
+        "entities.llc.fieldTraps",
+        "entities.llc.taxGate.type",
+        "entities.llc.onlineFiling"
+      ],
+      "snapshot": "state_dom.pdf",
+      "sha256": "b084b849d17ecc2432448cfbbfca8e1477e8e3e967cbbf10ca3c4df309e3fdcb",
+      "httpStatus": 200
+    },
+    {
+      "id": "law",
+      "agency": "Maryland General Assembly",
+      "title": "LLC dissolution",
+      "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gca/4A-902.pdf",
+      "retrievedAt": "2026-12-19T14:25:39+00:00",
+      "quote": "At the time specified by the unanimous consent of the members",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_law.pdf",
+      "sha256": "ffe7b61a5a22a73755957c3a3d36a4de25adbf7dac18ecb1444ee39d48653546",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice",
+      "agency": "Maryland State Department of Assessments and Taxation",
+      "title": "Registered mail",
+      "url": "https://dat.maryland.gov/media/159",
+      "retrievedAt": "2026-12-19T14:26:03+00:00",
+      "quote": "registered mail (which must be at least 19 days prior to the",
+      "coversFields": [
+        "entities.llc.steps.1",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_dom.pdf",
+      "sha256": "b084b849d17ecc2432448cfbbfca8e1477e8e3e967cbbf10ca3c4df309e3fdcb",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "Maryland State Department of Assessments and Taxation",
+      "title": "Articles of Dissolution",
+      "url": "https://dat.maryland.gov/media/160",
+      "retrievedAt": "2026-12-19T14:26:05+00:00",
+      "quote": "The base filing fee is $0. Standard non-expedited review is 6 to 8 weeks.",
+      "coversFields": [
+        "timeline.standardProcessingDays",
+        "entities.corporation.formUrl",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.steps",
+        "entities.corporation.notes",
+        "entities.corporation.fieldTraps",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.onlineFiling",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.steps",
+        "entities.nonprofit.notes",
+        "entities.nonprofit.fieldTraps",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.onlineFiling"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "71a0dad0448d0d3c3657235b7eb538bc9ff9ba148902f07a8f4b31c9b3333bf8",
+      "httpStatus": 200
+    },
+    {
+      "id": "wait",
+      "agency": "Maryland State Department of Assessments and Taxation",
+      "title": "Creditor mailing",
+      "url": "https://dat.maryland.gov/media/160",
+      "retrievedAt": "2026-12-19T14:26:05+00:00",
+      "quote": "articles cannot be accepted for filing less than 20 days after the date the notice was mailed to creditors.",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "entities.nonprofit.steps.1",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "71a0dad0448d0d3c3657235b7eb538bc9ff9ba148902f07a8f4b31c9b3333bf8",
+      "httpStatus": 200
+    },
+    {
+      "id": "fast",
+      "agency": "Maryland State Department of Assessments and Taxation",
+      "title": "Expedited review",
+      "url": "https://dat.maryland.gov/media/160",
+      "retrievedAt": "2026-12-19T14:26:05+00:00",
+      "quote": "Expedited review ($50) Expedited review within 7 to 10 business days",
+      "coversFields": [
+        "expedite.0.fee",
+        "expedite.0.turnaround"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "71a0dad0448d0d3c3657235b7eb538bc9ff9ba148902f07a8f4b31c9b3333bf8",
+      "httpStatus": 200
+    },
+    {
+      "id": "fo2",
+      "agency": "Maryland State Department of Assessments and Taxation",
+      "title": "Certificate of Cancellation of a Foreign Limited Liability Company Registration",
+      "url": "https://dat.maryland.gov/media/169",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "The fee to file the Certificate of Cancellation is $0 for non-expedited processing",
+      "coversFields": [
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.steps",
+        "entities.foreignEntity.notes",
+        "entities.foreignEntity.fieldTraps",
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.onlineFiling"
+      ],
+      "snapshot": "state_fo2.pdf",
+      "sha256": "3f4fd42237302c6b7d71cbefbd6b52aae0cedde988ac5b75853707eae1e024ed",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Comptroller of Maryland",
+      "title": "Closing a Business",
+      "url": "https://www.marylandcomptroller.gov/businesses/closing-a-business.html",
+      "retrievedAt": "2026-12-19T14:18:40+00:00",
+      "quote": "Closing a Sales and Use Tax Account",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "tax.notes",
+        "taxAccounts.salesTax",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "9c13d5ea57ca9f1fae30799fccacbe1c1fdf7c88ab7d93429046f9f4acb8a3f3",
+      "httpStatus": 200
+    },
+    {
+      "id": "pay",
+      "agency": "Comptroller of Maryland",
+      "title": "Withholding",
+      "url": "https://www.marylandcomptroller.gov/businesses/closing-a-business.html",
+      "retrievedAt": "2026-12-19T14:18:40+00:00",
+      "quote": "Form MW506FR",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "9c13d5ea57ca9f1fae30799fccacbe1c1fdf7c88ab7d93429046f9f4acb8a3f3",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Comptroller of Maryland",
+      "title": "Unemployment",
+      "url": "https://www.marylandcomptroller.gov/businesses/closing-a-business.html",
+      "retrievedAt": "2026-12-19T14:18:40+00:00",
+      "quote": "You can close your unemployment tax account by calling",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "9c13d5ea57ca9f1fae30799fccacbe1c1fdf7c88ab7d93429046f9f4acb8a3f3",
+      "httpStatus": 200
+    },
+    {
+      "id": "tier1",
+      "agency": "Maryland State Department of Assessments and Taxation",
+      "title": "Articles of Cancellation",
+      "url": "https://dat.maryland.gov/media/159",
+      "retrievedAt": "2026-12-19T14:26:03+00:00",
+      "quote": "or $50 for expedited processing.",
+      "coversFields": [
+        "expedite.1.fee"
+      ],
+      "snapshot": "state_dom.pdf",
+      "sha256": "b084b849d17ecc2432448cfbbfca8e1477e8e3e967cbbf10ca3c4df309e3fdcb",
+      "httpStatus": 200
+    },
+    {
+      "id": "tier2",
+      "agency": "Maryland State Department of Assessments and Taxation",
+      "title": "Certificate of Cancellation of a Foreign Limited Liability Company Registration",
+      "url": "https://dat.maryland.gov/media/169",
+      "retrievedAt": "2026-12-19T14:23:54+00:00",
+      "quote": "The fee to file the Certificate of Cancellation is $0 for non-expedited processing / $50 for\nexpedited processing.",
+      "coversFields": [
+        "expedite.2.fee"
+      ],
+      "snapshot": "state_fo2.pdf",
+      "sha256": "3f4fd42237302c6b7d71cbefbd6b52aae0cedde988ac5b75853707eae1e024ed",
+      "httpStatus": 200
+    },
+    {
+      "id": "tier3",
+      "agency": "Maryland State Department of Assessments and Taxation",
+      "title": "Articles of Dissolution",
+      "url": "https://dat.maryland.gov/media/160",
+      "retrievedAt": "2026-12-19T14:26:05+00:00",
+      "quote": "Same-day review ($425)",
+      "coversFields": [
+        "expedite.3.fee"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "71a0dad0448d0d3c3657235b7eb538bc9ff9ba148902f07a8f4b31c9b3333bf8",
+      "httpStatus": 200
+    },
+    {
+      "id": "active",
+      "agency": "Maryland State Department of Assessments and Taxation",
+      "title": "Articles of Dissolution",
+      "url": "https://dat.maryland.gov/media/160",
+      "retrievedAt": "2026-12-19T14:26:05+00:00",
+      "quote": "The corporation must be active and\nnot pending forfeiture.",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "71a0dad0448d0d3c3657235b7eb538bc9ff9ba148902f07a8f4b31c9b3333bf8",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Maryland State Department of Assessments and Taxation",
+      "title": "Maryland Business Express — Filing and Business Related Questions",
+      "url": "https://egov.maryland.gov/businessexpress",
+      "retrievedAt": "2026-12-19T14:18:41+00:00",
+      "quote": "410-767-1330 | Outside the Baltimore Metro Area: 888-246-5941",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_online.html",
+      "sha256": "ac24568972bb2add4abf4724a50f63b0893d44d2aeb3c7e28b105f264405dcf3",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Maryland State Department of Assessments and Taxation",
+  "agencyAbbr": "SDAT",
+  "address": null,
+  "email": null,
+  "website": "https://dat.maryland.gov/business-services/business-filings-charter",
+  "phone": "410-767-1330",
+  "onlinePortal": "https://egov.maryland.gov/businessexpress",
+  "officialHosts": [
+    "dat.maryland.gov",
+    "egov.maryland.gov",
+    "mgaleg.maryland.gov",
+    "www.marylandcomptroller.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Cancellation",
+      "formNumber": null,
+      "formUrl": "https://dat.maryland.gov/media/159",
+      "fee": {
+        "amount": 0,
+        "basis": "Standard filing without optional services",
+        "sourceId": "dom"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Comptroller of Maryland",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://egov.maryland.gov/businessexpress",
+      "steps": [
+        "Record unanimous member consent for this route and wind up the LLC.",
+        "Notify creditors by registered mail at least 19 days before filing or check the box for no known creditors.",
+        "File with SDAT online or by mail."
+      ],
+      "notes": "Both the resident agent and an adult authorized by members must sign.",
+      "fieldTraps": [
+        "Both the resident agent and an adult authorized by members must sign."
+      ],
+      "sourceIds": [
+        "dom",
+        "law",
+        "notice",
+        "portal"
+      ]
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": "https://dat.maryland.gov/media/160",
+      "fee": {
+        "amount": 0,
+        "basis": "Standard filing without optional services",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Comptroller of Maryland",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://egov.maryland.gov/businessexpress",
+      "steps": [
+        "Check that the corporation is active with no pending forfeiture. For ordinary voting stock, record director and stockholder approval.",
+        "Mail notice to known creditors and wait 20 days, or indicate there are none.",
+        "Collect officer and resident agent signatures and file with SDAT online or by mail."
+      ],
+      "notes": "Select only one approval option in item SEVENTH.",
+      "fieldTraps": [
+        "Select only one approval option in item SEVENTH."
+      ],
+      "sourceIds": [
+        "corp",
+        "wait",
+        "portal",
+        "active"
+      ]
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": "https://dat.maryland.gov/media/160",
+      "fee": {
+        "amount": 0,
+        "basis": "Standard filing without optional services",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Comptroller of Maryland",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://egov.maryland.gov/businessexpress",
+      "steps": [
+        "Check that the corporation is active with no pending forfeiture. For a nonstock corporation, obtain director and voting member approval. Directors approve alone if no members can vote.",
+        "Mail notice to known creditors and wait 20 days, or indicate there are none.",
+        "Collect officer and resident agent signatures and file with SDAT online or by mail."
+      ],
+      "notes": "Select only one approval option in item SEVENTH.",
+      "fieldTraps": [
+        "Select only one approval option in item SEVENTH."
+      ],
+      "sourceIds": [
+        "corp",
+        "wait",
+        "portal",
+        "active"
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Certificate of Cancellation of a Foreign Limited Liability Company Registration",
+      "formNumber": null,
+      "formUrl": "https://dat.maryland.gov/media/169",
+      "fee": {
+        "amount": 0,
+        "basis": "Standard filing without optional services",
+        "sourceId": "fo2"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Comptroller of Maryland",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://egov.maryland.gov/businessexpress",
+      "steps": [
+        "Enter the foreign LLC’s Maryland name and formation state.",
+        "Have an authorized person sign and file with SDAT online or by mail."
+      ],
+      "notes": "This cancels only the Maryland registration.",
+      "fieldTraps": [
+        "This cancels only the Maryland registration."
+      ],
+      "sourceIds": [
+        "fo2",
+        "portal"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Comptroller of Maryland",
+    "taxAgencyUrl": "https://www.marylandcomptroller.gov/businesses/closing-a-business.html",
+    "taxAgencyPhone": null,
+    "clearanceRequired": false,
+    "finalReturnRequired": null,
+    "notes": "Use separate closure instructions for each active account."
+  },
+  "timeline": {
+    "standardProcessingDays": "Corporate review takes 6 to 8 weeks",
+    "expeditedAvailable": true,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Confirm final income filings with the Comptroller.",
+    "salesTax": "Send Form 202FR with the final sales and use return.",
+    "payrollWithholding": "Use Form MW506FR to close withholding.",
+    "unemploymentSUTA": "Call the unemployment number in the closing guide.",
+    "sourceIds": [
+      "tax",
+      "pay",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "filing",
+      "title": "Two creditor calendars",
+      "description": "For known creditors, the LLC instructions require registered mail at least 19 days before filing. A corporation must allow 20 days after mailing.",
+      "deadline": "Before filing",
+      "amount": null,
+      "sourceIds": [
+        "notice",
+        "wait"
+      ],
+      "formula": null,
+      "inputs": []
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Corporate expedited review",
+      "turnaround": "7 to 10 business days",
+      "fee": 50,
+      "sourceId": "fast"
+    },
+    {
+      "tier": "Domestic LLC",
+      "turnaround": "Expedited processing",
+      "fee": 50,
+      "sourceId": "tier1"
+    },
+    {
+      "tier": "Foreign LLC",
+      "turnaround": "Expedited processing",
+      "fee": 50,
+      "sourceId": "tier2"
+    },
+    {
+      "tier": "Corporate morning drop box or office appointment",
+      "turnaround": "Same day",
+      "fee": 425,
+      "sourceId": "tier3"
+    }
+  ],
+  "es": {
+    "agency": "Maryland State Department of Assessments and Taxation",
+    "standardProcessingDays": "La revisión de sociedades tarda de 6 a 8 semanas",
+    "expedite": [
+      {
+        "tier": "Revisión acelerada de sociedades",
+        "turnaround": "De 7 a 10 días hábiles",
+        "fee": 50,
+        "sourceId": "fast"
+      },
+      {
+        "tier": "LLC local",
+        "turnaround": "Trámite acelerado",
+        "fee": 50,
+        "sourceId": "tier1"
+      },
+      {
+        "tier": "LLC extranjera",
+        "turnaround": "Trámite acelerado",
+        "fee": 50,
+        "sourceId": "tier2"
+      },
+      {
+        "tier": "Sociedad con entrega matutina en buzón o cita en oficina",
+        "turnaround": "Mismo día",
+        "fee": 425,
+        "sourceId": "tier3"
+      }
+    ],
+    "taxAccounts": {
+      "incomeFranchise": "Confirma las declaraciones finales de renta con el Comptroller.",
+      "salesTax": "Envía Form 202FR con la declaración final de ventas y uso.",
+      "payrollWithholding": "Usa Form MW506FR para cerrar las retenciones.",
+      "unemploymentSUTA": "Llama al número de desempleo de la guía de cierre.",
+      "sourceIds": [
+        "tax",
+        "pay",
+        "ui"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "filing",
+        "title": "Dos plazos para acreedores",
+        "description": "Si hay acreedores conocidos, la LLC debe enviar correo registrado al menos 19 días antes de presentar. La sociedad debe dejar pasar 20 días desde el envío.",
+        "deadline": "Antes de presentar",
+        "amount": null,
+        "sourceIds": [
+          "notice",
+          "wait"
+        ],
+        "formula": null,
+        "inputs": []
+      }
+    ],
+    "llc_steps": [
+      "Registra el consentimiento unánime de los socios para esta vía y liquida la LLC.",
+      "Avisa a los acreedores por correo certificado con registro al menos 19 días antes de presentar o marca que no hay acreedores conocidos.",
+      "Presenta ante SDAT en línea o por correo."
+    ],
+    "llc_notes": "Deben firmar el agente residente y un adulto autorizado por los socios.",
+    "llc_fieldTraps": [
+      "Deben firmar el agente residente y un adulto autorizado por los socios."
+    ],
+    "llc_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "corp_steps": [
+      "Verifica que la sociedad esté activa y sin pérdida de vigencia pendiente. Para acciones ordinarias con voto, registra la aprobación de directores y accionistas.",
+      "Avisa por correo a los acreedores conocidos y espera 20 días, o indica que no hay ninguno.",
+      "Reúne las firmas de los funcionarios y del agente residente y presenta ante SDAT en línea o por correo."
+    ],
+    "corp_notes": "Elige una sola opción de aprobación en SEVENTH.",
+    "corp_fieldTraps": [
+      "Elige una sola opción de aprobación en SEVENTH."
+    ],
+    "corp_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "nonprofit_steps": [
+      "Verifica que la sociedad esté activa y sin pérdida de vigencia pendiente. En una sociedad sin acciones, obtén la aprobación de directores y miembros con voto. Si nadie tiene voto, deciden los directores.",
+      "Avisa por correo a los acreedores conocidos y espera 20 días, o indica que no hay ninguno.",
+      "Reúne las firmas de los funcionarios y del agente residente y presenta ante SDAT en línea o por correo."
+    ],
+    "nonprofit_notes": "Elige una sola opción de aprobación en SEVENTH.",
+    "nonprofit_fieldTraps": [
+      "Elige una sola opción de aprobación en SEVENTH."
+    ],
+    "nonprofit_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "foreignEntity_steps": [
+      "Indica el nombre de la LLC extranjera en Maryland y el estado de constitución.",
+      "Pide la firma de una persona autorizada y presenta ante SDAT en línea o por correo."
+    ],
+    "foreignEntity_notes": "Solo se cancela el registro en Maryland.",
+    "foreignEntity_fieldTraps": [
+      "Solo se cancela el registro en Maryland."
+    ],
+    "foreignEntity_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "tax_notes": "Sigue las instrucciones de cierre de cada cuenta activa."
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave2",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

@@ -1,83 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "ME",
   "name": "Maine",
   "slug": "maine",
-  "agency": "Maine Secretary of State, Bureau of Corporations, Elections and Commissions",
-  "agencyAbbr": "SoS",
-  "website": "https://www.maine.gov/sos/cec/corp/",
-  "onlinePortal": "https://apps3.web.maine.gov/nei-sos-icrs/ICRS",
-  "phone": "(207) 624-7752",
-  "address": "101 State House Station, Augusta, ME 04333-0101",
-  "email": "cec.corporations@maine.gov",
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Cancellation",
-      "formNumber": "MLLC-11C",
-      "formUrl": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc11c.pdf",
-      "fee": 75,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://apps3.web.maine.gov/nei-sos-icrs/ICRS",
-      "steps": [
-        "Vote to dissolve the LLC per your operating agreement",
-        "Wind up business affairs and settle all debts and obligations",
-        "File final tax returns with Maine Revenue Services",
-        "Complete Form MLLC-11C (Certificate of Cancellation)",
-        "Include Filer Contact Cover Letter with submission",
-        "File with Secretary of State with $75 filing fee",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and assumed names"
-      ],
-      "notes": "Must include original signatures. Filing fee is $75. Expedited 24-hour processing available for an additional $50; immediate processing available for an additional $100."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution",
-      "formNumber": "MBCA-11",
-      "formUrl": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mbca11.pdf",
-      "fee": 75,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://apps3.web.maine.gov/nei-sos-icrs/ICRS",
-      "steps": [
-        "Obtain board of directors resolution authorizing dissolution",
-        "Obtain shareholder approval of dissolution",
-        "Wind up business affairs and settle all obligations",
-        "File final tax returns with Maine Revenue Services",
-        "Complete Form MBCA-11 (Articles of Dissolution)",
-        "Include Filer Contact Cover Letter with submission",
-        "File with Secretary of State with $75 filing fee",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and assumed names"
-      ],
-      "notes": "Payment by check or money order payable to Maine Secretary of State, or by credit card. Must include Filer Contact Cover Letter with original signatures."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Maine Revenue Services",
-    "taxAgencyUrl": "https://www.maine.gov/revenue/",
-    "taxAgencyPhone": "(207) 624-9693",
-    "notes": "File final Maine corporate income tax return (Form 1120ME) or partnership return. File final sales tax return and withholding returns if applicable. No formal tax clearance certificate is required but all taxes should be settled."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "24 hours",
-    "expeditedFee": 50,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Provide WARN Act notice if applicable (60 days for 100+ employees)",
-    "creditorNotification": "Must notify known creditors in writing with deadline for submitting claims",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Entity continues to exist for purpose of winding up after dissolution",
-    "boardOrMemberApproval": "LLC: Approval by members as required by operating agreement or statute. Corporation: Board resolution followed by majority shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -91,44 +16,533 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución de la LLC según su Acuerdo Operativo",
-      "Liquidar los asuntos comerciales y saldar todas las deudas y obligaciones",
-      "Presentar las declaraciones de impuestos finales ante Maine Revenue Services",
-      "Completar el formulario MLLC-11C (Certificado de cancelación)",
-      "Incluir la Carta de Contacto del Presentador con la solicitud",
-      "Presentar ante la Secretaría de Estado con tarifa de presentación de $75",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial asumido"
-    ],
-    "llc_notes": "Debe incluir firmas originales. La tarifa de presentación es de $75. Procesamiento acelerado en 24 horas disponible por $50 adicionales; procesamiento inmediato disponible por $100 adicionales.",
-    "corp_steps": [
-      "Obtener la resolución de la junta directiva que autoriza la disolución",
-      "Obtener la aprobación de los accionistas para la disolución",
-      "Liquidar los asuntos comerciales y saldar todas las obligaciones",
-      "Presentar las declaraciones de impuestos finales ante Maine Revenue Services",
-      "Completar el formulario MBCA-11 (Artículos de disolución)",
-      "Incluir la Carta de Contacto del Presentador con la solicitud",
-      "Presentar ante la Secretaría de Estado con tarifa de presentación de $75",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial asumido"
-    ],
-    "corp_notes": "Pago mediante cheque u orden de pago a nombre de Maine Secretary of State, o con tarjeta de crédito. Debe incluir la Carta de Contacto del Presentador con firmas originales.",
-    "tax_notes": "Presente la declaración final de impuestos sobre la renta corporativos de Maine (Formulario 1120ME) o la declaración de sociedad. Presente la declaración final de impuestos sobre ventas y las declaraciones de retención si corresponde. No se requiere un certificado formal de liquidación fiscal, pero todos los impuestos deben estar saldados.",
-    "employeeNotification": "Proporcionar aviso de la Ley WARN si corresponde (60 días para 100 o más empleados)",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos con fecha límite para presentar reclamaciones",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "La entidad continúa existiendo con el propósito de llevar a cabo el proceso de liquidación después de la disolución",
-    "boardOrMemberApproval": "LLC: Aprobación de los miembros según lo requerido por el acuerdo operativo o la ley. Corporación: Resolución de la junta directiva seguida de la aprobación mayoritaria de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "bus",
+      "agency": "Maine Secretary of State",
+      "title": "Business Corporation Forms",
+      "url": "https://www.maine.gov/sos/corporations-commissions/i-need-a-business-form/business-corporation-forms",
+      "retrievedAt": "2026-12-19T14:24:47+00:00",
+      "quote": "Corporate filings processing time is 2 - 7 business days.",
+      "coversFields": [
+        "website",
+        "timeline.standardProcessingDays"
+      ],
+      "snapshot": "state_bus.html",
+      "sha256": "ff5227d9e79c1aaea4a74e2915db418f1aba0bffef8e9c7213ee538cf978813d",
+      "httpStatus": 200
+    },
+    {
+      "id": "lc",
+      "agency": "Maine Secretary of State",
+      "title": "Certificate of Cancellation",
+      "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc11c.pdf",
+      "retrievedAt": "2026-12-19T14:24:18+00:00",
+      "quote": "Filing Fee $75.00",
+      "coversFields": [
+        "filingChannel",
+        "entities.llc.formUrl",
+        "entities.llc.formName",
+        "entities.llc.formNumber",
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.steps",
+        "entities.llc.notes",
+        "entities.llc.fieldTraps",
+        "entities.llc.taxGate.type",
+        "entities.llc.onlineFiling"
+      ],
+      "snapshot": "state_lc.pdf",
+      "sha256": "138b8082de1ccb338f19bbc98218af38066e4682d8e2adec61afa0759d4a6ee2",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "Maine Secretary of State",
+      "title": "Articles of Dissolution",
+      "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mbca11.pdf",
+      "retrievedAt": "2026-12-19T14:25:25+00:00",
+      "quote": "Filing Fee $75.00",
+      "coversFields": [
+        "filingChannel",
+        "entities.corporation.formUrl",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.steps",
+        "entities.corporation.notes",
+        "entities.corporation.fieldTraps",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.onlineFiling"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "e3f92594a550eeb82ab3d3ec888b82fe7e5697be9390a49b66301d4e9701135f",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "Maine Secretary of State",
+      "title": "Nonprofit Articles of Dissolution",
+      "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mnpca11d.pdf",
+      "retrievedAt": "2026-12-19T14:25:26+00:00",
+      "quote": "Filing Fee $10.00",
+      "coversFields": [
+        "filingChannel",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.steps",
+        "entities.nonprofit.notes",
+        "entities.nonprofit.fieldTraps",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.onlineFiling"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "d06478126ff2ef32f947b46719ad41c1d9828c041e147688dfcb51e4b776d372",
+      "httpStatus": 200
+    },
+    {
+      "id": "fo",
+      "agency": "Maine Secretary of State",
+      "title": "Statement of Cancellation of Foreign Qualification",
+      "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc12b.pdf",
+      "retrievedAt": "2026-12-19T14:24:47+00:00",
+      "quote": "Filing Fee $90.00",
+      "coversFields": [
+        "filingChannel",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.steps",
+        "entities.foreignEntity.notes",
+        "entities.foreignEntity.fieldTraps",
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.onlineFiling"
+      ],
+      "snapshot": "state_fo.pdf",
+      "sha256": "8c590e6eb6a334fc731dc44aac95ef23e12930ec0af34f8f645e576824496525",
+      "httpStatus": 200
+    },
+    {
+      "id": "vote",
+      "agency": "Maine Secretary of State",
+      "title": "Statement of Intent to Dissolve",
+      "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mnpca11a.pdf",
+      "retrievedAt": "2026-12-19T14:25:25+00:00",
+      "quote": "Filing Fee $10.00",
+      "coversFields": [
+        "entities.nonprofit.steps.0",
+        "stateTraps.0.amount"
+      ],
+      "snapshot": "state_vote.pdf",
+      "sha256": "3a345f3b45c3ea6d6c6af37b215e9c92638f7034608770f6cf30a8a7f4d5c8df",
+      "httpStatus": 200
+    },
+    {
+      "id": "law",
+      "agency": "Maine Legislature",
+      "title": "Events causing dissolution",
+      "url": "https://legislature.maine.gov/statutes/31/title31sec1595.pdf",
+      "retrievedAt": "2026-12-19T14:25:40+00:00",
+      "quote": "The consent of all the members",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_law.pdf",
+      "sha256": "13fd5ebdde69bfe07a123b15a65365ac303bb4219096067e144f6f7bfe26dadc",
+      "httpStatus": 200
+    },
+    {
+      "id": "second",
+      "agency": "Maine Secretary of State",
+      "title": "Dissolution after intent",
+      "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mnpca11a.pdf",
+      "retrievedAt": "2026-12-19T14:25:25+00:00",
+      "quote": "The undersigned corporation understands that the filing of this document does not complete the dissolution process.",
+      "coversFields": [
+        "stateTraps.0.description",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_vote.pdf",
+      "sha256": "3a345f3b45c3ea6d6c6af37b215e9c92638f7034608770f6cf30a8a7f4d5c8df",
+      "httpStatus": 200
+    },
+    {
+      "id": "sign",
+      "agency": "Maine Secretary of State",
+      "title": "Authorization",
+      "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc12b.pdf",
+      "retrievedAt": "2026-12-19T14:24:47+00:00",
+      "quote": "this statement MUST be signed by a person authorized by the limited liability company",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_fo.pdf",
+      "sha256": "8c590e6eb6a334fc731dc44aac95ef23e12930ec0af34f8f645e576824496525",
+      "httpStatus": 200
+    },
+    {
+      "id": "rush0",
+      "agency": "Maine Secretary of State",
+      "title": "Filing cover sheet",
+      "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc11c.pdf",
+      "retrievedAt": "2026-12-19T14:24:18+00:00",
+      "quote": "next business day) service: $50 additional filing fee per entity",
+      "coversFields": [
+        "expedite.0.fee"
+      ],
+      "snapshot": "state_lc.pdf",
+      "sha256": "138b8082de1ccb338f19bbc98218af38066e4682d8e2adec61afa0759d4a6ee2",
+      "httpStatus": 200
+    },
+    {
+      "id": "rush1",
+      "agency": "Maine Secretary of State",
+      "title": "Filing cover sheet",
+      "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc11c.pdf",
+      "retrievedAt": "2026-12-19T14:24:18+00:00",
+      "quote": "same business day): $100 additional filing fee per entity",
+      "coversFields": [
+        "expedite.1.fee"
+      ],
+      "snapshot": "state_lc.pdf",
+      "sha256": "138b8082de1ccb338f19bbc98218af38066e4682d8e2adec61afa0759d4a6ee2",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Maine Revenue Services",
+      "title": "Sales tax FAQ",
+      "url": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+      "retrievedAt": "2026-12-19T14:25:28+00:00",
+      "quote": "Have you gone out of business?",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "tax.notes",
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "c929197d5166137d12f508a09000a17cc6dac0a27f6cc7ccc5c7e4bcc71d4f2e",
+      "httpStatus": 200
+    },
+    {
+      "id": "pay",
+      "agency": "Maine Revenue Services",
+      "title": "Rule 803",
+      "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/Rule%20803_May_2024.pdf",
+      "retrievedAt": "2026-12-19T14:25:28+00:00",
+      "quote": "cancellation form provided by the Assessor or via the Maine Tax Portal",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_payroll.pdf",
+      "sha256": "bf0413bb3c8f1ee5127471fa34de400f408e174f45dbe5ea98f75ce07d97ba2d",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Maine Secretary of State",
+      "title": "MBCA-11 Articles of Dissolution",
+      "url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mbca11.pdf",
+      "retrievedAt": "2026-12-19T14:25:25+00:00",
+      "quote": "TEL. (207) 624-7752",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "e3f92594a550eeb82ab3d3ec888b82fe7e5697be9390a49b66301d4e9701135f",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Maine Secretary of State",
+  "agencyAbbr": "SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.maine.gov/sos/corporations-commissions/i-need-a-business-form/business-corporation-forms",
+  "phone": "(207) 624-7752",
+  "onlinePortal": null,
+  "officialHosts": [
+    "legislature.maine.gov",
+    "www.maine.gov"
+  ],
+  "filingChannel": "mail_only",
+  "entities": {
+    "llc": {
+      "formName": "Certificate of Cancellation",
+      "formNumber": "MLLC-11C",
+      "formUrl": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc11c.pdf",
+      "fee": {
+        "amount": 75,
+        "basis": "Standard filing without optional services",
+        "sourceId": "lc"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Maine Revenue Services",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Document all members’ consent on the consent route and wind up operations.",
+        "Enter the original formation filing date and dissolution date if known. Have an authorized signer mail the certificate with the cover sheet."
+      ],
+      "notes": "Select filing date or a future effective date for removal from active records.",
+      "fieldTraps": [
+        "Select filing date or a future effective date for removal from active records."
+      ],
+      "sourceIds": [
+        "lc",
+        "law"
+      ]
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "MBCA-11",
+      "formUrl": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mbca11.pdf",
+      "fee": {
+        "amount": 75,
+        "basis": "Standard filing without optional services",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Maine Revenue Services",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Record shareholder approval under the articles for the shareholder route.",
+        "Enter incorporation and authorization dates. Have an authorized officer or clerk sign and mail the articles with the cover sheet."
+      ],
+      "notes": "Use the future date field only for delayed effect.",
+      "fieldTraps": [
+        "Use the future date field only for delayed effect."
+      ],
+      "sourceIds": [
+        "corp"
+      ]
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "MNPCA-11D",
+      "formUrl": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mnpca11d.pdf",
+      "fee": {
+        "amount": 10,
+        "basis": "Final articles only. Intent costs extra.",
+        "sourceId": "np"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Maine Revenue Services",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Record the vote of members or, without voting members, directors. Obtain an authorized officer’s signature on MNPCA-11A. For a member vote, the clerk, secretary or assistant secretary must also certify custody of the minutes. File and mail notice to known creditors.",
+        "Cover debts and pending claims and distribute assets under the applicable restrictions. Enter the intent filing date and mail the signed articles. An authorized officer must sign."
+      ],
+      "notes": "Intent alone leaves dissolution unfinished. Public benefit corporations have special asset transfer rules.",
+      "fieldTraps": [
+        "Intent alone leaves dissolution unfinished. Public benefit corporations have special asset transfer rules."
+      ],
+      "sourceIds": [
+        "np",
+        "vote",
+        "second"
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Statement of Cancellation of Foreign Qualification",
+      "formNumber": "MLLC-12B",
+      "formUrl": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc12b.pdf",
+      "fee": {
+        "amount": 90,
+        "basis": "Standard filing without optional services",
+        "sourceId": "fo"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Maine Revenue Services",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Confirm the foreign LLC will cease Maine business and list the formation and qualification dates.",
+        "Obtain an authorized signature and mail the statement with the cover sheet."
+      ],
+      "notes": "Cancellation withdraws assumed names in Maine and ends Maine authority only. Provide a service address if dropping the agent.",
+      "fieldTraps": [
+        "Cancellation withdraws assumed names in Maine and ends Maine authority only. Provide a service address if dropping the agent."
+      ],
+      "sourceIds": [
+        "fo",
+        "sign"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Maine Revenue Services",
+    "taxAgencyUrl": "https://www.maine.gov/revenue/faq/sales-use-service-provider-tax",
+    "taxAgencyPhone": null,
+    "clearanceRequired": false,
+    "finalReturnRequired": null,
+    "notes": "Handle sales and withholding closures separately."
+  },
+  "timeline": {
+    "standardProcessingDays": "Corporate filings take 2 to 7 business days",
+    "expeditedAvailable": true,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Confirm income return obligations with Maine Revenue Services.",
+    "salesTax": "Mark the business closed on the final sales return and enter the closing date.",
+    "payrollWithholding": "Request cancellation through Maine Tax Portal with the reason and end date.",
+    "unemploymentSUTA": "Check unemployment account status separately.",
+    "sourceIds": [
+      "tax",
+      "pay"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "filing",
+      "title": "Nonprofit intent fee",
+      "description": "The vote route requires a separate intent filing before final articles. Mail notice of that filing to each known creditor.",
+      "deadline": "Before filing final articles",
+      "amount": 10,
+      "sourceIds": [
+        "vote",
+        "second"
+      ],
+      "formula": null,
+      "inputs": []
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Expedited per entity",
+      "turnaround": "Next business day",
+      "fee": 50,
+      "sourceId": "rush0"
+    },
+    {
+      "tier": "Expedited per entity",
+      "turnaround": "Same business day",
+      "fee": 100,
+      "sourceId": "rush1"
+    }
+  ],
+  "es": {
+    "agency": "Maine Secretary of State",
+    "standardProcessingDays": "Los trámites societarios tardan de 2 a 7 días hábiles",
+    "expedite": [
+      {
+        "tier": "Urgente por entidad",
+        "turnaround": "Siguiente día hábil",
+        "fee": 50,
+        "sourceId": "rush0"
+      },
+      {
+        "tier": "Urgente por entidad",
+        "turnaround": "Mismo día hábil",
+        "fee": 100,
+        "sourceId": "rush1"
+      }
+    ],
+    "taxAccounts": {
+      "incomeFranchise": "Confirma las obligaciones de renta con Maine Revenue Services.",
+      "salesTax": "Indica el cierre y su fecha en la declaración final de ventas.",
+      "payrollWithholding": "Solicita la cancelación por Maine Tax Portal e indica motivo y fecha de cese.",
+      "unemploymentSUTA": "Verifica por separado el estado de la cuenta de desempleo.",
+      "sourceIds": [
+        "tax",
+        "pay"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "filing",
+        "title": "Tarifa de intención para entidades sin fines de lucro",
+        "description": "La vía por votación exige presentar la intención antes de los artículos finales. Avisa por correo a cada acreedor conocido de esa presentación.",
+        "deadline": "Antes de presentar los artículos finales",
+        "amount": 10,
+        "sourceIds": [
+          "vote",
+          "second"
+        ],
+        "formula": null,
+        "inputs": []
+      }
+    ],
+    "llc_steps": [
+      "Documenta el consentimiento de todos los socios si eliges esa vía y liquida las operaciones.",
+      "Anota la fecha original de presentación de la constitución y la de disolución si se conoce. Pide a una persona autorizada que firme y envíe el certificado por correo con la portada."
+    ],
+    "llc_notes": "Elige la fecha de presentación o una fecha futura para salir del registro activo.",
+    "llc_fieldTraps": [
+      "Elige la fecha de presentación o una fecha futura para salir del registro activo."
+    ],
+    "llc_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "corp_steps": [
+      "Registra la aprobación de los accionistas conforme al acta constitutiva para esta vía.",
+      "Anota las fechas de constitución y autorización. Pide la firma de un funcionario autorizado o del secretario y envía el documento por correo con la portada."
+    ],
+    "corp_notes": "Usa la casilla de fecha futura solo para diferir el efecto.",
+    "corp_fieldTraps": [
+      "Usa la casilla de fecha futura solo para diferir el efecto."
+    ],
+    "corp_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "nonprofit_steps": [
+      "Registra el voto de los miembros o, si ninguno tiene voto, de los directores. Obtén la firma de un funcionario autorizado en MNPCA-11A. Si votan los miembros, el secretario de actas, secretario o subsecretario también debe certificar la custodia del acta. Presenta el documento y avisa por correo a los acreedores conocidos.",
+      "Cubre deudas y litigios pendientes y distribuye los bienes conforme a las restricciones aplicables. Anota la fecha de presentación de la intención y envía los artículos firmados por correo. Debe firmar un funcionario autorizado."
+    ],
+    "nonprofit_notes": "La intención por sí sola deja la disolución pendiente. Las sociedades de beneficio público tienen reglas especiales para transferir bienes.",
+    "nonprofit_fieldTraps": [
+      "La intención por sí sola deja la disolución pendiente. Las sociedades de beneficio público tienen reglas especiales para transferir bienes."
+    ],
+    "nonprofit_feeBasis": "Solo los artículos finales. La declaración de intención se cobra aparte.",
+    "foreignEntity_steps": [
+      "Confirma que la LLC extranjera dejará de operar en Maine e indica las fechas de formación y autorización.",
+      "Obtén una firma autorizada y envía la declaración por correo con la portada."
+    ],
+    "foreignEntity_notes": "La cancelación retira los nombres comerciales en Maine y termina solo la autorización en Maine. Indica una dirección para notificaciones si dejas de tener agente.",
+    "foreignEntity_fieldTraps": [
+      "La cancelación retira los nombres comerciales en Maine y termina solo la autorización en Maine. Indica una dirección para notificaciones si dejas de tener agente."
+    ],
+    "foreignEntity_feeBasis": "Presentación ordinaria sin servicios opcionales",
+    "tax_notes": "Cierra las cuentas de ventas y retenciones por separado."
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

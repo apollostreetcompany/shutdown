@@ -1,83 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "PA",
   "name": "Pennsylvania",
   "slug": "pennsylvania",
-  "agency": "Pennsylvania Department of State, Bureau of Corporations and Charitable Organizations",
-  "agencyAbbr": "DOS",
-  "website": "https://www.pa.gov/agencies/dos/programs/business/",
-  "onlinePortal": "https://hub.business.pa.gov/",
-  "phone": "(717) 787-1057",
-  "address": "401 North Street, Room 206, Harrisburg, PA 17120",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Dissolution - Domestic Limited Liability Company",
-      "formNumber": "DSCB:15-8975/8978",
-      "formUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-8872(b2i)-Certificate-of-Dissolution,-domestic-LLC-FM.pdf",
-      "fee": 70,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://hub.business.pa.gov/",
-      "steps": [
-        "Vote to dissolve according to your operating agreement or by majority vote of members",
-        "Obtain Tax Clearance Certificate from the PA Department of Revenue (Form REV-181)",
-        "Obtain clearance from the PA Department of Labor and Industry",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "Notify all known creditors in writing",
-        "File final federal and state tax returns",
-        "File Certificate of Dissolution (Form DSCB:15-8975/8978) with the Department of State ($70 fee)",
-        "Cancel any business licenses, permits, and fictitious names"
-      ],
-      "notes": "Pennsylvania requires tax clearance from the Department of Revenue and clearance from the Department of Labor and Industry before filing dissolution. Allow 4 weeks for the Department of Revenue to process the tax clearance application (Form REV-181)."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution - Domestic Business Corporation",
-      "formNumber": "DSCB:15-1977/5977",
-      "formUrl": "https://www.pa.gov/agencies/dos/resources/business-resources/",
-      "fee": 70,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://hub.business.pa.gov/",
-      "steps": [
-        "Board of directors adopts a resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Obtain Tax Clearance Certificate from the PA Department of Revenue (Form REV-181)",
-        "Obtain clearance from the PA Department of Labor and Industry, Office of UC Tax Services",
-        "Notify all known creditors and claimants in writing",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final federal and state tax returns",
-        "File Articles of Dissolution (Form DSCB:15-1977/5977) with the Department of State ($70 fee)",
-        "Cancel all business licenses, permits, and fictitious names"
-      ],
-      "notes": "Tax clearance from the Department of Revenue and clearance from the Department of Labor and Industry are required before filing. Use Form DSCB:15-1971/5971 if the corporation has never transacted business."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Pennsylvania Department of Revenue",
-    "taxAgencyUrl": "https://www.pa.gov/agencies/revenue/",
-    "taxAgencyPhone": "(717) 783-8434",
-    "notes": "Tax clearance is mandatory before dissolution. Submit Form REV-181 (Application for Tax Clearance Certificate) to the Department of Revenue. Processing takes approximately 4 weeks. You must also obtain a separate clearance from the Department of Labor and Industry, Office of Unemployment Compensation Tax Services. Both clearances must be obtained before filing dissolution with the Department of State."
-  },
-  "timeline": {
-    "standardProcessingDays": "7-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "24 hours",
-    "expeditedFee": 100,
-    "waitingPeriods": "Tax clearance from Department of Revenue takes approximately 4 weeks to process"
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must comply with federal WARN Act for layoffs of 100+ employees. Provide final paychecks by next regular payday.",
-    "creditorNotification": "Must notify all known creditors and claimants in writing with information about submitting claims",
-    "registeredAgentNotes": "Registered office must be maintained until dissolution is complete and all affairs are wound up",
-    "windingUpPeriod": "Entity continues to exist for purposes of winding up after dissolution is filed",
-    "boardOrMemberApproval": "LLCs require member vote per operating agreement. Corporations require board resolution and shareholder majority approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -91,45 +16,529 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver según su Acuerdo Operativo o por voto mayoritario de los miembros",
-      "Obtener el certificado de liquidación fiscal del PA Department of Revenue (Formulario REV-181)",
-      "Obtener autorización del PA Department of Labor and Industry",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Notificar por escrito a todos los acreedores conocidos",
-      "Presentar las declaraciones de impuestos finales federales y estatales",
-      "Presentar el certificado de disolución (Formulario DSCB:15-8975/8978) ante el Department of State (tarifa de presentación de $70)",
-      "Cancelar cualquier licencia comercial, permiso y nombre ficticio"
-    ],
-    "llc_notes": "Pennsylvania requiere Liquidación Fiscal del Department of Revenue y autorización del Department of Labor and Industry antes de presentar la disolución. Permita 4 semanas para que el Department of Revenue procese la solicitud de liquidación fiscal (Formulario REV-181).",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución que recomienda la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Obtener el certificado de liquidación fiscal del PA Department of Revenue (Formulario REV-181)",
-      "Obtener autorización del PA Department of Labor and Industry, Office of UC Tax Services",
-      "Notificar por escrito a todos los acreedores y reclamantes conocidos",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Presentar las declaraciones de impuestos finales federales y estatales",
-      "Presentar los artículos de disolución (Formulario DSCB:15-1977/5977) ante el Department of State (tarifa de presentación de $70)",
-      "Cancelar todas las licencias comerciales, permisos y nombres ficticios"
-    ],
-    "corp_notes": "Se requieren la liquidación fiscal del Department of Revenue y la autorización del Department of Labor and Industry antes de presentar. Use el formulario DSCB:15-1971/5971 si la corporación nunca ha realizado operaciones comerciales.",
-    "tax_notes": "La Liquidación Fiscal es obligatoria antes de la disolución. Presente el formulario REV-181 (Solicitud de Certificado de liquidación fiscal) ante el Department of Revenue. El procesamiento tarda aproximadamente 4 semanas. También debe obtener una autorización separada del Department of Labor and Industry, Office of Unemployment Compensation Tax Services. Ambas autorizaciones deben obtenerse antes de presentar la disolución ante el Department of State.",
-    "timeline_waitingPeriods": "La Liquidación Fiscal del Department of Revenue tarda aproximadamente 4 semanas en procesarse",
-    "employeeNotification": "Debe cumplir con la ley federal WARN Act para despidos masivos de 100 o más empleados. Entregue los cheques finales en la próxima fecha regular de pago.",
-    "creditorNotification": "Debe notificar por escrito a todos los acreedores y reclamantes conocidos con información sobre cómo presentar reclamaciones",
-    "registeredAgentNotes": "La oficina registrada debe mantenerse hasta que la disolución esté completa y todos los asuntos hayan sido liquidados",
-    "windingUpPeriod": "La entidad continúa existiendo para los propósitos del proceso de liquidación después de que se presenta la disolución",
-    "boardOrMemberApproval": "Las LLC requieren el voto de los miembros según el acuerdo operativo. Las Corporaciones requieren resolución de la junta directiva y aprobación por voto mayoritario de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "clearance",
+      "agency": "Pennsylvania Department of Revenue",
+      "title": "Application for Tax Clearance Certificate",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/otherforms/documents/rev-181.pdf",
+      "retrievedAt": "2026-12-19T14:17:46+00:00",
+      "quote": "This form will serve as an application for clearances from both the PA Department of Revenue and PA Department of Labor & Industry.",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "tax.notes",
+        "entities.llc.taxGate.form",
+        "entities.corporation.taxGate.form",
+        "entities.nonprofit.taxGate.form",
+        "entities.foreignEntity.taxGate.form"
+      ],
+      "snapshot": "state_pab.pdf",
+      "sha256": "9e77fbc5d77ced0d18e98ec72974eacc902d4bb2fc3d2fc3675c57693310fa13",
+      "httpStatus": 200
+    },
+    {
+      "id": "hub",
+      "agency": "Pennsylvania Department of State",
+      "title": "Closing a Business",
+      "url": "https://hub.business.pa.gov/Home/HelpCenterDetail/ClosingaBusiness",
+      "retrievedAt": "2026-12-19T14:18:03+00:00",
+      "quote": "You must obtain tax clearance certificates prior to completing this step.",
+      "coversFields": [
+        "website",
+        "onlinePortal",
+        "filingChannel",
+        "entities.llc.taxGate.type",
+        "entities.corporation.taxGate.type"
+      ],
+      "snapshot": "state_pah.html",
+      "sha256": "48f73fa2b8babc74dec733c1d0824486415489c2d80a202295761254b7981f9f",
+      "httpStatus": 200
+    },
+    {
+      "id": "inactive",
+      "agency": "Pennsylvania Department of State",
+      "title": "Clearance for inactive businesses",
+      "url": "https://hub.business.pa.gov/Home/HelpCenterDetail/ClosingaBusiness",
+      "retrievedAt": "2026-12-19T14:18:03+00:00",
+      "quote": "even if you never had any tax accounts or employees",
+      "coversFields": [
+        "stateTraps.0.description",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_pah.html",
+      "sha256": "48f73fa2b8babc74dec733c1d0824486415489c2d80a202295761254b7981f9f",
+      "httpStatus": 200
+    },
+    {
+      "id": "publish",
+      "agency": "Pennsylvania Department of State",
+      "title": "Notice of corporate winding up",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-1977_5977-Art-of-Diss-Dom-Bus-NP-Corp.pdf",
+      "retrievedAt": "2026-12-19T14:17:30+00:00",
+      "quote": "to publish notice of the winding-up proceedings one time in the legal journal and newspaper of general",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "entities.nonprofit.steps.0",
+        "requirements.publicationDetails"
+      ],
+      "snapshot": "state_pac.pdf",
+      "sha256": "afcd1d78c50fcc5140698dd3060145690103e22e67228ceb0343f8362c51d3fc",
+      "httpStatus": 200
+    },
+    {
+      "id": "proof",
+      "agency": "Pennsylvania Department of State",
+      "title": "Proof of publication",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-1977_5977-Art-of-Diss-Dom-Bus-NP-Corp.pdf",
+      "retrievedAt": "2026-12-19T14:17:30+00:00",
+      "quote": "Proofs of such publication should be kept with the corporate records of the corporation",
+      "coversFields": [
+        "entities.corporation.notes",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_pac.pdf",
+      "sha256": "afcd1d78c50fcc5140698dd3060145690103e22e67228ceb0343f8362c51d3fc",
+      "httpStatus": 200
+    },
+    {
+      "id": "books",
+      "agency": "Pennsylvania Department of Revenue",
+      "title": "Corporate returns for clearance",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/otherforms/documents/rev-181.pdf",
+      "retrievedAt": "2026-12-19T14:17:46+00:00",
+      "quote": "corporations must file corporate tax reports/returns up",
+      "coversFields": [
+        "taxAccounts.incomeFranchise",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "state_pab.pdf",
+      "sha256": "9e77fbc5d77ced0d18e98ec72974eacc902d4bb2fc3d2fc3675c57693310fa13",
+      "httpStatus": 200
+    },
+    {
+      "id": "accounts",
+      "agency": "Pennsylvania Department of State",
+      "title": "Revenue accounts",
+      "url": "https://hub.business.pa.gov/Home/HelpCenterDetail/ClosingaBusiness",
+      "retrievedAt": "2026-12-19T14:18:03+00:00",
+      "quote": "Cancel any business tax accounts you may have with the Department of Revenue",
+      "coversFields": [
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_pah.html",
+      "sha256": "48f73fa2b8babc74dec733c1d0824486415489c2d80a202295761254b7981f9f",
+      "httpStatus": 200
+    },
+    {
+      "id": "uc",
+      "agency": "Pennsylvania Department of State",
+      "title": "Employer accounts",
+      "url": "https://hub.business.pa.gov/Home/HelpCenterDetail/ClosingaBusiness",
+      "retrievedAt": "2026-12-19T14:18:03+00:00",
+      "quote": "you should close your unemployment compensation account through the Department of Labor and Industry",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_pah.html",
+      "sha256": "48f73fa2b8babc74dec733c1d0824486415489c2d80a202295761254b7981f9f",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign",
+      "agency": "Pennsylvania Department of State",
+      "title": "Voluntary withdrawal",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-415_417-Withdrawal-Foreign-Registration.pdf",
+      "retrievedAt": "2026-12-19T14:17:30+00:00",
+      "quote": "The association is not doing business in this Commonwealth and withdraws its registration",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_paf.pdf",
+      "sha256": "39572110e035e0f8a70470903eacf8d76a3b8f3de4cdad082626f580ff26c67a",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcfee",
+      "agency": "Pennsylvania Department of State",
+      "title": "Certificate of Termination — Domestic LLC after winding up",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-8872%28f%29-Certificate-of-Termination%2C-domestic-LLC.pdf",
+      "retrievedAt": "2026-12-19T14:17:30+00:00",
+      "quote": "Fee: $70",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.formUrl",
+        "entities.llc.formName",
+        "entities.llc.formNumber"
+      ],
+      "snapshot": "state_pal.pdf",
+      "sha256": "a3478d20dd7030939399127a320338c2cb2a68ac30fd357d7367ecbd08a129cc",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpfee",
+      "agency": "Pennsylvania Department of State",
+      "title": "Articles of Dissolution — Domestic business corporation",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-1977_5977-Art-of-Diss-Dom-Bus-NP-Corp.pdf",
+      "retrievedAt": "2026-12-19T14:17:30+00:00",
+      "quote": "Fee: $70",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.formUrl",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber"
+      ],
+      "snapshot": "state_pac.pdf",
+      "sha256": "afcd1d78c50fcc5140698dd3060145690103e22e67228ceb0343f8362c51d3fc",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitfee",
+      "agency": "Pennsylvania Department of State",
+      "title": "Articles of Dissolution — Domestic nonprofit corporation",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-1977_5977-Art-of-Diss-Dom-Bus-NP-Corp.pdf",
+      "retrievedAt": "2026-12-19T14:17:30+00:00",
+      "quote": "Fee: $70",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber"
+      ],
+      "snapshot": "state_pac.pdf",
+      "sha256": "afcd1d78c50fcc5140698dd3060145690103e22e67228ceb0343f8362c51d3fc",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignEntityfee",
+      "agency": "Pennsylvania Department of State",
+      "title": "Statement of Withdrawal of Foreign Registration — Voluntary withdrawal by a registered foreign LLC",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-415_417-Withdrawal-Foreign-Registration.pdf",
+      "retrievedAt": "2026-12-19T14:17:30+00:00",
+      "quote": "Fee: $70",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber"
+      ],
+      "snapshot": "state_paf.pdf",
+      "sha256": "39572110e035e0f8a70470903eacf8d76a3b8f3de4cdad082626f580ff26c67a",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice_mail",
+      "agency": "Pennsylvania Department of State",
+      "title": "Notice of corporate winding up",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-1977_5977-Art-of-Diss-Dom-Bus-NP-Corp.pdf",
+      "retrievedAt": "2026-12-19T14:17:30+00:00",
+      "quote": "was mailed by certified or registered mail\nto each known creditor and claimant",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_pac.pdf",
+      "sha256": "afcd1d78c50fcc5140698dd3060145690103e22e67228ceb0343f8362c51d3fc",
+      "httpStatus": 200
+    },
+    {
+      "id": "localities",
+      "agency": "Pennsylvania Department of State",
+      "title": "Notice of corporate winding up",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-1977_5977-Art-of-Diss-Dom-Bus-NP-Corp.pdf",
+      "retrievedAt": "2026-12-19T14:17:30+00:00",
+      "quote": "each municipal corporation in which the\ncorporation’s registered office or principal place of business in this Commonwealth is located.",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_pac.pdf",
+      "sha256": "afcd1d78c50fcc5140698dd3060145690103e22e67228ceb0343f8362c51d3fc",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Pennsylvania Department of State",
+      "title": "Domestic LLC certificate of termination instructions",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-8872%28f%29-Certificate-of-Termination%2C-domestic-LLC.pdf",
+      "retrievedAt": "2026-12-19T14:17:30+00:00",
+      "quote": "(717) 787-1057",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_pal.pdf",
+      "sha256": "a3478d20dd7030939399127a320338c2cb2a68ac30fd357d7367ecbd08a129cc",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Pennsylvania Department of State",
+  "agencyAbbr": "PA DOS",
+  "address": null,
+  "email": null,
+  "website": "https://hub.business.pa.gov/Home/HelpCenterDetail/ClosingaBusiness",
+  "phone": "(717) 787-1057",
+  "onlinePortal": "https://hub.business.pa.gov/Home/HelpCenterDetail/ClosingaBusiness",
+  "officialHosts": [
+    "hub.business.pa.gov",
+    "www.pa.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Certificate of Termination",
+      "formNumber": "DSCB:15-8872(f)",
+      "formUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-8872%28f%29-Certificate-of-Termination%2C-domestic-LLC.pdf",
+      "fee": {
+        "amount": 70,
+        "basis": "Domestic LLC after winding up",
+        "sourceId": "llcfee"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "PA Department of Revenue and PA Department of Labor & Industry",
+        "form": "REV-181 application for both clearance certificates",
+        "typicalWait": null
+      },
+      "steps": [
+        "Settle or provide for liabilities and distribute remaining assets.",
+        "Attach both clearances to the signed termination certificate."
+      ],
+      "notes": "Clearances apply even if the LLC never employed anyone.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llcfee",
+        "clearance",
+        "hub",
+        "inactive"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://hub.business.pa.gov/Home/HelpCenterDetail/ClosingaBusiness"
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "DSCB:15-1977/5977",
+      "formUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-1977_5977-Art-of-Diss-Dom-Bus-NP-Corp.pdf",
+      "fee": {
+        "amount": 70,
+        "basis": "Domestic business corporation",
+        "sourceId": "corpfee"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "PA Department of Revenue and PA Department of Labor & Industry",
+        "form": "REV-181 application for both clearance certificates",
+        "typicalWait": null
+      },
+      "steps": [
+        "Publish the winding-up notice once in the legal journal and a general newspaper in the registered office county. Follow the form’s alternatives if unavailable.",
+        "Before signing, send the notice by certified or registered mail to every known creditor and claimant and each municipality containing the Pennsylvania registered office or principal place of business.",
+        "Mail the articles with both clearances and any required approvals."
+      ],
+      "notes": "Keep proof of publication with corporate records instead of sending it with the articles.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corpfee",
+        "clearance",
+        "hub",
+        "publish",
+        "proof",
+        "notice_mail",
+        "localities"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://hub.business.pa.gov/Home/HelpCenterDetail/ClosingaBusiness"
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "DSCB:15-1977/5977",
+      "formUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-1977_5977-Art-of-Diss-Dom-Bus-NP-Corp.pdf",
+      "fee": {
+        "amount": 70,
+        "basis": "Domestic nonprofit corporation",
+        "sourceId": "nonprofitfee"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "PA Department of Revenue and PA Department of Labor & Industry",
+        "form": "REV-181 application for both clearance certificates",
+        "typicalWait": null
+      },
+      "steps": [
+        "Publish the winding-up notice once in the legal journal and a general newspaper in the registered office county. Follow the form’s alternatives if unavailable.",
+        "Before signing, send the notice by certified or registered mail to every known creditor and claimant and each municipality containing the Pennsylvania registered office or principal place of business.",
+        "Mail the articles with both clearances and any required approvals."
+      ],
+      "notes": "Keep proof of publication with corporate records instead of sending it with the articles.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "nonprofitfee",
+        "clearance",
+        "hub",
+        "publish",
+        "proof",
+        "notice_mail",
+        "localities"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://hub.business.pa.gov/Home/HelpCenterDetail/ClosingaBusiness"
+    },
+    "foreignEntity": {
+      "formName": "Statement of Withdrawal of Foreign Registration",
+      "formNumber": "DSCB:15-415/417",
+      "formUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/business/forms/offsite-forms/15-415_417-Withdrawal-Foreign-Registration.pdf",
+      "fee": {
+        "amount": 70,
+        "basis": "Voluntary withdrawal by a registered foreign LLC",
+        "sourceId": "foreignEntityfee"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "PA Department of Revenue and PA Department of Labor & Industry",
+        "form": "REV-181 application for both clearance certificates",
+        "typicalWait": null
+      },
+      "steps": [
+        "Choose voluntary withdrawal and provide the registered name.",
+        "Submit the statement with both tax clearances."
+      ],
+      "notes": "Use this route after the foreign LLC stops doing business in Pennsylvania.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "foreignEntityfee",
+        "clearance",
+        "hub",
+        "foreign"
+      ],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://hub.business.pa.gov/Home/HelpCenterDetail/ClosingaBusiness"
+    }
+  },
+  "tax": {
+    "taxAgency": "Pennsylvania Department of Revenue",
+    "taxAgencyUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/otherforms/documents/rev-181.pdf",
+    "taxAgencyPhone": null,
+    "finalReturnRequired": true,
+    "notes": "Use REV-181 to request both clearances. Attach the issued certificates to the filing.",
+    "clearanceRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Processing time varies by filing",
+    "expeditedAvailable": null,
+    "expeditedFee": null,
+    "expeditedProcessingDays": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File outstanding corporate tax reports.",
+    "salesTax": "Cancel the sales tax account through myPATH.",
+    "payrollWithholding": "Close active employer withholding accounts.",
+    "unemploymentSUTA": "Use UCMS to close unemployment compensation.",
+    "sourceIds": [
+      "books",
+      "accounts",
+      "uc",
+      "clearance"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "inactive_llc",
+      "sourceIds": [
+        "hub",
+        "inactive"
+      ],
+      "title": "LLCs without payroll",
+      "description": "Even an LLC that never opened tax accounts or employed workers needs both clearances.",
+      "deadline": "Before filing the termination certificate",
+      "amount": null,
+      "formula": null,
+      "inputs": []
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Pennsylvania Department of State",
+    "standardProcessingDays": "El plazo depende del trámite",
+    "expedite": [],
+    "llc_steps": [
+      "Paga o cubre las obligaciones y distribuye los activos restantes.",
+      "Adjunta ambas autorizaciones al certificado de terminación firmado."
+    ],
+    "llc_notes": "Las autorizaciones son necesarias aunque la LLC nunca haya tenido empleados.",
+    "llc_feeBasis": "LLC local tras la liquidación",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Publica el aviso de liquidación una vez en el diario jurídico y en un periódico de circulación general del condado de la sede registrada. Si faltan, consulta las alternativas del formulario.",
+      "Antes de firmar, envía el aviso por correo certificado o registrado a cada acreedor y reclamante conocido y a cada municipio donde esté la sede registrada o el establecimiento principal en Pensilvania.",
+      "Envía por correo el documento con ambas autorizaciones y las demás aprobaciones exigidas."
+    ],
+    "corp_notes": "Conserva el comprobante de publicación en el archivo de la entidad sin enviarlo con el documento.",
+    "corp_feeBasis": "Sociedad mercantil local",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Publica el aviso de liquidación una vez en el diario jurídico y en un periódico de circulación general del condado de la sede registrada. Si faltan, consulta las alternativas del formulario.",
+      "Antes de firmar, envía el aviso por correo certificado o registrado a cada acreedor y reclamante conocido y a cada municipio donde esté la sede registrada o el establecimiento principal en Pensilvania.",
+      "Envía por correo el documento con ambas autorizaciones y las demás aprobaciones exigidas."
+    ],
+    "nonprofit_notes": "Conserva el comprobante de publicación en el archivo de la entidad sin enviarlo con el documento.",
+    "nonprofit_feeBasis": "Corporación local sin fines de lucro",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Marca el retiro voluntario e indica el nombre registrado.",
+      "Presenta la declaración con ambas autorizaciones fiscales."
+    ],
+    "foreignEntity_notes": "Usa esta vía cuando la LLC foránea deje de operar en Pensilvania.",
+    "foreignEntity_feeBasis": "Retiro voluntario de una LLC foránea registrada",
+    "foreignEntity_fieldTraps": [],
+    "taxAccounts": {
+      "incomeFranchise": "Presenta las declaraciones de sociedades pendientes.",
+      "salesTax": "Cancela la cuenta de ventas en myPATH.",
+      "payrollWithholding": "Cierra las cuentas activas de retenciones laborales.",
+      "unemploymentSUTA": "Cierra la cuenta de desempleo en UCMS.",
+      "sourceIds": [
+        "books",
+        "accounts",
+        "uc",
+        "clearance"
+      ]
+    },
+    "tax_notes": "Solicita ambas autorizaciones con REV-181. Adjunta los certificados emitidos al trámite.",
+    "stateTraps": [
+      {
+        "id": "inactive_llc",
+        "sourceIds": [
+          "hub",
+          "inactive"
+        ],
+        "title": "LLC sin nómina",
+        "description": "Incluso una LLC que nunca abrió cuentas fiscales ni tuvo empleados necesita ambas autorizaciones.",
+        "deadline": "Antes de presentar el certificado de terminación",
+        "amount": null,
+        "formula": null,
+        "inputs": []
+      }
+    ]
+  },
+  "provenance": {
+    "waveId": "wave2",
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

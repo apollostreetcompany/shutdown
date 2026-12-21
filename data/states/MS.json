@@ -1,78 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "MS",
   "name": "Mississippi",
   "slug": "mississippi",
-  "agency": "Mississippi Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.ms.gov",
-  "onlinePortal": "https://corp.sos.ms.gov",
-  "phone": "(601) 359-1633",
-  "address": "660 North Street, Jackson, MS 39202",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Dissolution (Domestic LLC)",
-      "formNumber": null,
-      "formUrl": "https://www.sos.ms.gov/business-services/fees-forms-directory",
-      "fee": 50,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://corp.sos.ms.gov/forms/BusinessServices/Dissolutions/Dissolution",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File Certificate of Dissolution online through Secretary of State website ($50 fee)",
-        "File final Mississippi state tax returns",
-        "Close all tax accounts with the Mississippi Department of Revenue",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "Filing is done online through the Secretary of State's Business Services portal. Create a corporate filing account or log in with an existing account, then select 'File Articles of Dissolution or Certificate of Withdrawal.'"
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution (Domestic Business Corporation)",
-      "formNumber": null,
-      "formUrl": "https://www.sos.ms.gov/business-services/fees-forms-directory",
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://corp.sos.ms.gov/forms/BusinessServices/Dissolutions/Dissolution",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File Articles of Dissolution online through Secretary of State website ($25 fee)",
-        "File final Mississippi state tax returns",
-        "Cancel any DBAs, licenses, and permits"
-      ],
-      "notes": "Corporation dissolution filing fee is $25, lower than the LLC dissolution fee of $50. File online through the Secretary of State's Business Services portal."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Mississippi Department of Revenue",
-    "taxAgencyUrl": "https://www.dor.ms.gov",
-    "taxAgencyPhone": "(601) 923-7000",
-    "notes": "File final Mississippi income tax return and mark as final. Close all tax accounts with the Department of Revenue. Notify the DOR of dissolution to prevent future tax obligations."
-  },
-  "timeline": {
-    "standardProcessingDays": "3-5 business days",
-    "expeditedAvailable": false,
-    "expeditedProcessingDays": null,
-    "expeditedFee": null,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing; unknown creditors may be notified by publication",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Reasonable time to wind up affairs after dissolution is filed",
-    "boardOrMemberApproval": "LLCs require majority vote of members. Corporations require board resolution and majority shareholder approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -86,39 +16,914 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución según el acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio, saldar deudas y distribuir los activos restantes",
-      "Presentar el certificado de disolución en línea a través del sitio web de la Secretaría de Estado (tarifa de $50)",
-      "Presentar las declaraciones de impuestos finales del estado de Mississippi",
-      "Cerrar todas las cuentas tributarias con el Mississippi Department of Revenue",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "llc_notes": "La presentación se realiza en línea a través del portal de Business Services de la Secretaría de Estado. Cree una cuenta de presentación corporativa o inicie sesión con una cuenta existente y seleccione 'Presentar Artículos de disolución o Certificado de Retiro'.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar deudas",
-      "Presentar los artículos de disolución en línea a través del sitio web de la Secretaría de Estado (tarifa de $25)",
-      "Presentar las declaraciones de impuestos finales del estado de Mississippi",
-      "Cancelar cualquier nombre comercial (DBA), licencias y permisos"
-    ],
-    "corp_notes": "La tarifa de presentación de la disolución de la corporación es de $25, menor que la tarifa de disolución de la LLC de $50. Presente en línea a través del portal de Business Services de la Secretaría de Estado.",
-    "tax_notes": "Presentar la declaración final del impuesto sobre la renta de Mississippi y marcarla como final. Cerrar todas las cuentas tributarias con el Department of Revenue. Notificar al DOR sobre la disolución para evitar obligaciones tributarias futuras.",
-    "employeeNotification": "Seguir la Ley WARN federal si hay 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; los acreedores desconocidos pueden ser notificados mediante publicación",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "Tiempo razonable para liquidar los asuntos después de presentar la disolución",
-    "boardOrMemberApproval": "Las LLC requieren voto mayoritario de los miembros. Las Corporaciones requieren resolución de la junta directiva y aprobación mayoritaria de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "forms",
+      "agency": "Mississippi Secretary of State",
+      "title": "Business FAQs",
+      "url": "https://www.sos.ms.gov/business-services/business-faqs",
+      "retrievedAt": "2026-12-19T14:24:02+00:00",
+      "quote": "Go to the Business Services home page and click on the button entitled \"File Business Documents.”",
+      "coversFields": [
+        "website",
+        "filingChannel"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "5e0103112de1f58e0c66d9cee23f3418b563c9ad6933fae2357bd43fd25cee91",
+      "httpStatus": 200
+    },
+    {
+      "id": "mail",
+      "agency": "Mississippi Secretary of State",
+      "title": "Business FAQs",
+      "url": "https://www.sos.ms.gov/business-services/business-faqs",
+      "retrievedAt": "2026-12-19T14:24:02+00:00",
+      "quote": "forms may be completed online then printed off and mailed with a check.",
+      "coversFields": [
+        "filingChannel"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "5e0103112de1f58e0c66d9cee23f3418b563c9ad6933fae2357bd43fd25cee91",
+      "httpStatus": 200
+    },
+    {
+      "id": "consent",
+      "agency": "Mississippi Secretary of State",
+      "title": "Mississippi Limited Liability Company Act",
+      "url": "https://www.sos.ms.gov/content/documents/pol_res/llcs/1revisedLLCact.pdf",
+      "retrievedAt": "2026-12-19T14:24:47+00:00",
+      "quote": "Upon the consent of all members, or such lesser number as may be provided in the certificate of formation or operating",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_llcact.pdf",
+      "sha256": "6ac69904449e648012a5466f517ded49564cf5a94fdb7f84c942f91dca42690b",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Mississippi Department of Revenue",
+      "title": "Business Tax Frequently Asked Questions",
+      "url": "https://www.dor.ms.gov/business/business-tax-frequently-asked-questions",
+      "retrievedAt": "2026-12-19T14:24:03+00:00",
+      "quote": "A final return must be filed in order to close your withholding account.",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "f327b1a34b008de83a9acd911ef0e7559402c73e06559595f57c01726f78590d",
+      "httpStatus": 200
+    },
+    {
+      "id": "assets",
+      "agency": "Mississippi Department of Revenue",
+      "title": "Business Tax Frequently Asked Questions",
+      "url": "https://www.dor.ms.gov/business/business-tax-frequently-asked-questions",
+      "retrievedAt": "2026-12-19T14:24:03+00:00",
+      "quote": "The taxpayer must ensure that the corporation does not have any Mississippi assets&nbsp;in order for the final return to be valid.",
+      "coversFields": [
+        "stateTraps.0.description",
+        "entities.foreignEntity.steps.3"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "f327b1a34b008de83a9acd911ef0e7559402c73e06559595f57c01726f78590d",
+      "httpStatus": 200
+    },
+    {
+      "id": "returns",
+      "agency": "Mississippi Department of Revenue",
+      "title": "Business Tax Frequently Asked Questions",
+      "url": "https://www.dor.ms.gov/business/business-tax-frequently-asked-questions",
+      "retrievedAt": "2026-12-19T14:24:03+00:00",
+      "quote": "A corporation remains subject to the filing requirements until such time as the corporation is officially dissolved or withdrawn",
+      "coversFields": [
+        "taxAccounts.incomeFranchise",
+        "tax.notes"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "f327b1a34b008de83a9acd911ef0e7559402c73e06559595f57c01726f78590d",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "Mississippi Department of Revenue",
+      "title": "Business Tax Frequently Asked Questions",
+      "url": "https://www.dor.ms.gov/business/business-tax-frequently-asked-questions",
+      "retrievedAt": "2026-12-19T14:24:03+00:00",
+      "quote": "individuals can be held personally liable for the sales tax debts of a corporation",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "f327b1a34b008de83a9acd911ef0e7559402c73e06559595f57c01726f78590d",
+      "httpStatus": 200
+    },
+    {
+      "id": "uc",
+      "agency": "Mississippi Department of Employment Security",
+      "title": "MDES Provides Update on Unemployment System Incident",
+      "url": "https://mdes.ms.gov/media/10364/Employer_Change_Request.pdf",
+      "retrievedAt": "2026-12-19T14:25:12+00:00",
+      "quote": "Mississippi Department of Employment Security (MDES) identified a coordinated cyberattack targeting its unemployment insurance system",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_uc.html",
+      "sha256": "9f2dee059de3036a351b41e93d9e1e6b611d52e34e60718b1ac816ea6b329eba",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Mississippi Secretary of State",
+      "title": "Business Services Fee Schedule",
+      "url": "https://www.sos.ms.gov/sites/default/files/business-services/FeeSchedule.pdf",
+      "retrievedAt": "2026-12-19T14:23:45+00:00",
+      "quote": "F0103 MS LLC Certificate of Dissolution                                       $50",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.formNumber",
+        "entities.llc.formName"
+      ],
+      "snapshot": "state_fees.pdf",
+      "sha256": "d79bcae361b98c4246f4e27a45b03d7869c2e751cb76e6dc532ea2c0b23f7563",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "Mississippi Secretary of State",
+      "title": "Business Services Fee Schedule",
+      "url": "https://www.sos.ms.gov/sites/default/files/business-services/FeeSchedule.pdf",
+      "retrievedAt": "2026-12-19T14:23:45+00:00",
+      "quote": "F0014 Articles of Dissolution, Profit Corporation                          $25",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.formNumber",
+        "entities.corporation.formName"
+      ],
+      "snapshot": "state_fees.pdf",
+      "sha256": "d79bcae361b98c4246f4e27a45b03d7869c2e751cb76e6dc532ea2c0b23f7563",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "Mississippi Secretary of State",
+      "title": "Business Services Fee Schedule",
+      "url": "https://www.sos.ms.gov/sites/default/files/business-services/FeeSchedule.pdf",
+      "retrievedAt": "2026-12-19T14:23:45+00:00",
+      "quote": "F0028 Articles of Dissolution–Nonprofit Corporation                        $25",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.formName"
+      ],
+      "snapshot": "state_fees.pdf",
+      "sha256": "d79bcae361b98c4246f4e27a45b03d7869c2e751cb76e6dc532ea2c0b23f7563",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign",
+      "agency": "Mississippi Secretary of State",
+      "title": "Business Services Fee Schedule",
+      "url": "https://www.sos.ms.gov/sites/default/files/business-services/FeeSchedule.pdf",
+      "retrievedAt": "2026-12-19T14:23:45+00:00",
+      "quote": "F0015 Application of Certificate of Withdrawal                             $25",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.formName"
+      ],
+      "snapshot": "state_fees.pdf",
+      "sha256": "d79bcae361b98c4246f4e27a45b03d7869c2e751cb76e6dc532ea2c0b23f7563",
+      "httpStatus": 200
+    },
+    {
+      "id": "timing",
+      "agency": "Mississippi Secretary of State",
+      "title": "Mississippi Limited Liability Company Act",
+      "url": "https://www.sos.ms.gov/content/documents/pol_res/llcs/1revisedLLCact.pdf",
+      "retrievedAt": "2026-12-19T14:24:47+00:00",
+      "quote": "A certificate of dissolution must be delivered to the Office of the Secretary of State for filing upon commencement of",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_llcact.pdf",
+      "sha256": "6ac69904449e648012a5466f517ded49564cf5a94fdb7f84c942f91dca42690b",
+      "httpStatus": 200
+    },
+    {
+      "id": "delay",
+      "agency": "Mississippi Secretary of State",
+      "title": "Mississippi Limited Liability Company Act",
+      "url": "https://www.sos.ms.gov/content/documents/pol_res/llcs/1revisedLLCact.pdf",
+      "retrievedAt": "2026-12-19T14:24:47+00:00",
+      "quote": "not later than the ninetieth day after it is filed",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_llcact.pdf",
+      "sha256": "6ac69904449e648012a5466f517ded49564cf5a94fdb7f84c942f91dca42690b",
+      "httpStatus": 200
+    },
+    {
+      "id": "final",
+      "agency": "Mississippi Department of Revenue",
+      "title": "Business Tax Frequently Asked Questions",
+      "url": "https://www.dor.ms.gov/business/business-tax-frequently-asked-questions",
+      "retrievedAt": "2026-12-19T14:24:03+00:00",
+      "quote": "The “Final Return” check box must be checked on the face of the corporate return filed.",
+      "coversFields": [
+        "tax.notes"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "f327b1a34b008de83a9acd911ef0e7559402c73e06559595f57c01726f78590d",
+      "httpStatus": 200
+    },
+    {
+      "id": "finalrule",
+      "agency": "Mississippi Department of Revenue",
+      "title": "Business Tax Frequently Asked Questions",
+      "url": "https://www.dor.ms.gov/business/business-tax-frequently-asked-questions",
+      "retrievedAt": "2026-12-19T14:24:03+00:00",
+      "quote": "a final return must be filed with the Mississippi Department of Revenue.",
+      "coversFields": [
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "f327b1a34b008de83a9acd911ef0e7559402c73e06559595f57c01726f78590d",
+      "httpStatus": 200
+    },
+    {
+      "id": "exclude",
+      "agency": "Mississippi Department of Revenue",
+      "title": "Tax Clearance Letter",
+      "url": "https://www.dor.ms.gov/business/corporate-income-franchise-tax/tax-clearance-letter",
+      "retrievedAt": "2026-12-19T14:33:33+00:00",
+      "quote": "a corporate entity (not LLC or individual) has no outstanding tax liability",
+      "coversFields": [
+        "entities.llc.taxGate.type"
+      ],
+      "snapshot": "state_clearance.html",
+      "sha256": "ebfeb2942f3c41d9e1c17136ed5dbf59c9d3398225639ca45436d0daff7ddd2e",
+      "httpStatus": 200
+    },
+    {
+      "id": "share",
+      "agency": "Mississippi Legislature",
+      "title": "SB 2805, section 79-4-14.02",
+      "url": "https://billstatus.ls.state.ms.us/documents/2000/pdf/SB/2800-2899/SB2805SG.pdf",
+      "retrievedAt": "2026-12-19T14:33:31+00:00",
+      "quote": "The shareholders entitled to vote must approve the proposal to",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_sb.pdf",
+      "sha256": "26d91043b37d713c6abe332cbb16f1196d64b18805bfb9dec88729f322c54b5f",
+      "httpStatus": 200
+    },
+    {
+      "id": "approved",
+      "agency": "Mississippi Legislature",
+      "title": "SB 2805, section 79-4-14.03",
+      "url": "https://billstatus.ls.state.ms.us/documents/2000/pdf/SB/2800-2899/SB2805SG.pdf",
+      "retrievedAt": "2026-12-19T14:33:31+00:00",
+      "quote": "that the proposal to dissolve was duly approved by the shareholders",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_sb.pdf",
+      "sha256": "26d91043b37d713c6abe332cbb16f1196d64b18805bfb9dec88729f322c54b5f",
+      "httpStatus": 200
+    },
+    {
+      "id": "stop",
+      "agency": "Mississippi Legislature",
+      "title": "HB 1162, section 79-4-15.20",
+      "url": "https://billstatus.ls.state.ms.us/documents/2012/pdf/HB/1100-1199/HB1162SG.pdf",
+      "retrievedAt": "2026-12-19T14:34:06+00:00",
+      "quote": "That it is not transacting business in this state",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_signed.pdf",
+      "sha256": "537157c05955a4d31cd6d818009eff5d2bd7438af267a5aab1e1606160575a36",
+      "httpStatus": 200
+    },
+    {
+      "id": "address",
+      "agency": "Mississippi Legislature",
+      "title": "HB 1162, section 79-4-15.20",
+      "url": "https://billstatus.ls.state.ms.us/documents/2012/pdf/HB/1100-1199/HB1162SG.pdf",
+      "retrievedAt": "2026-12-19T14:34:06+00:00",
+      "quote": "A mailing address to which the Secretary of State",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_signed.pdf",
+      "sha256": "537157c05955a4d31cd6d818009eff5d2bd7438af267a5aab1e1606160575a36",
+      "httpStatus": 200
+    },
+    {
+      "id": "checkcorp",
+      "agency": "Mississippi Department of Revenue",
+      "title": "Tax Clearance Letter",
+      "url": "https://www.dor.ms.gov/business/corporate-income-franchise-tax/tax-clearance-letter",
+      "retrievedAt": "2026-12-19T14:33:33+00:00",
+      "quote": "A Tax Clearance Letter is often requested by the taxpayer for reinstatement",
+      "coversFields": [
+        "entities.corporation.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_clearance.html",
+      "sha256": "ebfeb2942f3c41d9e1c17136ed5dbf59c9d3398225639ca45436d0daff7ddd2e",
+      "httpStatus": 200
+    },
+    {
+      "id": "checknonprofit",
+      "agency": "Mississippi Department of Revenue",
+      "title": "Tax Clearance Letter",
+      "url": "https://www.dor.ms.gov/business/corporate-income-franchise-tax/tax-clearance-letter",
+      "retrievedAt": "2026-12-19T14:33:33+00:00",
+      "quote": "A Tax Clearance Letter is often requested by the taxpayer for reinstatement",
+      "coversFields": [
+        "entities.nonprofit.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_clearance.html",
+      "sha256": "ebfeb2942f3c41d9e1c17136ed5dbf59c9d3398225639ca45436d0daff7ddd2e",
+      "httpStatus": 200
+    },
+    {
+      "id": "checkforeignEntity",
+      "agency": "Mississippi Department of Revenue",
+      "title": "Tax Clearance Letter",
+      "url": "https://www.dor.ms.gov/business/corporate-income-franchise-tax/tax-clearance-letter",
+      "retrievedAt": "2026-12-19T14:33:33+00:00",
+      "quote": "A Tax Clearance Letter is often requested by the taxpayer for reinstatement",
+      "coversFields": [
+        "entities.foreignEntity.taxGate.unverifiedReason"
+      ],
+      "snapshot": "state_clearance.html",
+      "sha256": "ebfeb2942f3c41d9e1c17136ed5dbf59c9d3398225639ca45436d0daff7ddd2e",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Mississippi Secretary of State",
+      "title": "Business Services — filing assistance",
+      "url": "https://www.sos.ms.gov/business-services/business-faqs",
+      "retrievedAt": "2026-12-19T14:24:02+00:00",
+      "quote": "Business Services Customer Service Line at <a href=\"tel:6013591633\">601-359-1633",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "5e0103112de1f58e0c66d9cee23f3418b563c9ad6933fae2357bd43fd25cee91",
+      "httpStatus": 200
+    },
+    {
+      "id": "effect",
+      "agency": "Mississippi Legislature",
+      "title": "SB 2805, section 79-4-14.03",
+      "url": "https://billstatus.ls.state.ms.us/documents/2000/pdf/SB/2800-2899/SB2805SG.pdf",
+      "retrievedAt": "2026-12-19T14:33:31+00:00",
+      "quote": "A corporation is dissolved upon the effective date of its articles",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_sb.pdf",
+      "sha256": "26d91043b37d713c6abe332cbb16f1196d64b18805bfb9dec88729f322c54b5f",
+      "httpStatus": 200
+    },
+    {
+      "id": "approval_facts",
+      "agency": "Mississippi Legislature",
+      "title": "Nonprofit dissolution · Mississippi Code 79-11-336 and 79-11-337",
+      "url": "https://billstatus.ls.state.ms.us/documents/2009/pdf/HB/0600-0699/HB0680SG.pdf",
+      "retrievedAt": "2026-12-19T18:03:49+00:00",
+      "quote": "The date dissolution was authorized",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_npassets.pdf",
+      "sha256": "eb42473a6fae80ade4dd1ef4b2946bfa28a7d736240a2656fe0037b769a6540f",
+      "httpStatus": 200
+    },
+    {
+      "id": "member_vote",
+      "agency": "Mississippi Legislature",
+      "title": "Nonprofit dissolution · Mississippi Code 79-11-336 and 79-11-337",
+      "url": "https://billstatus.ls.state.ms.us/documents/2009/pdf/HB/0600-0699/HB0680SG.pdf",
+      "retrievedAt": "2026-12-19T18:03:49+00:00",
+      "quote": "If approval by members was required",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_npassets.pdf",
+      "sha256": "eb42473a6fae80ade4dd1ef4b2946bfa28a7d736240a2656fe0037b769a6540f",
+      "httpStatus": 200
+    },
+    {
+      "id": "debts",
+      "agency": "Mississippi Legislature",
+      "title": "Nonprofit dissolution · Mississippi Code 79-11-336 and 79-11-337",
+      "url": "https://billstatus.ls.state.ms.us/documents/2009/pdf/HB/0600-0699/HB0680SG.pdf",
+      "retrievedAt": "2026-12-19T18:03:49+00:00",
+      "quote": "That all debts, obligations and liabilities of the",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npassets.pdf",
+      "sha256": "eb42473a6fae80ade4dd1ef4b2946bfa28a7d736240a2656fe0037b769a6540f",
+      "httpStatus": 200
+    },
+    {
+      "id": "conditional",
+      "agency": "Mississippi Legislature",
+      "title": "Nonprofit dissolution · Mississippi Code 79-11-336 and 79-11-337",
+      "url": "https://billstatus.ls.state.ms.us/documents/2009/pdf/HB/0600-0699/HB0680SG.pdf",
+      "retrievedAt": "2026-12-19T18:03:49+00:00",
+      "quote": "shall be returned, transferred or",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npassets.pdf",
+      "sha256": "eb42473a6fae80ade4dd1ef4b2946bfa28a7d736240a2656fe0037b769a6540f",
+      "httpStatus": 200
+    },
+    {
+      "id": "charitable",
+      "agency": "Mississippi Legislature",
+      "title": "Nonprofit dissolution · Mississippi Code 79-11-336 and 79-11-337",
+      "url": "https://billstatus.ls.state.ms.us/documents/2009/pdf/HB/0600-0699/HB0680SG.pdf",
+      "retrievedAt": "2026-12-19T18:03:49+00:00",
+      "quote": "assets shall be transferred to another charitable organization",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npassets.pdf",
+      "sha256": "eb42473a6fae80ade4dd1ef4b2946bfa28a7d736240a2656fe0037b769a6540f",
+      "httpStatus": 200
+    },
+    {
+      "id": "recipients",
+      "agency": "Mississippi Legislature",
+      "title": "Nonprofit dissolution · Mississippi Code 79-11-336 and 79-11-337",
+      "url": "https://billstatus.ls.state.ms.us/documents/2009/pdf/HB/0600-0699/HB0680SG.pdf",
+      "retrievedAt": "2026-12-19T18:03:49+00:00",
+      "quote": "engaged in activities substantially similar to those of the",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npassets.pdf",
+      "sha256": "eb42473a6fae80ade4dd1ef4b2946bfa28a7d736240a2656fe0037b769a6540f",
+      "httpStatus": 200
+    },
+    {
+      "id": "public",
+      "agency": "Mississippi Legislature",
+      "title": "Nonprofit dissolution · Mississippi Code 79-11-336 and 79-11-337",
+      "url": "https://billstatus.ls.state.ms.us/documents/2009/pdf/HB/0600-0699/HB0680SG.pdf",
+      "retrievedAt": "2026-12-19T18:03:49+00:00",
+      "quote": "state or local government, for a public purpose",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npassets.pdf",
+      "sha256": "eb42473a6fae80ade4dd1ef4b2946bfa28a7d736240a2656fe0037b769a6540f",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_enactment",
+      "agency": "Mississippi Legislature",
+      "title": "2009 HB 680 · Enactment of nonprofit dissolution provisions",
+      "url": "https://billstatus.ls.state.ms.us/2009/pdf/history/HB/HB0680.xml",
+      "retrievedAt": "2026-12-19T18:03:50+00:00",
+      "quote": "04/17 Approved by Governor",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npenact.html",
+      "sha256": "0b2cb191d7ffa325b6eeaf65535f8b59275487c974f905f2dde9fcfb55daa86a",
+      "httpStatus": 200
+    },
+    {
+      "id": "voluntary",
+      "agency": "Mississippi Secretary of State",
+      "title": "Charities Rule 2.09 · Termination of registration or fundraising",
+      "url": "https://www.sos.ms.gov/sites/default/files/charities/MS%20Charities%20Act%20Rules%20-%20September%202025.pdf",
+      "retrievedAt": "2026-12-19T18:03:50+00:00",
+      "quote": "Final Report within thirty (30) days of ceasing activities in the state.",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_charreport.pdf",
+      "sha256": "ed5c3da25e7aa9ffc744580a967d1b27d77def1a0cd3cc0a345bed8addf52e0c",
+      "httpStatus": 200
+    },
+    {
+      "id": "expiry",
+      "agency": "Mississippi Secretary of State",
+      "title": "Charities Rule 2.09 · Termination of registration or fundraising",
+      "url": "https://www.sos.ms.gov/sites/default/files/charities/MS%20Charities%20Act%20Rules%20-%20September%202025.pdf",
+      "retrievedAt": "2026-12-19T18:03:50+00:00",
+      "quote": "within thirty (30)\ndays of the date of termination or expiration, respectively.",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_charreport.pdf",
+      "sha256": "ed5c3da25e7aa9ffc744580a967d1b27d77def1a0cd3cc0a345bed8addf52e0c",
+      "httpStatus": 200
+    },
+    {
+      "id": "stamped",
+      "agency": "Mississippi Secretary of State",
+      "title": "Charities Rule 2.09 · Termination of registration or fundraising",
+      "url": "https://www.sos.ms.gov/sites/default/files/charities/MS%20Charities%20Act%20Rules%20-%20September%202025.pdf",
+      "retrievedAt": "2026-12-19T18:03:50+00:00",
+      "quote": "a filed, stamped\ncopy of the corporation’s Articles of Dissolution",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_charreport.pdf",
+      "sha256": "ed5c3da25e7aa9ffc744580a967d1b27d77def1a0cd3cc0a345bed8addf52e0c",
+      "httpStatus": 200
+    },
+    {
+      "id": "sworn",
+      "agency": "Mississippi Secretary of State",
+      "title": "Charities Rule 2.09 · Termination of registration or fundraising",
+      "url": "https://www.sos.ms.gov/sites/default/files/charities/MS%20Charities%20Act%20Rules%20-%20September%202025.pdf",
+      "retrievedAt": "2026-12-19T18:03:50+00:00",
+      "quote": "A sworn statement signed by an officer of the Charitable Organization",
+      "coversFields": [
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_charreport.pdf",
+      "sha256": "ed5c3da25e7aa9ffc744580a967d1b27d77def1a0cd3cc0a345bed8addf52e0c",
+      "httpStatus": 200
+    },
+    {
+      "id": "end_authority",
+      "agency": "Mississippi Legislature",
+      "title": "HB 1162, section 79-4-15.20",
+      "url": "https://billstatus.ls.state.ms.us/documents/2012/pdf/HB/1100-1199/HB1162SG.pdf",
+      "retrievedAt": "2026-12-19T14:34:06+00:00",
+      "quote": "until it obtains a certificate of withdrawal from the Secretary of",
+      "coversFields": [
+        "entities.foreignEntity.steps.3"
+      ],
+      "snapshot": "state_signed.pdf",
+      "sha256": "537157c05955a4d31cd6d818009eff5d2bd7438af267a5aab1e1606160575a36",
+      "httpStatus": 200
+    },
+    {
+      "id": "end_agent",
+      "agency": "Mississippi Legislature",
+      "title": "HB 1162, section 79-4-15.20",
+      "url": "https://billstatus.ls.state.ms.us/documents/2012/pdf/HB/1100-1199/HB1162SG.pdf",
+      "retrievedAt": "2026-12-19T14:34:06+00:00",
+      "quote": "That it revokes the authority of its registered",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_signed.pdf",
+      "sha256": "537157c05955a4d31cd6d818009eff5d2bd7438af267a5aab1e1606160575a36",
+      "httpStatus": 200
+    },
+    {
+      "id": "unrelated",
+      "agency": "Mississippi Department of Revenue",
+      "title": "Corporate income and franchise tax instructions · Who must file",
+      "url": "https://www.dor.ms.gov/sites/default/files/tax-forms/business/2025%20CIT%20INSTRUCTIONS%2083-100%20-%20Final%20%2001.14.2026.pdf",
+      "retrievedAt": "2026-12-19T18:03:51+00:00",
+      "quote": "filing if they have Mississippi unrelated business taxable",
+      "coversFields": [
+        "taxAccounts.incomeFranchise",
+        "tax.notes"
+      ],
+      "snapshot": "state_incometax.pdf",
+      "sha256": "319588af52ce61eb602d224ad9b1fb19ea7569e42149d3e86b03b19818b08a5b",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Mississippi Secretary of State",
+  "agencyAbbr": "MS SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.sos.ms.gov/business-services/business-faqs",
+  "phone": "601-359-1633",
+  "onlinePortal": null,
+  "officialHosts": [
+    "billstatus.ls.state.ms.us",
+    "mdes.ms.gov",
+    "www.dor.ms.gov",
+    "www.sos.ms.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formNumber": "F0103",
+      "formName": "MS LLC Certificate of Dissolution",
+      "formUrl": null,
+      "fee": {
+        "amount": 50,
+        "basis": "Scheduled filing fee only",
+        "sourceId": "llc"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Mississippi Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "For voluntary consent, obtain agreement from all members unless the formation certificate or operating agreement permits fewer.",
+        "Select the LLC dissolution certificate and verify the entity record. File when winding up begins. A deferred date must fall no later than the ninetieth day after filing.",
+        "Start with File Business Documents. Pay online or print the completed filing and mail it with a check."
+      ],
+      "notes": "Use the domestic certificate for a Mississippi LLC.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llc",
+        "forms",
+        "mail",
+        "consent",
+        "timing",
+        "delay",
+        "exclude"
+      ],
+      "portalUrl": "https://www.sos.ms.gov/business-services/business-faqs",
+      "portalInstruction": "File Business Documents"
+    },
+    "corporation": {
+      "formNumber": "F0014",
+      "formName": "Articles of Dissolution, Profit Corporation",
+      "formUrl": null,
+      "fee": {
+        "amount": 25,
+        "basis": "Scheduled filing fee only",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": null,
+        "agency": "Mississippi Department of Revenue",
+        "form": null,
+        "typicalWait": null,
+        "unverifiedReason": "The DOR reinstatement instructions do not establish whether clearance is required for business corporation dissolution."
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "For the shareholder route, have the board submit dissolution to voting shareholders. Record approval and its date in the articles.",
+        "Choose profit corporation dissolution. The corporation dissolves on the effective date of the articles.",
+        "Start with File Business Documents. Pay online or print the completed filing and mail it with a check."
+      ],
+      "notes": "Ask Business Services whether business corporation dissolution requires tax clearance before filing.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corp",
+        "forms",
+        "mail",
+        "returns",
+        "final",
+        "share",
+        "approved",
+        "checkcorp",
+        "effect"
+      ],
+      "portalUrl": "https://www.sos.ms.gov/business-services/business-faqs",
+      "portalInstruction": "File Business Documents"
+    },
+    "nonprofit": {
+      "formNumber": "F0028",
+      "formName": "Articles of Dissolution–Nonprofit Corporation",
+      "formUrl": null,
+      "fee": {
+        "amount": 25,
+        "basis": "Scheduled filing fee only",
+        "sourceId": "np"
+      },
+      "taxGate": {
+        "type": null,
+        "agency": "Mississippi Department of Revenue",
+        "form": null,
+        "typicalWait": null,
+        "unverifiedReason": "The DOR reinstatement instructions do not establish whether clearance is required for nonprofit dissolution."
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Obtain the required board and member approvals. Include the date of authorization, the board vote and any required member voting details in the articles.",
+        "Pay or provide for all liabilities. Honor conditions on gifts and distribute the remaining assets. A charity under section 79-11-501 must transfer the balance to charities with substantially similar activities or to government for a public purpose. Confirm payment or provision and distribution in the articles.",
+        "Start with File Business Documents. Pay online or print the completed filing and mail it with a check."
+      ],
+      "notes": "Check the tax clearance requirement with Business Services before filing. Registered charities have a separate online Final Report. For voluntary termination, file within 30 days of ceasing activity in Mississippi. For termination or nonrenewal, file within 30 days of termination or expiration, respectively. A domestic charity that ceased operations and sold or distributed all or substantially all assets must include stamped articles, officer and trustee details, financial records and a sworn distribution statement.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "np",
+        "forms",
+        "mail",
+        "checknonprofit",
+        "approval_facts",
+        "member_vote",
+        "debts",
+        "conditional",
+        "charitable",
+        "recipients",
+        "public",
+        "np_enactment",
+        "voluntary",
+        "expiry",
+        "stamped",
+        "sworn"
+      ],
+      "portalUrl": "https://www.sos.ms.gov/business-services/business-faqs",
+      "portalInstruction": "File Business Documents"
+    },
+    "foreignEntity": {
+      "formNumber": "F0015",
+      "formName": "Application of Certificate of Withdrawal",
+      "formUrl": null,
+      "fee": {
+        "amount": 25,
+        "basis": "Scheduled filing fee only",
+        "sourceId": "foreign"
+      },
+      "taxGate": {
+        "type": null,
+        "agency": "Mississippi Department of Revenue",
+        "form": null,
+        "typicalWait": null,
+        "unverifiedReason": "The DOR reinstatement instructions do not establish whether clearance is required for foreign corporation withdrawal."
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Confirm the corporation has stopped doing business in Mississippi. Surrender its authority, revoke the registered agent’s authority to accept service and appoint the Secretary of State to receive legal papers for prior matters.",
+        "Provide a mailing address for legal papers and report any changes to the Secretary of State.",
+        "Start with File Business Documents. Pay online or print the completed filing and mail it with a check.",
+        "Obtain the certificate of withdrawal from the Secretary of State. Before filing a final corporate return, confirm that the corporation has no assets left in Mississippi."
+      ],
+      "notes": "Ask Business Services whether foreign corporation withdrawal requires tax clearance before filing.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "foreign",
+        "forms",
+        "mail",
+        "assets",
+        "returns",
+        "finalrule",
+        "stop",
+        "address",
+        "checkforeignEntity",
+        "end_authority",
+        "end_agent"
+      ],
+      "portalUrl": "https://www.sos.ms.gov/business-services/business-faqs",
+      "portalInstruction": "File Business Documents"
+    }
+  },
+  "tax": {
+    "taxAgency": "Mississippi Department of Revenue",
+    "taxAgencyUrl": "https://www.dor.ms.gov/business/business-tax-frequently-asked-questions",
+    "taxAgencyPhone": null,
+    "notes": "The DOR Tax Clearance Letter excludes LLCs. Its reinstatement instructions do not settle whether a corporation needs clearance for voluntary dissolution or withdrawal. Check with Business Services. For a required final corporate return, check Final Return.",
+    "clearanceRequired": null,
+    "finalReturnRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Confirm turnaround with Mississippi Secretary of State",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Review the LLC consent threshold or corporate voting records.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Keep required corporate returns current through formal dissolution or withdrawal. Exempt organizations should check whether unrelated business taxable income in Mississippi creates a filing duty.",
+    "salesTax": "Resolve sales tax debts. Responsible officers may remain personally liable.",
+    "payrollWithholding": "File the final withholding return and request closure through TAP.",
+    "unemploymentSUTA": "Confirm unemployment account status with MDES. Check service availability before filing.",
+    "sourceIds": [
+      "tax",
+      "returns",
+      "sales",
+      "uc",
+      "unrelated"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "filing",
+      "title": "Remaining Mississippi assets",
+      "description": "A withdrawing corporation must have no Mississippi assets for its final return to be valid.",
+      "deadline": "Before filing the final return",
+      "sourceIds": [
+        "assets"
+      ],
+      "amount": null,
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Mississippi Secretary of State",
+    "standardProcessingDays": "Confirma el plazo con Mississippi Secretary of State",
+    "expedite": [],
+    "llc_steps": [
+      "Para la vía de consentimiento, obtén el acuerdo de todos los miembros salvo que el certificado constitutivo o el acuerdo operativo permita menos.",
+      "Elige el certificado de disolución de LLC y verifica el registro. Presenta el certificado al iniciar la liquidación. La fecha diferida no puede superar el día noventa tras la presentación.",
+      "Empieza en File Business Documents. Paga en línea o imprime el trámite completado y envíalo por correo con cheque."
+    ],
+    "llc_notes": "Usa el certificado local para una LLC de Misisipi.",
+    "llc_fieldTraps": [],
+    "llc_feeBasis": "Solo la tarifa oficial del trámite",
+    "corp_steps": [
+      "Por la vía de accionistas, la junta somete la disolución a los accionistas con voto. Registra la aprobación y su fecha en los artículos.",
+      "Elige la disolución de una sociedad con fines de lucro. La sociedad se disuelve en la fecha de efecto de los artículos de disolución.",
+      "Empieza en File Business Documents. Paga en línea o imprime el trámite completado y envíalo por correo con cheque."
+    ],
+    "corp_notes": "Consulta con Business Services si se exige un certificado fiscal previo para el trámite de disolución comercial.",
+    "corp_fieldTraps": [],
+    "corp_feeBasis": "Solo la tarifa oficial del trámite",
+    "nonprofit_steps": [
+      "Obtén las aprobaciones necesarias de la junta y los miembros. Incluye en los artículos la fecha de autorización, la votación de la junta y los datos exigidos sobre el voto de los miembros.",
+      "Paga todas las obligaciones o reserva fondos suficientes para cubrirlas. Respeta las condiciones de las donaciones y distribuye los bienes restantes. Las entidades benéficas de la sección 79-11-501 deben transferir el saldo a entidades benéficas de actividad sustancialmente similar o al gobierno para un fin público. Deja constancia del pago o la reserva y del reparto en los artículos.",
+      "Empieza en File Business Documents. Paga en línea o imprime el trámite completado y envíalo por correo con cheque."
+    ],
+    "nonprofit_notes": "Antes de presentar, consulta con Business Services si se exige autorización fiscal. Las entidades benéficas registradas presentan por separado un informe final en línea. Para la baja voluntaria, presenta el informe dentro de los 30 días siguientes al cese de actividades en Misisipi. En caso de cancelación o no renovación, preséntalo dentro de los 30 días siguientes a la cancelación o al vencimiento del registro, respectivamente. Una entidad benéfica constituida en Misisipi que haya cesado sus operaciones y vendido o distribuido todos o casi todos sus bienes debe incluir los artículos sellados, datos de los directivos y fiduciarios, registros financieros y una declaración jurada del reparto.",
+    "nonprofit_fieldTraps": [],
+    "nonprofit_feeBasis": "Solo la tarifa oficial del trámite",
+    "foreignEntity_steps": [
+      "Confirma que la sociedad dejó de operar en Misisipi. Renuncia a la autorización, revoca la facultad del agente registrado para recibir notificaciones y designa a la Secretaría de Estado para recibirlas por asuntos anteriores.",
+      "Indica una dirección postal para notificaciones judiciales e informa a la Secretaría de Estado si cambia.",
+      "Empieza en File Business Documents. Paga en línea o imprime el trámite completado y envíalo por correo con cheque.",
+      "Obtén el certificado de retiro de la Secretaría de Estado. Antes de presentar la declaración final de la sociedad, confirma que ya no conserva bienes en Misisipi."
+    ],
+    "foreignEntity_notes": "Consulta con Business Services si se exige un certificado fiscal previo para el trámite de retiro de sociedad extranjera.",
+    "foreignEntity_fieldTraps": [],
+    "foreignEntity_feeBasis": "Solo la tarifa oficial del trámite",
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Revisa el umbral de consentimiento de la LLC o las actas de votación corporativas.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null,
+    "tax_notes": "La carta de autorización fiscal del DOR excluye a las LLC. Las instrucciones de restablecimiento no aclaran si una sociedad necesita autorización fiscal para la disolución voluntaria o el retiro. Consulta con Business Services. Si debes presentar una declaración final de la sociedad, marca Final Return.",
+    "taxAccounts": {
+      "incomeFranchise": "Mantén al día las declaraciones obligatorias hasta la disolución o el retiro formal. Si la entidad está exenta, comprueba si los ingresos imponibles de actividades ajenas a su fin en Misisipi exigen declarar.",
+      "salesTax": "Resuelve las deudas de ventas. Los directivos responsables pueden responder personalmente.",
+      "payrollWithholding": "Presenta la declaración final de retenciones y solicita la baja por TAP.",
+      "unemploymentSUTA": "Verifica la cuenta de desempleo con MDES. Comprueba la disponibilidad antes de presentar documentos.",
+      "sourceIds": [
+        "tax",
+        "returns",
+        "sales",
+        "uc",
+        "unrelated"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "filing",
+        "title": "Activos en Misisipi",
+        "description": "Para que sea válida la declaración final de una sociedad que se retira, no deben quedar activos en Misisipi.",
+        "deadline": "Antes de presentar la declaración final",
+        "sourceIds": [
+          "assets"
+        ],
+        "amount": null,
+        "inputs": [],
+        "formula": null
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T18:25:53+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

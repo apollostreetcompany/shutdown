@@ -1,78 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "GA",
   "name": "Georgia",
   "slug": "georgia",
-  "agency": "Georgia Secretary of State, Corporations Division",
-  "agencyAbbr": "SoS",
-  "website": "https://sos.ga.gov",
-  "onlinePortal": "https://ecorp.sos.ga.gov",
-  "phone": "(404) 656-2817",
-  "address": "2 Martin Luther King Jr. Dr. SE, Suite 313 West Tower, Atlanta, GA 30334",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Certificate of Termination",
-      "formNumber": "CD 415",
-      "formUrl": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Certificate%20of%20Termination%20(CD%20415).pdf",
-      "fee": 0,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://ecorp.sos.ga.gov",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority of members",
-        "Wind up business affairs and settle debts",
-        "File Certificate of Termination (Form CD 415) online through eCorp portal",
-        "No filing fee for online filing ($10 service charge for paper filing)",
-        "File final state tax returns with Georgia Department of Revenue"
-      ],
-      "notes": "No fee for online filing through eCorp. Paper filing incurs a $10 service charge. Georgia LLCs file a Certificate of Termination rather than Articles of Dissolution."
-    },
-    "corporation": {
-      "formName": "Notice of Intent to Dissolve / Articles of Dissolution",
-      "formNumber": "CD 410 / CD 411",
-      "formUrl": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Notice%20of%20Intent%20to%20Dissolve,%20Profit%20Corporation%20(CD%20410).pdf",
-      "fee": 0,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://ecorp.sos.ga.gov",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "File Notice of Intent to Dissolve (Form CD 410) with Secretary of State",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File Articles of Dissolution (Form CD 411) with Secretary of State after winding up",
-        "No filing fee for online filing ($10 service charge for paper filing)",
-        "File final state tax returns with Georgia Department of Revenue"
-      ],
-      "notes": "No fee for online filing through eCorp. Paper filing incurs a $10 service charge. Corporation dissolution is a two-step process: first file Notice of Intent to Dissolve, then Articles of Dissolution after winding up."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Georgia Department of Revenue",
-    "taxAgencyUrl": "https://dor.georgia.gov",
-    "taxAgencyPhone": "(877) 423-6711",
-    "notes": "File final Georgia corporate income tax return (Form 600 or 600S). Close all state tax accounts including sales tax and withholding accounts."
-  },
-  "timeline": {
-    "standardProcessingDays": "3-5 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "Same day to 1 business day",
-    "expeditedFee": 100,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": true,
-    "publicationDetails": "Corporations must publish notice of intent to dissolve in the legal organ of the county where the registered office is located, once a week for two consecutive weeks. $40 newspaper fee. LLCs are exempt from publication.",
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing; publish notice for unknown creditors",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Reasonable time to wind up affairs after filing Notice of Intent to Dissolve",
-    "boardOrMemberApproval": "Majority vote of members (LLC) or shareholders (Corp) required"
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -86,39 +16,1012 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver conforme al acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio y saldar las deudas",
-      "Presentar el certificado de Terminación (Formulario CD 415) en línea a través del portal eCorp",
-      "Sin tarifa de presentación para la presentación en línea (cargo de servicio de $10 para presentación en papel)",
-      "Presentar las declaraciones de impuestos estatales finales ante Georgia Department of Revenue"
-    ],
-    "llc_notes": "Sin tarifa para la presentación en línea a través de eCorp. La presentación en papel genera un cargo de servicio de $10. Las LLC de Georgia presentan un Certificado de Terminación en lugar de Artículos de disolución.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Presentar el Aviso de Intención de Disolver (Formulario CD 410) ante la Secretaría de Estado",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar las deudas",
-      "Presentar los artículos de disolución (Formulario CD 411) ante la Secretaría de Estado después del proceso de liquidación",
-      "Sin tarifa de presentación para la presentación en línea (cargo de servicio de $10 para presentación en papel)",
-      "Presentar las declaraciones de impuestos estatales finales ante Georgia Department of Revenue"
-    ],
-    "corp_notes": "Sin tarifa para la presentación en línea a través de eCorp. La presentación en papel genera un cargo de servicio de $10. La disolución de una corporación es un proceso de dos pasos: primero presentar el Aviso de Intención de Disolver y luego los artículos de disolución después del proceso de liquidación.",
-    "tax_notes": "Presentar la declaración final de impuesto sobre la renta corporativa de Georgia (Formulario 600 o 600S). Cerrar todas las cuentas fiscales estatales, incluyendo las cuentas de impuesto sobre ventas y retención.",
-    "employeeNotification": "Cumplir con la Ley WARN federal si se tienen 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; publicar un aviso para los acreedores desconocidos",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "Tiempo razonable para liquidar los asuntos del negocio después de presentar el Aviso de Intención de Disolver",
-    "boardOrMemberApproval": "Se requiere voto mayoritario de los miembros (LLC) o Accionistas (Corporación)",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "forms",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Georgia Business Forms",
+      "url": "https://sos.ga.gov/page/georgia-business-forms",
+      "retrievedAt": "2026-12-19T14:13:20+00:00",
+      "quote": "Certificate of Termination (CD 415)",
+      "coversFields": [
+        "website",
+        "agency",
+        "entities.llc.formNumber"
+      ],
+      "snapshot": "state_gaforms.html",
+      "sha256": "a5a7f25b60b1115d40ebd44743814e9de0f3a71df48850ddd1700f67b099d2ab",
+      "httpStatus": 200
+    },
+    {
+      "id": "online",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Georgia eCorp filing",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Certificate%20of%20Termination%20%28CD%20415%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:14+00:00",
+      "quote": "certificate of termination online at https://ecorp.sos.ga.gov/",
+      "coversFields": [
+        "onlinePortal",
+        "filingChannel",
+        "entities.llc.onlineFiling"
+      ],
+      "snapshot": "state_cd415.pdf",
+      "sha256": "2a48484fed5861484f9819207b5234a4f174518131991102832d017260208c88",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_fee",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Certificate of Termination (LLC) — online and paper",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Reference%20-%20Filing%20Fees%20%28Effective%209.6.2025%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:12+00:00",
+      "quote": "Certificate of Termination (LLC)                                                                        No Fee             +$10.00",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.onlineFiling"
+      ],
+      "snapshot": "state_gafee.pdf",
+      "sha256": "a3d06205287ee78343517d6def72ec27ee6f92a0d7dcc09a372a052bea0b4ff6",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_fee",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Articles of Dissolution (Domestic Corporations) — online and paper",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Reference%20-%20Filing%20Fees%20%28Effective%209.6.2025%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:12+00:00",
+      "quote": "Articles of Dissolution (Domestic Corporations)                                                         No Fee             +$10.00",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.onlineFiling"
+      ],
+      "snapshot": "state_gafee.pdf",
+      "sha256": "a3d06205287ee78343517d6def72ec27ee6f92a0d7dcc09a372a052bea0b4ff6",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofit_fee",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Articles of Dissolution (Domestic Corporations) — online and paper",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Reference%20-%20Filing%20Fees%20%28Effective%209.6.2025%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:12+00:00",
+      "quote": "Articles of Dissolution (Domestic Corporations)                                                         No Fee             +$10.00",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.onlineFiling"
+      ],
+      "snapshot": "state_gafee.pdf",
+      "sha256": "a3d06205287ee78343517d6def72ec27ee6f92a0d7dcc09a372a052bea0b4ff6",
+      "httpStatus": 200
+    },
+    {
+      "id": "withdraw_fee",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Application for Withdrawal of Certificate of Authority (Foreign Corporation, LLC, LP, LLP, LLLP) — online and paper",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Reference%20-%20Filing%20Fees%20%28Effective%209.6.2025%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:12+00:00",
+      "quote": "Application for Withdrawal of Certificate of Authority (Foreign Corporation, LLC, LP, LLP, LLLP)        No Fee             +$10.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.onlineFiling"
+      ],
+      "snapshot": "state_gafee.pdf",
+      "sha256": "a3d06205287ee78343517d6def72ec27ee6f92a0d7dcc09a372a052bea0b4ff6",
+      "httpStatus": 200
+    },
+    {
+      "id": "intent_fee",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Notice of intent filing fees",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Reference%20-%20Filing%20Fees%20%28Effective%209.6.2025%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:12+00:00",
+      "quote": "Notice of Intent to Dissolve (Domestic Corporations)                                                    No Fee             +$10.00",
+      "coversFields": [
+        "entities.corporation.fee.basis",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_gafee.pdf",
+      "sha256": "a3d06205287ee78343517d6def72ec27ee6f92a0d7dcc09a372a052bea0b4ff6",
+      "httpStatus": 200
+    },
+    {
+      "id": "termination",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "CD 415 — certificate of termination",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Certificate%20of%20Termination%20%28CD%20415%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:14+00:00",
+      "quote": "A dissolved limited liability company may file a certificate of\ntermination with the Secretary of State.",
+      "coversFields": [
+        "entities.llc.formName",
+        "entities.llc.formNumber",
+        "entities.llc.steps.0",
+        "entities.llc.taxGate.type"
+      ],
+      "snapshot": "state_cd415.pdf",
+      "sha256": "2a48484fed5861484f9819207b5234a4f174518131991102832d017260208c88",
+      "httpStatus": 200
+    },
+    {
+      "id": "debts",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "CD 415 — debt statement",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Certificate%20of%20Termination%20%28CD%20415%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:14+00:00",
+      "quote": "paid, discharged, or barred; or adequate provision made therefor.",
+      "coversFields": [
+        "entities.llc.steps.1",
+        "requirements.creditorNotification"
+      ],
+      "snapshot": "state_cd415.pdf",
+      "sha256": "2a48484fed5861484f9819207b5234a4f174518131991102832d017260208c88",
+      "httpStatus": 200
+    },
+    {
+      "id": "actions",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "CD 415 — pending actions",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Certificate%20of%20Termination%20%28CD%20415%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:14+00:00",
+      "quote": "There are no actions pending against the limited liability company in any court.",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_cd415.pdf",
+      "sha256": "2a48484fed5861484f9819207b5234a4f174518131991102832d017260208c88",
+      "httpStatus": 200
+    },
+    {
+      "id": "stock",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "CD 412 — profit corporation",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Profit%20Corporation%20%28CD%20412%29.pdf",
+      "retrievedAt": "2026-12-19T14:13:26+00:00",
+      "quote": "A corporation that has issued shares\nand commenced business may dissolve by filing a Notice of Intent to Dissolve",
+      "coversFields": [
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.notes",
+        "entities.corporation.steps.0",
+        "entities.corporation.taxGate.type"
+      ],
+      "snapshot": "state_cd412pdf.pdf",
+      "sha256": "e758c073b25706b9cc9f35a995269f6f490811582d496e31d0aef7cb604c7e5e",
+      "httpStatus": 200
+    },
+    {
+      "id": "charity",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "CD 530 — nonprofit corporation",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Nonprofit%20Corporation%20%28CD%20530%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:16+00:00",
+      "quote": "A nonprofit corporation that has\ncommenced activities may dissolve by filing a Notice of Intent to Dissolve",
+      "coversFields": [
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.notes",
+        "entities.nonprofit.steps.0",
+        "entities.nonprofit.taxGate.type"
+      ],
+      "snapshot": "state_cd530.pdf",
+      "sha256": "825c7adddd56bbf5838fbe51e43f981e2c05f433113c69227995133161ca1ee5",
+      "httpStatus": 200
+    },
+    {
+      "id": "publish_stock",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Publication for corporation",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Notice%20of%20Intent%20to%20Dissolve%2C%20Profit%20Corporation%20%28CD%20410%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:19+00:00",
+      "quote": "publication fee of $40.00 has been forwarded to the official organ\n  of the county of the registered office",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "requirements.publicationDetails",
+        "stateTraps.0.amount",
+        "stateTraps.0.description",
+        "stateTraps.0.deadline"
+      ],
+      "snapshot": "state_cd410.pdf",
+      "sha256": "56cdcb177a5ae1ba2d86562ce0ef1da5673c8c8f76d38632d5ac1ecde99486b8",
+      "httpStatus": 200
+    },
+    {
+      "id": "shareholders",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Approval by shareholders",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Notice%20of%20Intent%20to%20Dissolve%2C%20Profit%20Corporation%20%28CD%20410%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:19+00:00",
+      "quote": "Dissolution of the corporation was duly approved by the shareholders",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_cd410.pdf",
+      "sha256": "56cdcb177a5ae1ba2d86562ce0ef1da5673c8c8f76d38632d5ac1ecde99486b8",
+      "httpStatus": 200
+    },
+    {
+      "id": "cd412pdf",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Notice filing date",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Profit%20Corporation%20%28CD%20412%29.pdf",
+      "retrievedAt": "2026-12-19T14:13:26+00:00",
+      "quote": "The date on which the Notice of Intent to Dissolve was filed with the Secretary of State was:",
+      "coversFields": [
+        "entities.corporation.steps.2"
+      ],
+      "snapshot": "state_cd412pdf.pdf",
+      "sha256": "e758c073b25706b9cc9f35a995269f6f490811582d496e31d0aef7cb604c7e5e",
+      "httpStatus": 200
+    },
+    {
+      "id": "cd412pdfdebt",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Provision for obligations",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Profit%20Corporation%20%28CD%20412%29.pdf",
+      "retrievedAt": "2026-12-19T14:13:26+00:00",
+      "quote": "All known debts, liabilities, and obligations of the corporation have been paid and discharged.",
+      "coversFields": [
+        "entities.corporation.steps.2",
+        "requirements.creditorNotification"
+      ],
+      "snapshot": "state_cd412pdf.pdf",
+      "sha256": "e758c073b25706b9cc9f35a995269f6f490811582d496e31d0aef7cb604c7e5e",
+      "httpStatus": 200
+    },
+    {
+      "id": "publish_nonprofit",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Publication for nonprofit",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Notice%20of%20Intent%20to%20Dissolve%2C%20Nonprofit%20Corporation%20%28CD%20525%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:43+00:00",
+      "quote": "publication fee of $40.00 has been forwarded to the official organ\n  of the county of the registered office",
+      "coversFields": [
+        "entities.nonprofit.steps.0",
+        "requirements.publicationDetails",
+        "stateTraps.0.amount",
+        "stateTraps.0.description",
+        "stateTraps.0.deadline"
+      ],
+      "snapshot": "state_cd525.pdf",
+      "sha256": "e4839a7d4fc06656b5ff0ad1dae0ef7d829fd647c10d2ab2b90a03d5812a8b1f",
+      "httpStatus": 200
+    },
+    {
+      "id": "members",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Approval by members",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Notice%20of%20Intent%20to%20Dissolve%2C%20Nonprofit%20Corporation%20%28CD%20525%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:43+00:00",
+      "quote": "Dissolution of the corporation was duly approved by the members",
+      "coversFields": [
+        "entities.nonprofit.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_cd525.pdf",
+      "sha256": "e4839a7d4fc06656b5ff0ad1dae0ef7d829fd647c10d2ab2b90a03d5812a8b1f",
+      "httpStatus": 200
+    },
+    {
+      "id": "cd530",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Notice filing date",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Nonprofit%20Corporation%20%28CD%20530%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:16+00:00",
+      "quote": "The date on which the Notice of Intent to Dissolve was filed with the Secretary of State was:",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_cd530.pdf",
+      "sha256": "825c7adddd56bbf5838fbe51e43f981e2c05f433113c69227995133161ca1ee5",
+      "httpStatus": 200
+    },
+    {
+      "id": "cd530debt",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Provision for obligations",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Nonprofit%20Corporation%20%28CD%20530%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:16+00:00",
+      "quote": "All known debts, liabilities, and obligations of the corporation have been paid and discharged.",
+      "coversFields": [
+        "entities.nonprofit.steps.2",
+        "requirements.creditorNotification"
+      ],
+      "snapshot": "state_cd530.pdf",
+      "sha256": "825c7adddd56bbf5838fbe51e43f981e2c05f433113c69227995133161ca1ee5",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "CD 555 — withdrawal of authority",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Application%20-%20Certificate%20of%20Authority%20Withdrawal%20%28CD%20555%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:41+00:00",
+      "quote": "no longer transacts business in Georgia and surrenders\n   its certificate of authority.",
+      "coversFields": [
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.steps.0",
+        "entities.foreignEntity.taxGate.type"
+      ],
+      "snapshot": "state_cd555.pdf",
+      "sha256": "81f8d01eb6e1d7741691eb81de362a7a6fc382d64c258e588c343d0956c0efb1",
+      "httpStatus": 200
+    },
+    {
+      "id": "address",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "CD 555 — mailing address",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Application%20-%20Certificate%20of%20Authority%20Withdrawal%20%28CD%20555%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:41+00:00",
+      "quote": "Any process served on the entity after withdrawal from Georgia may be mailed to the following address:",
+      "coversFields": [
+        "entities.foreignEntity.steps.1",
+        "requirements.registeredAgentNotes"
+      ],
+      "snapshot": "state_cd555.pdf",
+      "sha256": "81f8d01eb6e1d7741691eb81de362a7a6fc382d64c258e588c343d0956c0efb1",
+      "httpStatus": 200
+    },
+    {
+      "id": "returns",
+      "agency": "Georgia Department of Revenue",
+      "title": "Close a Business in Georgia",
+      "url": "https://dor.georgia.gov/how-do-i-close-business-georgia",
+      "retrievedAt": "2026-12-19T14:12:06+00:00",
+      "quote": "Taxpayer must be compliant with DOR (all required returns on file).",
+      "coversFields": [
+        "tax.taxAgency",
+        "tax.taxAgencyUrl",
+        "tax.notes",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_gador.html",
+      "sha256": "32a98cf78acd6da09cb1d8053f79cd7a33817e732544de863b50db783f63703a",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "Georgia Department of Revenue",
+      "title": "Sales and use account",
+      "url": "https://dor.georgia.gov/how-do-i-close-business-georgia",
+      "retrievedAt": "2026-12-19T14:12:06+00:00",
+      "quote": "Select the Sales and Use Account &gt; See more…",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_gador.html",
+      "sha256": "32a98cf78acd6da09cb1d8053f79cd7a33817e732544de863b50db783f63703a",
+      "httpStatus": 200
+    },
+    {
+      "id": "withholding",
+      "agency": "Georgia Department of Revenue",
+      "title": "Withholding closure",
+      "url": "https://dor.georgia.gov/how-do-i-close-business-georgia",
+      "retrievedAt": "2026-12-19T14:12:06+00:00",
+      "quote": "Select the Withholding Account&nbsp;&gt;&nbsp; See more…",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_gador.html",
+      "sha256": "32a98cf78acd6da09cb1d8053f79cd7a33817e732544de863b50db783f63703a",
+      "httpStatus": 200
+    },
+    {
+      "id": "request",
+      "agency": "Georgia Department of Revenue",
+      "title": "Georgia Tax Center closure request",
+      "url": "https://dor.georgia.gov/how-do-i-close-business-georgia",
+      "retrievedAt": "2026-12-19T14:12:06+00:00",
+      "quote": "From the Management box &gt; select Request to Close Account",
+      "coversFields": [
+        "tax.notes",
+        "taxAccounts.salesTax",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_gador.html",
+      "sha256": "32a98cf78acd6da09cb1d8053f79cd7a33817e732544de863b50db783f63703a",
+      "httpStatus": 200
+    },
+    {
+      "id": "wages",
+      "agency": "Georgia Department of Labor",
+      "title": "Unemployment insurance reports",
+      "url": "https://dol.georgia.gov/employers/taxes-unemployment-insurance-claims",
+      "retrievedAt": "2026-12-19T14:13:48+00:00",
+      "quote": "Quarterly tax, wage report, and payment information for employers.",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_gaunemployment.html",
+      "sha256": "8d64ed85059965ad71e845c24eb023db41e1a13601b5fce50c8d1ec703568173",
+      "httpStatus": 200
+    },
+    {
+      "id": "rush0",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Two Business Days expedited review",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Reference%20-%20Filing%20Fees%20%28Effective%209.6.2025%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:12+00:00",
+      "quote": "Two Business Days Expedited Service                                                                                   $120.00",
+      "coversFields": [
+        "expedite.0.fee",
+        "expedite.0.turnaround",
+        "timeline.expeditedFee",
+        "timeline.expeditedAvailable"
+      ],
+      "snapshot": "state_gafee.pdf",
+      "sha256": "a3d06205287ee78343517d6def72ec27ee6f92a0d7dcc09a372a052bea0b4ff6",
+      "httpStatus": 200
+    },
+    {
+      "id": "rush1",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Same Day expedited review",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Reference%20-%20Filing%20Fees%20%28Effective%209.6.2025%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:12+00:00",
+      "quote": "Same Day Expedited Service                                                                                            $275.00",
+      "coversFields": [
+        "expedite.1.fee",
+        "expedite.1.turnaround"
+      ],
+      "snapshot": "state_gafee.pdf",
+      "sha256": "a3d06205287ee78343517d6def72ec27ee6f92a0d7dcc09a372a052bea0b4ff6",
+      "httpStatus": 200
+    },
+    {
+      "id": "rush2",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "One Hour expedited review",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Reference%20-%20Filing%20Fees%20%28Effective%209.6.2025%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:12+00:00",
+      "quote": "One Hour Expedited Service                                                                                            $1200.00",
+      "coversFields": [
+        "expedite.2.fee",
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "state_gafee.pdf",
+      "sha256": "a3d06205287ee78343517d6def72ec27ee6f92a0d7dcc09a372a052bea0b4ff6",
+      "httpStatus": 200
+    },
+    {
+      "id": "same_cutoff",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Same-day request cutoff",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Reference%20-%20Filing%20Fees%20%28Effective%209.6.2025%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:12+00:00",
+      "quote": "processing service requests must be received by the Division by noon of a business day.",
+      "coversFields": [
+        "expedite.1.turnaround"
+      ],
+      "snapshot": "state_gafee.pdf",
+      "sha256": "a3d06205287ee78343517d6def72ec27ee6f92a0d7dcc09a372a052bea0b4ff6",
+      "httpStatus": 200
+    },
+    {
+      "id": "hour_cutoff",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "One-hour review window",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Reference%20-%20Filing%20Fees%20%28Effective%209.6.2025%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:12+00:00",
+      "quote": "service requests are reviewed on business days between 9:00 a.m. and 4:00 p.m.",
+      "coversFields": [
+        "expedite.2.turnaround"
+      ],
+      "snapshot": "state_gafee.pdf",
+      "sha256": "a3d06205287ee78343517d6def72ec27ee6f92a0d7dcc09a372a052bea0b4ff6",
+      "httpStatus": 200
+    },
+    {
+      "id": "control",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Georgia control number",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Certificate%20of%20Termination%20%28CD%20415%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:14+00:00",
+      "quote": "Enter the control number of the company.",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_cd415.pdf",
+      "sha256": "2a48484fed5861484f9819207b5234a4f174518131991102832d017260208c88",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_assets",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Nonprofit assets",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Nonprofit%20Corporation%20%28CD%20530%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:16+00:00",
+      "quote": "All remaining property and assets of the corporation have been distributed in accordance with the plan",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_cd530.pdf",
+      "sha256": "825c7adddd56bbf5838fbe51e43f981e2c05f433113c69227995133161ca1ee5",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_assets",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Asset distribution",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Profit%20Corporation%20%28CD%20412%29.pdf",
+      "retrievedAt": "2026-12-19T14:13:26+00:00",
+      "quote": "Adequate provision of all remaining property and assets of the corporation have been made therefor.",
+      "coversFields": [
+        "entities.corporation.steps.2"
+      ],
+      "snapshot": "state_cd412pdf.pdf",
+      "sha256": "e758c073b25706b9cc9f35a995269f6f490811582d496e31d0aef7cb604c7e5e",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpcert0",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Required dissolution certifications",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Profit%20Corporation%20%28CD%20412%29.pdf",
+      "retrievedAt": "2026-12-19T14:13:26+00:00",
+      "quote": "the Notice of Intent to Dissolve has not been\n                    revoked.",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_cd412pdf.pdf",
+      "sha256": "e758c073b25706b9cc9f35a995269f6f490811582d496e31d0aef7cb604c7e5e",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpcert1",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Required dissolution certifications",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Profit%20Corporation%20%28CD%20412%29.pdf",
+      "retrievedAt": "2026-12-19T14:13:26+00:00",
+      "quote": "There are no actions pending against the corporation in any court.",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_cd412pdf.pdf",
+      "sha256": "e758c073b25706b9cc9f35a995269f6f490811582d496e31d0aef7cb604c7e5e",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpcert2",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Required dissolution certifications",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Profit%20Corporation%20%28CD%20412%29.pdf",
+      "retrievedAt": "2026-12-19T14:13:26+00:00",
+      "quote": "Adequate provision has been made for the satisfaction of any judgment, order, or decree",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_cd412pdf.pdf",
+      "sha256": "e758c073b25706b9cc9f35a995269f6f490811582d496e31d0aef7cb604c7e5e",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitcert0",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Required dissolution certifications",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Nonprofit%20Corporation%20%28CD%20530%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:16+00:00",
+      "quote": "the Notice of Intent to Dissolve has not been\n                    revoked.",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_cd530.pdf",
+      "sha256": "825c7adddd56bbf5838fbe51e43f981e2c05f433113c69227995133161ca1ee5",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitcert1",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Required dissolution certifications",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Nonprofit%20Corporation%20%28CD%20530%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:16+00:00",
+      "quote": "There are no actions pending against the corporation in any court.",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_cd530.pdf",
+      "sha256": "825c7adddd56bbf5838fbe51e43f981e2c05f433113c69227995133161ca1ee5",
+      "httpStatus": 200
+    },
+    {
+      "id": "nonprofitcert2",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Required dissolution certifications",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Nonprofit%20Corporation%20%28CD%20530%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:16+00:00",
+      "quote": "Adequate provision has been made for the satisfaction of any judgment, order, or decree",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_cd530.pdf",
+      "sha256": "825c7adddd56bbf5838fbe51e43f981e2c05f433113c69227995133161ca1ee5",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag_notice0",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Attorney General notification",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Nonprofit%20Corporation%20%28CD%20530%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:16+00:00",
+      "quote": "The corporation is not required to notify the Attorney General of its intent to dissolve.",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_cd530.pdf",
+      "sha256": "825c7adddd56bbf5838fbe51e43f981e2c05f433113c69227995133161ca1ee5",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag_notice1",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Attorney General notification",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Nonprofit%20Corporation%20%28CD%20530%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:16+00:00",
+      "quote": "The corporation has notified the Attorney General of its intent to dissolve.",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_cd530.pdf",
+      "sha256": "825c7adddd56bbf5838fbe51e43f981e2c05f433113c69227995133161ca1ee5",
+      "httpStatus": 200
+    },
+    {
+      "id": "update",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "Changes after withdrawal",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Application%20-%20Certificate%20of%20Authority%20Withdrawal%20%28CD%20555%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:41+00:00",
+      "quote": "notify the Secretary of State of any changes in the mailing\n   address provided in item 6.",
+      "coversFields": [
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_cd555.pdf",
+      "sha256": "81f8d01eb6e1d7741691eb81de362a7a6fc382d64c258e588c343d0956c0efb1",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Georgia Secretary of State, Corporations Division",
+      "title": "CD 415 — Corporations Division",
+      "url": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Certificate%20of%20Termination%20%28CD%20415%29.pdf",
+      "retrievedAt": "2026-12-19T14:12:14+00:00",
+      "quote": "CORPORATIONS DIVISION\n2 Martin Luther King Jr. Dr. SE\nSuite 313 West Tower\nAtlanta, Georgia 30334\n(404) 656-2817",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_cd415.pdf",
+      "sha256": "2a48484fed5861484f9819207b5234a4f174518131991102832d017260208c88",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Georgia Secretary of State, Corporations Division",
+  "agencyAbbr": "GA SOS",
+  "address": null,
+  "email": null,
+  "website": "https://sos.ga.gov/page/georgia-business-forms",
+  "phone": "(404) 656-2817",
+  "onlinePortal": "https://ecorp.sos.ga.gov/",
+  "officialHosts": [
+    "dol.georgia.gov",
+    "dor.georgia.gov",
+    "ecorp.sos.ga.gov",
+    "sos.ga.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Certificate of Termination",
+      "formNumber": "CD 415",
+      "formUrl": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Certificate%20of%20Termination%20%28CD%20415%29.pdf",
+      "fee": {
+        "amount": 0,
+        "basis": "Online filing. Paper service costs $10 per document.",
+        "sourceId": "llc_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Georgia Secretary of State, Corporations Division",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm the LLC has dissolved and enter its name and control number.",
+        "Select the statements covering debts and pending lawsuits before signing the termination certificate."
+      ],
+      "notes": "CD 415 is an optional template for a dissolved LLC.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "termination",
+        "llc_fee",
+        "online",
+        "debts",
+        "actions",
+        "control"
+      ]
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "CD 412",
+      "formUrl": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Profit%20Corporation%20%28CD%20412%29.pdf",
+      "fee": {
+        "amount": 0,
+        "basis": "Online filing. Paper service costs $10 per document. Publication is separate.",
+        "sourceId": "corp_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Georgia Secretary of State, Corporations Division",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Document approval by shareholders when required. Arrange publication and file the notice of intent using CD 410 or equivalent.",
+        "Confirm the notice remains unrevoked. Certify no pending court actions or adequate provision for judgments.",
+        "Address debts and asset distribution. Enter the notice filing date on CD 412 or equivalent and file the articles."
+      ],
+      "notes": "For a profit corporation that issued shares and began business.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "stock",
+        "corp_fee",
+        "publish_stock",
+        "shareholders",
+        "intent_fee",
+        "cd412pdf",
+        "cd412pdfdebt",
+        "corp_assets",
+        "corpcert0",
+        "corpcert1",
+        "corpcert2"
+      ]
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": "CD 530",
+      "formUrl": "https://sos.ga.gov/sites/default/files/forms/Filing%20Template%20-%20Articles%20of%20Dissolution%2C%20Nonprofit%20Corporation%20%28CD%20530%29.pdf",
+      "fee": {
+        "amount": 0,
+        "basis": "Online filing. Paper service costs $10 per document. Publication is separate.",
+        "sourceId": "nonprofit_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Georgia Secretary of State, Corporations Division",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "Document approval by members when required. Arrange publication and file the notice of intent using CD 525 or equivalent.",
+        "Confirm the notice remains unrevoked. Certify no pending court actions or adequate provision for judgments. Certify that notice to the Attorney General was unnecessary or that the notice of intent was given.",
+        "Address debts and asset distribution. Enter the notice filing date on CD 530 or equivalent and file the articles."
+      ],
+      "notes": "For a nonprofit that began activities.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "charity",
+        "nonprofit_fee",
+        "publish_nonprofit",
+        "members",
+        "intent_fee",
+        "cd530",
+        "cd530debt",
+        "np_assets",
+        "nonprofitcert0",
+        "nonprofitcert1",
+        "nonprofitcert2",
+        "ag_notice0",
+        "ag_notice1"
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Application for Withdrawal of Certificate of Authority",
+      "formNumber": "CD 555",
+      "formUrl": "https://sos.ga.gov/sites/default/files/forms/Application%20-%20Certificate%20of%20Authority%20Withdrawal%20%28CD%20555%29.pdf",
+      "fee": {
+        "amount": 0,
+        "basis": "Online filing. Paper service costs $10 per document.",
+        "sourceId": "withdraw_fee"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Georgia Secretary of State, Corporations Division",
+        "form": null,
+        "typicalWait": null
+      },
+      "steps": [
+        "For a foreign corporation, select Corporation and confirm business in Georgia has stopped.",
+        "Give a mailing address for legal papers and file the withdrawal.",
+        "Notify the Secretary of State if the mailing address changes."
+      ],
+      "notes": "Withdrawal surrenders Georgia authority only.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "foreign",
+        "withdraw_fee",
+        "address",
+        "update"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Georgia Department of Revenue",
+    "taxAgencyUrl": "https://dor.georgia.gov/how-do-i-close-business-georgia",
+    "taxAgencyPhone": null,
+    "clearanceRequired": false,
+    "finalReturnRequired": null,
+    "notes": "File all required returns. In the Georgia Tax Center, open each sales or withholding account and select Request to Close Account under Management."
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current turnaround before filing.",
+    "expeditedAvailable": true,
+    "expeditedFee": 120,
+    "expeditedProcessingDays": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": "For the corporate notice routes shown, send the publication request and fee to the official newspaper of the registered office county.",
+    "employeeNotification": null,
+    "creditorNotification": "Check the debt provisions before signing the termination or dissolution statements.",
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Record the applicable shareholder or nonprofit member approval on the notice.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Check that all required Georgia income returns are on file.",
+    "salesTax": "Select Sales and Use Account, then See more.",
+    "payrollWithholding": "Select Withholding Account, then See more.",
+    "unemploymentSUTA": "Check quarterly tax and wage reports with the Georgia Department of Labor.",
+    "sourceIds": [
+      "returns",
+      "sales",
+      "withholding",
+      "request",
+      "wages"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "publication",
+      "sourceIds": [
+        "publish_stock",
+        "publish_nonprofit"
+      ],
+      "amount": 40,
+      "title": "Corporate publication fee",
+      "description": "Budget $40 for publication when using the corporate notice routes shown. Pay the official county newspaper separately.",
+      "deadline": "Before certifying publication arrangements on the notice of intent",
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [
+    {
+      "tier": "Two Business Days",
+      "turnaround": "Review within two business days",
+      "fee": 120,
+      "sourceId": "rush0"
+    },
+    {
+      "tier": "Same Day",
+      "turnaround": "Same-day review for requests received by noon on a business day",
+      "fee": 275,
+      "sourceId": "rush1"
+    },
+    {
+      "tier": "One Hour",
+      "turnaround": "One-hour review on business days between 9:00 a.m. and 4:00 p.m.",
+      "fee": 1200,
+      "sourceId": "rush2"
+    }
+  ],
+  "es": {
+    "agency": "División de Corporaciones de Georgia",
+    "standardProcessingDays": "Consulta el plazo vigente antes de presentar la solicitud.",
+    "expedite": [
+      {
+        "tier": "Dos días hábiles",
+        "turnaround": "Revisión en dos días hábiles",
+        "fee": 120,
+        "sourceId": "rush0"
+      },
+      {
+        "tier": "Mismo día",
+        "turnaround": "Revisión el mismo día para solicitudes recibidas a más tardar al mediodía de un día hábil",
+        "fee": 275,
+        "sourceId": "rush1"
+      },
+      {
+        "tier": "Una hora",
+        "turnaround": "Revisión en una hora en días hábiles entre las 9:00 a. m. y las 4:00 p. m.",
+        "fee": 1200,
+        "sourceId": "rush2"
+      }
+    ],
+    "stateTraps": [
+      {
+        "id": "publication",
+        "sourceIds": [
+          "publish_stock",
+          "publish_nonprofit"
+        ],
+        "amount": 40,
+        "title": "Tarifa de publicación societaria",
+        "description": "Reserva $40 para la publicación en los trámites societarios indicados. Paga al periódico oficial del condado por separado.",
+        "deadline": "Antes de certificar la solicitud de publicación en el aviso de intención",
+        "inputs": [],
+        "formula": null
+      }
+    ],
+    "llc_steps": [
+      "Confirma la disolución de la LLC e indica su nombre y número de control.",
+      "Selecciona las declaraciones sobre deudas y litigios pendientes antes de firmar el certificado de terminación."
+    ],
+    "llc_notes": "CD 415 es un modelo opcional para una LLC disuelta.",
+    "corp_steps": [
+      "Documenta la aprobación de los accionistas cuando corresponda. Solicita la publicación y presenta el aviso de intención mediante CD 410 o su equivalente.",
+      "Confirma que el aviso siga vigente. Certifica que no haya litigios pendientes o que se hayan previsto fondos suficientes para las sentencias.",
+      "Resuelve las deudas y la distribución de bienes. Indica la fecha de presentación del aviso en CD 412 o su equivalente y presenta los artículos de disolución."
+    ],
+    "corp_notes": "Para una sociedad con fines de lucro que emitió acciones e inició actividades.",
+    "nonprofit_steps": [
+      "Documenta la aprobación de los miembros cuando corresponda. Solicita la publicación y presenta el aviso de intención mediante CD 525 o su equivalente.",
+      "Confirma que el aviso siga vigente. Certifica que no haya litigios pendientes o que se hayan previsto fondos suficientes para las sentencias. Certifica que no era obligatorio notificar al fiscal general o que se le comunicó la intención de disolver.",
+      "Resuelve las deudas y la distribución de bienes. Indica la fecha de presentación del aviso en CD 530 o su equivalente y presenta los artículos de disolución."
+    ],
+    "nonprofit_notes": "Para una entidad sin fines de lucro que inició actividades.",
+    "foreignEntity_steps": [
+      "Para una sociedad de otra jurisdicción, marca Corporation y confirma el cese en Georgia.",
+      "Indica una dirección postal para notificaciones legales y presenta el retiro.",
+      "Notifica a la Secretaría de Estado cualquier cambio de dirección postal."
+    ],
+    "foreignEntity_notes": "El retiro solo cancela la autorización de Georgia.",
+    "publicationDetails": "Para los avisos de disolución societaria indicados, envía la solicitud de publicación y la tarifa al periódico oficial del condado de la sede registrada.",
+    "boardOrMemberApproval": "Documenta en el aviso la aprobación de accionistas o miembros de la entidad sin fines de lucro cuando corresponda.",
+    "creditorNotification": "Revisa las disposiciones sobre deudas antes de firmar las declaraciones de terminación o disolución.",
+    "tax_notes": "Presenta todas las declaraciones exigidas. En Georgia Tax Center, abre cada cuenta de ventas o retenciones y elige Request to Close Account en Management.",
+    "taxAccounts": {
+      "incomeFranchise": "Verifica que se hayan presentado todas las declaraciones de renta exigidas en Georgia.",
+      "salesTax": "Elige Sales and Use Account y luego See more.",
+      "payrollWithholding": "Elige Withholding Account y luego See more.",
+      "unemploymentSUTA": "Revisa los informes trimestrales de impuestos y salarios con el Departamento de Trabajo de Georgia.",
+      "sourceIds": [
+        "returns",
+        "sales",
+        "withholding",
+        "request",
+        "wages"
+      ]
+    },
+    "llc_feeBasis": "Presentación en línea. En papel se cobran $10 por documento.",
+    "llc_fieldTraps": [],
+    "corp_feeBasis": "Presentación en línea. En papel se cobran $10 por documento. La publicación se paga por separado.",
+    "corp_fieldTraps": [],
+    "nonprofit_feeBasis": "Presentación en línea. En papel se cobran $10 por documento. La publicación se paga por separado.",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_feeBasis": "Presentación en línea. En papel se cobran $10 por documento.",
+    "foreignEntity_fieldTraps": []
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review.",
+    "waveId": "wave1"
   }
 }

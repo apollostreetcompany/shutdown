@@ -1,82 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "IA",
   "name": "Iowa",
   "slug": "iowa",
-  "agency": "Iowa Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://sos.iowa.gov/",
-  "onlinePortal": "https://sos.iowa.gov/fasttrackfiling",
-  "phone": "(515) 281-5204",
-  "address": "Lucas Building, 1st Floor, 321 E. 12th Street, Des Moines, IA 50319",
-  "email": "sos@sos.iowa.gov",
-  "entities": {
-    "llc": {
-      "formName": "Statement of Dissolution / Statement of Termination",
-      "formNumber": null,
-      "formUrl": null,
-      "fee": 5,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://sos.iowa.gov/fasttrackfiling",
-      "steps": [
-        "Vote to dissolve the LLC per your operating agreement",
-        "Wind up business affairs and settle all debts and obligations",
-        "File final tax returns with Iowa Department of Revenue",
-        "Prepare Statement of Dissolution (must include LLC name and statement that it is dissolved)",
-        "File with Secretary of State with $5 filing fee",
-        "File Statement of Termination after winding up is complete ($5 fee)",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and assumed names"
-      ],
-      "notes": "Iowa does not provide a standard form for LLC dissolution. You must draft your own statement including the LLC name and that it is dissolved. A separate Statement of Termination is filed after winding up is complete."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution",
-      "formNumber": null,
-      "formUrl": null,
-      "fee": 5,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://sos.iowa.gov/fasttrackfiling",
-      "steps": [
-        "Obtain board of directors resolution authorizing dissolution",
-        "Obtain shareholder approval of dissolution",
-        "Wind up business affairs and settle all obligations",
-        "File final tax returns with Iowa Department of Revenue",
-        "Prepare Articles of Dissolution per Iowa Code Section 490.1403",
-        "File with Secretary of State with $5 filing fee",
-        "Notify creditors and claimants of dissolution",
-        "Cancel any licenses, permits, and assumed names"
-      ],
-      "notes": "Iowa does not provide a pre-printed form for Articles of Dissolution. You must draft your own document meeting the requirements of Iowa Code Section 490.1403. Filing is available online via Fast Track Filing, by mail, or in-person."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Iowa Department of Revenue",
-    "taxAgencyUrl": "https://tax.iowa.gov/",
-    "taxAgencyPhone": "(515) 281-3114",
-    "notes": "File final Iowa corporate income tax return (IA 1120) or partnership return. File final sales tax return if applicable. Must obtain a tax clearance or confirm all taxes are paid before dissolution will be accepted."
-  },
-  "timeline": {
-    "standardProcessingDays": "2-3 business days",
-    "expeditedAvailable": false,
-    "expeditedProcessingDays": null,
-    "expeditedFee": null,
-    "waitingPeriods": "Winding up period required between filing Statement of Dissolution and Statement of Termination"
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Provide WARN Act notice if applicable (60 days for 25+ employees under Iowa law)",
-    "creditorNotification": "Must notify known creditors in writing with deadline for submitting claims",
-    "registeredAgentNotes": "Registered agent must be maintained through the winding up period until termination is filed",
-    "windingUpPeriod": "Required winding up period between dissolution and termination; entity continues to exist solely for winding up purposes",
-    "boardOrMemberApproval": "LLC: Majority vote of members or per operating agreement. Corporation: Board resolution followed by majority shareholder approval per Iowa Code 490.1402."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -90,44 +16,599 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar la disolución de la LLC según su Acuerdo Operativo",
-      "Liquidar los asuntos comerciales y saldar todas las deudas y obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Iowa Department of Revenue",
-      "Redactar la Declaración de disolución (debe incluir el nombre de la LLC y la declaración de que está disuelta)",
-      "Presentar ante la Secretaría de Estado con tarifa de presentación de $5",
-      "Presentar la Declaración de Terminación una vez completado el proceso de liquidación (tarifa de $5)",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial asumido"
-    ],
-    "llc_notes": "Iowa no proporciona un formulario estándar para la disolución de LLCs. Debe redactar su propia declaración que incluya el nombre de la LLC y que está disuelta. Se presenta una Declaración de Terminación por separado después de completar el proceso de liquidación.",
-    "corp_steps": [
-      "Obtener la resolución de la junta directiva que autoriza la disolución",
-      "Obtener la aprobación de los accionistas para la disolución",
-      "Liquidar los asuntos comerciales y saldar todas las obligaciones",
-      "Presentar las declaraciones de impuestos finales ante el Iowa Department of Revenue",
-      "Redactar los artículos de disolución conforme a Iowa Code Section 490.1403",
-      "Presentar ante la Secretaría de Estado con tarifa de presentación de $5",
-      "Notificar a los acreedores y reclamantes de la disolución",
-      "Cancelar cualquier licencia, permiso y nombre comercial asumido"
-    ],
-    "corp_notes": "Iowa no proporciona un formulario preimpreso para los artículos de disolución. Debe redactar su propio documento que cumpla con los requisitos de Iowa Code Section 490.1403. La presentación está disponible en línea a través de Fast Track Filing, por correo o en persona.",
-    "tax_notes": "Presente la declaración final de impuestos sobre la renta corporativos de Iowa (IA 1120) o la declaración de sociedad. Presente la declaración final de impuestos sobre ventas si corresponde. Debe obtener una Liquidación Fiscal o confirmar que todos los impuestos están pagados antes de que se acepte la disolución.",
-    "timeline_waitingPeriods": "Se requiere un período de proceso de liquidación entre la presentación de la Declaración de disolución y la Declaración de Terminación",
-    "employeeNotification": "Proporcionar aviso de la Ley WARN si corresponde (60 días para 25 o más empleados según la ley de Iowa)",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos con fecha límite para presentar reclamaciones",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse durante el período de proceso de liquidación hasta que se presente la terminación",
-    "windingUpPeriod": "Se requiere un período de proceso de liquidación entre la disolución y la terminación; la entidad continúa existiendo únicamente con fines de liquidación",
-    "boardOrMemberApproval": "LLC: Voto mayoritario de los miembros o según el acuerdo operativo. Corporación: Resolución de la junta directiva seguida de la aprobación mayoritaria de los accionistas conforme a Iowa Code 490.1402.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "portal",
+      "agency": "Iowa Secretary of State",
+      "title": "Fast Track Filing",
+      "url": "https://filings.sos.iowa.gov/Account/Login?ReturnUrl=%2f",
+      "retrievedAt": "2026-12-19T14:20:41+00:00",
+      "quote": "Welcome to Fast Track Filing",
+      "coversFields": [
+        "onlinePortal",
+        "entities.llc.onlineFilingUrl"
+      ],
+      "snapshot": "state_portal.html",
+      "sha256": "51a17d92fcc8454a63ae99528309d4d04f707ed0229a951f219446fe5ef86b34",
+      "httpStatus": 200
+    },
+    {
+      "id": "help",
+      "agency": "Iowa Secretary of State",
+      "title": "Dissolving an entity",
+      "url": "https://help.sos.iowa.gov/how-do-i-dissolve-business-entity",
+      "retrievedAt": "2026-12-19T14:20:50+00:00",
+      "quote": "Entity Dissolution",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_help.html",
+      "sha256": "565060966c4d9be78945b99c97d6da428cc11d01656a9c985c19aa12b6aae49d",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms",
+      "agency": "Iowa Secretary of State",
+      "title": "Forms and fees",
+      "url": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+      "retrievedAt": "2026-12-19T14:21:08+00:00",
+      "quote": "Statement of Dissolution - $5",
+      "coversFields": [
+        "website",
+        "entities.llc.fee.amount",
+        "entities.llc.portalUrl"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "d17318b8c992fdf8afe9091f78b6429267a6d7b75d3bc86a80f6e24b329f5108",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms-t",
+      "agency": "Iowa Secretary of State",
+      "title": "LLC termination",
+      "url": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+      "retrievedAt": "2026-12-19T14:21:08+00:00",
+      "quote": "Statement of Termination - $5",
+      "coversFields": [
+        "entities.llc.notes",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "d17318b8c992fdf8afe9091f78b6429267a6d7b75d3bc86a80f6e24b329f5108",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms-c",
+      "agency": "Iowa Secretary of State",
+      "title": "Articles of Dissolution for corporation",
+      "url": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+      "retrievedAt": "2026-12-19T14:21:08+00:00",
+      "quote": "Articles of Dissolution - $5",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.portalUrl"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "d17318b8c992fdf8afe9091f78b6429267a6d7b75d3bc86a80f6e24b329f5108",
+      "httpStatus": 200
+    },
+    {
+      "id": "forms-n",
+      "agency": "Iowa Secretary of State",
+      "title": "Articles of Dissolution for nonprofit",
+      "url": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+      "retrievedAt": "2026-12-19T14:21:08+00:00",
+      "quote": "Articles of Dissolution - $5",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.portalUrl"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "d17318b8c992fdf8afe9091f78b6429267a6d7b75d3bc86a80f6e24b329f5108",
+      "httpStatus": 200
+    },
+    {
+      "id": "withdrawal",
+      "agency": "Iowa Secretary of State",
+      "title": "Profit corporation withdrawal",
+      "url": "https://sos.iowa.gov/business/pdf/635_0115.pdf",
+      "retrievedAt": "2026-12-19T14:21:32+00:00",
+      "quote": "The filing fee is $10.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.formUrl"
+      ],
+      "snapshot": "state_withdrawal.pdf",
+      "sha256": "69fb614db1793562c9723b403d551caf3e9c13f8cf5eac69afba8d4ccfce4260",
+      "httpStatus": 200
+    },
+    {
+      "id": "y0",
+      "agency": "Iowa Legislature",
+      "title": "Iowa Code 489.701",
+      "url": "https://www.legis.iowa.gov/docs/code/2026/489.701.pdf",
+      "retrievedAt": "2026-12-19T14:21:43+00:00",
+      "quote": "The affirmative vote or consent of all the members",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_y0.pdf",
+      "sha256": "229a212dd87d716d69e475001bc513162e50f29d9ee9baed629a91cf46da61d4",
+      "httpStatus": 200
+    },
+    {
+      "id": "y1",
+      "agency": "Iowa Legislature",
+      "title": "Iowa Code 489.702",
+      "url": "https://www.legis.iowa.gov/docs/code/2026/489.702.pdf",
+      "retrievedAt": "2026-12-19T14:21:43+00:00",
+      "quote": "a statement of dissolution stating the name",
+      "coversFields": [
+        "entities.llc.steps.1",
+        "entities.llc.taxGate.type"
+      ],
+      "snapshot": "state_y1.pdf",
+      "sha256": "1f92df2135320e3eca52f74893fe4b851a81a8df8d384c2601e6e1ad350bdf21",
+      "httpStatus": 200
+    },
+    {
+      "id": "y2",
+      "agency": "Iowa Legislature",
+      "title": "Iowa Code 490.1402",
+      "url": "https://www.legis.iowa.gov/docs/code/2026/490.1402.pdf",
+      "retrievedAt": "2026-12-19T14:21:43+00:00",
+      "quote": "Dissolution by board of directors and shareholders",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_y2.pdf",
+      "sha256": "64ad51e6818c36cd7a8942343a88cb2bd202ed6f4c19ac16dd2470db9f3d8f0e",
+      "httpStatus": 200
+    },
+    {
+      "id": "y3",
+      "agency": "Iowa Legislature",
+      "title": "Iowa Code 490.1403",
+      "url": "https://www.legis.iowa.gov/docs/code/2026/490.1403.pdf",
+      "retrievedAt": "2026-12-19T14:21:43+00:00",
+      "quote": "The date that dissolution was authorized",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "entities.corporation.taxGate.type"
+      ],
+      "snapshot": "state_y3.pdf",
+      "sha256": "9b5994777195f9407ece017c3d0c89874a6e9faf3fc5c772e534033f0b04dd4a",
+      "httpStatus": 200
+    },
+    {
+      "id": "y4",
+      "agency": "Iowa Legislature",
+      "title": "Iowa Code 504.1402",
+      "url": "https://www.legis.iowa.gov/docs/code/2026/504.1402.pdf",
+      "retrievedAt": "2026-12-19T14:21:44+00:00",
+      "quote": "Dissolution by directors, members, and third persons",
+      "coversFields": [
+        "entities.nonprofit.steps.0"
+      ],
+      "snapshot": "state_y4.pdf",
+      "sha256": "849627d502863ecc4dad5377c82c76c21a223b49c84cb634199ab38dea52f190",
+      "httpStatus": 200
+    },
+    {
+      "id": "y5",
+      "agency": "Iowa Legislature",
+      "title": "Iowa Code 504.1403",
+      "url": "https://www.legis.iowa.gov/docs/code/2026/504.1403.pdf",
+      "retrievedAt": "2026-12-19T14:21:44+00:00",
+      "quote": "A statement that dissolution was approved by a sufficient vote of the board",
+      "coversFields": [
+        "entities.nonprofit.steps.1",
+        "entities.nonprofit.taxGate.type"
+      ],
+      "snapshot": "state_y5.pdf",
+      "sha256": "ee48c20394c14b6511d71e83483592c5bed7c9bb0480cdbe88d1648c84c6afdd",
+      "httpStatus": 200
+    },
+    {
+      "id": "y6",
+      "agency": "Iowa Legislature",
+      "title": "Iowa Code 490.1507",
+      "url": "https://www.legis.iowa.gov/docs/code/2026/490.1507.pdf",
+      "retrievedAt": "2026-12-19T14:21:44+00:00",
+      "quote": "That the foreign corporation revokes the authority of its registered agent in this state",
+      "coversFields": [
+        "entities.foreignEntity.steps.1",
+        "entities.foreignEntity.taxGate.type"
+      ],
+      "snapshot": "state_y6.pdf",
+      "sha256": "843361a25431abc550c6deef8e7ea31826f1d25aba99e53c8156712f9fd58016",
+      "httpStatus": 200
+    },
+    {
+      "id": "y1-t",
+      "agency": "Iowa Legislature",
+      "title": "Winding up",
+      "url": "https://www.legis.iowa.gov/docs/code/2026/489.702.pdf",
+      "retrievedAt": "2026-12-19T14:21:43+00:00",
+      "quote": "a statement of termination stating the name",
+      "coversFields": [
+        "stateTraps.0.description",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_y1.pdf",
+      "sha256": "1f92df2135320e3eca52f74893fe4b851a81a8df8d384c2601e6e1ad350bdf21",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Iowa Department of Revenue",
+      "title": "Iowa Business Tax Cancellation",
+      "url": "https://revenue.iowa.gov/media/2426/download",
+      "retrievedAt": "2026-12-19T14:20:41+00:00",
+      "quote": "All returns must be filed up to the effective cancellation date.",
+      "coversFields": [
+        "tax.notes",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "state_tax.pdf",
+      "sha256": "d5572a9329bf0b8bafac545ccc4ab3b95e6b150619f76537dbcdb0b80aa139ed",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax-s",
+      "agency": "Iowa Department of Revenue",
+      "title": "Sales permit",
+      "url": "https://revenue.iowa.gov/media/2426/download",
+      "retrievedAt": "2026-12-19T14:20:41+00:00",
+      "quote": "Sales and Use Tax account ID",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_tax.pdf",
+      "sha256": "d5572a9329bf0b8bafac545ccc4ab3b95e6b150619f76537dbcdb0b80aa139ed",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax-w",
+      "agency": "Iowa Department of Revenue",
+      "title": "Withholding permit",
+      "url": "https://revenue.iowa.gov/media/2426/download",
+      "retrievedAt": "2026-12-19T14:20:41+00:00",
+      "quote": "Income Tax Withholding account ID",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_tax.pdf",
+      "sha256": "d5572a9329bf0b8bafac545ccc4ab3b95e6b150619f76537dbcdb0b80aa139ed",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Iowa Workforce Development",
+      "title": "Employer support",
+      "url": "https://workforce.iowa.gov/contact/support-employers",
+      "retrievedAt": "2026-12-19T14:20:41+00:00",
+      "quote": "determining unemployment insurance tax liability",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui.html",
+      "sha256": "64bc595fe9bc07554c3fa2e48577a0ce4917646b98ff5814dbffda5ac323da6b",
+      "httpStatus": 200
+    },
+    {
+      "id": "consent",
+      "agency": "Iowa Legislature",
+      "title": "Iowa Code 504.1403",
+      "url": "https://www.legis.iowa.gov/docs/code/2026/504.1403.pdf",
+      "retrievedAt": "2026-12-19T14:21:44+00:00",
+      "quote": "the approval was obtained",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_y5.pdf",
+      "sha256": "ee48c20394c14b6511d71e83483592c5bed7c9bb0480cdbe88d1648c84c6afdd",
+      "httpStatus": 200
+    },
+    {
+      "id": "members",
+      "agency": "Iowa Legislature",
+      "title": "Iowa Code 504.1403",
+      "url": "https://www.legis.iowa.gov/docs/code/2026/504.1403.pdf",
+      "retrievedAt": "2026-12-19T14:21:44+00:00",
+      "quote": "The designation, number of memberships outstanding, number of votes entitled to be",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_y5.pdf",
+      "sha256": "ee48c20394c14b6511d71e83483592c5bed7c9bb0480cdbe88d1648c84c6afdd",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Iowa Secretary of State",
+      "title": "Statement of Withdrawal 635_0115",
+      "url": "https://sos.iowa.gov/business/pdf/635_0115.pdf",
+      "retrievedAt": "2026-12-19T14:21:32+00:00",
+      "quote": "Business Services Division\nLucas Building, 1st Floor\nDes Moines, Iowa 50319\nPhone: (515) 281-5204",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_withdrawal.pdf",
+      "sha256": "69fb614db1793562c9723b403d551caf3e9c13f8cf5eac69afba8d4ccfce4260",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Iowa Secretary of State",
+  "agencyAbbr": "IA SOS",
+  "address": "Business Services Division, Lucas Building, 1st Floor, Des Moines, Iowa 50319",
+  "email": null,
+  "website": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+  "phone": "(515) 281-5204",
+  "onlinePortal": "https://filings.sos.iowa.gov/Account/Login?ReturnUrl=%2f",
+  "officialHosts": [
+    "filings.sos.iowa.gov",
+    "help.sos.iowa.gov",
+    "revenue.iowa.gov",
+    "sos.iowa.gov",
+    "workforce.iowa.gov",
+    "www.legis.iowa.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Statement of Dissolution",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 5,
+        "basis": "Optional statement during winding up.",
+        "sourceId": "forms"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Iowa Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://filings.sos.iowa.gov/Account/Login?ReturnUrl=%2f",
+      "notes": "Pay debts and distribute assets. A Statement of Termination is a separate optional filing.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "forms",
+        "y0",
+        "y1",
+        "y1-t",
+        "forms-t",
+        "portal",
+        "help"
+      ],
+      "steps": [
+        "Identify the dissolution event in the operating agreement or document unanimous member consent.",
+        "To record dissolution, select Entity Dissolution in Fast Track Filing. State the LLC name and that it has dissolved."
+      ],
+      "portalUrl": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+      "portalInstruction": "Statement of Dissolution"
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 5,
+        "basis": "Domestic business corporation.",
+        "sourceId": "forms-c"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Iowa Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "notes": "Dissolution takes effect on the effective date of the articles.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "forms-c",
+        "y2",
+        "y3"
+      ],
+      "steps": [
+        "Adopt a board resolution and obtain shareholder approval.",
+        "Submit the corporate name, authorization date and statement of shareholder approval under Iowa Code 490.1403."
+      ],
+      "portalUrl": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+      "portalInstruction": "Articles of Dissolution"
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": null,
+      "fee": {
+        "amount": 5,
+        "basis": "Domestic nonprofit corporation.",
+        "sourceId": "forms-n"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Iowa Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "notes": "State explicitly if member approval was unnecessary.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "forms-n",
+        "y4",
+        "y5",
+        "consent",
+        "members"
+      ],
+      "steps": [
+        "Check board, member and written third-party approval requirements.",
+        "Under Iowa Code 504.1403, give the name, authorization date and board approval. State if member approval was unnecessary. Otherwise report membership, voting rights and vote counts by class. State that any required third-party approval was obtained."
+      ],
+      "portalUrl": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+      "portalInstruction": "Articles of Dissolution"
+    },
+    "foreignEntity": {
+      "formName": "Statement of Withdrawal",
+      "formNumber": "635_0115",
+      "formUrl": "https://sos.iowa.gov/business/pdf/635_0115.pdf",
+      "fee": {
+        "amount": 10,
+        "basis": "Foreign profit corporation only.",
+        "sourceId": "withdrawal"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Iowa Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "notes": "This ends Iowa registration only.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "withdrawal",
+        "y6"
+      ],
+      "steps": [
+        "Confirm business in Iowa has stopped and arrange signature on behalf of the corporation.",
+        "File the statement revoking agent authority and give an address for service."
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Iowa Department of Revenue",
+    "taxAgencyUrl": "https://revenue.iowa.gov/media/2426/download",
+    "taxAgencyPhone": null,
+    "finalReturnRequired": true,
+    "notes": "Cancel eligible permits in GovConnectIowa or by paper. File returns through the effective cancellation date.",
+    "clearanceRequired": false
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current turnaround with the filing office.",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Apply the voting rules for the registered entity type.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Check income tax obligations separately from permit cancellation.",
+    "salesTax": "Identify the sales and use permit.",
+    "payrollWithholding": "Include the withholding account ID.",
+    "unemploymentSUTA": "Ask Iowa Workforce Development about unemployment liability.",
+    "sourceIds": [
+      "tax",
+      "tax-s",
+      "tax-w",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "title": "Separate LLC statements",
+      "description": "A Statement of Dissolution records dissolution. A Statement of Termination records termination. Each is optional.",
+      "deadline": "During winding up",
+      "id": "filing",
+      "sourceIds": [
+        "forms",
+        "forms-t",
+        "y1",
+        "y1-t"
+      ],
+      "amount": null,
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Iowa Secretary of State",
+    "expedite": [],
+    "standardProcessingDays": "Consulta el plazo actual con la oficina de registro.",
+    "llc_feeBasis": "Declaración opcional durante la liquidación.",
+    "llc_notes": "Paga las deudas y distribuye los bienes. Statement of Termination es otro trámite opcional.",
+    "llc_steps": [
+      "Identifica la causa de disolución en el acuerdo operativo o documenta el consentimiento unánime de los socios.",
+      "Para registrar la disolución, elige Entity Dissolution en Fast Track Filing. Indica el nombre de la LLC y que se ha disuelto."
+    ],
+    "llc_fieldTraps": [],
+    "corp_feeBasis": "Corporación mercantil de Iowa.",
+    "corp_notes": "La disolución surte efecto en la fecha de vigencia del documento.",
+    "corp_steps": [
+      "Adopta una resolución de la junta y obtén la aprobación de los accionistas.",
+      "Presenta el nombre, la fecha de autorización y la declaración de aprobación de los accionistas conforme al Iowa Code 490.1403."
+    ],
+    "corp_fieldTraps": [],
+    "nonprofit_feeBasis": "Corporación sin fines de lucro de Iowa.",
+    "nonprofit_notes": "Indica expresamente si no hacía falta la aprobación de los miembros.",
+    "nonprofit_steps": [
+      "Revisa los requisitos de aprobación de la junta, de los miembros y por escrito de terceros.",
+      "Conforme al Iowa Code 504.1403, indica el nombre, fecha de autorización y aprobación de la junta. Declara si no se exigía aprobación de los miembros. Si se exigía, detalla por clase el número de miembros, los derechos de voto y el recuento de votos. Confirma que obtuviste toda aprobación obligatoria de terceros."
+    ],
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_feeBasis": "Solo corporación mercantil externa.",
+    "foreignEntity_notes": "Este trámite solo cancela el registro en Iowa.",
+    "foreignEntity_steps": [
+      "Confirma el cese de actividad en Iowa y organiza la firma en nombre de la corporación.",
+      "Presenta la declaración que revoca la autoridad del agente e indica una dirección para notificaciones."
+    ],
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Cancela los permisos aplicables en GovConnectIowa o en papel. Presenta las declaraciones hasta la fecha efectiva de cancelación.",
+    "boardOrMemberApproval": "Aplica las reglas de votación del tipo de entidad inscrito.",
+    "taxAccounts": {
+      "incomeFranchise": "Revisa las obligaciones de renta aparte de cancelar los permisos.",
+      "salesTax": "Identifica el permiso de ventas y uso.",
+      "payrollWithholding": "Incluye el número de cuenta de retenciones.",
+      "unemploymentSUTA": "Consulta a Iowa Workforce Development sobre el seguro de desempleo.",
+      "sourceIds": [
+        "tax",
+        "tax-s",
+        "tax-w",
+        "ui"
+      ]
+    },
+    "stateTraps": [
+      {
+        "title": "Declaraciones distintas para la LLC",
+        "description": "Statement of Dissolution registra la disolución. Statement of Termination registra la terminación. Ambas son opcionales.",
+        "deadline": "Durante la liquidación",
+        "id": "filing",
+        "sourceIds": [
+          "forms",
+          "forms-t",
+          "y1",
+          "y1-t"
+        ],
+        "amount": null,
+        "inputs": [],
+        "formula": null
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave3",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

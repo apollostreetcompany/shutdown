@@ -1,82 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "TN",
   "name": "Tennessee",
   "slug": "tennessee",
-  "agency": "Tennessee Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://sos.tn.gov/businesses",
-  "onlinePortal": "https://tnbear.tn.gov/",
-  "phone": "(615) 741-2286",
-  "address": "312 Rosa L. Parks Avenue, 6th Floor, Snodgrass Tower, Nashville, TN 37243-1102",
-  "email": "TNSOS.CORPINFO@tn.gov",
-  "entities": {
-    "llc": {
-      "formName": "Articles of Termination of Limited Liability Company",
-      "formNumber": "SS-4245",
-      "formUrl": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4245.pdf",
-      "fee": 20,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://tnbear.tn.gov/",
-      "steps": [
-        "Vote to dissolve the LLC according to the operating agreement",
-        "File Notice of Dissolution (Form SS-4246) with the Secretary of State — $20 fee",
-        "Wind up business affairs and settle all debts and obligations",
-        "Obtain tax clearance from the Tennessee Department of Revenue",
-        "File Articles of Termination (Form SS-4245) with the Secretary of State — $20 fee",
-        "Cancel any licenses, permits, and registrations",
-        "File final state and federal tax returns",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "Tennessee requires two separate filings: a Notice of Dissolution ($20) and Articles of Termination ($20), totaling $40. You must obtain tax clearance from the Department of Revenue before filing Articles of Termination. Missing the termination filing leaves the LLC on the books and subject to the $300 annual report fee."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution — For-Profit Corporation",
-      "formNumber": "SS-4410",
-      "formUrl": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/202507_SS-4410%20P3%20(002).pdf",
-      "fee": 20,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://tnbear.tn.gov/",
-      "steps": [
-        "Hold a board of directors meeting to recommend dissolution",
-        "Obtain shareholder approval for the dissolution",
-        "Wind up business affairs and settle all debts and obligations",
-        "Obtain tax clearance from the Tennessee Department of Revenue",
-        "File Articles of Dissolution (Form SS-4410) with the Secretary of State — $20 fee",
-        "Cancel any licenses, permits, and registrations",
-        "File final state and federal tax returns",
-        "Close business bank accounts and cancel your EIN with the IRS"
-      ],
-      "notes": "The Division of Business Services will request tax clearance from the Department of Revenue when you file. If outstanding tax debt exists, the articles will be rejected."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": true,
-    "finalReturnRequired": true,
-    "taxAgency": "Tennessee Department of Revenue",
-    "taxAgencyUrl": "https://www.tn.gov/revenue.html",
-    "taxAgencyPhone": "(615) 253-0600",
-    "notes": "Tax clearance is required before filing Articles of Termination. Request tax clearance through TNTAP (Tennessee Taxpayer Access Point). If all taxes are paid, the Department of Revenue will mail a tax clearance letter within 3-5 days and send an electronic copy to the Secretary of State. Tennessee has franchise and excise taxes that must be settled."
-  },
-  "timeline": {
-    "standardProcessingDays": "2-3 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "Same day or next business day",
-    "expeditedFee": 100,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must provide WARN Act notice (60 days) if 100+ employees",
-    "creditorNotification": "Must notify known creditors of the dissolution and provide a reasonable deadline for claims (minimum 120 days)",
-    "registeredAgentNotes": "Registered agent designation terminates upon final dissolution filing",
-    "windingUpPeriod": null,
-    "boardOrMemberApproval": "LLC: Member vote as specified in operating agreement. Corporation: Board resolution followed by shareholder approval (majority of shares entitled to vote)."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -90,42 +16,799 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver la LLC de acuerdo con el acuerdo operativo",
-      "Presentar el Aviso de disolución (Formulario SS-4246) ante la Secretaría de Estado — tarifa de $20",
-      "Liquidar los asuntos del negocio y saldar todas las deudas y obligaciones",
-      "Obtener la liquidación fiscal del Tennessee Department of Revenue",
-      "Presentar los artículos de Terminación (Formulario SS-4245) ante la Secretaría de Estado — tarifa de $20",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Presentar las declaraciones de impuestos estatales y federales finales",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "llc_notes": "Tennessee requiere dos presentaciones separadas: un Aviso de disolución ($20) y Artículos de Terminación ($20), con un total de $40. Debe obtener la liquidación fiscal del Department of Revenue antes de presentar los artículos de Terminación. No presentar la solicitud de terminación deja a la LLC en los registros y sujeta a la tarifa de informe anual de $300.",
-    "corp_steps": [
-      "Celebrar una reunión de la junta directiva para recomendar la disolución",
-      "Obtener la aprobación de los accionistas para la disolución",
-      "Liquidar los asuntos del negocio y saldar todas las deudas y obligaciones",
-      "Obtener la liquidación fiscal del Tennessee Department of Revenue",
-      "Presentar los artículos de disolución (Formulario SS-4410) ante la Secretaría de Estado — tarifa de $20",
-      "Cancelar cualquier licencia, permiso y registro",
-      "Presentar las declaraciones de impuestos estatales y federales finales",
-      "Cerrar las cuentas bancarias del negocio y cancelar su EIN ante el IRS"
-    ],
-    "corp_notes": "La División de Servicios Empresariales solicitará la liquidación fiscal al Department of Revenue cuando usted realice la presentación. Si existe deuda tributaria pendiente, los artículos serán rechazados.",
-    "tax_notes": "Se requiere Liquidación Fiscal antes de presentar los artículos de Terminación. Solicite la liquidación fiscal a través de TNTAP (Tennessee Taxpayer Access Point). Si todos los impuestos han sido pagados, el Department of Revenue enviará por correo una carta de liquidación fiscal en un plazo de 3 a 5 días y enviará una copia electrónica a la Secretaría de Estado. Tennessee tiene impuestos de franquicia e impuestos sobre consumos específicos que deben liquidarse.",
-    "employeeNotification": "Debe proporcionar una notificación bajo la Ley WARN (60 días) si tiene 100 o más empleados",
-    "creditorNotification": "Debe notificar a los acreedores conocidos sobre la disolución y proporcionar un plazo razonable para presentar reclamaciones (mínimo 120 días)",
-    "registeredAgentNotes": "La designación del agente registrado termina al momento de la presentación final de la disolución",
-    "boardOrMemberApproval": "LLC: Voto de los miembros según lo especificado en el acuerdo operativo. Corporación: Resolución de la junta directiva seguida de la aprobación de los accionistas (mayoría de las acciones con derecho a voto).",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "portal",
+      "agency": "Tennessee Secretary of State",
+      "title": "Tennessee online filing portal",
+      "url": "https://tncab.tnsos.gov/",
+      "retrievedAt": "2026-12-19T14:27:16+00:00",
+      "quote": "Welcome to TNCaB, Tennessee's Charity and Business Filing System",
+      "coversFields": [
+        "website",
+        "onlinePortal",
+        "agency"
+      ],
+      "snapshot": "state_tncab.html",
+      "sha256": "4a0c7491b3eb07b8f03ead30a2be1f7be4030f8b22e62f2cbc0331cb3737137f",
+      "httpStatus": 200
+    },
+    {
+      "id": "efile",
+      "agency": "Tennessee Secretary of State",
+      "title": "Filing methods",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4412.pdf?VersionId=lgvuwPwglZsiEL8.a15VD.IrXhKwCcfl",
+      "retrievedAt": "2026-12-19T14:29:10+00:00",
+      "quote": "E-File: Go to https://tncab.tnsos.gov/ and use the online tool",
+      "coversFields": [
+        "filingChannel",
+        "entities.corporation.onlineFiling"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "8f87a8ab78fd4eae641b08df9dc68e84981dd9aeffedde805f4eab304c9ba1ed",
+      "httpStatus": 200
+    },
+    {
+      "id": "member",
+      "agency": "Tennessee Secretary of State",
+      "title": "Notice of Dissolution SS-4246",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4246.pdf?VersionId=Dfb5n3TocFDfbjsj6gnmZU5X8WaZ.Xts",
+      "retrievedAt": "2026-12-19T14:29:12+00:00",
+      "quote": "Dissolution was approved by the members without a meeting.",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_llcstart.pdf",
+      "sha256": "92fb80242058a0e6e8651484300b81ac5fe1cd73c04106c3edf69281ccc6eb35",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice",
+      "agency": "Tennessee Secretary of State",
+      "title": "LLC notice filing fee",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4246.pdf?VersionId=Dfb5n3TocFDfbjsj6gnmZU5X8WaZ.Xts",
+      "retrievedAt": "2026-12-19T14:29:12+00:00",
+      "quote": "Filing Fee: $20.00",
+      "coversFields": [
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_llcstart.pdf",
+      "sha256": "92fb80242058a0e6e8651484300b81ac5fe1cd73c04106c3edf69281ccc6eb35",
+      "httpStatus": 200
+    },
+    {
+      "id": "approval",
+      "agency": "Tennessee Secretary of State",
+      "title": "Corporate dissolution authorization",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4410.pdf?VersionId=_R65vOVeIvKWtrd6TPeiRcjj2_WTjb4M",
+      "retrievedAt": "2026-12-19T14:29:09+00:00",
+      "quote": "The written consent or a copy of the resolution authorizing the dissolution is attached.",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corpstart.pdf",
+      "sha256": "efedbf416a97d1d48f906b0d93529e4ee3b0b621129069d6cafd5463d2f4a867",
+      "httpStatus": 200
+    },
+    {
+      "id": "initial",
+      "agency": "Tennessee Secretary of State",
+      "title": "Articles of Dissolution SS-4410",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4410.pdf?VersionId=_R65vOVeIvKWtrd6TPeiRcjj2_WTjb4M",
+      "retrievedAt": "2026-12-19T14:29:09+00:00",
+      "quote": "Filing Fee: $20",
+      "coversFields": [
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_corpstart.pdf",
+      "sha256": "efedbf416a97d1d48f906b0d93529e4ee3b0b621129069d6cafd5463d2f4a867",
+      "httpStatus": 200
+    },
+    {
+      "id": "timing",
+      "agency": "Tennessee Secretary of State",
+      "title": "Order of filing",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4412.pdf?VersionId=lgvuwPwglZsiEL8.a15VD.IrXhKwCcfl",
+      "retrievedAt": "2026-12-19T14:29:10+00:00",
+      "quote": "Articles of Dissolution must be filed before or at the same time that Articles of Termination are filed.",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "8f87a8ab78fd4eae641b08df9dc68e84981dd9aeffedde805f4eab304c9ba1ed",
+      "httpStatus": 200
+    },
+    {
+      "id": "clearance",
+      "agency": "Tennessee Department of Revenue",
+      "title": "Franchise and excise tax manual — clearance",
+      "url": "https://www.tn.gov/content/dam/tn/revenue/documents/tax_manuals/december-2024/Frachise-Excise-Tax-Manual.pdf",
+      "retrievedAt": "2026-12-19T14:29:09+00:00",
+      "quote": "a tax clearance certificate must be issued by the\nDepartment.",
+      "coversFields": [
+        "tax.clearanceRequired",
+        "tax.notes",
+        "entities.llc.taxGate.type",
+        "entities.corporation.taxGate.type",
+        "entities.nonprofit.taxGate.type",
+        "entities.foreignEntity.taxGate.type"
+      ],
+      "snapshot": "state_fic.pdf",
+      "sha256": "7bb9dc4f7b40db2e4086a8675454b135aefbb8ed6eab53665bcc0b70abba4928",
+      "httpStatus": 200
+    },
+    {
+      "id": "final",
+      "agency": "Tennessee Department of Revenue",
+      "title": "Franchise and excise tax — final return",
+      "url": "https://www.tn.gov/content/dam/tn/revenue/documents/tax_manuals/december-2024/Frachise-Excise-Tax-Manual.pdf",
+      "retrievedAt": "2026-12-19T14:29:09+00:00",
+      "quote": "a business must file all\nreturns to date and a final franchise and excise tax return",
+      "coversFields": [
+        "taxAccounts.incomeFranchise",
+        "tax.notes",
+        "tax.finalReturnRequired",
+        "tax.taxAgencyUrl"
+      ],
+      "snapshot": "state_fic.pdf",
+      "sha256": "7bb9dc4f7b40db2e4086a8675454b135aefbb8ed6eab53665bcc0b70abba4928",
+      "httpStatus": 200
+    },
+    {
+      "id": "request",
+      "agency": "Tennessee Department of Revenue",
+      "title": "Tax clearance request",
+      "url": "https://www.tn.gov/content/dam/tn/revenue/documents/tax_manuals/december-2024/Frachise-Excise-Tax-Manual.pdf",
+      "retrievedAt": "2026-12-19T14:29:09+00:00",
+      "quote": "box on a franchise and excise tax return is deemed a request for tax\nclearance for termination or withdrawal.",
+      "coversFields": [
+        "tax.notes",
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_fic.pdf",
+      "sha256": "7bb9dc4f7b40db2e4086a8675454b135aefbb8ed6eab53665bcc0b70abba4928",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_fee",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4245 — Articles of Termination of Limited Liability Company Existence",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4245.pdf?VersionId=1gVOoQqphfImODT4oFkNz7yfNhmfy9tJ",
+      "retrievedAt": "2026-12-19T14:29:10+00:00",
+      "quote": "Filing Fee $20",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "15f6c52e06a2269f516cf4376cc05cbdd1ff6d0c9bbbd5b005fd20ac21ed5798",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_detail0",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4245 — filing instructions",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4245.pdf?VersionId=1gVOoQqphfImODT4oFkNz7yfNhmfy9tJ",
+      "retrievedAt": "2026-12-19T14:29:10+00:00",
+      "quote": "Known and potential creditors and claimants",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "entities.llc.formName",
+        "entities.llc.formNumber",
+        "entities.llc.formUrl",
+        "entities.llc.taxGate.type",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "15f6c52e06a2269f516cf4376cc05cbdd1ff6d0c9bbbd5b005fd20ac21ed5798",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc_detail1",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4245 — filing instructions",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4245.pdf?VersionId=1gVOoQqphfImODT4oFkNz7yfNhmfy9tJ",
+      "retrievedAt": "2026-12-19T14:29:10+00:00",
+      "quote": "If the Notice of Dissolution has a delayed effective date, the Articles of Termination cannot\nbe submitted for filing until such effective date.",
+      "coversFields": [
+        "entities.llc.steps.1"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "15f6c52e06a2269f516cf4376cc05cbdd1ff6d0c9bbbd5b005fd20ac21ed5798",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_fee",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4412 — Articles of Termination of Corporate Existence",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4412.pdf?VersionId=lgvuwPwglZsiEL8.a15VD.IrXhKwCcfl",
+      "retrievedAt": "2026-12-19T14:29:10+00:00",
+      "quote": "Filing Fee: $20.00",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "8f87a8ab78fd4eae641b08df9dc68e84981dd9aeffedde805f4eab304c9ba1ed",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_detail0",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4412 — filing instructions",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4412.pdf?VersionId=lgvuwPwglZsiEL8.a15VD.IrXhKwCcfl",
+      "retrievedAt": "2026-12-19T14:29:10+00:00",
+      "quote": "All assets of the corporation have been distributed to its creditors and shareholders.",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "entities.corporation.formName",
+        "entities.corporation.formNumber",
+        "entities.corporation.formUrl",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "8f87a8ab78fd4eae641b08df9dc68e84981dd9aeffedde805f4eab304c9ba1ed",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp_detail1",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4412 — filing instructions",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4412.pdf?VersionId=lgvuwPwglZsiEL8.a15VD.IrXhKwCcfl",
+      "retrievedAt": "2026-12-19T14:29:10+00:00",
+      "quote": "tax clearance verification for\ntermination must be obtained from the Tennessee Department of Revenue.",
+      "coversFields": [
+        "entities.corporation.steps.1"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "8f87a8ab78fd4eae641b08df9dc68e84981dd9aeffedde805f4eab304c9ba1ed",
+      "httpStatus": 200
+    },
+    {
+      "id": "review",
+      "agency": "Tennessee Secretary of State",
+      "title": "Nonprofit asset distribution",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/A%20Guidebook%20for%20Tennessee%20Nonprofits.pdf",
+      "retrievedAt": "2026-12-19T14:30:08+00:00",
+      "quote": "such distribution does not take place until the Attorney\nGeneral’s Office completes its review",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_guide.pdf",
+      "sha256": "f4d3d344d0fe6fb56f1742c3757f7159f4bade04741e309f05b5e8d105389665",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_fee",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4422 — Articles of Dissolution and Termination by Incorporators or Directors of a Nonprofit Corporation",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4422.pdf?VersionId=drNaAXr1vXSjTz9aPQBPK2HJNpcGzaPz",
+      "retrievedAt": "2026-12-19T14:30:03+00:00",
+      "quote": "FILING FEE $20.00",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_npspecial.pdf",
+      "sha256": "f8645e51e1cb670115fff52de3eee7146477504880510024da5632053a2a023c",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_detail0",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4422 — filing instructions",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4422.pdf?VersionId=drNaAXr1vXSjTz9aPQBPK2HJNpcGzaPz",
+      "retrievedAt": "2026-12-19T14:30:03+00:00",
+      "quote": "The corporation has no members.",
+      "coversFields": [
+        "entities.nonprofit.steps.0",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formNumber",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_npspecial.pdf",
+      "sha256": "f8645e51e1cb670115fff52de3eee7146477504880510024da5632053a2a023c",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_detail1",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4422 — filing instructions",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4422.pdf?VersionId=drNaAXr1vXSjTz9aPQBPK2HJNpcGzaPz",
+      "retrievedAt": "2026-12-19T14:30:03+00:00",
+      "quote": "A majority of the directors authorized the dissolution.",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npspecial.pdf",
+      "sha256": "f8645e51e1cb670115fff52de3eee7146477504880510024da5632053a2a023c",
+      "httpStatus": 200
+    },
+    {
+      "id": "np_detail2",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4422 — filing instructions",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4422.pdf?VersionId=drNaAXr1vXSjTz9aPQBPK2HJNpcGzaPz",
+      "retrievedAt": "2026-12-19T14:30:03+00:00",
+      "quote": "the Division of Business Services will request tax clearance verification",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_npspecial.pdf",
+      "sha256": "f8645e51e1cb670115fff52de3eee7146477504880510024da5632053a2a023c",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_fee",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4437 — Application for Certificate of Withdrawal",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4437.pdf?VersionId=nIm_p3QMbXrWP4tMQym6d_e2QcSyUfo9",
+      "retrievedAt": "2026-12-19T14:29:10+00:00",
+      "quote": "Filing Fee $20.00",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "32070ee0a7ec966b9fd8d8cbd260221f5c6cb5fcc7e4d54abd7f7f5b8602edf2",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_detail0",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4437 — filing instructions",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4437.pdf?VersionId=nIm_p3QMbXrWP4tMQym6d_e2QcSyUfo9",
+      "retrievedAt": "2026-12-19T14:29:10+00:00",
+      "quote": "The corporation is not transacting business in the State of Tennessee",
+      "coversFields": [
+        "entities.foreignEntity.steps.0",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formNumber",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "32070ee0a7ec966b9fd8d8cbd260221f5c6cb5fcc7e4d54abd7f7f5b8602edf2",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign_detail1",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4437 — filing instructions",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4437.pdf?VersionId=nIm_p3QMbXrWP4tMQym6d_e2QcSyUfo9",
+      "retrievedAt": "2026-12-19T14:29:10+00:00",
+      "quote": "the Division of Business Services will request tax clearance",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "32070ee0a7ec966b9fd8d8cbd260221f5c6cb5fcc7e4d54abd7f7f5b8602edf2",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "Tennessee Department of Revenue",
+      "title": "Sales and use tax manual — account closure",
+      "url": "https://www.tn.gov/content/dam/tn/revenue/documents/tax_manuals/august-2026/sales-use-tax-manual.pdf",
+      "retrievedAt": "2026-12-19T14:29:30+00:00",
+      "quote": "To close a sales and use tax account, a taxpayer must submit a request through its\nTennessee Taxpayer Access Point (TNTAP) account",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_sales.pdf",
+      "sha256": "05e3c404ee3dede4866a6ee86262fdb9d52e55baa52e1059da5af25cc7152aa3",
+      "httpStatus": 200
+    },
+    {
+      "id": "withhold",
+      "agency": "Tennessee Department of Revenue",
+      "title": "GEN-34 — income tax withholding",
+      "url": "https://revenue.support.tn.gov/hc/en-us/articles/360057595051-GEN-34-Income-Tax-Withholding",
+      "retrievedAt": "2026-12-19T14:29:32+00:00",
+      "quote": "Tennessee has no state income tax on earned income and therefore has no withholding requirements.",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_wh.html",
+      "sha256": "d6d7e4351519b0a051dbc469e1b9ce73d457d875d8e88b051ff41809f9d904a0",
+      "httpStatus": 200
+    },
+    {
+      "id": "wages",
+      "agency": "Tennessee Department of Labor and Workforce Development",
+      "title": "Employer e-Services",
+      "url": "https://www.tn.gov/content/dam/tn/workforce/documents/employers/FAQ-UI-Tax-Employers.pdf",
+      "retrievedAt": "2026-12-19T14:29:32+00:00",
+      "quote": "Wage reports will be ﬁled by logging into Employer e-Services",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui.pdf",
+      "sha256": "e32bfd69978a166ac3b30aecab539c8c2c1290c91daf946c2bf6be2a5c1fdcfb",
+      "httpStatus": 200
+    },
+    {
+      "id": "business",
+      "agency": "Tennessee Department of Revenue",
+      "title": "BUS-23 — standard business licenses",
+      "url": "https://revenue.support.tn.gov/hc/en-us/articles/360057608711-BUS-23-Closing-a-Business-Tax-Account",
+      "retrievedAt": "2026-12-19T14:27:24+00:00",
+      "quote": "file a final return and pay business tax to the Tennessee Department of Revenue within 15 days after the business closes.",
+      "coversFields": [
+        "stateTraps.0.description",
+        "stateTraps.0.deadline"
+      ],
+      "snapshot": "state_bus.html",
+      "sha256": "db939fba843f7156d083a23f9061e5937a1b44fefebd814eedfa7a17d9c07610",
+      "httpStatus": 200
+    },
+    {
+      "id": "standard",
+      "agency": "Tennessee Department of Revenue",
+      "title": "BUS-23 — license scope",
+      "url": "https://revenue.support.tn.gov/hc/en-us/articles/360057608711-BUS-23-Closing-a-Business-Tax-Account",
+      "retrievedAt": "2026-12-19T14:27:24+00:00",
+      "quote": "Taxpayers registered for business tax that hold a standard business license",
+      "coversFields": [
+        "stateTraps.0.title",
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_bus.html",
+      "sha256": "db939fba843f7156d083a23f9061e5937a1b44fefebd814eedfa7a17d9c07610",
+      "httpStatus": 200
+    },
+    {
+      "id": "delay",
+      "agency": "Tennessee Secretary of State",
+      "title": "Additional filing instructions",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4412.pdf?VersionId=lgvuwPwglZsiEL8.a15VD.IrXhKwCcfl",
+      "retrievedAt": "2026-12-19T14:29:10+00:00",
+      "quote": "Dissolution have a delayed effective date, the Articles of Termination cannot be submitted for filing until such effective\ndate.",
+      "coversFields": [
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "8f87a8ab78fd4eae641b08df9dc68e84981dd9aeffedde805f4eab304c9ba1ed",
+      "httpStatus": 200
+    },
+    {
+      "id": "ag_notice",
+      "agency": "Tennessee Secretary of State",
+      "title": "Additional filing instructions",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/A%20Guidebook%20for%20Tennessee%20Nonprofits.pdf",
+      "retrievedAt": "2026-12-19T14:30:08+00:00",
+      "quote": "event that must be reported to the Attorney General before it can be finalized.",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_guide.pdf",
+      "sha256": "f4d3d344d0fe6fb56f1742c3757f7159f4bade04741e309f05b5e8d105389665",
+      "httpStatus": 200
+    },
+    {
+      "id": "cease",
+      "agency": "Tennessee Secretary of State",
+      "title": "Additional filing instructions",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/A%20Guidebook%20for%20Tennessee%20Nonprofits.pdf",
+      "retrievedAt": "2026-12-19T14:30:08+00:00",
+      "quote": "a Notice\nto Cease Solicitation Activity must be filed with\nthe Division of Charitable Solicitations and\nGaming.",
+      "coversFields": [
+        "entities.nonprofit.steps.2"
+      ],
+      "snapshot": "state_guide.pdf",
+      "sha256": "f4d3d344d0fe6fb56f1742c3757f7159f4bade04741e309f05b5e8d105389665",
+      "httpStatus": 200
+    },
+    {
+      "id": "changes",
+      "agency": "Tennessee Secretary of State",
+      "title": "Additional filing instructions",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4437.pdf?VersionId=nIm_p3QMbXrWP4tMQym6d_e2QcSyUfo9",
+      "retrievedAt": "2026-12-19T14:29:10+00:00",
+      "quote": "notify the Secretary of State in the future of any change\n    in its mailing address.",
+      "coversFields": [
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "32070ee0a7ec966b9fd8d8cbd260221f5c6cb5fcc7e4d54abd7f7f5b8602edf2",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Tennessee Secretary of State",
+      "title": "SS-4246 — Notice of Dissolution",
+      "url": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4246.pdf?VersionId=Dfb5n3TocFDfbjsj6gnmZU5X8WaZ.Xts",
+      "retrievedAt": "2026-12-19T14:29:12+00:00",
+      "quote": "Division of Business and Charitable Organizations\nTre Hargett, Secretary of State\nState of Tennessee\n312 Rosa L. Parks Avenue\nNashville, TN 37243-1102\n(615) 741-2286",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_llcstart.pdf",
+      "sha256": "92fb80242058a0e6e8651484300b81ac5fe1cd73c04106c3edf69281ccc6eb35",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Tennessee Secretary of State",
+  "agencyAbbr": "TN SOS",
+  "address": null,
+  "email": null,
+  "website": "https://tncab.tnsos.gov/",
+  "phone": "(615) 741-2286",
+  "onlinePortal": "https://tncab.tnsos.gov/",
+  "officialHosts": [
+    "revenue.support.tn.gov",
+    "sos-prod.tnsosgovfiles.com",
+    "tncab.tnsos.gov",
+    "www.tn.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Termination of Limited Liability Company Existence",
+      "formNumber": "SS-4245",
+      "formUrl": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4245.pdf?VersionId=1gVOoQqphfImODT4oFkNz7yfNhmfy9tJ",
+      "fee": {
+        "amount": 20,
+        "basis": "Termination only. The separate notice costs $20.",
+        "sourceId": "llc_fee"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "Tennessee Department of Revenue",
+        "form": "Certificate of Tax Clearance",
+        "typicalWait": null
+      },
+      "steps": [
+        "For member-approved dissolution, record approval on SS-4246 and file the notice.",
+        "Wait until any delayed date arrives. Obtain tax clearance and indicate on SS-4245 whether creditors received notice."
+      ],
+      "notes": "For an LLC completing voluntary dissolution.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://tncab.tnsos.gov/",
+      "sourceIds": [
+        "llc_detail0",
+        "llc_fee",
+        "member",
+        "notice",
+        "clearance",
+        "final",
+        "llc_detail1"
+      ]
+    },
+    "corporation": {
+      "formName": "Articles of Termination of Corporate Existence",
+      "formNumber": "SS-4412",
+      "formUrl": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4412.pdf?VersionId=lgvuwPwglZsiEL8.a15VD.IrXhKwCcfl",
+      "fee": {
+        "amount": 20,
+        "basis": "Termination only. Separate dissolution articles cost $20.",
+        "sourceId": "corp_fee"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "Tennessee Department of Revenue",
+        "form": "Certificate of Tax Clearance",
+        "typicalWait": null
+      },
+      "steps": [
+        "Attach written consent or the shareholder resolution to SS-4410. File before or with SS-4412. If dissolution is delayed, wait until it takes effect to submit SS-4412.",
+        "Distribute all assets to creditors and shareholders and obtain tax clearance before termination."
+      ],
+      "notes": "For a domestic profit corporation with an unrevoked dissolution.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://tncab.tnsos.gov/",
+      "sourceIds": [
+        "corp_detail0",
+        "corp_fee",
+        "initial",
+        "approval",
+        "timing",
+        "clearance",
+        "efile",
+        "corp_detail1",
+        "delay"
+      ]
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution and Termination by Incorporators or Directors of a Nonprofit Corporation",
+      "formNumber": "SS-4422",
+      "formUrl": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4422.pdf?VersionId=drNaAXr1vXSjTz9aPQBPK2HJNpcGzaPz",
+      "fee": {
+        "amount": 20,
+        "basis": "Combined filing for eligible nonprofits without members.",
+        "sourceId": "np_fee"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "Tennessee Department of Revenue",
+        "form": "Certificate of Tax Clearance",
+        "typicalWait": null
+      },
+      "steps": [
+        "For the eligible no-member route, document majority authorization by incorporators or directors.",
+        "For covered charities, report dissolution to the Attorney General before finalizing and wait for review before distributing assets. Arrange tax clearance for SS-4422.",
+        "If registered for charitable solicitation, submit a Notice to Cease Solicitation Activity to the Division of Charitable Solicitations and Gaming."
+      ],
+      "notes": "Only for qualifying nonprofits without members. Confirm eligibility before using this combined form.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://tncab.tnsos.gov/",
+      "sourceIds": [
+        "np_detail0",
+        "np_fee",
+        "review",
+        "clearance",
+        "np_detail1",
+        "np_detail2",
+        "ag_notice",
+        "cease"
+      ]
+    },
+    "foreignEntity": {
+      "formName": "Application for Certificate of Withdrawal",
+      "formNumber": "SS-4437",
+      "formUrl": "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/ss-4437.pdf?VersionId=nIm_p3QMbXrWP4tMQym6d_e2QcSyUfo9",
+      "fee": {
+        "amount": 20,
+        "basis": "Base filing fee",
+        "sourceId": "foreign_fee"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "Tennessee Department of Revenue",
+        "form": "Certificate of Tax Clearance",
+        "typicalWait": null
+      },
+      "steps": [
+        "Confirm the foreign corporation has stopped Tennessee operations.",
+        "Choose the service-of-process option on SS-4437 and settle taxes for state verification.",
+        "Notify the Secretary of State of later mailing address changes."
+      ],
+      "notes": "Withdrawal ends Tennessee authority only.",
+      "fieldTraps": [],
+      "onlineFiling": true,
+      "onlineFilingUrl": "https://tncab.tnsos.gov/",
+      "sourceIds": [
+        "foreign_detail0",
+        "foreign_fee",
+        "clearance",
+        "foreign_detail1",
+        "changes"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Tennessee Department of Revenue",
+    "taxAgencyUrl": "https://www.tn.gov/content/dam/tn/revenue/documents/tax_manuals/december-2024/Frachise-Excise-Tax-Manual.pdf",
+    "taxAgencyPhone": null,
+    "clearanceRequired": true,
+    "finalReturnRequired": true,
+    "notes": "For franchise and excise taxpayers, file all required returns and pay balances. Marking the return final requests clearance. Confirm issuance before termination or withdrawal."
+  },
+  "timeline": {
+    "standardProcessingDays": "Check current turnaround before filing.",
+    "expeditedAvailable": null,
+    "expeditedFee": null,
+    "expeditedProcessingDays": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": null,
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File a final franchise and excise return when subject to those taxes.",
+    "salesTax": "Request sales account closure through TNTAP.",
+    "payrollWithholding": "No state withholding on earned income.",
+    "unemploymentSUTA": "Review wage reports in Employer e-Services.",
+    "sourceIds": [
+      "final",
+      "clearance",
+      "request",
+      "sales",
+      "withhold",
+      "wages"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "standard",
+      "sourceIds": [
+        "business",
+        "standard"
+      ],
+      "amount": null,
+      "title": "Standard business license",
+      "description": "Holders registered for business tax must file a final return and pay that tax.",
+      "deadline": "Within 15 days after closure",
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Tennessee Secretary of State",
+    "standardProcessingDays": "Consulta el plazo vigente antes de presentar la solicitud.",
+    "expedite": [],
+    "stateTraps": [
+      {
+        "id": "standard",
+        "sourceIds": [
+          "business",
+          "standard"
+        ],
+        "amount": null,
+        "title": "Licencia comercial estándar",
+        "description": "Los titulares inscritos en el impuesto comercial deben presentar la declaración final y pagar el impuesto.",
+        "deadline": "Dentro de los 15 días posteriores al cierre",
+        "inputs": [],
+        "formula": null
+      }
+    ],
+    "llc_steps": [
+      "Para la disolución aprobada por los miembros, registra la aprobación en SS-4246 y presenta el aviso.",
+      "Espera hasta la fecha diferida si la hay. Obtén la autorización fiscal e indica en SS-4245 si se notificó a los acreedores."
+    ],
+    "llc_notes": "Para una LLC que completa su disolución voluntaria.",
+    "llc_feeBasis": "Solo terminación. El aviso separado cuesta $20.",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Adjunta el consentimiento escrito o la resolución de accionistas a SS-4410. Preséntalo antes de SS-4412 o junto con él. Si se difiere la disolución, espera a que surta efecto para presentar SS-4412.",
+      "Distribuye todos los bienes a acreedores y accionistas y obtén la autorización fiscal antes de la terminación."
+    ],
+    "corp_notes": "Para una sociedad local con fines de lucro cuya disolución no se haya revocado.",
+    "corp_feeBasis": "Solo terminación. Los artículos de disolución separados cuestan $20.",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Para la vía aplicable sin miembros, documenta la autorización mayoritaria de los fundadores o directores.",
+      "Si la entidad benéfica está sujeta a revisión, informa al fiscal general antes de finalizar la disolución y espera la revisión antes de distribuir bienes. Gestiona la autorización fiscal para SS-4422.",
+      "Si tienes inscripción para solicitar donaciones, presenta el Notice to Cease Solicitation Activity ante la Division of Charitable Solicitations and Gaming."
+    ],
+    "nonprofit_notes": "Solo para entidades sin fines de lucro elegibles sin miembros. Confirma la elegibilidad antes de usar este formulario combinado.",
+    "nonprofit_feeBasis": "Trámite combinado para entidades sin fines de lucro elegibles sin miembros.",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Confirma que la sociedad de otra jurisdicción haya cesado sus operaciones en Tennessee.",
+      "Elige la opción de notificaciones legales en SS-4437 y liquida los impuestos para la verificación estatal.",
+      "Comunica a la Secretaría de Estado los cambios posteriores de dirección postal."
+    ],
+    "foreignEntity_notes": "El retiro solo cancela la autorización en Tennessee.",
+    "foreignEntity_feeBasis": "Tarifa básica de presentación",
+    "foreignEntity_fieldTraps": [],
+    "tax_notes": "Si pagas impuestos de franquicia y especiales, presenta las declaraciones exigidas y paga los saldos. Marcar la declaración como final solicita la autorización. Confirma su emisión antes de la terminación o el retiro.",
+    "taxAccounts": {
+      "incomeFranchise": "Presenta la declaración final de franquicia e impuestos especiales cuando correspondan.",
+      "salesTax": "Solicita el cierre de la cuenta de ventas en TNTAP.",
+      "payrollWithholding": "Sin retención estatal sobre ingresos del trabajo.",
+      "unemploymentSUTA": "Revisa los informes salariales en Employer e-Services.",
+      "sourceIds": [
+        "final",
+        "clearance",
+        "request",
+        "sales",
+        "withhold",
+        "wages"
+      ]
+    }
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review.",
+    "waveId": "wave2"
   }
 }

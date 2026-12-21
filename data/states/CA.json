@@ -625,7 +625,21 @@
         "fee": 750,
         "sourceId": "same"
       }
-    ]
+    ],
+    "llc_feeBasis": "Tarifa base, sin servicios opcionales ni impuestos",
+    "corp_feeBasis": "Tarifa base, sin servicios opcionales ni impuestos",
+    "nonprofit_feeBasis": "Tarifa base, sin servicios opcionales ni impuestos",
+    "foreignEntity_feeBasis": "Tarifa base, sin servicios opcionales ni impuestos",
+    "nonprofit_steps": [
+      "Presenta la declaración final ante la FTB y paga los saldos pendientes.",
+      "Comprueba si necesitas una carta del fiscal general antes de presentar DISS NP."
+    ],
+    "nonprofit_notes": "Las corporaciones de beneficio público y las religiosas deben obtener la carta. Consulta las reglas de exención para activos benéficos.",
+    "foreignEntity_steps": [
+      "Presenta la declaración final ante la FTB y paga los saldos pendientes.",
+      "Para una corporación de otra jurisdicción autorizada en California, presenta CORP-SURC."
+    ],
+    "foreignEntity_notes": "Las LLC de otras jurisdicciones deben usar LLC-4/7."
   },
   "provenance": {
     "oldestFactDate": "2026-12-17",

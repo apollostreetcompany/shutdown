@@ -1,77 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "CO",
   "name": "Colorado",
   "slug": "colorado",
-  "agency": "Colorado Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.state.co.us",
-  "onlinePortal": "https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do",
-  "phone": "(303) 894-2200",
-  "address": "1700 Broadway, Suite 550, Denver, CO 80290",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Statement of Dissolution",
-      "formNumber": null,
-      "formUrl": null,
-      "fee": 10,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority of members",
-        "Wind up business affairs and settle debts",
-        "File Statement of Dissolution online through Colorado Secretary of State business portal",
-        "Pay $10 filing fee",
-        "File final state tax returns with Colorado Department of Revenue"
-      ],
-      "notes": "Filing must be done online through the Secretary of State business portal. Processing is typically immediate for online filings."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution",
-      "formNumber": null,
-      "formUrl": null,
-      "fee": 25,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File Articles of Dissolution online through Colorado Secretary of State business portal",
-        "Pay $25 filing fee",
-        "File final state tax returns with Colorado Department of Revenue"
-      ],
-      "notes": "Filing must be done online through the Secretary of State business portal."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Colorado Department of Revenue",
-    "taxAgencyUrl": "https://tax.colorado.gov",
-    "taxAgencyPhone": "(303) 238-7378",
-    "notes": "File final Colorado corporate income tax return. Close all sales tax licenses and other state tax accounts with the Department of Revenue."
-  },
-  "timeline": {
-    "standardProcessingDays": "Immediate (online filing)",
-    "expeditedAvailable": false,
-    "expeditedProcessingDays": null,
-    "expeditedFee": null,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Reasonable time to wind up affairs",
-    "boardOrMemberApproval": "Majority vote of members (LLC) or shareholders (Corp) required"
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -85,38 +16,719 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver conforme al acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio y saldar las deudas",
-      "Presentar la Declaración de disolución en línea a través del portal de negocios de la Secretaría de Estado de Colorado",
-      "Pagar la tarifa de presentación de $10",
-      "Presentar las declaraciones de impuestos estatales finales ante Colorado Department of Revenue"
-    ],
-    "llc_notes": "La presentación debe hacerse en línea a través del portal de negocios de la Secretaría de Estado. El procesamiento es generalmente inmediato para las presentaciones en línea.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar las deudas",
-      "Presentar los artículos de disolución en línea a través del portal de negocios de la Secretaría de Estado de Colorado",
-      "Pagar la tarifa de presentación de $25",
-      "Presentar las declaraciones de impuestos estatales finales ante Colorado Department of Revenue"
-    ],
-    "corp_notes": "La presentación debe hacerse en línea a través del portal de negocios de la Secretaría de Estado.",
-    "tax_notes": "Presentar la declaración final de impuesto sobre la renta corporativa de Colorado. Cerrar todas las licencias de impuesto sobre ventas y demás cuentas fiscales estatales ante Colorado Department of Revenue.",
-    "employeeNotification": "Cumplir con la Ley WARN federal si se tienen 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "Tiempo razonable para liquidar los asuntos del negocio",
-    "boardOrMemberApproval": "Se requiere voto mayoritario de los miembros (LLC) o Accionistas (Corporación)",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "portal",
+      "agency": "Colorado Secretary of State",
+      "title": "Business search",
+      "url": "https://www.coloradosos.gov/biz/BusinessEntityCriteriaExt.do",
+      "retrievedAt": "2026-12-19T14:19:03+00:00",
+      "quote": "Business Database Search",
+      "coversFields": [
+        "onlinePortal",
+        "entities.llc.onlineFilingUrl",
+        "entities.corporation.onlineFilingUrl",
+        "entities.nonprofit.onlineFilingUrl",
+        "entities.foreignEntity.onlineFilingUrl"
+      ],
+      "snapshot": "state_portal.html",
+      "sha256": "030d83af10c185363948f5d20f1557f33723f44197b9c74b0c186b9a1a685953",
+      "httpStatus": 200
+    },
+    {
+      "id": "close",
+      "agency": "Colorado Secretary of State",
+      "title": "Dissolving a business",
+      "url": "https://www.sos.state.co.us/pubs/business/FAQs/dissolve.html",
+      "retrievedAt": "2026-12-19T14:18:29+00:00",
+      "quote": "A dissolution/withdrawal must be filed electronically through our website.",
+      "coversFields": [
+        "website",
+        "filingChannel",
+        "timeline.expeditedAvailable"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "ba7155b3b42e255f797fd8a43deefebe5fe2b1888604519ba8d1b226b3ed838f",
+      "httpStatus": 200
+    },
+    {
+      "id": "faq",
+      "agency": "Colorado Secretary of State",
+      "title": "Online processing",
+      "url": "https://www.sos.state.co.us/pubs/business/FAQs/filing.html",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "the document is immediately processed after you receive your payment confirmation.",
+      "coversFields": [
+        "timeline.standardProcessingDays"
+      ],
+      "snapshot": "state_faq.html",
+      "sha256": "7d4ed4cf793c5065d61266566f7e06406dc7f18061aae14b4861012c7e6a92da",
+      "httpStatus": 200
+    },
+    {
+      "id": "reports",
+      "agency": "Colorado Secretary of State",
+      "title": "Missing reports",
+      "url": "https://www.sos.state.co.us/pubs/business/FAQs/dissolve.html",
+      "retrievedAt": "2026-12-19T14:18:29+00:00",
+      "quote": "your business record will become Delinquent for failing to file a Periodic Report",
+      "coversFields": [
+        "stateTraps.0.description"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "ba7155b3b42e255f797fd8a43deefebe5fe2b1888604519ba8d1b226b3ed838f",
+      "httpStatus": 200
+    },
+    {
+      "id": "income",
+      "agency": "Colorado Department of Revenue",
+      "title": "C corporation tax",
+      "url": "https://tax.colorado.gov/corporate-income-tax-guide",
+      "retrievedAt": "2026-12-19T14:19:25+00:00",
+      "quote": "Every C corporation that is subject to Colorado income tax must file an annual income tax return",
+      "coversFields": [
+        "taxAccounts.incomeFranchise"
+      ],
+      "snapshot": "state_income.html",
+      "sha256": "b88a9c6e189c2cd955697e39b438f99a12d28556a08e11d7768e6ea2ddb247cf",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "Colorado Department of Revenue",
+      "title": "Closing a sales tax account",
+      "url": "https://tax.colorado.gov/close-sales-tax-account",
+      "retrievedAt": "2026-12-19T14:18:31+00:00",
+      "quote": "final return that the business is closing.",
+      "coversFields": [
+        "taxAccounts.salesTax",
+        "tax.notes",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "state_sales.html",
+      "sha256": "d1d2aa5d3e8baff6d30e092ea0a212a771c5fbe88659c5cd486b96a7f4c316d4",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Colorado Department of Revenue",
+      "title": "Closing a withholding account",
+      "url": "https://tax.colorado.gov/withholding-accounts",
+      "retrievedAt": "2026-12-19T14:18:14+00:00",
+      "quote": "final return that the account is closing.",
+      "coversFields": [
+        "taxAccounts.payrollWithholding",
+        "tax.notes",
+        "tax.finalReturnRequired"
+      ],
+      "snapshot": "state_tax.html",
+      "sha256": "40379a6b5951e11d6dea590fb0209826c42788e83ebca4d0333c8fb781bccd2f",
+      "httpStatus": 200
+    },
+    {
+      "id": "ui",
+      "agency": "Colorado Department of Labor and Employment",
+      "title": "Employer guide",
+      "url": "https://cdle.colorado.gov/sites/g/files/lrnvjt4661/files/Employer_Guide_0.pdf",
+      "retrievedAt": "2026-12-19T14:20:26+00:00",
+      "quote": "If your business has closed or sold, or had an address\nor business name change, fill out the Employer Change\nRequest",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_ui.pdf",
+      "sha256": "6966c11f3d7c1aec381588f513fcad211e1ad90e2fa8c8f3f636bbaf0bf42238",
+      "httpStatus": 200
+    },
+    {
+      "id": "titles",
+      "agency": "Colorado General Assembly",
+      "title": "Official statutory volumes",
+      "url": "https://content.leg.colorado.gov/agencies/office-legislative-legal-services/2026-crs-titles-download",
+      "retrievedAt": "2026-12-19T14:21:26+00:00",
+      "quote": "Title 7 — Corporations and Associations",
+      "coversFields": [
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_titles.html",
+      "sha256": "e6051f379e6fe98edf63bd67d8fdf6135dda206e596369894f691b05b650246b",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcfee",
+      "agency": "Colorado Secretary of State",
+      "title": "Dissolve a Limited Liability Company",
+      "url": "https://www.sos.state.co.us/pubs/info_center/fees/business.html",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "Dissolve a Limited Liability Company</td>\n<td>$10.00</td>\n<td>n/a</td>",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_fee.html",
+      "sha256": "3d767649da539438eefcb00897efc163e56e7648b69a2adc6150b080d959b419",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Colorado Secretary of State",
+      "title": "Statement of Dissolution instructions",
+      "url": "https://www.sos.state.co.us/pubs/business/helpFiles/DISS_LLC_HELP.html",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "Statement of Dissolution",
+      "coversFields": [
+        "entities.llc.formName",
+        "entities.llc.formUrl",
+        "entities.llc.steps",
+        "entities.llc.taxGate.type"
+      ],
+      "snapshot": "state_llc.html",
+      "sha256": "beaa4db8833cc55fe6613c64474c70e1bac779e913e0f8be8f3dbdcd98d833fd",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcapproval",
+      "agency": "Colorado General Assembly",
+      "title": "Title 7 – LLC dissolution",
+      "url": "https://olls.info/crs/crs2026-title-07.pdf",
+      "retrievedAt": "2026-12-19T14:22:00.578736+00:00",
+      "quote": "Upon the agreement of all members;",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_law26.pdf",
+      "sha256": "0ec585f0c41b83751b3932f300afc82572a84db99dbb709499a23bed3c0cf817",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpfee",
+      "agency": "Colorado Secretary of State",
+      "title": "Dissolve a Profit Corporation",
+      "url": "https://www.sos.state.co.us/pubs/info_center/fees/business.html",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "Dissolve a Profit Corporation</td>\n<td>$10.00</td>\n<td>n/a</td>",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_fee.html",
+      "sha256": "3d767649da539438eefcb00897efc163e56e7648b69a2adc6150b080d959b419",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "Colorado Secretary of State",
+      "title": "Articles of Dissolution instructions",
+      "url": "https://www.sos.state.co.us/pubs/business/helpFiles/DISS_PC_HELP.html",
+      "retrievedAt": "2026-12-19T14:19:03+00:00",
+      "quote": "Articles of Dissolution",
+      "coversFields": [
+        "entities.corporation.formName",
+        "entities.corporation.formUrl",
+        "entities.corporation.steps",
+        "entities.corporation.taxGate.type"
+      ],
+      "snapshot": "state_corp.html",
+      "sha256": "c40a18e9f67c437181a552ac1abdd2de712f87487b12bc907fd336ae3b120df1",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpapproval",
+      "agency": "Colorado General Assembly",
+      "title": "Title 7 – Shareholder approval",
+      "url": "https://olls.info/crs/crs2026-title-07.pdf",
+      "retrievedAt": "2026-12-19T14:22:00.578736+00:00",
+      "quote": "The shareholders entitled to vote on the proposal to dissolve shall approve the proposal to",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_law26.pdf",
+      "sha256": "0ec585f0c41b83751b3932f300afc82572a84db99dbb709499a23bed3c0cf817",
+      "httpStatus": 200
+    },
+    {
+      "id": "npfee",
+      "agency": "Colorado Secretary of State",
+      "title": "Dissolve a Nonprofit Corporation",
+      "url": "https://www.sos.state.co.us/pubs/info_center/fees/business.html",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "Dissolve a Nonprofit Corporation</td>\n<td>$10.00</td>\n<td>n/a</td>",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_fee.html",
+      "sha256": "3d767649da539438eefcb00897efc163e56e7648b69a2adc6150b080d959b419",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "Colorado Secretary of State",
+      "title": "Articles of Dissolution instructions",
+      "url": "https://www.sos.state.co.us/pubs/business/helpFiles/DISS_NPC_HELP.html",
+      "retrievedAt": "2026-12-19T14:19:02+00:00",
+      "quote": "Articles of Dissolution",
+      "coversFields": [
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.steps",
+        "entities.nonprofit.taxGate.type"
+      ],
+      "snapshot": "state_np.html",
+      "sha256": "b92ccd2ba25c9ca61cb75df415ed69dd7fec3e50cc55ab567e88f8a490c94672",
+      "httpStatus": 200
+    },
+    {
+      "id": "npapproval",
+      "agency": "Colorado General Assembly",
+      "title": "Title 7 – Nonprofit approval",
+      "url": "https://olls.info/crs/crs2026-title-07.pdf",
+      "retrievedAt": "2026-12-19T14:22:00.578736+00:00",
+      "quote": "The members entitled to vote on the proposal to dissolve shall approve the proposal to",
+      "coversFields": [
+        "entities.nonprofit.steps.0",
+        "requirements.boardOrMemberApproval"
+      ],
+      "snapshot": "state_law26.pdf",
+      "sha256": "0ec585f0c41b83751b3932f300afc82572a84db99dbb709499a23bed3c0cf817",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignfee",
+      "agency": "Colorado Secretary of State",
+      "title": "Foreign Entity Authority Withdrawal",
+      "url": "https://www.sos.state.co.us/pubs/info_center/fees/business.html",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "Foreign Entity Authority Withdrawal</td>\n<td>$10.00</td>\n<td>n/a</td>",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_fee.html",
+      "sha256": "3d767649da539438eefcb00897efc163e56e7648b69a2adc6150b080d959b419",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign",
+      "agency": "Colorado Secretary of State",
+      "title": "Statement of Foreign Entity Withdrawal instructions",
+      "url": "https://www.sos.state.co.us/pubs/business/helpFiles/WTDRW_AUTH_HELP.html",
+      "retrievedAt": "2026-12-19T14:19:02+00:00",
+      "quote": "Statement of Foreign Entity Withdrawal",
+      "coversFields": [
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.steps",
+        "entities.foreignEntity.taxGate.type"
+      ],
+      "snapshot": "state_foreign.html",
+      "sha256": "6dbe9a8dd5bc50738ab007a90384e2cc57ff373ddeb8798aaa3e7e7eb7ddf73c",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignapproval",
+      "agency": "Colorado Secretary of State",
+      "title": "Agent after withdrawal",
+      "url": "https://www.sos.state.co.us/pubs/business/helpFiles/WTDRW_AUTH_HELP.html",
+      "retrievedAt": "2026-12-19T14:19:02+00:00",
+      "quote": "If a registered agent will not be maintained, leave the registered agent name and address fields blank",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_foreign.html",
+      "sha256": "6dbe9a8dd5bc50738ab007a90384e2cc57ff373ddeb8798aaa3e7e7eb7ddf73c",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Colorado Secretary of State",
+      "title": "Contact the Secretary of State’s Office, Business and Licensing",
+      "url": "https://www.sos.state.co.us/pubs/info_center/contact.html",
+      "retrievedAt": "2026-12-19T14:36:49+00:00",
+      "quote": "303-894-2200",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_advisor.html",
+      "sha256": "f82634714e620e709c66abc26a45d608582e623357bda822aec563df1b0bf286",
+      "httpStatus": 200
+    },
+    {
+      "id": "selection",
+      "agency": "Colorado Secretary of State",
+      "title": "Dissolving a business",
+      "url": "https://www.sos.state.co.us/pubs/business/FAQs/dissolve.html",
+      "retrievedAt": "2026-12-19T14:18:29+00:00",
+      "quote": "select Dissolve or Withdrawal",
+      "coversFields": [
+        "entities.llc.steps.1",
+        "entities.corporation.steps.1",
+        "entities.nonprofit.steps.1",
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "ba7155b3b42e255f797fd8a43deefebe5fe2b1888604519ba8d1b226b3ed838f",
+      "httpStatus": 200
+    },
+    {
+      "id": "pay",
+      "agency": "Colorado Secretary of State",
+      "title": "Dissolving a business",
+      "url": "https://www.sos.state.co.us/pubs/business/FAQs/dissolve.html",
+      "retrievedAt": "2026-12-19T14:18:29+00:00",
+      "quote": "If the information is correct, click Pay now",
+      "coversFields": [
+        "entities.llc.steps.2",
+        "entities.corporation.steps.2",
+        "entities.nonprofit.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "ba7155b3b42e255f797fd8a43deefebe5fe2b1888604519ba8d1b226b3ed838f",
+      "httpStatus": 200
+    },
+    {
+      "id": "finish",
+      "agency": "Colorado Secretary of State",
+      "title": "Dissolving a business",
+      "url": "https://www.sos.state.co.us/pubs/business/FAQs/dissolve.html",
+      "retrievedAt": "2026-12-19T14:18:29+00:00",
+      "quote": "Your filing is complete once you see a Confirmation page.",
+      "coversFields": [
+        "entities.llc.steps.2",
+        "entities.corporation.steps.2",
+        "entities.nonprofit.steps.2",
+        "entities.foreignEntity.steps.2"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "ba7155b3b42e255f797fd8a43deefebe5fe2b1888604519ba8d1b226b3ed838f",
+      "httpStatus": 200
+    },
+    {
+      "id": "paper_only",
+      "agency": "Colorado Secretary of State",
+      "title": "Dissolve a Limited Liability Company",
+      "url": "https://www.sos.state.co.us/pubs/info_center/fees/business.html",
+      "retrievedAt": "2026-12-19T14:18:12+00:00",
+      "quote": "Expedited Service, business organization document filing (fulfilled within 3 business days) - additional fee</td>\n<td>n/a</td>\n<td>$150.00</td>",
+      "coversFields": [
+        "timeline.expeditedAvailable"
+      ],
+      "snapshot": "state_fee.html",
+      "sha256": "3d767649da539438eefcb00897efc163e56e7648b69a2adc6150b080d959b419",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Colorado Secretary of State",
+  "agencyAbbr": "CO SOS",
+  "address": null,
+  "email": null,
+  "website": "https://www.sos.state.co.us/pubs/business/FAQs/dissolve.html",
+  "phone": "303-894-2200",
+  "onlinePortal": "https://www.coloradosos.gov/biz/BusinessEntityCriteriaExt.do",
+  "officialHosts": [
+    "cdle.colorado.gov",
+    "content.leg.colorado.gov",
+    "olls.info",
+    "tax.colorado.gov",
+    "www.coloradosos.gov",
+    "www.sos.state.co.us"
+  ],
+  "filingChannel": "online_only",
+  "entities": {
+    "llc": {
+      "formName": "Statement of Dissolution",
+      "formNumber": null,
+      "formUrl": "https://www.sos.state.co.us/pubs/business/helpFiles/DISS_LLC_HELP.html",
+      "onlineFilingUrl": "https://www.coloradosos.gov/biz/BusinessEntityCriteriaExt.do",
+      "onlineFiling": true,
+      "fee": {
+        "amount": 10,
+        "basis": "Online filing only",
+        "sourceId": "llcfee"
+      },
+      "sourceIds": [
+        "llc",
+        "llcfee",
+        "llcapproval",
+        "close",
+        "portal",
+        "selection",
+        "pay",
+        "finish"
+      ],
+      "steps": [
+        "For a voluntary agreement, document consent from all LLC members. Check the operating agreement for dissolution events.",
+        "Find the entity in Business Database Search. On Summary, select File a form, then Dissolve. Complete the Statement of Dissolution.",
+        "Review the PDF. Select Pay now and continue through payment until the Confirmation page appears."
+      ],
+      "notes": "Use a physical street address for the principal office.",
+      "fieldTraps": [
+        "Use a physical street address for the principal office."
+      ],
+      "taxGate": {
+        "type": "none",
+        "agency": "Colorado Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      }
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": "https://www.sos.state.co.us/pubs/business/helpFiles/DISS_PC_HELP.html",
+      "onlineFilingUrl": "https://www.coloradosos.gov/biz/BusinessEntityCriteriaExt.do",
+      "onlineFiling": true,
+      "fee": {
+        "amount": 10,
+        "basis": "Online filing only",
+        "sourceId": "corpfee"
+      },
+      "sourceIds": [
+        "corp",
+        "corpfee",
+        "corpapproval",
+        "close",
+        "portal",
+        "selection",
+        "pay",
+        "finish"
+      ],
+      "steps": [
+        "After issuing shares, have the board adopt the proposal and put it to eligible shareholders for approval after proper notice.",
+        "Find the entity in Business Database Search. On Summary, select File a form, then Dissolve. Complete the Articles of Dissolution.",
+        "Review the PDF. Select Pay now and continue through payment until the Confirmation page appears."
+      ],
+      "notes": "Check the optional effective date before submission.",
+      "fieldTraps": [
+        "Check the optional effective date before submission."
+      ],
+      "taxGate": {
+        "type": "none",
+        "agency": "Colorado Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      }
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution",
+      "formNumber": null,
+      "formUrl": "https://www.sos.state.co.us/pubs/business/helpFiles/DISS_NPC_HELP.html",
+      "onlineFilingUrl": "https://www.coloradosos.gov/biz/BusinessEntityCriteriaExt.do",
+      "onlineFiling": true,
+      "fee": {
+        "amount": 10,
+        "basis": "Online filing only",
+        "sourceId": "npfee"
+      },
+      "sourceIds": [
+        "np",
+        "npfee",
+        "npapproval",
+        "close",
+        "portal",
+        "selection",
+        "pay",
+        "finish"
+      ],
+      "steps": [
+        "Check the bylaws. Under the default voting-member route, obtain board adoption and approval by voting members after notice.",
+        "Find the entity in Business Database Search. On Summary, select File a form, then Dissolve. Complete the Articles of Dissolution.",
+        "Review the PDF. Select Pay now and continue through payment until the Confirmation page appears."
+      ],
+      "notes": "Select the nonprofit filing on the entity record.",
+      "fieldTraps": [
+        "Select the nonprofit filing on the entity record."
+      ],
+      "taxGate": {
+        "type": "none",
+        "agency": "Colorado Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      }
+    },
+    "foreignEntity": {
+      "formName": "Statement of Foreign Entity Withdrawal",
+      "formNumber": null,
+      "formUrl": "https://www.sos.state.co.us/pubs/business/helpFiles/WTDRW_AUTH_HELP.html",
+      "onlineFilingUrl": "https://www.coloradosos.gov/biz/BusinessEntityCriteriaExt.do",
+      "onlineFiling": true,
+      "fee": {
+        "amount": 10,
+        "basis": "Online filing only",
+        "sourceId": "foreignfee"
+      },
+      "sourceIds": [
+        "foreign",
+        "foreignfee",
+        "foreignapproval",
+        "close",
+        "portal",
+        "selection",
+        "pay",
+        "finish"
+      ],
+      "steps": [
+        "Authorize withdrawal of the foreign LLC from Colorado under its governing rules. Decide whether to retain a Colorado agent.",
+        "Find the entity in Business Database Search. On Summary, select File a form, then Withdrawal. Complete the Statement of Foreign Entity Withdrawal.",
+        "Review the PDF. Select Pay now and continue through payment until the Confirmation page appears."
+      ],
+      "notes": "If ending agent service, leave the agent fields blank and consent unchecked. Withdrawal affects Colorado authority only.",
+      "fieldTraps": [
+        "If ending agent service, leave the agent fields blank and consent unchecked. Withdrawal affects Colorado authority only."
+      ],
+      "taxGate": {
+        "type": "none",
+        "agency": "Colorado Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      }
+    }
+  },
+  "tax": {
+    "taxAgency": "Colorado Department of Revenue",
+    "taxAgencyPhone": null,
+    "taxAgencyUrl": "https://tax.colorado.gov/close-sales-tax-account",
+    "notes": "Report closure on final sales tax and withholding returns for active accounts. Include the last business day.",
+    "clearanceRequired": false,
+    "finalReturnRequired": true
+  },
+  "timeline": {
+    "standardProcessingDays": "Online filings process immediately after payment confirmation.",
+    "expeditedAvailable": false,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Record member consent or board and owner approvals for the applicable route.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "File the annual return for a taxable C corporation.",
+    "salesTax": "Report the closure date on the final sales tax return.",
+    "payrollWithholding": "Include the closure date on the final withholding return.",
+    "unemploymentSUTA": "Notify unemployment insurance of closure and update the employer account.",
+    "sourceIds": [
+      "income",
+      "sales",
+      "tax",
+      "ui"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "delinquent",
+      "amount": null,
+      "sourceIds": [
+        "reports",
+        "close"
+      ],
+      "title": "Delinquent status",
+      "description": "Skipping the periodic report leaves a delinquent record. File the correct closing document to record dissolution or withdrawal.",
+      "deadline": null,
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Colorado Secretary of State",
+    "tax_notes": "Indica el cierre en las declaraciones finales de ventas y retenciones de las cuentas activas. Incluye el último día de actividad.",
+    "standardProcessingDays": "Los documentos se procesan en línea inmediatamente después de confirmar el pago.",
+    "expedite": [],
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Documenta el consentimiento de los socios o la aprobación de la junta y los titulares según corresponda.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null,
+    "llc_steps": [
+      "Para la vía voluntaria por acuerdo, registra el consentimiento de todos los socios. Revisa las causas de disolución del acuerdo operativo.",
+      "Busca la entidad en Business Database Search. En Summary elige File a form y luego Dissolve. Completa el documento Statement of Dissolution.",
+      "Revisa el PDF. Selecciona Pay now y completa el pago hasta que aparezca la página Confirmation."
+    ],
+    "llc_notes": "Usa una dirección física para la oficina principal.",
+    "llc_fieldTraps": [
+      "Usa una dirección física para la oficina principal."
+    ],
+    "llc_feeBasis": "Solo presentación en línea",
+    "corp_steps": [
+      "Si se emitieron acciones, la junta debe adoptar la propuesta y someterla a aprobación de los accionistas con derecho a voto tras la debida notificación.",
+      "Busca la entidad en Business Database Search. En Summary elige File a form y luego Dissolve. Completa el documento Articles of Dissolution.",
+      "Revisa el PDF. Selecciona Pay now y completa el pago hasta que aparezca la página Confirmation."
+    ],
+    "corp_notes": "Verifica la fecha de vigencia opcional antes de presentar el documento.",
+    "corp_fieldTraps": [
+      "Verifica la fecha de vigencia opcional antes de presentar el documento."
+    ],
+    "corp_feeBasis": "Solo presentación en línea",
+    "nonprofit_steps": [
+      "Revisa los estatutos. En la vía ordinaria con miembros votantes, la junta adopta la propuesta y los miembros con voto la aprueban tras recibir aviso.",
+      "Busca la entidad en Business Database Search. En Summary elige File a form y luego Dissolve. Completa el documento Articles of Dissolution.",
+      "Revisa el PDF. Selecciona Pay now y completa el pago hasta que aparezca la página Confirmation."
+    ],
+    "nonprofit_notes": "Selecciona el trámite para entidades sin fines de lucro en el registro.",
+    "nonprofit_fieldTraps": [
+      "Selecciona el trámite para entidades sin fines de lucro en el registro."
+    ],
+    "nonprofit_feeBasis": "Solo presentación en línea",
+    "foreignEntity_steps": [
+      "Autoriza el retiro de la LLC extranjera de Colorado según sus normas internas. Decide si conservarás un agente en Colorado.",
+      "Busca la entidad en Business Database Search. En Summary elige File a form y luego Withdrawal. Completa el documento Statement of Foreign Entity Withdrawal.",
+      "Revisa el PDF. Selecciona Pay now y completa el pago hasta que aparezca la página Confirmation."
+    ],
+    "foreignEntity_notes": "Si dejas de usar agente, deja sus campos en blanco y no marques el consentimiento. El retiro solo afecta la autorización de Colorado.",
+    "foreignEntity_fieldTraps": [
+      "Si dejas de usar agente, deja sus campos en blanco y no marques el consentimiento. El retiro solo afecta la autorización de Colorado."
+    ],
+    "foreignEntity_feeBasis": "Solo presentación en línea",
+    "taxAccounts": {
+      "incomeFranchise": "Presenta la declaración anual de la corporación C sujeta a impuestos.",
+      "salesTax": "Incluye la fecha de cierre en la declaración final de ventas.",
+      "payrollWithholding": "Indica la fecha de cierre en la declaración final de retenciones.",
+      "unemploymentSUTA": "Informa del cierre al seguro de desempleo y actualiza la cuenta patronal.",
+      "sourceIds": [
+        "income",
+        "sales",
+        "tax",
+        "ui"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "delinquent",
+        "amount": null,
+        "sourceIds": [
+          "reports",
+          "close"
+        ],
+        "title": "Estado de incumplimiento",
+        "description": "Omitir el informe periódico deja el registro en incumplimiento. Presenta el documento de cierre para registrar la disolución o el retiro.",
+        "deadline": null,
+        "inputs": [],
+        "formula": null
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T18:33:22+00:00",
+    "waveId": "wave2",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

@@ -81,16 +81,16 @@ const QuickFactsTable = ({ s, tx }: { s: GuideView['state']; tx: GuideTranslatio
         </tr>
         <tr className="border-b-2 border-black/10">
           <td className="px-5 py-3 font-black text-black/60">{tx.llcFee}</td>
-          <td className="px-5 py-3 font-bold text-black">{money(s.entities?.llc?.fee, tx.locale)}</td>
+          <td className="px-5 py-3 font-bold text-black">{money(s.entities?.llc?.fee, tx.locale)}<small className="block mt-1 font-normal">{s.entities.llc.basis}</small></td>
         </tr>
         <tr className="border-b-2 border-black/10">
           <td className="px-5 py-3 font-black text-black/60">{tx.corpFee}</td>
-          <td className="px-5 py-3 font-bold text-black">{money(s.entities?.corporation?.fee, tx.locale)}</td>
+          <td className="px-5 py-3 font-bold text-black">{money(s.entities?.corporation?.fee, tx.locale)}<small className="block mt-1 font-normal">{s.entities.corporation.basis}</small></td>
         </tr>
         <tr className="border-b-2 border-black/10">
           <td className="px-5 py-3 font-black text-black/60">{tx.taxClearance}</td>
           <td className="px-5 py-3">
-            <span className={`font-black text-xs tracking-widest px-2 py-1 border-2 border-black ${s.tax?.clearanceRequired ? 'bg-[#E91E8C] text-white' : 'bg-[#2D8E3B] text-white'}`}>
+            <span className={`font-black text-xs tracking-widest px-2 py-1 border-2 border-black ${s.tax.clearanceRequired == null ? 'bg-white text-black' : s.tax.clearanceRequired ? 'bg-[#E91E8C] text-white' : 'bg-[#2D8E3B] text-white'}`}>
               {s.tax.clearanceRequired === null ? s.clearanceLabel : s.tax.clearanceRequired ? tx.required : tx.notRequired}
             </span>
           </td>
@@ -103,7 +103,7 @@ const QuickFactsTable = ({ s, tx }: { s: GuideView['state']; tx: GuideTranslatio
           <td className="px-5 py-3 font-black text-black/60">{tx.onlineFiling}</td>
           <td className="px-5 py-3">
             <span className={`font-black text-xs tracking-widest px-2 py-1 border-2 border-black ${s.entities?.llc?.onlineFiling ? 'bg-[#2D8E3B] text-white' : 'bg-black/20 text-black'}`}>
-              {s.entities?.llc?.onlineFiling ? tx.yes : tx.no}
+              {s.entities?.llc?.onlineFiling ? tx.yes : tx.locale === 'es' ? 'Consultar' : 'Check instructions'}
             </span>
           </td>
         </tr>
@@ -269,7 +269,7 @@ export const StateGuidePage = ({
                 <FileText size={24} strokeWidth={3} className="text-black flex-shrink-0" />
                 <div>
                   <div className="font-black text-sm text-black">{s.entities.llc.formName}</div>
-                  <div className="text-xs font-bold text-black/50">{s.entities.llc.formNumber || 'LLC Form'} {'\u2022'} {tx.locale === 'es' ? 'Descargar PDF' : 'Download PDF'}</div>
+                  <div className="text-xs font-bold text-black/50">{s.entities.llc.formNumber || 'LLC Form'} {'\u2022'} {tx.locale === 'es' ? 'Abrir trámite oficial' : 'Open official filing'}</div>
                 </div>
                 <ExternalLink size={16} className="text-black/40 ml-auto flex-shrink-0" />
               </a>
@@ -280,7 +280,7 @@ export const StateGuidePage = ({
                 <FileText size={24} strokeWidth={3} className="text-black flex-shrink-0" />
                 <div>
                   <div className="font-black text-sm text-black">{s.entities.corporation.formName}</div>
-                  <div className="text-xs font-bold text-black/50">{s.entities.corporation.formNumber || 'Corp Form'} {'\u2022'} {tx.locale === 'es' ? 'Descargar PDF' : 'Download PDF'}</div>
+                  <div className="text-xs font-bold text-black/50">{s.entities.corporation.formNumber || 'Corp Form'} {'\u2022'} {tx.locale === 'es' ? 'Abrir trámite oficial' : 'Open official filing'}</div>
                 </div>
                 <ExternalLink size={16} className="text-black/40 ml-auto flex-shrink-0" />
               </a>

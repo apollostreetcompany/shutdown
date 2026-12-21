@@ -1,5 +1,5 @@
 ---
-import { states, stateView } from '../../../lib/data/state-view';
+import { filingUrl, states, stateView } from '../../../lib/data/state-view';
 import { money } from '../../../lib/data/money';
 
 export function getStaticPaths() {
@@ -11,8 +11,10 @@ const es = Astro.params.prefix === 'es';
 const s = stateView(Astro.props.code, es ? 'es' : 'en');
 const title = es ? 'Lista de cierre' : 'Business closing checklist';
 const forms = [
-  { label: 'LLC', filing: s.filings!.llc, steps: es ? s.es.llc_steps : s.entities.llc.steps },
-  { label: es ? 'Sociedad anónima' : 'Corporation', filing: s.filings!.corporation, steps: es ? s.es.corp_steps : s.entities.corporation.steps },
+  { label: 'LLC', filing: s.filings!.llc },
+  { label: es ? 'Sociedad anónima' : 'Corporation', filing: s.filings!.corporation },
+  { label: es ? 'Corporación sin fines de lucro' : 'Nonprofit corporation', filing: s.filings!.nonprofit },
+  { label: es ? 'Retiro de otra jurisdicción' : 'Withdrawal of a foreign entity', filing: s.filings!.foreignEntity },
 ];
 ---
 <!doctype html>
@@ -28,11 +30,17 @@ const forms = [
       <h1>{s.name} · {title}</h1>
       <p>{s.freshness} · {s.agency}</p>
       <p>{es ? 'Elige la sección de tu entidad.' : 'Use the section for your entity.'}</p>
-      {forms.map(({ label, filing, steps }) => (
+      {forms.map(({ label, filing }) => (
         <section>
           <h2>{label} · {filing.formName} {filing.formNumber} · {money(filing.fee.amount, s.locale)}</h2>
-          <ul>{steps?.map(step => <li>{step}</li>)}</ul>
-          <a href={filing.formUrl!}>{filing.formUrl}</a>
+          <p>{filing.fee.basis}</p>
+          <ul>{filing.steps.map(step => <li>{step}</li>)}</ul>
+          {filing.notes && <p>{filing.notes}</p>}
+          {!filing.formUrl && <p>{es ? 'Busca' : 'Look for'} “{filing.portalInstruction}”</p>}
+          <a href={filingUrl(filing)!}>{filingUrl(filing)}</a>
+          {!filing.formUrl && filing.onlineFiling && filing.onlineFilingUrl && filing.onlineFilingUrl !== filing.portalUrl && (
+            <div><a href={filing.onlineFilingUrl}>{filing.onlineFilingUrl}</a></div>
+          )}
           <p>{es ? 'Fecha' : 'Date'} ________________ &nbsp; {es ? 'Confirmación' : 'Confirmation'} ____________________</p>
         </section>
       ))}

@@ -1,78 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "AL",
   "name": "Alabama",
   "slug": "alabama",
-  "agency": "Alabama Secretary of State",
-  "agencyAbbr": "SoS",
-  "website": "https://www.sos.alabama.gov",
-  "onlinePortal": "https://www.sos.alabama.gov/business-entities",
-  "phone": "(334) 242-7200",
-  "address": "P.O. Box 5616, Montgomery, AL 36103",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Articles of Dissolution (Domestic LLC)",
-      "formNumber": null,
-      "formUrl": "https://www.sos.alabama.gov/sites/default/files/2022-09/DomesticLLCDissolution.pdf",
-      "fee": 100,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.alabama.gov/business-entities",
-      "steps": [
-        "Vote to dissolve per operating agreement or majority of members",
-        "Wind up business affairs and settle debts",
-        "File Articles of Dissolution (in duplicate) with Secretary of State",
-        "File original and two copies of Articles of Dissolution with the Judge of Probate in the county where the Certificate of Formation was filed",
-        "Pay $100 filing fee",
-        "File final state tax returns with Alabama Department of Revenue"
-      ],
-      "notes": "Must file dissolution documents with both the Secretary of State and the county Judge of Probate."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution (Domestic Business Corporation)",
-      "formNumber": null,
-      "formUrl": "https://www.sos.alabama.gov/sites/default/files/2022-09/DomesticBusinessCorporationDissolution.pdf",
-      "fee": 100,
-      "onlineFiling": true,
-      "onlineFilingUrl": "https://www.sos.alabama.gov/business-entities",
-      "steps": [
-        "Board of directors adopts resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Wind up business affairs, notify creditors, and settle debts",
-        "File Articles of Dissolution with Secretary of State",
-        "Pay $100 filing fee",
-        "File final state tax returns with Alabama Department of Revenue"
-      ],
-      "notes": null
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Alabama Department of Revenue",
-    "taxAgencyUrl": "https://www.revenue.alabama.gov",
-    "taxAgencyPhone": "(334) 242-1170",
-    "notes": "File final Alabama Business Privilege Tax return. Notify the Department of Revenue of dissolution to close tax accounts."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-10 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "1-2 business days",
-    "expeditedFee": 100,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Follow federal WARN Act if 100+ employees",
-    "creditorNotification": "Must notify known creditors in writing; unknown creditors may be notified by publication",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete",
-    "windingUpPeriod": "Reasonable time to wind up affairs",
-    "boardOrMemberApproval": "Majority vote of members (LLC) or shareholders (Corp) required"
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -86,38 +16,675 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver conforme al acuerdo operativo o por voto mayoritario de los miembros",
-      "Liquidar los asuntos del negocio y saldar las deudas",
-      "Presentar los artículos de disolución (por duplicado) ante la Secretaría de Estado",
-      "Presentar el original y dos copias de los artículos de disolución ante el Juez de Sucesiones del condado donde se presentó el certificado de Constitución",
-      "Pagar la tarifa de presentación de $100",
-      "Presentar las declaraciones de impuestos estatales finales ante Alabama Department of Revenue"
-    ],
-    "llc_notes": "Se deben presentar los documentos de disolución tanto ante la Secretaría de Estado como ante el Juez de Sucesiones del condado.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución recomendando la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Liquidar los asuntos del negocio, notificar a los acreedores y saldar las deudas",
-      "Presentar los artículos de disolución ante la Secretaría de Estado",
-      "Pagar la tarifa de presentación de $100",
-      "Presentar las declaraciones de impuestos estatales finales ante Alabama Department of Revenue"
-    ],
-    "tax_notes": "Presentar la declaración final del Impuesto de Privilegio Comercial de Alabama. Notificar a Alabama Department of Revenue sobre la disolución para cerrar las cuentas fiscales.",
-    "employeeNotification": "Cumplir con la Ley WARN federal si se tienen 100 o más empleados",
-    "creditorNotification": "Se debe notificar por escrito a los acreedores conocidos; los acreedores desconocidos pueden ser notificados mediante publicación",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa",
-    "windingUpPeriod": "Tiempo razonable para liquidar los asuntos del negocio",
-    "boardOrMemberApproval": "Se requiere voto mayoritario de los miembros (LLC) o Accionistas (Corporación)",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "forms",
+      "agency": "Alabama Secretary of State",
+      "title": "Business Downloads",
+      "url": "https://www.sos.alabama.gov/business-entities/business-downloads",
+      "retrievedAt": "2026-12-19T14:18:23+00:00",
+      "quote": "Domestic LLC Articles of Dissolution",
+      "coversFields": [
+        "website"
+      ],
+      "snapshot": "state_forms.html",
+      "sha256": "0baa4709a06456747a23c5d4a73324286ef4e277073fc4cd7bbd66e1f2d86d40",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcrule",
+      "agency": "Alabama Secretary of State",
+      "title": "Domestic Limited Liability Company (LLC) Articles of Dissolution",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/DomesticLLCDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "The limited liability company listed above has dissolved.",
+      "coversFields": [
+        "entities.llc.steps.0",
+        "entities.llc.taxGate.type"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "f0bd79f52990de1036ba2a8e024fe6b7769ed8f634a3dea955d5d5623af69092",
+      "httpStatus": 200
+    },
+    {
+      "id": "llcmail",
+      "agency": "Alabama Secretary of State",
+      "title": "Domestic Limited Liability Company (LLC) Articles of Dissolution",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/DomesticLLCDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "Mail 2 copies of this completed form along with a self-addressed, stamped envelope to:",
+      "coversFields": [
+        "entities.llc.steps.2",
+        "address"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "f0bd79f52990de1036ba2a8e024fe6b7769ed8f634a3dea955d5d5623af69092",
+      "httpStatus": 200
+    },
+    {
+      "id": "llconline",
+      "agency": "Alabama Secretary of State",
+      "title": "Domestic Limited Liability Company (LLC) Articles of Dissolution",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/DomesticLLCDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "You may file the dissolution online",
+      "coversFields": [
+        "entities.llc.onlineFiling",
+        "filingChannel"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "f0bd79f52990de1036ba2a8e024fe6b7769ed8f634a3dea955d5d5623af69092",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Alabama Secretary of State",
+      "title": "Domestic Limited Liability Company (LLC) Articles of Dissolution",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/DomesticLLCDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "Include a check, money order, or credit card payment for the $100.00 processing fee.",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "f0bd79f52990de1036ba2a8e024fe6b7769ed8f634a3dea955d5d5623af69092",
+      "httpStatus": 200
+    },
+    {
+      "id": "corprule",
+      "agency": "Alabama Secretary of State",
+      "title": "Domestic Business Corporation Articles of Dissolution",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/DomesticBusinessCorporationDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "The dissolution was approved by written consent of all stockholders",
+      "coversFields": [
+        "entities.corporation.steps.0",
+        "entities.corporation.taxGate.type"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "adbc820ec3205ec1c8f5ab99cf68733fd6c966a454658afb68dc121fdab8362a",
+      "httpStatus": 200
+    },
+    {
+      "id": "corpmail",
+      "agency": "Alabama Secretary of State",
+      "title": "Domestic Business Corporation Articles of Dissolution",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/DomesticBusinessCorporationDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "Mail 2 copies of this completed form along with a self-addressed, stamped envelope to:",
+      "coversFields": [
+        "entities.corporation.steps.1",
+        "address"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "adbc820ec3205ec1c8f5ab99cf68733fd6c966a454658afb68dc121fdab8362a",
+      "httpStatus": 200
+    },
+    {
+      "id": "corponline",
+      "agency": "Alabama Secretary of State",
+      "title": "Domestic Business Corporation Articles of Dissolution",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/DomesticBusinessCorporationDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "You may file the dissolution online",
+      "coversFields": [
+        "entities.corporation.onlineFiling",
+        "filingChannel"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "adbc820ec3205ec1c8f5ab99cf68733fd6c966a454658afb68dc121fdab8362a",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "Alabama Secretary of State",
+      "title": "Domestic Business Corporation Articles of Dissolution",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/DomesticBusinessCorporationDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "Include a check, money order, or credit card payment for the $100.00 processing fee.",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "adbc820ec3205ec1c8f5ab99cf68733fd6c966a454658afb68dc121fdab8362a",
+      "httpStatus": 200
+    },
+    {
+      "id": "nprule",
+      "agency": "Alabama Secretary of State",
+      "title": "Domestic Nonprofit Corporation Certificate of Dissolution",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2026-11/DomesticNonprofitDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:34+00:00",
+      "quote": "the proposal to dissolve was duly approved in the manner required by",
+      "coversFields": [
+        "entities.nonprofit.steps.0",
+        "entities.nonprofit.taxGate.type"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "7ee58ebe74ce85211b5513b839f58e72c3315aab24adc71524f19ff845432f84",
+      "httpStatus": 200
+    },
+    {
+      "id": "npmail",
+      "agency": "Alabama Secretary of State",
+      "title": "Domestic Nonprofit Corporation Certificate of Dissolution",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2026-11/DomesticNonprofitDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:34+00:00",
+      "quote": "Mail 2 copies of this completed form along with a self-addressed, stamped envelope to:",
+      "coversFields": [
+        "entities.nonprofit.steps.2",
+        "address"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "7ee58ebe74ce85211b5513b839f58e72c3315aab24adc71524f19ff845432f84",
+      "httpStatus": 200
+    },
+    {
+      "id": "nponline",
+      "agency": "Alabama Secretary of State",
+      "title": "Domestic Nonprofit Corporation Certificate of Dissolution",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2026-11/DomesticNonprofitDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:34+00:00",
+      "quote": "You may file the dissolution online",
+      "coversFields": [
+        "entities.nonprofit.onlineFiling",
+        "filingChannel"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "7ee58ebe74ce85211b5513b839f58e72c3315aab24adc71524f19ff845432f84",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "Alabama Secretary of State",
+      "title": "Domestic Nonprofit Corporation Certificate of Dissolution",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2026-11/DomesticNonprofitDissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:34+00:00",
+      "quote": "Include a check, money order, or credit card payment for the $100.00 processing fee.",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "7ee58ebe74ce85211b5513b839f58e72c3315aab24adc71524f19ff845432f84",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignrule",
+      "agency": "Alabama Secretary of State",
+      "title": "Foreign Limited Liability Company (LLC) Certificate of Withdrawal",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/ForeignLLCWithdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "The original Certificate of Compliance from the Alabama Department of Revenue is attached.",
+      "coversFields": [
+        "entities.foreignEntity.steps.0",
+        "entities.foreignEntity.taxGate.type"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "d3a83e2e7ca26ab78cbaa9fcdcdbea4c776b905ec441f3779aa6d5c74f230fa8",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignmail",
+      "agency": "Alabama Secretary of State",
+      "title": "Foreign Limited Liability Company (LLC) Certificate of Withdrawal",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/ForeignLLCWithdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "Mail 2 copies of this completed form along with a self-addressed, stamped envelope to:",
+      "coversFields": [
+        "entities.foreignEntity.steps.2",
+        "address"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "d3a83e2e7ca26ab78cbaa9fcdcdbea4c776b905ec441f3779aa6d5c74f230fa8",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreignonline",
+      "agency": "Alabama Secretary of State",
+      "title": "Foreign Limited Liability Company (LLC) Certificate of Withdrawal",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/ForeignLLCWithdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "You may file the withdrawal online",
+      "coversFields": [
+        "entities.foreignEntity.onlineFiling",
+        "filingChannel"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "d3a83e2e7ca26ab78cbaa9fcdcdbea4c776b905ec441f3779aa6d5c74f230fa8",
+      "httpStatus": 200
+    },
+    {
+      "id": "foreign",
+      "agency": "Alabama Secretary of State",
+      "title": "Foreign Limited Liability Company (LLC) Certificate of Withdrawal",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/ForeignLLCWithdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "Include a check, money order, or credit card payment for the $100.00 processing fee.",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "d3a83e2e7ca26ab78cbaa9fcdcdbea4c776b905ec441f3779aa6d5c74f230fa8",
+      "httpStatus": 200
+    },
+    {
+      "id": "tax",
+      "agency": "Alabama Department of Revenue",
+      "title": "How to Close a Business for Business Privilege Tax Purposes",
+      "url": "https://www.revenue.alabama.gov/wp-content/uploads/2022/03/Business-How_to_Close_a_Business_for_Business_Privilege_Tax_Purposes.pdf",
+      "retrievedAt": "2026-12-19T14:18:22+00:00",
+      "quote": "Certificate of Compliance cannot be more than 6 months old to be accepted by SOS",
+      "coversFields": [
+        "stateTraps.0.description",
+        "stateTraps.0.deadline",
+        "tax.notes"
+      ],
+      "snapshot": "state_tax.pdf",
+      "sha256": "5cedaaca0cc2899411f551b31d80d9d3c61ddf1c3cbe50c49779c9ff3ecf1e60",
+      "httpStatus": 200
+    },
+    {
+      "id": "bpt",
+      "agency": "Alabama Department of Revenue",
+      "title": "How to Close a Business for Business Privilege Tax Purposes",
+      "url": "https://www.revenue.alabama.gov/wp-content/uploads/2022/03/Business-How_to_Close_a_Business_for_Business_Privilege_Tax_Purposes.pdf",
+      "retrievedAt": "2026-12-19T14:18:22+00:00",
+      "quote": "until the entity is withdrawn or dissolved",
+      "coversFields": [
+        "taxAccounts.incomeFranchise",
+        "tax.notes"
+      ],
+      "snapshot": "state_tax.pdf",
+      "sha256": "5cedaaca0cc2899411f551b31d80d9d3c61ddf1c3cbe50c49779c9ff3ecf1e60",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "Alabama Department of Revenue",
+      "title": "How do I close my sales tax account?",
+      "url": "https://www.revenue.alabama.gov/faqs/how-do-i-close-my-sales-tax-account/",
+      "retrievedAt": "2026-12-19T14:19:16+00:00",
+      "quote": "Log in to My Alabama Taxes and send a request by clicking on the sales tax account.",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_sales.html",
+      "sha256": "96953cb7ff8ee00b470098734e8d0c5db5e27fdd5cee5587a80689c9d21766b3",
+      "httpStatus": 200
+    },
+    {
+      "id": "payroll",
+      "agency": "Alabama Department of Revenue",
+      "title": "Withholding Tax FAQs",
+      "url": "https://www.revenue.alabama.gov/faq-categories/withholding-tax/",
+      "retrievedAt": "2026-12-19T14:19:16+00:00",
+      "quote": "Close Withholding Tax Account",
+      "coversFields": [
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_payroll.html",
+      "sha256": "e0808aa4f24f2105f2367f8d266548e748318d63906331ebf53cef62acefff3e",
+      "httpStatus": 200
+    },
+    {
+      "id": "uc",
+      "agency": "Alabama Department of Workforce",
+      "title": "Report of Employer Account Changes",
+      "url": "https://adol.alabama.gov/wp-content/uploads/2024/07/UC-Report-of-Employer-Account-Changes-202504-Fillable.pdf",
+      "retrievedAt": "2026-12-19T14:19:14+00:00",
+      "quote": "Discontinued business.",
+      "coversFields": [
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_uc.pdf",
+      "sha256": "62694ea3bbf3ed976663f80236a31eb688f0db9bbc7b4e47c7bc896b1b7a2408",
+      "httpStatus": 200
+    },
+    {
+      "id": "ceased",
+      "agency": "Alabama Secretary of State",
+      "title": "Foreign Limited Liability Company (LLC) Certificate of Withdrawal",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/ForeignLLCWithdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "the entity is no longer transacting business in Alabama.",
+      "coversFields": [
+        "entities.foreignEntity.steps.0"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "d3a83e2e7ca26ab78cbaa9fcdcdbea4c776b905ec441f3779aa6d5c74f230fa8",
+      "httpStatus": 200
+    },
+    {
+      "id": "plan",
+      "agency": "Alabama Secretary of State",
+      "title": "Foreign Limited Liability Company (LLC) Certificate of Withdrawal",
+      "url": "https://www.sos.alabama.gov/sites/default/files/2022-09/ForeignLLCWithdrawal.pdf",
+      "retrievedAt": "2026-12-19T14:18:36+00:00",
+      "quote": "attach copy of payment arrangements",
+      "coversFields": [
+        "entities.foreignEntity.steps.1"
+      ],
+      "snapshot": "state_foreign.pdf",
+      "sha256": "d3a83e2e7ca26ab78cbaa9fcdcdbea4c776b905ec441f3779aa6d5c74f230fa8",
+      "httpStatus": 200
+    },
+    {
+      "id": "limit",
+      "agency": "Alabama Department of Revenue",
+      "title": "How do I close my sales tax account?",
+      "url": "https://www.revenue.alabama.gov/faqs/how-do-i-close-my-sales-tax-account/",
+      "retrievedAt": "2026-12-19T14:19:16+00:00",
+      "quote": "accounts will not be back dated beyond the current period due, and all delinquent returns must be filed.",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_sales.html",
+      "sha256": "96953cb7ff8ee00b470098734e8d0c5db5e27fdd5cee5587a80689c9d21766b3",
+      "httpStatus": 200
+    },
+    {
+      "id": "filing_contact",
+      "agency": "Alabama Secretary of State",
+      "title": "Business Entities Division",
+      "url": "https://www.sos.alabama.gov/business-entities",
+      "retrievedAt": "2026-12-19T14:36:41+00:00",
+      "quote": "give our Business Entities Division a call at 334-242-5324",
+      "coversFields": [
+        "phone"
+      ],
+      "snapshot": "state_advisor.html",
+      "sha256": "ef3bd33a61786161155bd4f67f88247d6520079e69677a3b1432537f4a529aea",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Alabama Secretary of State",
+  "agencyAbbr": "AL SOS",
+  "address": "Secretary of State, Business Services, P.O. Box 5616, Montgomery, Alabama 36103",
+  "email": null,
+  "website": "https://www.sos.alabama.gov/business-entities/business-downloads",
+  "phone": "334-242-5324",
+  "onlinePortal": null,
+  "officialHosts": [
+    "adol.alabama.gov",
+    "www.revenue.alabama.gov",
+    "www.sos.alabama.gov"
+  ],
+  "filingChannel": "online_or_mail",
+  "entities": {
+    "llc": {
+      "formNumber": null,
+      "formName": "Domestic Limited Liability Company (LLC) Articles of Dissolution",
+      "formUrl": "https://www.sos.alabama.gov/sites/default/files/2022-09/DomesticLLCDissolution.pdf",
+      "fee": {
+        "amount": 100,
+        "basis": "Paper filing by check, excluding taxes and separate services",
+        "sourceId": "llc"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Alabama Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Confirm the LLC has dissolved under its governing agreement before signing.",
+        "Verify the Alabama ID and state the signer’s capacity.",
+        "Type the form and mail two copies with payment and a stamped, self-addressed envelope to Business Services."
+      ],
+      "notes": "Separate the formation date from the effective date.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "llc",
+        "llcrule",
+        "llcmail",
+        "llconline",
+        "tax",
+        "bpt"
+      ]
+    },
+    "corporation": {
+      "formNumber": null,
+      "formName": "Domestic Business Corporation Articles of Dissolution",
+      "formUrl": "https://www.sos.alabama.gov/sites/default/files/2022-09/DomesticBusinessCorporationDissolution.pdf",
+      "fee": {
+        "amount": 100,
+        "basis": "Paper filing by check, excluding taxes and separate services",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Alabama Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "For a shareholder vote, report the result. For unanimous written consent, attach the signed consents.",
+        "Type the form and mail two copies with payment and a stamped, self-addressed envelope to Business Services."
+      ],
+      "notes": "Enter the authorization date.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "corp",
+        "corprule",
+        "corpmail",
+        "corponline",
+        "tax",
+        "bpt"
+      ]
+    },
+    "nonprofit": {
+      "formNumber": null,
+      "formName": "Domestic Nonprofit Corporation Certificate of Dissolution",
+      "formUrl": "https://www.sos.alabama.gov/sites/default/files/2026-11/DomesticNonprofitDissolution.pdf",
+      "fee": {
+        "amount": 100,
+        "basis": "Paper filing by check, excluding taxes and separate services",
+        "sourceId": "np"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Alabama Department of Revenue",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Confirm approval under Chapter 3A and the incorporation certificate.",
+        "Provide for debts and pending judgments and plan lawful asset transfers.",
+        "Type the form and mail two copies with payment and a stamped, self-addressed envelope to Business Services."
+      ],
+      "notes": "Use the certificate even though the directory calls it Articles.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "np",
+        "nprule",
+        "npmail",
+        "nponline",
+        "tax",
+        "bpt"
+      ]
+    },
+    "foreignEntity": {
+      "formNumber": null,
+      "formName": "Foreign Limited Liability Company (LLC) Certificate of Withdrawal",
+      "formUrl": "https://www.sos.alabama.gov/sites/default/files/2022-09/ForeignLLCWithdrawal.pdf",
+      "fee": {
+        "amount": 100,
+        "basis": "Paper filing by check, excluding taxes and separate services",
+        "sourceId": "foreign"
+      },
+      "taxGate": {
+        "type": "certificate_before_filing",
+        "agency": "Alabama Department of Revenue",
+        "form": "Certificate of Compliance",
+        "typicalWait": null
+      },
+      "onlineFiling": true,
+      "onlineFilingUrl": null,
+      "steps": [
+        "Confirm the LLC has stopped doing business in Alabama. Authorize withdrawal and give an address for service.",
+        "Resolve outstanding returns and payments with ADOR and attach the original Certificate of Compliance. If relying on payment arrangements, attach a copy.",
+        "Type the form and mail two copies with payment and a stamped, self-addressed envelope to Business Services."
+      ],
+      "notes": "This ends the foreign LLC’s Alabama registration only.",
+      "fieldTraps": [],
+      "sourceIds": [
+        "foreign",
+        "foreignrule",
+        "foreignmail",
+        "foreignonline",
+        "tax",
+        "bpt",
+        "ceased",
+        "plan"
+      ]
+    }
+  },
+  "tax": {
+    "taxAgency": "Alabama Department of Revenue",
+    "taxAgencyUrl": "https://www.revenue.alabama.gov/wp-content/uploads/2022/03/Business-How_to_Close_a_Business_for_Business_Privilege_Tax_Purposes.pdf",
+    "taxAgencyPhone": null,
+    "notes": "The domestic forms list no clearance attachment. Foreign LLCs must obtain clearance before withdrawal.",
+    "clearanceRequired": false,
+    "finalReturnRequired": null
+  },
+  "timeline": {
+    "standardProcessingDays": "Confirm turnaround with Alabama Secretary of State",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Record corporate authorization or confirm the LLC has already dissolved.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Check accrued business privilege tax through dissolution or withdrawal.",
+    "salesTax": "Request closure in My Alabama Taxes with the effective date and reason. File all overdue returns. Closure cannot be backdated beyond the current period due.",
+    "payrollWithholding": "Send a Close Withholding Tax Account message for the final period in My Alabama Taxes.",
+    "unemploymentSUTA": "Report discontinued business on Report of Employer Account Changes.",
+    "sourceIds": [
+      "bpt",
+      "sales",
+      "payroll",
+      "uc",
+      "limit"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "filing",
+      "title": "Foreign LLC certificate age",
+      "description": "Alabama accepts a Certificate of Compliance no more than 6 months old. Attach the issued original.",
+      "deadline": "At withdrawal",
+      "sourceIds": [
+        "tax",
+        "foreignrule"
+      ],
+      "amount": null,
+      "inputs": [],
+      "formula": null
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Alabama Secretary of State",
+    "standardProcessingDays": "Confirma el plazo con Alabama Secretary of State",
+    "expedite": [],
+    "llc_steps": [
+      "Confirma la disolución conforme al acuerdo de la LLC antes de firmar.",
+      "Verifica el identificador de Alabama e indica en qué calidad firmas.",
+      "Completa el formulario a máquina y envía dos copias con el pago y un sobre franqueado con tu dirección a Business Services."
+    ],
+    "llc_notes": "Distingue la fecha de constitución de la fecha efectiva.",
+    "llc_fieldTraps": [],
+    "llc_feeBasis": "Presentación en papel con cheque, sin impuestos ni servicios adicionales",
+    "corp_steps": [
+      "Si hubo votación de accionistas, informa el resultado. Si hubo consentimiento escrito unánime, adjunta los documentos firmados.",
+      "Completa el formulario a máquina y envía dos copias con el pago y un sobre franqueado con tu dirección a Business Services."
+    ],
+    "corp_notes": "Indica la fecha de autorización.",
+    "corp_fieldTraps": [],
+    "corp_feeBasis": "Presentación en papel con cheque, sin impuestos ni servicios adicionales",
+    "nonprofit_steps": [
+      "Confirma la aprobación conforme al capítulo 3A y al certificado constitutivo.",
+      "Cubre deudas y posibles sentencias y planifica la transferencia legal de activos.",
+      "Completa el formulario a máquina y envía dos copias con el pago y un sobre franqueado con tu dirección a Business Services."
+    ],
+    "nonprofit_notes": "Usa el certificado aunque el directorio lo llame Articles.",
+    "nonprofit_fieldTraps": [],
+    "nonprofit_feeBasis": "Presentación en papel con cheque, sin impuestos ni servicios adicionales",
+    "foreignEntity_steps": [
+      "Confirma el cese de actividad de la LLC en Alabama. Autoriza el retiro e indica una dirección para notificaciones judiciales.",
+      "Resuelve las declaraciones y pagos pendientes con ADOR y adjunta el Certificate of Compliance original. Si hay un acuerdo de pago, adjunta una copia.",
+      "Completa el formulario a máquina y envía dos copias con el pago y un sobre franqueado con tu dirección a Business Services."
+    ],
+    "foreignEntity_notes": "Este trámite solo cancela el registro de Alabama de la LLC extranjera.",
+    "foreignEntity_fieldTraps": [],
+    "foreignEntity_feeBasis": "Presentación en papel con cheque, sin impuestos ni servicios adicionales",
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Documenta la autorización corporativa o confirma que la LLC ya se disolvió.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null,
+    "tax_notes": "Los formularios locales no indican un certificado fiscal adjunto. Las LLC extranjeras deben obtenerlo antes del retiro.",
+    "taxAccounts": {
+      "incomeFranchise": "Revisa el impuesto acumulado por el privilegio de operar hasta la disolución o retiro.",
+      "salesTax": "Solicita la baja en My Alabama Taxes con fecha efectiva y motivo. Presenta las declaraciones atrasadas. La baja no puede retrotraerse más allá del período exigible actual.",
+      "payrollWithholding": "Envía un mensaje con el asunto Close Withholding Tax Account para el último período en My Alabama Taxes.",
+      "unemploymentSUTA": "Indica el cese en Report of Employer Account Changes.",
+      "sourceIds": [
+        "bpt",
+        "sales",
+        "payroll",
+        "uc",
+        "limit"
+      ]
+    },
+    "stateTraps": [
+      {
+        "id": "filing",
+        "title": "Antigüedad del certificado de la LLC extranjera",
+        "description": "Alabama acepta un Certificate of Compliance de hasta 6 meses. Adjunta el original emitido.",
+        "deadline": "Al presentar el retiro",
+        "sourceIds": [
+          "tax",
+          "foreignrule"
+        ],
+        "amount": null,
+        "inputs": [],
+        "formula": null
+      }
+    ]
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave2",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }

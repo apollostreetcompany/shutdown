@@ -1,81 +1,8 @@
 {
+  "schemaVersion": 2,
   "code": "OR",
   "name": "Oregon",
   "slug": "oregon",
-  "agency": "Oregon Secretary of State, Corporation Division",
-  "agencyAbbr": "SoS",
-  "website": "https://sos.oregon.gov/business/Pages/default.aspx",
-  "onlinePortal": "https://secure.sos.state.or.us/cbrmanager/",
-  "phone": "(503) 986-2200",
-  "address": "255 Capitol Street NE, Suite 151, Salem, OR 97310-1327",
-  "email": null,
-  "entities": {
-    "llc": {
-      "formName": "Articles of Amendment/Dissolution - Limited Liability Company",
-      "formNumber": null,
-      "formUrl": "https://sos.oregon.gov/business/Documents/business-registry-forms/llc-amend-dissolve.pdf",
-      "fee": 100,
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
-      "steps": [
-        "Vote to dissolve according to your operating agreement or by majority vote of members",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "Notify all known creditors in writing",
-        "File final tax returns with the Oregon Department of Revenue",
-        "Complete the Articles of Amendment/Dissolution form (dissolution fields only)",
-        "Submit the form with $100 filing fee by mail, in person, or by fax",
-        "Cancel any business licenses, permits, and assumed business names"
-      ],
-      "notes": "Oregon uses a combined Articles of Amendment/Dissolution form for LLCs. Fill out only the dissolution fields. The dissolution date cannot be a future date. Add $5 for an optional confirmation copy. In-person filings are processed the same day."
-    },
-    "corporation": {
-      "formName": "Articles of Dissolution - Business/Professional Corporation",
-      "formNumber": null,
-      "formUrl": "https://sos.oregon.gov/business/Documents/business-registry-forms/dbc-dissolution.pdf",
-      "fee": 100,
-      "onlineFiling": false,
-      "onlineFilingUrl": null,
-      "steps": [
-        "Board of directors adopts a resolution recommending dissolution",
-        "Shareholders approve dissolution by majority vote",
-        "Notify all known creditors and claimants in writing",
-        "Wind up business affairs, settle debts, and distribute remaining assets",
-        "File final tax returns with the Oregon Department of Revenue",
-        "Complete the Articles of Dissolution form for business/professional corporations",
-        "Submit the form with $100 filing fee by mail, in person, or by fax",
-        "Cancel all business licenses and permits"
-      ],
-      "notes": "Corporations use a separate Articles of Dissolution form. Add $5 for an optional confirmation copy. In-person filings at the Salem office are processed the same day."
-    },
-    "lp": null,
-    "llp": null,
-    "nonprofit": null,
-    "foreignEntity": null
-  },
-  "tax": {
-    "clearanceRequired": false,
-    "finalReturnRequired": true,
-    "taxAgency": "Oregon Department of Revenue",
-    "taxAgencyUrl": "https://www.oregon.gov/dor/",
-    "taxAgencyPhone": "(800) 356-4222",
-    "notes": "Oregon does not require tax clearance for dissolution. However, you must file all final state income tax returns and settle any outstanding tax obligations. Close your business tax accounts with the Department of Revenue after filing dissolution."
-  },
-  "timeline": {
-    "standardProcessingDays": "5-7 business days",
-    "expeditedAvailable": true,
-    "expeditedProcessingDays": "Same day (in-person only)",
-    "expeditedFee": 0,
-    "waitingPeriods": null
-  },
-  "requirements": {
-    "publicationRequired": false,
-    "publicationDetails": null,
-    "employeeNotification": "Must comply with federal WARN Act for layoffs of 100+ employees. Provide final paychecks by end of first business day after termination (or by end of next regular payday if employee gave 48+ hours notice of quitting).",
-    "creditorNotification": "Must notify all known creditors and claimants in writing with a deadline to submit claims",
-    "registeredAgentNotes": "Registered agent must be maintained until dissolution is complete and all pending matters are resolved",
-    "windingUpPeriod": "Entity continues to exist for purposes of winding up after dissolution per ORS 63.637",
-    "boardOrMemberApproval": "LLCs require member vote per operating agreement per ORS 63.621. Corporations require board resolution and shareholder majority approval."
-  },
   "guide": {
     "price": 4900,
     "tier": "standard",
@@ -89,42 +16,470 @@
       "Post-dissolution compliance checklist"
     ]
   },
-  "es": {
-    "llc_steps": [
-      "Votar para disolver según su Acuerdo Operativo o por voto mayoritario de los miembros",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Notificar por escrito a todos los acreedores conocidos",
-      "Presentar las declaraciones de impuestos finales ante el Oregon Department of Revenue",
-      "Completar el formulario de Artículos de Enmienda/Disolución (únicamente los campos de disolución)",
-      "Enviar el formulario con la tarifa de presentación de $100 por correo postal, en persona o por fax",
-      "Cancelar cualquier licencia comercial, permiso y nombre comercial registrado"
-    ],
-    "llc_notes": "Oregon utiliza un formulario combinado de Artículos de Enmienda/Disolución para las LLC. Complete únicamente los campos de disolución. La fecha de disolución no puede ser una fecha futura. Agregue $5 por una copia de confirmación opcional. Las presentaciones en persona se procesan el mismo día.",
-    "corp_steps": [
-      "La Junta Directiva adopta una resolución que recomienda la disolución",
-      "Los Accionistas aprueban la disolución por voto mayoritario",
-      "Notificar por escrito a todos los acreedores y reclamantes conocidos",
-      "Realizar el proceso de liquidación de los asuntos del negocio, liquide las deudas y distribuya los activos restantes",
-      "Presentar las declaraciones de impuestos finales ante el Oregon Department of Revenue",
-      "Completar el formulario de Artículos de disolución para Corporaciones comerciales/profesionales",
-      "Enviar el formulario con la tarifa de presentación de $100 por correo postal, en persona o por fax",
-      "Cancelar todas las licencias y permisos comerciales"
-    ],
-    "corp_notes": "Las Corporaciones utilizan un formulario separado de Artículos de disolución. Agregue $5 por una copia de confirmación opcional. Las presentaciones en persona en la oficina de Salem se procesan el mismo día.",
-    "tax_notes": "Oregon no requiere Liquidación Fiscal para la disolución. Sin embargo, debe presentar todas las declaraciones de impuestos sobre ingresos estatales finales y liquidar cualquier obligación fiscal pendiente. Cierre sus cuentas de impuestos comerciales con el Department of Revenue después de presentar la disolución.",
-    "employeeNotification": "Debe cumplir con la ley federal WARN Act para despidos masivos de 100 o más empleados. Entregue los cheques finales antes del final del primer día hábil posterior a la terminación (o antes del final de la próxima fecha regular de pago si el empleado dio más de 48 horas de aviso de renuncia).",
-    "creditorNotification": "Debe notificar por escrito a todos los acreedores y reclamantes conocidos con un plazo para presentar reclamaciones",
-    "registeredAgentNotes": "El Agente Registrado debe mantenerse hasta que la disolución esté completa y todos los asuntos pendientes sean resueltos",
-    "windingUpPeriod": "La entidad continúa existiendo para los propósitos del proceso de liquidación después de la disolución según ORS 63.637",
-    "boardOrMemberApproval": "Las LLC requieren el voto de los miembros según el acuerdo operativo conforme a ORS 63.621. Las Corporaciones requieren resolución de la junta directiva y aprobación por voto mayoritario de los accionistas.",
-    "guide_includes": [
-      "Lista de verificación de disolución paso a paso",
-      "Todos los formularios requeridos con enlaces de descarga directa",
-      "Tabla de tarifas completa",
-      "Requisitos y proceso de liquidación fiscal",
-      "Cronograma con opciones de procesamiento acelerado",
-      "Plantillas de notificación para acreedores y empleados",
-      "Lista de verificación de cumplimiento post-disolución"
+  "sources": [
+    {
+      "id": "close",
+      "agency": "Oregon Secretary of State",
+      "title": "Close a Business",
+      "url": "https://sos.oregon.gov/business/information-center/Pages/close-a-business.aspx",
+      "retrievedAt": "2026-12-19T14:18:06+00:00",
+      "quote": "This form reports closure of the business to the Employment Department and Department of Revenue.",
+      "coversFields": [
+        "website",
+        "tax.notes",
+        "taxAccounts.unemploymentSUTA"
+      ],
+      "snapshot": "state_close.html",
+      "sha256": "91c09eeeb6995765932ff49d4f7aaebe5f5d1036574935ceb5ced957e1cfe47a",
+      "httpStatus": 200
+    },
+    {
+      "id": "pay",
+      "agency": "Oregon Department of Revenue",
+      "title": "Business Change in Status Form",
+      "url": "https://www.oregon.gov/dor/forms/FormsPubs/business_change_211-156.pdf",
+      "retrievedAt": "2026-12-19T14:18:53+00:00",
+      "quote": "Date of final payroll:",
+      "coversFields": [
+        "tax.taxAgencyUrl",
+        "taxAccounts.payrollWithholding"
+      ],
+      "snapshot": "state_pay.pdf",
+      "sha256": "1f888547920440dbafedeeb79f790ca9a962dba7f82786c283bbec8d5025c083",
+      "httpStatus": 200
+    },
+    {
+      "id": "sales",
+      "agency": "Oregon Department of Revenue",
+      "title": "Sales Tax in Oregon",
+      "url": "https://www.oregon.gov/dor/programs/businesses/Pages/sales-tax.aspx",
+      "retrievedAt": "2026-12-19T14:19:08+00:00",
+      "quote": "Oregon doesn't have a general sales tax",
+      "coversFields": [
+        "taxAccounts.salesTax"
+      ],
+      "snapshot": "state_sales.html",
+      "sha256": "f7309b6dd27efb0440b5680187c0dace974e6d751e63af02afb1083375b11462",
+      "httpStatus": 200
+    },
+    {
+      "id": "speed",
+      "agency": "Oregon Secretary of State",
+      "title": "Delivery Options",
+      "url": "https://sos.oregon.gov/business/pages/delivery-options.aspx",
+      "retrievedAt": "2026-12-19T14:19:28+00:00",
+      "quote": "processed in the same queue as those mailed",
+      "coversFields": [
+        "timeline.standardProcessingDays",
+        "filingChannel"
+      ],
+      "snapshot": "state_speed.html",
+      "sha256": "b4841d90b5742ca42c0b687a855f4ed5d77ef595f1c30c2acefeabb832dfa6b9",
+      "httpStatus": 200
+    },
+    {
+      "id": "sections",
+      "agency": "Oregon Secretary of State",
+      "title": "Dissolution section",
+      "url": "https://sos.oregon.gov/business/Documents/business-registry-forms/llc-amend-dissolve.pdf",
+      "retrievedAt": "2026-12-19T14:18:09+00:00",
+      "quote": "ARTICLES OF DISSOLUTION (Complete 6,7, 8, 9)",
+      "coversFields": [
+        "entities.llc.steps.0"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "daf8c342940377b277a755584dd3e3213dd9ad1dea3acc5b0b477ab84ea003c2",
+      "httpStatus": 200
+    },
+    {
+      "id": "date",
+      "agency": "Oregon Secretary of State",
+      "title": "LLC dissolution date",
+      "url": "https://sos.oregon.gov/business/Documents/business-registry-forms/llc-amend-dissolve.pdf",
+      "retrievedAt": "2026-12-19T14:18:09+00:00",
+      "quote": "DATE DISSOLUTION OCCURRED: (Future date not allowed)",
+      "coversFields": [
+        "stateTraps.0.description",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "daf8c342940377b277a755584dd3e3213dd9ad1dea3acc5b0b477ab84ea003c2",
+      "httpStatus": 200
+    },
+    {
+      "id": "vote",
+      "agency": "Oregon Secretary of State",
+      "title": "Shareholder approval",
+      "url": "https://sos.oregon.gov/business/Documents/business-registry-forms/dbc-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:39+00:00",
+      "quote": "All shareholders entitled to vote consented in writing to the dissolution.",
+      "coversFields": [
+        "requirements.boardOrMemberApproval",
+        "entities.corporation.steps.0"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "2e196e055f58569a7dabd6e8ee2ca2fcd7f7187cc051d6067906a846bc5f9fbb",
+      "httpStatus": 200
+    },
+    {
+      "id": "forward",
+      "agency": "Oregon Secretary of State",
+      "title": "Foreign LLC mailing address",
+      "url": "https://sos.oregon.gov/business/Documents/business-registry-forms/fllc-amend-withdraw.pdf",
+      "retrievedAt": "2026-12-19T14:18:26+00:00",
+      "quote": "Registry of any change in this mailing address for a period of five years from the date of",
+      "coversFields": [
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_fl.pdf",
+      "sha256": "1c1e9c8523a2688eeea2cb3b519f7ab2aa129209fb619ea27fde1300ecc2214f",
+      "httpStatus": 200
+    },
+    {
+      "id": "notice",
+      "agency": "Oregon Secretary of State",
+      "title": "Charity notice",
+      "url": "https://sos.oregon.gov/business/Documents/business-registry-forms/np-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:08+00:00",
+      "quote": "Charitable Activities Section of the Attorney General.",
+      "coversFields": [
+        "entities.nonprofit.steps.1"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "6ebcd0b19005bdd9d47101093d9b5382f654a16dfc633b3e1f87eb906e08fd01",
+      "httpStatus": 200
+    },
+    {
+      "id": "llc",
+      "agency": "Oregon Secretary of State",
+      "title": "Articles of Amendment/Dissolution - Limited Liability Company",
+      "url": "https://sos.oregon.gov/business/Documents/business-registry-forms/llc-amend-dissolve.pdf",
+      "retrievedAt": "2026-12-19T14:18:09+00:00",
+      "quote": "$100",
+      "coversFields": [
+        "entities.llc.fee.amount",
+        "entities.llc.fee.basis",
+        "entities.llc.formName",
+        "entities.llc.formUrl",
+        "entities.llc.taxGate.type",
+        "entities.llc.steps.0",
+        "entities.llc.steps.1",
+        "entities.llc.notes"
+      ],
+      "snapshot": "state_llc.pdf",
+      "sha256": "daf8c342940377b277a755584dd3e3213dd9ad1dea3acc5b0b477ab84ea003c2",
+      "httpStatus": 200
+    },
+    {
+      "id": "corp",
+      "agency": "Oregon Secretary of State",
+      "title": "Articles of Dissolution - Business/Professional",
+      "url": "https://sos.oregon.gov/business/Documents/business-registry-forms/dbc-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:39+00:00",
+      "quote": "$100",
+      "coversFields": [
+        "entities.corporation.fee.amount",
+        "entities.corporation.fee.basis",
+        "entities.corporation.formName",
+        "entities.corporation.formUrl",
+        "entities.corporation.taxGate.type",
+        "entities.corporation.steps.0",
+        "entities.corporation.steps.1",
+        "entities.corporation.notes"
+      ],
+      "snapshot": "state_corp.pdf",
+      "sha256": "2e196e055f58569a7dabd6e8ee2ca2fcd7f7187cc051d6067906a846bc5f9fbb",
+      "httpStatus": 200
+    },
+    {
+      "id": "np",
+      "agency": "Oregon Secretary of State",
+      "title": "Articles of Dissolution - Nonprofit",
+      "url": "https://sos.oregon.gov/business/Documents/business-registry-forms/np-dissolution.pdf",
+      "retrievedAt": "2026-12-19T14:18:08+00:00",
+      "quote": "$50",
+      "coversFields": [
+        "entities.nonprofit.fee.amount",
+        "entities.nonprofit.fee.basis",
+        "entities.nonprofit.formName",
+        "entities.nonprofit.formUrl",
+        "entities.nonprofit.taxGate.type",
+        "entities.nonprofit.steps.0",
+        "entities.nonprofit.steps.1",
+        "entities.nonprofit.notes"
+      ],
+      "snapshot": "state_np.pdf",
+      "sha256": "6ebcd0b19005bdd9d47101093d9b5382f654a16dfc633b3e1f87eb906e08fd01",
+      "httpStatus": 200
+    },
+    {
+      "id": "fl",
+      "agency": "Oregon Secretary of State",
+      "title": "Amendment/Withdrawal - Foreign Limited Liability Company",
+      "url": "https://sos.oregon.gov/business/Documents/business-registry-forms/fllc-amend-withdraw.pdf",
+      "retrievedAt": "2026-12-19T14:18:26+00:00",
+      "quote": "$275",
+      "coversFields": [
+        "entities.foreignEntity.fee.amount",
+        "entities.foreignEntity.fee.basis",
+        "entities.foreignEntity.formName",
+        "entities.foreignEntity.formUrl",
+        "entities.foreignEntity.taxGate.type",
+        "entities.foreignEntity.steps.0",
+        "entities.foreignEntity.steps.1",
+        "entities.foreignEntity.notes"
+      ],
+      "snapshot": "state_fl.pdf",
+      "sha256": "1c1e9c8523a2688eeea2cb3b519f7ab2aa129209fb619ea27fde1300ecc2214f",
+      "httpStatus": 200
+    }
+  ],
+  "agency": "Oregon Secretary of State",
+  "agencyAbbr": "OR SOS",
+  "address": "255 Capitol St. NE, Suite 151, Salem, OR 97310-1327",
+  "email": null,
+  "website": "https://sos.oregon.gov/business/information-center/Pages/close-a-business.aspx",
+  "phone": "(503) 986-2200",
+  "onlinePortal": null,
+  "officialHosts": [
+    "sos.oregon.gov",
+    "www.oregon.gov"
+  ],
+  "filingChannel": "mail_or_in_person",
+  "entities": {
+    "llc": {
+      "formName": "Articles of Amendment/Dissolution - Limited Liability Company",
+      "formNumber": null,
+      "formUrl": "https://sos.oregon.gov/business/Documents/business-registry-forms/llc-amend-dissolve.pdf",
+      "fee": {
+        "amount": 100,
+        "basis": "Domestic LLC dissolution",
+        "sourceId": "llc"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Oregon Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "llc",
+        "sections",
+        "date"
+      ],
+      "steps": [
+        "Once dissolution is authorized, complete the dissolution section, items 6 through 9.",
+        "Sign and submit the form with the fee to the Corporation Division."
+      ],
+      "notes": "Enter the actual dissolution date. Future dates are rejected.",
+      "fieldTraps": []
+    },
+    "corporation": {
+      "formName": "Articles of Dissolution - Business/Professional",
+      "formNumber": null,
+      "formUrl": "https://sos.oregon.gov/business/Documents/business-registry-forms/dbc-dissolution.pdf",
+      "fee": {
+        "amount": 100,
+        "basis": "Domestic business corporation with shareholders",
+        "sourceId": "corp"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Oregon Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "corp",
+        "vote"
+      ],
+      "steps": [
+        "Report unanimous written shareholder consent or enter the vote totals by class or series.",
+        "Sign and submit the form with the fee to the Corporation Division."
+      ],
+      "notes": "Use the date dissolution was authorized.",
+      "fieldTraps": []
+    },
+    "nonprofit": {
+      "formName": "Articles of Dissolution - Nonprofit",
+      "formNumber": null,
+      "formUrl": "https://sos.oregon.gov/business/Documents/business-registry-forms/np-dissolution.pdf",
+      "fee": {
+        "amount": 50,
+        "basis": "Domestic nonprofit corporation",
+        "sourceId": "np"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Oregon Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "np",
+        "notice"
+      ],
+      "steps": [
+        "Record board or incorporator approval and any required member vote.",
+        "Public benefit and religious corporations must also notify the Attorney General’s Charitable Activities Section.",
+        "Sign and submit the form with the fee to the Corporation Division."
+      ],
+      "notes": "The filing acknowledges the applicable notice was sent.",
+      "fieldTraps": []
+    },
+    "foreignEntity": {
+      "formName": "Amendment/Withdrawal - Foreign Limited Liability Company",
+      "formNumber": null,
+      "formUrl": "https://sos.oregon.gov/business/Documents/business-registry-forms/fllc-amend-withdraw.pdf",
+      "fee": {
+        "amount": 275,
+        "basis": "Foreign LLC withdrawal",
+        "sourceId": "fl"
+      },
+      "taxGate": {
+        "type": "none",
+        "agency": "Oregon Secretary of State",
+        "form": null,
+        "typicalWait": null
+      },
+      "onlineFiling": false,
+      "onlineFilingUrl": null,
+      "sourceIds": [
+        "fl",
+        "forward"
+      ],
+      "steps": [
+        "After Oregon operations cease, select withdrawal and give a forwarding address for legal process.",
+        "Have a member or manager sign and submit the form with payment."
+      ],
+      "notes": "Notify the registry of mailing address changes for five years after withdrawal.",
+      "fieldTraps": []
+    }
+  },
+  "tax": {
+    "taxAgency": "Oregon Department of Revenue",
+    "taxAgencyUrl": "https://www.oregon.gov/dor/forms/FormsPubs/business_change_211-156.pdf",
+    "taxAgencyPhone": null,
+    "notes": "If you had employees or a payroll BIN, submit the Business Change in Status Form to report closure to both state agencies.",
+    "clearanceRequired": false,
+    "finalReturnRequired": null
+  },
+  "timeline": {
+    "standardProcessingDays": "Check Delivery Options for the current mail and fax queue.",
+    "expeditedAvailable": null,
+    "expeditedProcessingDays": null,
+    "expeditedFee": null
+  },
+  "requirements": {
+    "publicationRequired": null,
+    "publicationDetails": null,
+    "employeeNotification": null,
+    "creditorNotification": null,
+    "registeredAgentNotes": null,
+    "windingUpPeriod": null,
+    "boardOrMemberApproval": "Document the approval applicable to your entity before filing.",
+    "creditorNoticePeriod": null,
+    "warnAct": null,
+    "registeredAgentCutoff": null,
+    "localPermitsAndDBA": null
+  },
+  "taxAccounts": {
+    "incomeFranchise": "Check any remaining income or excise tax filings separately.",
+    "salesTax": "Oregon has no general sales tax.",
+    "payrollWithholding": "Report the final payroll date on the status form.",
+    "unemploymentSUTA": "The same form notifies the Employment Department.",
+    "sourceIds": [
+      "close",
+      "pay",
+      "sales"
     ]
+  },
+  "stateTraps": [
+    {
+      "id": "date",
+      "title": "LLC dissolution date",
+      "description": "Use the date dissolution occurred. Oregon disallows a future date on this form.",
+      "deadline": "When completing the LLC articles",
+      "amount": null,
+      "inputs": [],
+      "formula": null,
+      "sourceIds": [
+        "date"
+      ]
+    }
+  ],
+  "expedite": [],
+  "es": {
+    "agency": "Oregon Secretary of State",
+    "expedite": [],
+    "llc_steps": [
+      "Tras autorizar la disolución, completa los campos 6 a 9 de la sección de disolución.",
+      "Firma y presenta el formulario con el pago ante la Corporation Division."
+    ],
+    "llc_notes": "Indica la fecha real de disolución. No se aceptan fechas futuras.",
+    "llc_feeBasis": "Disolución de LLC de Oregón",
+    "llc_fieldTraps": [],
+    "corp_steps": [
+      "Indica el consentimiento escrito unánime o los votos de los accionistas por clase o serie.",
+      "Firma y presenta el formulario con el pago ante la Corporation Division."
+    ],
+    "corp_notes": "Usa la fecha en que se autorizó la disolución.",
+    "corp_feeBasis": "Sociedad de Oregón con accionistas",
+    "corp_fieldTraps": [],
+    "nonprofit_steps": [
+      "Documenta la aprobación de la junta o los fundadores y el voto de los miembros si corresponde.",
+      "Las entidades de beneficio público y religiosas también deben avisar a la sección de actividades benéficas del fiscal general.",
+      "Firma y presenta el formulario con el pago ante la Corporation Division."
+    ],
+    "nonprofit_notes": "La presentación confirma que se envió el aviso aplicable.",
+    "nonprofit_feeBasis": "Entidad sin fines de lucro de Oregón",
+    "nonprofit_fieldTraps": [],
+    "foreignEntity_steps": [
+      "Al terminar las operaciones en Oregón, selecciona el retiro e indica una dirección para recibir notificaciones legales.",
+      "Pide a un miembro o administrador que firme y presenta el formulario con el pago."
+    ],
+    "foreignEntity_notes": "Comunica al registro los cambios de dirección postal durante cinco años después del retiro.",
+    "foreignEntity_feeBasis": "Retiro de LLC extranjera",
+    "foreignEntity_fieldTraps": [],
+    "boardOrMemberApproval": "Documenta la aprobación que corresponda antes de presentar el documento.",
+    "tax_notes": "Si tuviste empleados o un BIN de nómina, presenta el Business Change in Status Form para informar del cierre a ambas agencias.",
+    "standardProcessingDays": "Consulta Delivery Options para conocer el avance de las solicitudes por correo y fax.",
+    "stateTraps": [
+      {
+        "id": "date",
+        "title": "Fecha de disolución de la LLC",
+        "description": "Usa la fecha en que ocurrió la disolución. Oregón no acepta una fecha futura en este formulario.",
+        "deadline": "Al completar el documento de disolución de la LLC",
+        "amount": null,
+        "inputs": [],
+        "formula": null,
+        "sourceIds": [
+          "date"
+        ]
+      }
+    ],
+    "taxAccounts": {
+      "incomeFranchise": "Revisa las declaraciones pendientes sobre ingresos o impuestos especiales por separado.",
+      "salesTax": "Oregón no tiene un impuesto general sobre ventas.",
+      "payrollWithholding": "Indica la fecha de la última nómina en el formulario.",
+      "unemploymentSUTA": "El mismo formulario avisa al Employment Department.",
+      "sourceIds": [
+        "close",
+        "pay",
+        "sales"
+      ]
+    }
+  },
+  "provenance": {
+    "oldestFactDate": "2026-12-19",
+    "lastVerified": "2026-12-19T14:40:50+00:00",
+    "waveId": "wave2",
+    "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
   }
 }
