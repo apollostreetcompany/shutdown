@@ -3,9 +3,12 @@ import { money } from '../../../lib/data/money';
 import BaseLayoutES from '../../../layouts/BaseLayoutES.astro';
 import UsShutdownMap from '../../../components/UsShutdownMap';
 import { mapStatesData } from '../../../lib/map-data';
-import { states, feeRange, clearanceCount, formLinkCount } from '../../../lib/data/state-view';
+import { states, stateView, feeRange, clearanceCount, formLinkCount } from '../../../lib/data/state-view';
 
-const mapStates = mapStatesData();
+const mapStates = mapStatesData('es');
+const localizedStates = states
+  .map((s) => stateView(s.code, 'es'))
+  .sort((a, b) => a.name.localeCompare(b.name, 'es'));
 ---
 
 <BaseLayoutES
@@ -50,7 +53,7 @@ const mapStates = mapStatesData();
       <!-- Full State Spec Cards -->
       <h2 class="mb-6 text-2xl font-bold tracking-tight text-ink">Directorio estatal completo</h2>
       <div class="grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-        {states.map((s: any) => (
+        {localizedStates.map((s: any) => (
           <a
             href={`/es/states/${s.slug}/`}
             class="group flex flex-col justify-between border-2 border-ink bg-sheet p-5 transition hover:shadow-arch-sm"

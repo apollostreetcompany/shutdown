@@ -1,6 +1,7 @@
 ---
 import { filingUrl, states, stateView } from '../../../lib/data/state-view';
 import { money } from '../../../lib/data/money';
+import { ofPlace } from '../../../lib/place-grammar';
 import federal from '../../../../data/federal-closeout.json';
 
 export function getStaticPaths() {
@@ -32,7 +33,7 @@ const form966Url = federal.form966.formUrl;
   <body>
     <main>
       <div class="toolbar no-print">
-        <a class="back" href={`${es ? '/es' : ''}/states/${s.slug}/`}>← {es ? `Volver al manual de ${s.name}` : `Back to ${s.name} manual`}</a>
+        <a class="back" href={`${es ? '/es' : ''}/states/${s.slug}/`}>← {es ? `Volver al manual ${ofPlace(s.code, s.name, 'es')}` : `Back to ${s.name} manual`}</a>
         <div class="toolbar-actions">
           <button type="button" class="filter-btn active" data-entity="all">{es ? 'Todas las entidades' : 'All entities'}</button>
           {forms.map(({ key, label }) => (

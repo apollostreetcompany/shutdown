@@ -1,4 +1,5 @@
 import { money } from './data/money';
+import { inPlace } from './place-grammar';
 
 /**
  * Helper functions that derive sales-page display data from state JSON.
@@ -244,11 +245,12 @@ export function buildCostCategories(s: any, locale: 'en' | 'es' = 'en') {
 export function buildGuideContents(s: any, locale: 'en' | 'es' = 'en'): Array<{ text: string; hot: boolean }> {
   const items: Array<{ text: string; hot: boolean }> = [];
   const isEs = locale === 'es';
+  const where = inPlace(s.code, s.name, locale);
 
   items.push({
     text: isEs
-      ? `Disoluci\u00F3n de LLC Paso a Paso en ${s.name}: ${s.entities?.llc?.formName || 'Articles of Dissolution'}`
-      : `Step-by-Step LLC Dissolution in ${s.name}: ${s.entities?.llc?.formName || 'Articles of Dissolution'}`,
+      ? `Disoluci\u00F3n de LLC Paso a Paso ${where}: ${s.entities?.llc?.formName || 'Articles of Dissolution'}`
+      : `Step-by-Step LLC Dissolution ${where}: ${s.entities?.llc?.formName || 'Articles of Dissolution'}`,
     hot: true,
   });
   items.push({
@@ -263,20 +265,20 @@ export function buildGuideContents(s: any, locale: 'en' | 'es' = 'en'): Array<{ 
         ? `Liquidaci\u00F3n Fiscal de la ${s.tax.taxAgency}: Requisitos, Plazos y Errores Comunes`
         : `Tax Clearance from ${s.tax.taxAgency}: Requirements, Timeline & Common Pitfalls`)
       : (isEs
-        ? `Obligaciones Fiscales en ${s.name}: Lo Que Debes Presentar Antes y Despu\u00E9s de la Disoluci\u00F3n`
+        ? `Obligaciones Fiscales ${where}: Lo Que Debes Presentar Antes y Despu\u00E9s de la Disoluci\u00F3n`
         : `${s.name} Tax Obligations: What You Must File Before and After Dissolution`),
     hot: s.tax?.clearanceRequired || false,
   });
   items.push({
     text: isEs
-      ? `Tarifas y opciones de presentación en ${s.name}`
+      ? `Tarifas y opciones de presentación ${where}`
       : `${s.name} filing fees and filing options`,
     hot: false,
   });
   items.push({
     text: isEs
-      ? `Requisitos de Notificaci\u00F3n a Acreedores en ${s.name}: Aviso Legal y Plazos`
-      : `Creditor Notification Requirements in ${s.name}: Statutory Notice & Legal Deadlines`,
+      ? `Requisitos de Notificaci\u00F3n a Acreedores ${where}: Aviso Legal y Plazos`
+      : `Creditor Notification Requirements ${where}: Statutory Notice & Legal Deadlines`,
     hot: true,
   });
   items.push({
@@ -299,14 +301,14 @@ export function buildGuideContents(s: any, locale: 'en' | 'es' = 'en'): Array<{ 
   });
   items.push({
     text: isEs
-      ? `Errores Comunes en ${s.name} que Generan Auditor\u00EDas, Multas y Responsabilidad Personal`
+      ? `Errores Comunes ${where} que Generan Auditor\u00EDas, Multas y Responsabilidad Personal`
       : `${s.name} Common Mistakes That Trigger Audits, Penalties & Personal Liability`,
     hot: false,
   });
   items.push({
     text: isEs
-      ? `Cronograma Completo: Desde el Voto para Disolver Hasta el Certificado de Disoluci\u00F3n en ${s.name}`
-      : `Complete Timeline: From Vote to Dissolve Through Certificate of Dissolution in ${s.name}`,
+      ? `Cronograma Completo: Desde el Voto para Disolver Hasta el Certificado de Disoluci\u00F3n ${where}`
+      : `Complete Timeline: From Vote to Dissolve Through Certificate of Dissolution ${where}`,
     hot: false,
   });
 

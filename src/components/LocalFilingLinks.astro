@@ -1,6 +1,7 @@
 ---
 import { locations } from '../lib/data/local-closeout';
 import type { StateView } from '../lib/data/state-view';
+import { inPlace, ofPlace } from '../lib/place-grammar';
 
 interface Props { state: StateView }
 const { state } = Astro.props;
@@ -19,7 +20,7 @@ const directory = es ? '/es/cities/' : '/cities/';
     </p>
     <details class="border-2 border-ink bg-sheet px-5" open={cities.length <= 8}>
       <summary class="flex min-h-[52px] cursor-pointer items-center justify-between font-bold text-ink hover:text-crimson">
-        <span>{es ? `Localidades de ${state.name}` : `Locations in ${state.name}`}</span>
+        <span>{es ? `Localidades ${ofPlace(state.code, state.name, 'es')}` : `Locations ${inPlace(state.code, state.name, 'en')}`}</span>
         <span class="font-mono text-xs font-bold text-muted">({cities.length})</span>
       </summary>
       <ul class="grid grid-cols-2 gap-x-5 border-t border-rule py-3 text-sm sm:grid-cols-3 md:grid-cols-4">

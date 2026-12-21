@@ -9,6 +9,7 @@ import StateManualTools from '../../../components/StateManualTools';
 import { money } from '../../../lib/data/money';
 import BaseLayoutES from '../../../layouts/BaseLayoutES.astro';
 import { stateView, stateData } from '../../../lib/data/state-view';
+import { inPlace, ofPlace } from '../../../lib/place-grammar';
 
 export function getStaticPaths() {
   return Object.values(stateData).map((s) => ({
@@ -42,8 +43,8 @@ const stages = [
 ---
 
 <BaseLayoutES
-  title={`Cómo Cerrar un Negocio en ${s.name} — Guía Completa de Disolución`}
-  description={`Guía completa para disolver tu LLC, corporación u otra entidad comercial en ${s.name}. Formularios, tarifas, plazos y proceso paso a paso de la ${s.agency}.`}
+  title={`Cómo Cerrar un Negocio ${inPlace(s.code, s.name, 'es')} — Guía Completa de Disolución`}
+  description={`Guía completa para disolver tu LLC, corporación u otra entidad comercial ${inPlace(s.code, s.name, 'es')}. Formularios, tarifas, plazos y proceso paso a paso de la ${s.agency}.`}
 >
   <!-- Breadcrumb -->
   <div class="border-b border-rule bg-sheet px-4 py-3 sm:px-6">
@@ -73,7 +74,7 @@ const stages = [
           )}
         </div>
         <h1 class="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
-          Cómo Cerrar un Negocio en {s.name}
+          Cómo Cerrar un Negocio {inPlace(s.code, s.name, 'es')}
         </h1>
         <p class="mt-4 max-w-2xl text-lg text-muted">
           Formularios oficiales, tarifas de presentación, reglas de liquidación fiscal y trámites locales ante la {s.agency}.
@@ -150,7 +151,7 @@ const stages = [
       <!-- LLC Dissolution -->
       {s.entities?.llc && (
         <section class="mb-14 scroll-mt-24" id="llc">
-          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">Disolución de LLC en {s.name}</h2>
+          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">Disolución de LLC {inPlace(s.code, s.name, 'es')}</h2>
           <div class="arch-box p-6 sm:p-8">
             <FilingFacts state={s} kind="llc" />
 
@@ -181,7 +182,7 @@ const stages = [
       <!-- Corporation Dissolution -->
       {s.entities?.corporation && (
         <section class="mb-14 scroll-mt-24" id="corporation">
-          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">Disolución de Corporación en {s.name}</h2>
+          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">Disolución de Corporación {inPlace(s.code, s.name, 'es')}</h2>
           <div class="arch-box p-6 sm:p-8">
             <FilingFacts state={s} kind="corporation" />
 
@@ -331,13 +332,13 @@ const stages = [
       <section class="border-2 border-ink bg-sheet p-8 shadow-arch">
         <div class="grid gap-6 md:grid-cols-[1.35fr_1fr] md:items-center">
           <div>
-            <h2 class="text-2xl font-bold tracking-tight text-ink">¿Necesitas una guía estructurada o gestión completa en {s.name}?</h2>
+            <h2 class="text-2xl font-bold tracking-tight text-ink">¿Necesitas una guía estructurada o gestión completa {inPlace(s.code, s.name, 'es')}?</h2>
             <p class="mt-2 text-sm leading-relaxed text-muted">
-              Todos los enlaces oficiales a formularios y portales de arriba son gratuitos. Elige el Kit de Cierre de {s.name} para una secuencia compilada, o delega los trámites a nuestro Agente de Cierre.
+              Todos los enlaces oficiales a formularios y portales de arriba son gratuitos. Elige el Kit de Cierre {ofPlace(s.code, s.name, 'es')} para una secuencia compilada, o delega los trámites a nuestro Agente de Cierre.
             </p>
             <div class="mt-6 flex flex-wrap gap-3">
               <a href={`/es/guides/${s.slug}/`} class="arch-btn-primary">
-                Kit de Cierre de {s.name} — $49
+                Kit de Cierre {ofPlace(s.code, s.name, 'es')} — $49
               </a>
               <a href="/es/shutdown-agent/" class="arch-btn-secondary">
                 Agente de Cierre — $1,000

@@ -3,6 +3,7 @@ import { money } from '../lib/data/money';
 import type { GuideView } from '../lib/data/state-view';
 import { type GuideTranslations, t } from '../lib/guide-translations';
 import { ANNOTATED_FORMS } from '../lib/annotated-forms';
+import { forPlace, inPlace, ofPlace } from '../lib/place-grammar';
 
 export interface StateGuidePageProps {
   view: GuideView;
@@ -23,6 +24,13 @@ export function StateGuidePage({
   const es = translations.locale === 'es';
   const rootPath = es ? '/es' : '';
   const annotated = ANNOTATED_FORMS[state.code];
+  const placeVars = {
+    state: state.name,
+    agency: state.agency,
+    inState: inPlace(state.code, state.name, translations.locale),
+    forState: forPlace(state.code, state.name, translations.locale),
+    ofState: ofPlace(state.code, state.name, translations.locale),
+  };
 
   return (
     <div className="min-h-screen bg-paper text-ink font-sans antialiased">
@@ -76,11 +84,11 @@ export function StateGuidePage({
                 </div>
 
                 <h1 className="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
-                  {t(translations, 'heroTitleTemplate', { state: state.name })}
+                  {t(translations, 'heroTitleTemplate', placeVars)}
                 </h1>
 
                 <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
-                  {t(translations, 'heroSubheadTemplate', { state: state.name, agency: state.agency })}
+                  {t(translations, 'heroSubheadTemplate', placeVars)}
                 </p>
 
                 <div className="mt-8 border-2 border-ink bg-sheet p-6 shadow-arch">
@@ -91,11 +99,11 @@ export function StateGuidePage({
                     </div>
                   </div>
                   <a href={guideCheckoutUrl} className="arch-btn-primary mt-5 w-full">
-                    {t(translations, 'heroCheckoutLabel', { state: state.name })}
+                    {t(translations, 'heroCheckoutLabel', placeVars)}
                   </a>
                   <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm">
                     <a href={`${statesBasePath}/${state.slug}/`} className="font-semibold text-slatebrand underline underline-offset-4 hover:text-crimson">
-                      {t(translations, 'heroFreeLink', { state: state.name })}
+                      {t(translations, 'heroFreeLink', placeVars)}
                     </a>
                     <a href={`${rootPath}/print/${state.slug}/`} className="font-semibold text-muted underline underline-offset-4 hover:text-ink">
                       {translations.heroPrintLink}
@@ -226,7 +234,7 @@ export function StateGuidePage({
             <div className="mb-8 max-w-2xl">
               <h2 className="text-3xl font-bold tracking-tight text-ink">{translations.costsTitle}</h2>
               <p className="mt-2 text-base text-muted">
-                {t(translations, 'costsSubtitleTemplate', { state: state.name })}
+                {t(translations, 'costsSubtitleTemplate', placeVars)}
               </p>
             </div>
             <div className="grid gap-6 md:grid-cols-2">
@@ -255,7 +263,7 @@ export function StateGuidePage({
               <div className="mb-8 max-w-2xl">
                 <h2 className="text-3xl font-bold tracking-tight text-ink">{translations.comparisonTitle}</h2>
                 <p className="mt-2 text-base text-muted">
-                  {t(translations, 'comparisonSubtitleTemplate', { state: state.name })}
+                  {t(translations, 'comparisonSubtitleTemplate', placeVars)}
                 </p>
               </div>
               <div className="grid gap-6 md:grid-cols-2">
@@ -294,7 +302,7 @@ export function StateGuidePage({
             <div className="mb-6 max-w-2xl">
               <h2 className="text-2xl font-bold tracking-tight text-ink">{translations.difficultyTitle}</h2>
               <p className="mt-2 text-sm text-muted">
-                {t(translations, 'difficultySubtitleTemplate', { state: state.name })}
+                {t(translations, 'difficultySubtitleTemplate', placeVars)}
               </p>
             </div>
             <div className="border-2 border-ink bg-sheet p-6">
@@ -358,7 +366,7 @@ export function StateGuidePage({
           <section className="border-2 border-ink bg-ink p-8 text-white shadow-arch-crimson sm:p-10">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="text-3xl font-bold tracking-tight">
-                {t(translations, 'ctaTitleTemplate', { state: state.name })}
+                {t(translations, 'ctaTitleTemplate', placeVars)}
               </h2>
               <p className="mt-3 text-base text-rule">{translations.ctaSubtitle}</p>
               <a

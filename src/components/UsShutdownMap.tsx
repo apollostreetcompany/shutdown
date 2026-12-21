@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { US_MAP_VIEWBOX, US_STATE_PATHS } from '../lib/us-map-paths';
 import { money } from '../lib/data/money';
+import { ofPlace } from '../lib/place-grammar';
 
 export interface MapStateItem {
   code: string;
@@ -298,7 +299,7 @@ export default function UsShutdownMap({ states, locale }: Props) {
               </div>
               <div className="flex flex-wrap gap-3">
                 <a href={`${prefix}/states/${selected.slug}/`} className="arch-btn-primary">
-                  {es ? `Abrir manual de ${selected.name} →` : `Open ${selected.name} Manual →`}
+                  {es ? `Abrir manual ${ofPlace(selected.code, selected.name, 'es')} →` : `Open ${selected.name} Manual →`}
                 </a>
                 <a href={`${prefix}/guides/${selected.slug}/`} className="arch-btn-secondary">
                   {es ? 'Kit de cierre ($49)' : 'Action Kit ($49)'}

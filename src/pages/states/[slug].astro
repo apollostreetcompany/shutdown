@@ -9,6 +9,7 @@ import StateManualTools from '../../components/StateManualTools';
 import { money } from '../../lib/data/money';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { stateView, stateData } from '../../lib/data/state-view';
+import { forPlace, inPlace } from '../../lib/place-grammar';
 
 export function getStaticPaths() {
   return Object.values(stateData).map((s) => ({
@@ -28,8 +29,8 @@ const stages = [
 ---
 
 <BaseLayout
-  title={`How to Shut Down a Business in ${s.name}`}
-  description={`Complete guide to dissolving your LLC, corporation, or other business entity in ${s.name}. Forms, fees, timeline, and step-by-step process from the ${s.agency}.`}
+  title={`How to Shut Down a Business ${inPlace(s.code, s.name, 'en')}`}
+  description={`Complete guide to dissolving your LLC, corporation, or other business entity ${inPlace(s.code, s.name, 'en')}. Forms, fees, timeline, and step-by-step process from the ${s.agency}.`}
   locale="en"
 >
   <!-- Breadcrumb -->
@@ -60,7 +61,7 @@ const stages = [
           )}
         </div>
         <h1 class="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
-          How to Shut Down a Business in {s.name}
+          How to Shut Down a Business {inPlace(s.code, s.name, 'en')}
         </h1>
         <p class="mt-4 max-w-2xl text-lg text-muted">
           Official dissolution forms, filing fees, tax clearance rules, and local closeout steps with the {s.agency}.
@@ -137,7 +138,7 @@ const stages = [
       <!-- LLC Dissolution -->
       {s.entities?.llc && (
         <section class="mb-14 scroll-mt-24" id="llc">
-          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">LLC Dissolution in {s.name}</h2>
+          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">LLC Dissolution {inPlace(s.code, s.name, 'en')}</h2>
           <div class="arch-box p-6 sm:p-8">
             <FilingFacts state={s} kind="llc" />
 
@@ -168,7 +169,7 @@ const stages = [
       <!-- Corporation Dissolution -->
       {s.entities?.corporation && (
         <section class="mb-14 scroll-mt-24" id="corporation">
-          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">Corporation Dissolution in {s.name}</h2>
+          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">Corporation Dissolution {inPlace(s.code, s.name, 'en')}</h2>
           <div class="arch-box p-6 sm:p-8">
             <FilingFacts state={s} kind="corporation" />
 
@@ -318,7 +319,7 @@ const stages = [
       <section class="border-2 border-ink bg-sheet p-8 shadow-arch">
         <div class="grid gap-6 md:grid-cols-[1.35fr_1fr] md:items-center">
           <div>
-            <h2 class="text-2xl font-bold tracking-tight text-ink">Need a structured guide or hands-off execution for {s.name}?</h2>
+            <h2 class="text-2xl font-bold tracking-tight text-ink">Need a structured guide or hands-off execution {forPlace(s.code, s.name, 'en')}?</h2>
             <p class="mt-2 text-sm leading-relaxed text-muted">
               Every official form and portal link above is free. Pick the {s.name} Action Kit for a packaged filing sequence, or hand off filings to our Shutdown Agent.
             </p>
