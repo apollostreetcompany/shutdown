@@ -138,9 +138,8 @@ def check_pages(places, states, locale):
             for key in ("source", "support"):
                 if key in action:
                     destinations.append(action[key]["url"])
-        if code in states:
-            destinations.append(f"{prefix}/states/{states[code]['slug']}/")
-            links[code].add(f"{prefix}/cities/#{slug}")
+        destinations.append(f"{prefix}/states/{states[code]['slug']}/")
+        links[code].add(f"{prefix}/cities/#{slug}")
         check(row["links"] == destinations, f"{locale} #{slug} wrong agency or state links")
     check(not rows, f"{locale} unexpected places {list(rows)}")
     for code, expected in links.items():
@@ -177,7 +176,7 @@ def validate(evidence):
         check(re.fullmatch(r"\d{5}", cbsa) and codes.setdefault(cbsa, place["metro"]) == place["metro"], f"{label} metro")
         check(re.fullmatch(r"\d{7}", geoid) and geoid not in geoids and label not in locations, f"Duplicate or invalid {label}")
         region = place["metro"].rsplit(", ", 1)[1]
-        check(city in name and code in region.split("-") and (code in states or code == "DC")
+        check(city in name and code in region.split("-") and code in states
               and STATE_FIPS.index(code) == int(geoid[:2]), f"{label} geography")
         if evidence:
             check(metros.get(cbsa) == place["metro"] and principal.get(geoid) == (cbsa, name),

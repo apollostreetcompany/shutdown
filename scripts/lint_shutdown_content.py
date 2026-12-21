@@ -494,6 +494,7 @@ def built_checks(rows):
         strict = bool(row and row.get("schemaVersion") == 2)
         check(not re.search(r"\$(?:—|null|undefined|NaN|\[object Object\])", unescape(html)), 1, label)
         check(not re.search(r"500\+ (?:forms|formularios)|100% (?:official|fuentes)|(?:verified in|verificada en) 20\d\d", page.text, re.I), 3, label + " unsupported claims")
+        check(not re.search(r"\b51 (?:states|estados)\b", page.text, re.I), 3, label + " counts DC as a state")
         if name not in ("states", "pricing"):
             check(not re.search(r"\b(?:all 50|50 states|50 estados)\b", page.text, re.I), 3, label + " hardcoded count")
         if path in (DIST / "index.html", DIST / "es/index.html"):
@@ -613,7 +614,7 @@ if __name__ == "__main__":
         check(rows == individual, 10, "index and state files differ")
         built_checks(rows)
     print("Audit:", dict(AUDIT))
-    print(f"V2 states: {sum(r.get('schemaVersion') == 2 for r in rows.values())}. Blocking errors: {len(ERRORS)}")
+    print(f"V2 jurisdictions: {sum(r.get('schemaVersion') == 2 for r in rows.values())}. Blocking errors: {len(ERRORS)}")
     for error in ERRORS:
         print(error, file=sys.stderr)
     sys.exit(bool(ERRORS))

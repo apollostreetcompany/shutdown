@@ -1,8 +1,7 @@
 #!/usr/bin/env node
 
 /**
- * Generate the state data registry from research agent outputs.
- * Reads raw research markdown files and produces structured JSON.
+ * Rebuild the registry from the individual public jurisdiction records.
  *
  * Usage: node scripts/generate-registry.mjs
  */
@@ -23,7 +22,7 @@ const stateFiles = readdirSync(DATA_DIR)
   .filter(f => f.endsWith('.json') && f !== 'index.json')
   .sort();
 
-console.log(`Found ${stateFiles.length} state data files`);
+console.log(`Found ${stateFiles.length} jurisdiction files`);
 
 const registry = {};
 
@@ -41,12 +40,12 @@ for (const file of stateFiles) {
 
 // Write combined registry
 writeFileSync(REGISTRY_OUTPUT, JSON.stringify(registry, null, 2));
-console.log(`\nWrote ${Object.keys(registry).length} states to ${REGISTRY_OUTPUT}`);
+console.log(`\nWrote ${Object.keys(registry).length} jurisdictions to ${REGISTRY_OUTPUT}`);
 
 // Validation summary
 const missing = [];
 const ALL_CODES = [
-  'AL','AK','AZ','AR','CA','CO','CT','DE','FL','GA',
+  'AL','AK','AZ','AR','CA','CO','CT','DC','DE','FL','GA',
   'HI','ID','IL','IN','IA','KS','KY','LA','ME','MD',
   'MA','MI','MN','MS','MO','MT','NE','NV','NH','NJ',
   'NM','NY','NC','ND','OH','OK','OR','PA','RI','SC',
@@ -58,9 +57,9 @@ for (const code of ALL_CODES) {
 }
 
 if (missing.length > 0) {
-  console.log(`\n⚠ Missing states (${missing.length}): ${missing.join(', ')}`);
+  console.log(`\n⚠ Missing jurisdictions (${missing.length}): ${missing.join(', ')}`);
 } else {
-  console.log(`\n✓ All states present${registry.DC ? ' plus DC' : ''}.`);
+  console.log('\n✓ All states and DC present.');
 }
 
 // Check data completeness
@@ -82,7 +81,7 @@ for (const [code, data] of Object.entries(registry)) {
 }
 
 if (incomplete === 0) {
-  console.log('✓ All states have complete core data');
+  console.log('✓ All jurisdictions have complete core data');
 } else {
-  console.log(`\n⚠ ${incomplete} states have incomplete data`);
+  console.log(`\n⚠ ${incomplete} jurisdictions have incomplete data`);
 }

@@ -5029,6 +5029,1841 @@
       "verificationMethod": "Official documents checked against filing type, fee basis and tax instructions in a separate review."
     }
   },
+  "DC": {
+    "schemaVersion": 2,
+    "code": "DC",
+    "name": "District of Columbia",
+    "slug": "district-of-columbia",
+    "guide": {
+      "price": 4900,
+      "tier": "standard",
+      "includes": []
+    },
+    "sources": [
+      {
+        "id": "division",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Corporations Division and BOSS",
+        "url": "https://dlcp.dc.gov/page/corporations-0",
+        "retrievedAt": "2026-12-21T04:53:14+00:00",
+        "quote": "The Department of Licensing and Consumer Protection (DLCP) Business and Professional Licensing Administration Corporations Division serves as the Office of Corporate Registrar",
+        "coversFields": [
+          "agency",
+          "agencyAbbr",
+          "website"
+        ],
+        "snapshot": "state_corps.html",
+        "sha256": "c55ea9655f130a54c49ebc4731c6362af452aa06c86f586fe14f3dfc49fa32e5",
+        "httpStatus": 200
+      },
+      {
+        "id": "contact",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Business Registration FAQs · BOSS, closing a business and active status",
+        "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+        "retrievedAt": "2026-12-21T04:51:23+00:00",
+        "quote": "contact the Corporations Division at (202) 671-4500",
+        "coversFields": [
+          "phone"
+        ],
+        "snapshot": "state_faq.html",
+        "sha256": "f695c6de84cb2390673a8020a1e8f2fe84281e9131d72adb3ce0e7dc2233b464",
+        "httpStatus": 200
+      },
+      {
+        "id": "boss",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "BOSS · online services",
+        "url": "https://boss.dc.gov/",
+        "retrievedAt": "2026-12-21T04:53:14+00:00",
+        "quote": "<title>District of Columbia Government</title>",
+        "coversFields": [
+          "onlinePortal",
+          "entities.llc.onlineFilingUrl",
+          "entities.corporation.onlineFilingUrl",
+          "entities.nonprofit.onlineFilingUrl",
+          "entities.foreignEntity.onlineFilingUrl"
+        ],
+        "snapshot": "state_boss.html",
+        "sha256": "21e4ca00acd12d8d58140eea383ddef03ec448863de1f59356b73d892eb8a8bd",
+        "httpStatus": 200
+      },
+      {
+        "id": "account",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Business Registration FAQs · BOSS, closing a business and active status",
+        "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+        "retrievedAt": "2026-12-21T04:51:23+00:00",
+        "quote": "If you do not already have an Access DC account, you will be asked to create one in order to sign into BOSS.",
+        "coversFields": [
+          "onlinePortal",
+          "filingChannel"
+        ],
+        "snapshot": "state_faq.html",
+        "sha256": "f695c6de84cb2390673a8020a1e8f2fe84281e9131d72adb3ce0e7dc2233b464",
+        "httpStatus": 200
+      },
+      {
+        "id": "online",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Business Registration FAQs · BOSS, closing a business and active status",
+        "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+        "retrievedAt": "2026-12-21T04:51:23+00:00",
+        "quote": "Submitting withdrawal application for all foreign entities.</p><p>9. Submitting dissolution filings for domestic LLCs and nonprofit and for-profit corporations",
+        "coversFields": [
+          "filingChannel",
+          "entities.llc.onlineFiling",
+          "entities.llc.onlineFilingUrl",
+          "entities.corporation.onlineFiling",
+          "entities.corporation.onlineFilingUrl",
+          "entities.nonprofit.onlineFiling",
+          "entities.nonprofit.onlineFilingUrl",
+          "entities.foreignEntity.onlineFiling",
+          "entities.foreignEntity.onlineFilingUrl"
+        ],
+        "snapshot": "state_faq.html",
+        "sha256": "f695c6de84cb2390673a8020a1e8f2fe84281e9131d72adb3ce0e7dc2233b464",
+        "httpStatus": 200
+      },
+      {
+        "id": "menu",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Business Registration FAQs · BOSS, closing a business and active status",
+        "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+        "retrievedAt": "2026-12-21T04:51:23+00:00",
+        "quote": "From the homepage, select “Filings &gt; Dissolve or Withdraw Entity” from the left menu.",
+        "coversFields": [
+          "entities.foreignEntity.steps.2"
+        ],
+        "snapshot": "state_faq.html",
+        "sha256": "f695c6de84cb2390673a8020a1e8f2fe84281e9131d72adb3ce0e7dc2233b464",
+        "httpStatus": 200
+      },
+      {
+        "id": "active",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Business Registration FAQs · BOSS, closing a business and active status",
+        "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+        "retrievedAt": "2026-12-21T04:51:23+00:00",
+        "quote": "an entity must be in active status and good standing to file articles of dissolution/withdrawal.",
+        "coversFields": [
+          "tax.notes",
+          "stateTraps.0.description",
+          "entities.llc.taxGate.type",
+          "entities.corporation.taxGate.type",
+          "entities.nonprofit.taxGate.type",
+          "entities.foreignEntity.taxGate.type",
+          "entities.llc.steps.1",
+          "entities.corporation.steps.2",
+          "entities.nonprofit.steps.2",
+          "entities.foreignEntity.steps.0"
+        ],
+        "snapshot": "state_faq.html",
+        "sha256": "f695c6de84cb2390673a8020a1e8f2fe84281e9131d72adb3ce0e7dc2233b464",
+        "httpStatus": 200
+      },
+      {
+        "id": "agent",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Business Registration FAQs · BOSS, closing a business and active status",
+        "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+        "retrievedAt": "2026-12-21T04:51:23+00:00",
+        "quote": "a periodic BRA-25 Biennial Report form and maintain a registered agent in order to stay in active and good standing status.",
+        "coversFields": [
+          "requirements.registeredAgentNotes",
+          "stateTraps.0.description"
+        ],
+        "snapshot": "state_faq.html",
+        "sha256": "f695c6de84cb2390673a8020a1e8f2fe84281e9131d72adb3ce0e7dc2233b464",
+        "httpStatus": 200
+      },
+      {
+        "id": "standard",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Business Registration FAQs · BOSS, closing a business and active status",
+        "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+        "retrievedAt": "2026-12-21T04:51:23+00:00",
+        "quote": "For online filings, the Corporations Division will process non-expedited filings within five (5) business days from the date of submission.",
+        "coversFields": [
+          "timeline.standardProcessingDays"
+        ],
+        "snapshot": "state_faq.html",
+        "sha256": "f695c6de84cb2390673a8020a1e8f2fe84281e9131d72adb3ce0e7dc2233b464",
+        "httpStatus": 200
+      },
+      {
+        "id": "online_speed",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Business Registration FAQs · BOSS, closing a business and active status",
+        "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+        "retrievedAt": "2026-12-21T04:51:23+00:00",
+        "quote": "$50 for 3-day service and $100 for 1-day service (by end of next business day).",
+        "coversFields": [
+          "expedite.0.fee",
+          "expedite.0.turnaround",
+          "expedite.1.fee",
+          "expedite.1.turnaround",
+          "timeline.expeditedAvailable"
+        ],
+        "snapshot": "state_faq.html",
+        "sha256": "f695c6de84cb2390673a8020a1e8f2fe84281e9131d72adb3ce0e7dc2233b464",
+        "httpStatus": 200
+      },
+      {
+        "id": "limits",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Expedited service and filing fees",
+        "url": "https://dlcp.dc.gov/page/fees-corporate-registration-services-0",
+        "retrievedAt": "2026-12-21T04:57:37+00:00",
+        "quote": "Expedited service is available for certain web filings at CorpOnline site.",
+        "coversFields": [
+          "expedite.0.tier",
+          "expedite.1.tier"
+        ],
+        "snapshot": "state_speed.html",
+        "sha256": "b83147d7614dfc4336f1021511b7240da18c3386f10e8acb7e7ef2d38281f78f",
+        "httpStatus": 200
+      },
+      {
+        "id": "progress",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Business Registration FAQs · BOSS, closing a business and active status",
+        "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+        "retrievedAt": "2026-12-21T04:51:23+00:00",
+        "quote": "it will appear under the “Record of Filings and Resubmission” tile on your dashboard",
+        "coversFields": [
+          "stateTraps.2.description"
+        ],
+        "snapshot": "state_faq.html",
+        "sha256": "f695c6de84cb2390673a8020a1e8f2fe84281e9131d72adb3ce0e7dc2233b464",
+        "httpStatus": 200
+      },
+      {
+        "id": "approved",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Business Registration FAQs · BOSS, closing a business and active status",
+        "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+        "retrievedAt": "2026-12-21T04:51:23+00:00",
+        "quote": "Once approved, you will be able to see the filing documents under the \"Certificates &amp; Filing Images\" tile",
+        "coversFields": [
+          "stateTraps.2.description",
+          "entities.llc.steps.3"
+        ],
+        "snapshot": "state_faq.html",
+        "sha256": "f695c6de84cb2390673a8020a1e8f2fe84281e9131d72adb3ce0e7dc2233b464",
+        "httpStatus": 200
+      },
+      {
+        "id": "payment",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Business Registration FAQs · BOSS, closing a business and active status",
+        "url": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs",
+        "retrievedAt": "2026-12-21T04:51:23+00:00",
+        "quote": "Receipts for payment will appear in the “Receipts” tile on the dashboard.",
+        "coversFields": [
+          "stateTraps.2.description"
+        ],
+        "snapshot": "state_faq.html",
+        "sha256": "f695c6de84cb2390673a8020a1e8f2fe84281e9131d72adb3ce0e7dc2233b464",
+        "httpStatus": 200
+      },
+      {
+        "id": "report_late",
+        "agency": "D.C. Department of Licensing and Consumer Protection",
+        "title": "Biennial reports and late fees",
+        "url": "https://dlcp.dc.gov/page/dlcp-license-corporate-filing-fees",
+        "retrievedAt": "2026-12-21T04:57:38+00:00",
+        "quote": "Late fee (filed after April 1 of the year due): $100 for-profit, $50 non-profit",
+        "coversFields": [
+          "stateTraps.0.description"
+        ],
+        "snapshot": "state_dlcpfees.html",
+        "sha256": "1ed8a8f9c7d6448b280364335d0cc8f7bbc67440da00155631decac952e6e300",
+        "httpStatus": 200
+      },
+      {
+        "id": "report_cycle",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-102.11 · Biennial reports",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-102.11",
+        "retrievedAt": "2026-12-21T04:56:45+00:00",
+        "quote": "Subsequent biennial reports shall be delivered to the Mayor by April 1st of each 2nd calendar year thereafter.",
+        "coversFields": [
+          "stateTraps.0.description"
+        ],
+        "snapshot": "state_biennial.html",
+        "sha256": "1e3a1c4b7a9707505dd2b4a62dcd3ec3542ec4746ccafd0bbc7b144d564c662d",
+        "httpStatus": 200
+      },
+      {
+        "id": "first_report",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-102.11 · First report",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-102.11",
+        "retrievedAt": "2026-12-21T04:56:45+00:00",
+        "quote": "The 1st biennial report shall be delivered to the Mayor for filing by April 1 of the year following the calendar year",
+        "coversFields": [
+          "stateTraps.0.description"
+        ],
+        "snapshot": "state_biennial.html",
+        "sha256": "1e3a1c4b7a9707505dd2b4a62dcd3ec3542ec4746ccafd0bbc7b144d564c662d",
+        "httpStatus": 200
+      },
+      {
+        "id": "good_standing",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-102.08 · Good standing or registration",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-102.08",
+        "retrievedAt": "2026-12-21T04:56:45+00:00",
+        "quote": "That all fees and penalties owed to the District for entity filings collected through the Mayor have been paid if",
+        "coversFields": [
+          "tax.notes",
+          "stateTraps.0.description"
+        ],
+        "snapshot": "state_standing.html",
+        "sha256": "37c8368d14c74b772d5c75bcc5111f5a0a6ed8264c229f33c25a9baff62c12b8",
+        "httpStatus": 200
+      },
+      {
+        "id": "bbl",
+        "agency": "D.C. Department of Licensing and Consumer Protection",
+        "title": "How to Cancel Your Basic Business License",
+        "url": "https://dlcp.dc.gov/page/how-cancel-your-basic-business-license",
+        "retrievedAt": "2026-12-21T04:52:08+00:00",
+        "quote": "Select <strong>Amendment Type,</strong> '<strong>Cancellation</strong>",
+        "coversFields": [
+          "requirements.localPermitsAndDBA",
+          "stateTraps.1.description"
+        ],
+        "snapshot": "state_bbl.html",
+        "sha256": "796c06288cb9c0ca674c9ca6c62b84c95eaa0533a74ecb2b9166f89dc694f493",
+        "httpStatus": 200
+      },
+      {
+        "id": "trade_name",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "TN-3 · Trade Name Cancellation",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/TN-3%20Trade%20Name%20Cancellation_0.pdf",
+        "retrievedAt": "2026-12-21T04:52:09+00:00",
+        "quote": "If owner of the trade name is entity and it is not in active status trade name is canceled automatically.",
+        "coversFields": [
+          "requirements.localPermitsAndDBA"
+        ],
+        "snapshot": "state_tn.pdf",
+        "sha256": "0d9242a811e1d1db3aec845410d015e166d7d46c47774db60c1167bb9d35fb0f",
+        "httpStatus": 200
+      },
+      {
+        "id": "llc_fee",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "LLC fees · domestic and foreign",
+        "url": "https://dlcp.dc.gov/page/corporations-division-fees-limited-liability-company",
+        "retrievedAt": "2026-12-21T04:51:24+00:00",
+        "quote": "Domestic Limited Liability Company</td><td style=\"width:206px;\">Statement of dissolution</td><td style=\"width:139px;\">$5.00",
+        "coversFields": [
+          "entities.llc.fee.amount",
+          "entities.llc.fee.basis"
+        ],
+        "snapshot": "state_feesllc.html",
+        "sha256": "b069838b73c86cad749d70180bb3ed7ccd74fc26aa8b03481072141c10d79702",
+        "httpStatus": 200
+      },
+      {
+        "id": "llc_form",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "DLC-8 · Statement of Dissolution for Domestic Limited Liability Company",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DLC-8%20Statement%20of%20Dissolution%20for%20Domestic%20Limited%20Liability%20Company_0.pdf",
+        "retrievedAt": "2026-12-21T04:51:24+00:00",
+        "quote": "Form DLC-8, Ver. 6, September 2023",
+        "coversFields": [
+          "entities.llc.formName",
+          "entities.llc.formNumber",
+          "entities.llc.formUrl"
+        ],
+        "snapshot": "state_llc.pdf",
+        "sha256": "1af2f1e6d53d250de145dd98287258f069dd1384a79361a6afbf7830fa82089c",
+        "httpStatus": 200
+      },
+      {
+        "id": "llc_mail",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "DLC-8 · Statement of Dissolution for Domestic Limited Liability Company",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DLC-8%20Statement%20of%20Dissolution%20for%20Domestic%20Limited%20Liability%20Company_0.pdf",
+        "retrievedAt": "2026-12-21T04:51:24+00:00",
+        "quote": "Mail all forms and required payment to:",
+        "coversFields": [
+          "filingChannel",
+          "entities.llc.steps.2"
+        ],
+        "snapshot": "state_llc.pdf",
+        "sha256": "1af2f1e6d53d250de145dd98287258f069dd1384a79361a6afbf7830fa82089c",
+        "httpStatus": 200
+      },
+      {
+        "id": "llc_accounts",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "DLC-8 · Statement of Dissolution for Domestic Limited Liability Company",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DLC-8%20Statement%20of%20Dissolution%20for%20Domestic%20Limited%20Liability%20Company_0.pdf",
+        "retrievedAt": "2026-12-21T04:51:24+00:00",
+        "quote": "This dissolution has no effect on an entity’s licensing and/or tax obligations.",
+        "coversFields": [
+          "tax.clearanceRequired",
+          "tax.notes",
+          "stateTraps.1.description",
+          "entities.llc.taxGate.type"
+        ],
+        "snapshot": "state_llc.pdf",
+        "sha256": "1af2f1e6d53d250de145dd98287258f069dd1384a79361a6afbf7830fa82089c",
+        "httpStatus": 200
+      },
+      {
+        "id": "llc_field",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "DLC-8 · Statement of Dissolution for Domestic Limited Liability Company",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DLC-8%20Statement%20of%20Dissolution%20for%20Domestic%20Limited%20Liability%20Company_0.pdf",
+        "retrievedAt": "2026-12-21T04:51:24+00:00",
+        "quote": "Date of issuance of initial certificate of organization",
+        "coversFields": [
+          "entities.llc.fieldTraps.0",
+          "entities.llc.steps.1"
+        ],
+        "snapshot": "state_llc.pdf",
+        "sha256": "1af2f1e6d53d250de145dd98287258f069dd1384a79361a6afbf7830fa82089c",
+        "httpStatus": 200
+      },
+      {
+        "id": "corp_fee",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Business corporation fees",
+        "url": "https://dlcp.dc.gov/page/corporations-division-fees-business-corporation",
+        "retrievedAt": "2026-12-21T04:52:09+00:00",
+        "quote": "Domestic Business Corporation</td><td style=\"width:206px;\">Articles of dissolution</td><td style=\"width:139px;\">$5.00",
+        "coversFields": [
+          "entities.corporation.fee.amount",
+          "entities.corporation.fee.basis"
+        ],
+        "snapshot": "state_feescorp.html",
+        "sha256": "2e997a2dbae8ce5a7ff0732e51619890db6ed2ecf839c4fedc18e8a226dd4786",
+        "httpStatus": 200
+      },
+      {
+        "id": "corp_form",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "DBU-7 · Articles of Dissolution of Domestic For-Profit Corporation",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DBU-7%20Articles%20of%20Dissolution%20of%20Domestic%20For-Profit%20Corporation%20Form_0.pdf",
+        "retrievedAt": "2026-12-21T04:52:08+00:00",
+        "quote": "Form DBU-7, Ver. 4, September 2023",
+        "coversFields": [
+          "entities.corporation.formName",
+          "entities.corporation.formNumber",
+          "entities.corporation.formUrl"
+        ],
+        "snapshot": "state_corp.pdf",
+        "sha256": "6e85c789bc52905650aded2c236974fd2546b9163594e899c206eddbbae88b6b",
+        "httpStatus": 200
+      },
+      {
+        "id": "corp_mail",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "DBU-7 · Articles of Dissolution of Domestic For-Profit Corporation",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DBU-7%20Articles%20of%20Dissolution%20of%20Domestic%20For-Profit%20Corporation%20Form_0.pdf",
+        "retrievedAt": "2026-12-21T04:52:08+00:00",
+        "quote": "Mail all forms and required payment to:",
+        "coversFields": [
+          "filingChannel",
+          "entities.corporation.steps.2"
+        ],
+        "snapshot": "state_corp.pdf",
+        "sha256": "6e85c789bc52905650aded2c236974fd2546b9163594e899c206eddbbae88b6b",
+        "httpStatus": 200
+      },
+      {
+        "id": "corp_accounts",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "DBU-7 · Articles of Dissolution of Domestic For-Profit Corporation",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DBU-7%20Articles%20of%20Dissolution%20of%20Domestic%20For-Profit%20Corporation%20Form_0.pdf",
+        "retrievedAt": "2026-12-21T04:52:08+00:00",
+        "quote": "This dissolution has no effect on the entity’s licensing and/or tax obligations;",
+        "coversFields": [
+          "tax.clearanceRequired",
+          "tax.notes",
+          "stateTraps.1.description",
+          "entities.corporation.taxGate.type"
+        ],
+        "snapshot": "state_corp.pdf",
+        "sha256": "6e85c789bc52905650aded2c236974fd2546b9163594e899c206eddbbae88b6b",
+        "httpStatus": 200
+      },
+      {
+        "id": "corp_field",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "DBU-7 · Articles of Dissolution of Domestic For-Profit Corporation",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DBU-7%20Articles%20of%20Dissolution%20of%20Domestic%20For-Profit%20Corporation%20Form_0.pdf",
+        "retrievedAt": "2026-12-21T04:52:08+00:00",
+        "quote": "The date dissolution was authorized",
+        "coversFields": [
+          "entities.corporation.fieldTraps.0",
+          "entities.corporation.steps.2"
+        ],
+        "snapshot": "state_corp.pdf",
+        "sha256": "6e85c789bc52905650aded2c236974fd2546b9163594e899c206eddbbae88b6b",
+        "httpStatus": 200
+      },
+      {
+        "id": "np_fee",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Nonprofit corporation fees",
+        "url": "https://dlcp.dc.gov/page/corporations-division-fees-nonprofit-corporation",
+        "retrievedAt": "2026-12-21T04:51:24+00:00",
+        "quote": "Domestic Nonprofit Corporation</td><td style=\"width:206px;\">Articles of dissolution</td><td style=\"width:139px;\">$5.00",
+        "coversFields": [
+          "entities.nonprofit.fee.amount",
+          "entities.nonprofit.fee.basis"
+        ],
+        "snapshot": "state_feesnp.html",
+        "sha256": "23690da6a3af1d3b948cc6b31564de28a0f0b42c4e4b15c7aa575e37f2bff806",
+        "httpStatus": 200
+      },
+      {
+        "id": "np_form",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "DNP-6 · Articles of Dissolution of Domestic Nonprofit Corporation",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DNP-6%20Articles%20of%20Dissolution%20of%20Domestic%20Nonprofit%20Corporation_0.pdf",
+        "retrievedAt": "2026-12-21T04:52:09+00:00",
+        "quote": "Form DNP-6, Ver. 4, September 2023",
+        "coversFields": [
+          "entities.nonprofit.formName",
+          "entities.nonprofit.formNumber",
+          "entities.nonprofit.formUrl"
+        ],
+        "snapshot": "state_np.pdf",
+        "sha256": "3b40735d752d78e58f6af1282deb186773a796128d7e6e6caa5069dc93f8e376",
+        "httpStatus": 200
+      },
+      {
+        "id": "np_mail",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "DNP-6 · Articles of Dissolution of Domestic Nonprofit Corporation",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DNP-6%20Articles%20of%20Dissolution%20of%20Domestic%20Nonprofit%20Corporation_0.pdf",
+        "retrievedAt": "2026-12-21T04:52:09+00:00",
+        "quote": "Mail all forms and required payment to:",
+        "coversFields": [
+          "filingChannel",
+          "entities.nonprofit.steps.2"
+        ],
+        "snapshot": "state_np.pdf",
+        "sha256": "3b40735d752d78e58f6af1282deb186773a796128d7e6e6caa5069dc93f8e376",
+        "httpStatus": 200
+      },
+      {
+        "id": "np_accounts",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "DNP-6 · Articles of Dissolution of Domestic Nonprofit Corporation",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DNP-6%20Articles%20of%20Dissolution%20of%20Domestic%20Nonprofit%20Corporation_0.pdf",
+        "retrievedAt": "2026-12-21T04:52:09+00:00",
+        "quote": "This dissolution has no effect on entity’s licensing and/or tax obligations.",
+        "coversFields": [
+          "tax.clearanceRequired",
+          "tax.notes",
+          "stateTraps.1.description",
+          "entities.nonprofit.taxGate.type"
+        ],
+        "snapshot": "state_np.pdf",
+        "sha256": "3b40735d752d78e58f6af1282deb186773a796128d7e6e6caa5069dc93f8e376",
+        "httpStatus": 200
+      },
+      {
+        "id": "np_field",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "DNP-6 · Articles of Dissolution of Domestic Nonprofit Corporation",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DNP-6%20Articles%20of%20Dissolution%20of%20Domestic%20Nonprofit%20Corporation_0.pdf",
+        "retrievedAt": "2026-12-21T04:52:09+00:00",
+        "quote": "The dissolution was approved in the manner required by",
+        "coversFields": [
+          "entities.nonprofit.fieldTraps.0",
+          "entities.nonprofit.steps.2"
+        ],
+        "snapshot": "state_np.pdf",
+        "sha256": "3b40735d752d78e58f6af1282deb186773a796128d7e6e6caa5069dc93f8e376",
+        "httpStatus": 200
+      },
+      {
+        "id": "foreign_fee",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "LLC fees · domestic and foreign",
+        "url": "https://dlcp.dc.gov/page/corporations-division-fees-limited-liability-company",
+        "retrievedAt": "2026-12-21T04:51:24+00:00",
+        "quote": "Foreign Limited Liability Company</td><td style=\"width:206px;\">Withdrawal of registration of registered foreign entity</td><td style=\"width:139px;\">$220.00",
+        "coversFields": [
+          "entities.foreignEntity.fee.amount",
+          "entities.foreignEntity.fee.basis"
+        ],
+        "snapshot": "state_feesllc.html",
+        "sha256": "b069838b73c86cad749d70180bb3ed7ccd74fc26aa8b03481072141c10d79702",
+        "httpStatus": 200
+      },
+      {
+        "id": "foreign_form",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "FN-3 · Withdrawal of Foreign Registration Statement",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/FN-3%20Withdrawal%20of%20Foreign%20Registration%20Statement_0.pdf",
+        "retrievedAt": "2026-12-21T04:52:10+00:00",
+        "quote": "Withdrawal of Foreign Registration Statement Form FN-3",
+        "coversFields": [
+          "entities.foreignEntity.formName",
+          "entities.foreignEntity.formNumber",
+          "entities.foreignEntity.formUrl"
+        ],
+        "snapshot": "state_foreign.pdf",
+        "sha256": "630e14cac8c4d57a5e0810d9f3e65111a958a29484f44ac9ce258104e6595447",
+        "httpStatus": 200
+      },
+      {
+        "id": "foreign_mail",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "FN-3 · Withdrawal of Foreign Registration Statement",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/FN-3%20Withdrawal%20of%20Foreign%20Registration%20Statement_0.pdf",
+        "retrievedAt": "2026-12-21T04:52:10+00:00",
+        "quote": "Mail all forms and required payment to:",
+        "coversFields": [
+          "filingChannel",
+          "entities.foreignEntity.steps.2"
+        ],
+        "snapshot": "state_foreign.pdf",
+        "sha256": "630e14cac8c4d57a5e0810d9f3e65111a958a29484f44ac9ce258104e6595447",
+        "httpStatus": 200
+      },
+      {
+        "id": "foreign_accounts",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "FN-3 · Withdrawal of Foreign Registration Statement",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/FN-3%20Withdrawal%20of%20Foreign%20Registration%20Statement_0.pdf",
+        "retrievedAt": "2026-12-21T04:52:10+00:00",
+        "quote": "This withdrawal has no effect on an entity’s licensing and/or tax\nobligations.",
+        "coversFields": [
+          "tax.clearanceRequired",
+          "tax.notes",
+          "stateTraps.1.description",
+          "entities.foreignEntity.taxGate.type"
+        ],
+        "snapshot": "state_foreign.pdf",
+        "sha256": "630e14cac8c4d57a5e0810d9f3e65111a958a29484f44ac9ce258104e6595447",
+        "httpStatus": 200
+      },
+      {
+        "id": "foreign_field",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "FN-3 · Withdrawal of Foreign Registration Statement",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/FN-3%20Withdrawal%20of%20Foreign%20Registration%20Statement_0.pdf",
+        "retrievedAt": "2026-12-21T04:52:10+00:00",
+        "quote": "Address for the service of process (Address that legal complaints can be forwarded to)",
+        "coversFields": [
+          "entities.foreignEntity.fieldTraps.0",
+          "entities.foreignEntity.steps.1"
+        ],
+        "snapshot": "state_foreign.pdf",
+        "sha256": "630e14cac8c4d57a5e0810d9f3e65111a958a29484f44ac9ce258104e6595447",
+        "httpStatus": 200
+      },
+      {
+        "id": "llcvote",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-807.01 · LLC dissolution events",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-807.01",
+        "retrievedAt": "2026-12-21T04:52:09+00:00",
+        "quote": "The consent of all the members",
+        "coversFields": [
+          "entities.llc.steps.0",
+          "requirements.boardOrMemberApproval"
+        ],
+        "snapshot": "state_llcvote.html",
+        "sha256": "2514d8dd0835f5ba0aa4f3080bc24ae490c70f3788637d05d7a3ee35090f1550",
+        "httpStatus": 200
+      },
+      {
+        "id": "agreement",
+        "agency": "Council of the District of Columbia",
+        "title": "LLC operating agreement",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-807.01",
+        "retrievedAt": "2026-12-21T04:52:09+00:00",
+        "quote": "An event or circumstance that the operating agreement states causes dissolution",
+        "coversFields": [
+          "entities.llc.steps.0",
+          "requirements.boardOrMemberApproval"
+        ],
+        "snapshot": "state_llcvote.html",
+        "sha256": "2514d8dd0835f5ba0aa4f3080bc24ae490c70f3788637d05d7a3ee35090f1550",
+        "httpStatus": 200
+      },
+      {
+        "id": "llclaw",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-807.02 · Winding up an LLC",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-807.02",
+        "retrievedAt": "2026-12-21T04:51:24+00:00",
+        "quote": "Deliver to the Mayor for filing a statement of dissolution stating the name of the company and that the company is dissolved",
+        "coversFields": [
+          "entities.llc.notes",
+          "entities.llc.steps.2",
+          "entities.llc.taxGate.type"
+        ],
+        "snapshot": "state_llclaw.html",
+        "sha256": "f06c6fb01b251aea8aa29dc04d8b322c320c911b2b5fce1941ceba6b6e738549",
+        "httpStatus": 200
+      },
+      {
+        "id": "termination",
+        "agency": "Council of the District of Columbia",
+        "title": "Optional termination statement",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-807.02",
+        "retrievedAt": "2026-12-21T04:51:24+00:00",
+        "quote": "a statement of termination stating the name of the company and that the company is terminated",
+        "coversFields": [
+          "entities.llc.notes"
+        ],
+        "snapshot": "state_llclaw.html",
+        "sha256": "f06c6fb01b251aea8aa29dc04d8b322c320c911b2b5fce1941ceba6b6e738549",
+        "httpStatus": 200
+      },
+      {
+        "id": "debts",
+        "agency": "Council of the District of Columbia",
+        "title": "LLC debts and assets",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-807.02",
+        "retrievedAt": "2026-12-21T04:51:24+00:00",
+        "quote": "Discharge the company’s debts, obligations, or other liabilities, settle and close the company’s activities and affairs",
+        "coversFields": [
+          "entities.llc.steps.3",
+          "requirements.windingUpPeriod"
+        ],
+        "snapshot": "state_llclaw.html",
+        "sha256": "f06c6fb01b251aea8aa29dc04d8b322c320c911b2b5fce1941ceba6b6e738549",
+        "httpStatus": 200
+      },
+      {
+        "id": "corpvote",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-312.02 · Board and shareholder approval",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-312.02",
+        "retrievedAt": "2026-12-21T04:52:09+00:00",
+        "quote": "The corporation shall notify each shareholder, whether or not entitled to vote, of the proposed shareholders’ meeting.",
+        "coversFields": [
+          "entities.corporation.steps.0",
+          "requirements.boardOrMemberApproval"
+        ],
+        "snapshot": "state_corpvote.html",
+        "sha256": "4e726d28dc5dfefb2db642ee1efd51cc8a0b56f60a43c9a2afdb6e2c4cffdf27",
+        "httpStatus": 200
+      },
+      {
+        "id": "quorum",
+        "agency": "Council of the District of Columbia",
+        "title": "Shareholder vote",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-312.02",
+        "retrievedAt": "2026-12-21T04:52:09+00:00",
+        "quote": "adoption of the proposal to dissolve requires the approval of the shareholders at a meeting at which a quorum",
+        "coversFields": [
+          "entities.corporation.steps.1"
+        ],
+        "snapshot": "state_corpvote.html",
+        "sha256": "4e726d28dc5dfefb2db642ee1efd51cc8a0b56f60a43c9a2afdb6e2c4cffdf27",
+        "httpStatus": 200
+      },
+      {
+        "id": "corplaw",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-312.03 · Articles of dissolution",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-312.03",
+        "retrievedAt": "2026-12-21T04:52:10+00:00",
+        "quote": "A corporation shall be dissolved upon the effective date of its articles of dissolution.",
+        "coversFields": [
+          "entities.corporation.notes",
+          "entities.corporation.taxGate.type",
+          "entities.corporation.steps.2"
+        ],
+        "snapshot": "state_corplaw.html",
+        "sha256": "92678a99dd686ebfdee78d0c10e82e025ec7781e74ccb65cf713359f55744c77",
+        "httpStatus": 200
+      },
+      {
+        "id": "incorporators",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "Domestic business corporation forms",
+        "url": "https://dlcp.dc.gov/service/domestic-business-corporation-forms",
+        "retrievedAt": "2026-12-21T04:57:37+00:00",
+        "quote": "DBU-8 Articles of Dissolution by Incorporators and Initial Directors of Domestic Business Corporation",
+        "coversFields": [
+          "entities.corporation.notes"
+        ],
+        "snapshot": "state_corpforms.html",
+        "sha256": "fba2b7a9ed19b52ec77f18ac45c2835f18f5751c7a66b76796a9e5101deb2de6",
+        "httpStatus": 200
+      },
+      {
+        "id": "npvote",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-412.02 · Nonprofit approval and charitable notice",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-412.02",
+        "retrievedAt": "2026-12-21T04:52:10+00:00",
+        "quote": "A charitable corporation shall give the Attorney General for the District of Columbia notice in the form of a record",
+        "coversFields": [
+          "entities.nonprofit.steps.1"
+        ],
+        "snapshot": "state_npvote.html",
+        "sha256": "9609cbed79f560fe980373df81b0889c9a45ee34d46e12ec1ffe33af67270c39",
+        "httpStatus": 200
+      },
+      {
+        "id": "prior",
+        "agency": "Council of the District of Columbia",
+        "title": "Timing of notice",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-412.02",
+        "retrievedAt": "2026-12-21T04:52:10+00:00",
+        "quote": "before the time it delivers articles of dissolution to the Mayor.",
+        "coversFields": [
+          "entities.nonprofit.steps.1"
+        ],
+        "snapshot": "state_npvote.html",
+        "sha256": "9609cbed79f560fe980373df81b0889c9a45ee34d46e12ec1ffe33af67270c39",
+        "httpStatus": 200
+      },
+      {
+        "id": "members",
+        "agency": "Council of the District of Columbia",
+        "title": "Notice of the members’ meeting",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-412.02",
+        "retrievedAt": "2026-12-21T04:52:10+00:00",
+        "quote": "How the assets of the corporation will be distributed after all creditors have been paid",
+        "coversFields": [
+          "entities.nonprofit.steps.0",
+          "requirements.boardOrMemberApproval"
+        ],
+        "snapshot": "state_npvote.html",
+        "sha256": "9609cbed79f560fe980373df81b0889c9a45ee34d46e12ec1ffe33af67270c39",
+        "httpStatus": 200
+      },
+      {
+        "id": "board",
+        "agency": "Council of the District of Columbia",
+        "title": "Nonprofit without voting members",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-412.02",
+        "retrievedAt": "2026-12-21T04:52:10+00:00",
+        "quote": "If the nonprofit corporation does not have any members entitled to vote on its dissolution",
+        "coversFields": [
+          "entities.nonprofit.steps.0"
+        ],
+        "snapshot": "state_npvote.html",
+        "sha256": "9609cbed79f560fe980373df81b0889c9a45ee34d46e12ec1ffe33af67270c39",
+        "httpStatus": 200
+      },
+      {
+        "id": "nplaw",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-412.03 · Nonprofit articles of dissolution",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-412.03",
+        "retrievedAt": "2026-12-21T04:52:10+00:00",
+        "quote": "That the dissolution was approved in the manner required by this chapter and by the articles of incorporation and bylaws.",
+        "coversFields": [
+          "entities.nonprofit.steps.2",
+          "entities.nonprofit.taxGate.type",
+          "entities.nonprofit.fieldTraps.0"
+        ],
+        "snapshot": "state_nplaw.html",
+        "sha256": "8afdaf92e2f4ca9d5f8a7594de2192ab752aa452e47de42e720b77000f7d37d3",
+        "httpStatus": 200
+      },
+      {
+        "id": "oag_notice",
+        "agency": "Office of the Attorney General for the District of Columbia",
+        "title": "Nonprofit Compliance · Notice of Charitable Dissolution",
+        "url": "https://oag.dc.gov/nonprofits",
+        "retrievedAt": "2026-12-21T04:54:33+00:00",
+        "quote": "OAG requests at least two weeks’ advance notice prior to dissolution.",
+        "coversFields": [
+          "entities.nonprofit.steps.1"
+        ],
+        "snapshot": "state_oag.html",
+        "sha256": "fd2a946c178136c1e9b78a5725f20bf4781a01d4ad50d1fa45150b5c3ffebd73",
+        "httpStatus": 200
+      },
+      {
+        "id": "oag_docs",
+        "agency": "Office of the Attorney General for the District of Columbia",
+        "title": "Submitting articles and bylaws",
+        "url": "https://oag.dc.gov/nonprofits",
+        "retrievedAt": "2026-12-21T04:54:33+00:00",
+        "quote": "After completing the form, please submit a copy of the corporation’s articles of incorporation and bylaws, including any amendments",
+        "coversFields": [
+          "entities.nonprofit.steps.1"
+        ],
+        "snapshot": "state_oag.html",
+        "sha256": "fd2a946c178136c1e9b78a5725f20bf4781a01d4ad50d1fa45150b5c3ffebd73",
+        "httpStatus": 200
+      },
+      {
+        "id": "oag_assets",
+        "agency": "Office of the Attorney General for the District of Columbia",
+        "title": "Contents of the notice",
+        "url": "https://oag.dc.gov/nonprofits",
+        "retrievedAt": "2026-12-21T04:54:33+00:00",
+        "quote": "the nature and dollar value of the corporation’s assets",
+        "coversFields": [
+          "entities.nonprofit.notes"
+        ],
+        "snapshot": "state_oag.html",
+        "sha256": "fd2a946c178136c1e9b78a5725f20bf4781a01d4ad50d1fa45150b5c3ffebd73",
+        "httpStatus": 200
+      },
+      {
+        "id": "foreigndc",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-105.07 · Withdrawal of foreign registration",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-105.07",
+        "retrievedAt": "2026-12-21T04:53:14+00:00",
+        "quote": "That the entity is not doing business in the District and that it withdraws its registration to do business in the District",
+        "coversFields": [
+          "entities.foreignEntity.steps.0",
+          "entities.foreignEntity.notes",
+          "entities.foreignEntity.taxGate.type"
+        ],
+        "snapshot": "state_foreigndc.html",
+        "sha256": "fc4b3c12cccb0a57585ab444554b383a27209c1b4b10336826aeaf447754f0ed",
+        "httpStatus": 200
+      },
+      {
+        "id": "service",
+        "agency": "Council of the District of Columbia",
+        "title": "Registered agent and service of process",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-105.07",
+        "retrievedAt": "2026-12-21T04:53:14+00:00",
+        "quote": "That the entity revokes the authority of its registered agent to accept service on its behalf in the District",
+        "coversFields": [
+          "requirements.registeredAgentCutoff",
+          "requirements.registeredAgentNotes",
+          "entities.foreignEntity.steps.1"
+        ],
+        "snapshot": "state_foreigndc.html",
+        "sha256": "fc4b3c12cccb0a57585ab444554b383a27209c1b4b10336826aeaf447754f0ed",
+        "httpStatus": 200
+      },
+      {
+        "id": "old_claims",
+        "agency": "Council of the District of Columbia",
+        "title": "Service after withdrawal",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-105.07",
+        "retrievedAt": "2026-12-21T04:53:14+00:00",
+        "quote": "a cause of action arising during the time it was registered to do business in the District",
+        "coversFields": [
+          "entities.foreignEntity.fieldTraps.0"
+        ],
+        "snapshot": "state_foreigndc.html",
+        "sha256": "fc4b3c12cccb0a57585ab444554b383a27209c1b4b10336826aeaf447754f0ed",
+        "httpStatus": 200
+      },
+      {
+        "id": "home_exit",
+        "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+        "title": "FN-4 · Dissolution or conversion to a non-filing entity",
+        "url": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/FN-4%20Withdrawal%20on%20Dissolution%20or%20Conversion%20to%20Non-filing%20Entity.pdf",
+        "retrievedAt": "2026-12-21T04:58:04+00:00",
+        "quote": "Use this form to withdraw foreign registration statement if foreign filing entity is being dissolved in the state of formation",
+        "coversFields": [
+          "entities.foreignEntity.notes"
+        ],
+        "snapshot": "state_dissolved.pdf",
+        "sha256": "fc5283f764f59a2c6dab54f040d4ad5ff80c48c29e9c4b1f77e26304d41f235c",
+        "httpStatus": 200
+      },
+      {
+        "id": "llcnotice",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-807.03 · Known LLC claims",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-807.03",
+        "retrievedAt": "2026-12-21T04:54:10+00:00",
+        "quote": "not be less than 120 days after the date the notice is received by the claimant",
+        "coversFields": [
+          "requirements.creditorNotification",
+          "requirements.creditorNoticePeriod"
+        ],
+        "snapshot": "state_llcnotice.html",
+        "sha256": "2a0837ba8787f386c0e3bfc8180b0134736cbb6115016e0475976f7a56aa97b9",
+        "httpStatus": 200
+      },
+      {
+        "id": "corpnotice",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-312.06 · Known business corporation claims",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-312.06",
+        "retrievedAt": "2026-12-21T04:54:10+00:00",
+        "quote": "not be fewer than 120 days from the effective date of the written notice",
+        "coversFields": [
+          "requirements.creditorNotification",
+          "requirements.creditorNoticePeriod"
+        ],
+        "snapshot": "state_corpnotice.html",
+        "sha256": "1c278b1056881240f6088df600787b1d78a4c1af40719c2f975c62aed122d246",
+        "httpStatus": 200
+      },
+      {
+        "id": "npclaims",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-412.06 · Known nonprofit claims",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-412.06",
+        "retrievedAt": "2026-12-21T04:54:33+00:00",
+        "quote": "not be fewer than 120 days from the effective date of the notice",
+        "coversFields": [
+          "requirements.creditorNotification",
+          "requirements.creditorNoticePeriod"
+        ],
+        "snapshot": "state_npclaims.html",
+        "sha256": "9e232351c87789c5edfadbf43a99ebb9436f3775e9b9bd0ad781c9eb4ec5adcc",
+        "httpStatus": 200
+      },
+      {
+        "id": "llcpub",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-807.04 · Other LLC claims",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-807.04",
+        "retrievedAt": "2026-12-21T04:54:11+00:00",
+        "quote": "A dissolved limited liability company may publish notice of its dissolution",
+        "coversFields": [
+          "requirements.publicationRequired",
+          "requirements.publicationDetails"
+        ],
+        "snapshot": "state_llcpub.html",
+        "sha256": "af39be936b3fd1b2d7bf719f58b01efb8e9c8d12ea3b0453734d7f4aff5e66e2",
+        "httpStatus": 200
+      },
+      {
+        "id": "corppub",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-312.07 · Other business corporation claims",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-312.07",
+        "retrievedAt": "2026-12-21T04:54:33+00:00",
+        "quote": "A dissolved corporation may also publish notice of its dissolution",
+        "coversFields": [
+          "requirements.publicationRequired",
+          "requirements.publicationDetails"
+        ],
+        "snapshot": "state_corppub.html",
+        "sha256": "d1ee03ea736de1639ed8b5aa59120b77426ca9675b9a1abe856e2feff3c90e2e",
+        "httpStatus": 200
+      },
+      {
+        "id": "nppub",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 29-412.07 · Other nonprofit claims",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-412.07",
+        "retrievedAt": "2026-12-21T04:54:33+00:00",
+        "quote": "A dissolved nonprofit corporation may publish notice of its dissolution",
+        "coversFields": [
+          "requirements.publicationRequired",
+          "requirements.publicationDetails"
+        ],
+        "snapshot": "state_nppub.html",
+        "sha256": "f6b666e221d6a7ce592b3ab94459aaac1887df6cb59e72f3f117474482654a5d",
+        "httpStatus": 200
+      },
+      {
+        "id": "wages",
+        "agency": "Council of the District of Columbia",
+        "title": "D.C. Code § 32-1303 · Pay upon discharge",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/32-1303",
+        "retrievedAt": "2026-12-21T04:54:11+00:00",
+        "quote": "the employer shall pay the employee’s wages earned not later than the working day following such discharge",
+        "coversFields": [
+          "requirements.employeeNotification"
+        ],
+        "snapshot": "state_wages.html",
+        "sha256": "b3a469d04a8d11b6463731fe0a25019e2ef17da58dc7c49a946d76cb87a2adb3",
+        "httpStatus": 200
+      },
+      {
+        "id": "funds",
+        "agency": "Council of the District of Columbia",
+        "title": "Checking accounts at discharge",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/32-1303",
+        "retrievedAt": "2026-12-21T04:54:11+00:00",
+        "quote": "a period of 4 days from the date of discharge or resignation for the determination of the accuracy of the employee’s accounts",
+        "coversFields": [
+          "requirements.employeeNotification"
+        ],
+        "snapshot": "state_wages.html",
+        "sha256": "b3a469d04a8d11b6463731fe0a25019e2ef17da58dc7c49a946d76cb87a2adb3",
+        "httpStatus": 200
+      },
+      {
+        "id": "dislocation",
+        "agency": "D.C. Department of Employment Services",
+        "title": "District layoff and WARN reporting",
+        "url": "https://does.dc.gov/page/how-submit-layoff-reduction-force-or-warns-district-columbia",
+        "retrievedAt": "2026-12-21T05:00:22+00:00",
+        "quote": "District of Columbia State Dislocated Worker Unit and Chief Elected Official",
+        "coversFields": [
+          "requirements.warnAct",
+          "requirements.employeeNotification"
+        ],
+        "snapshot": "state_warn.html",
+        "sha256": "7dbcf90f41308cec5f9049b77a22d18a889b0303ec046d5f25e404090b86ea27",
+        "httpStatus": 200
+      },
+      {
+        "id": "warn",
+        "agency": "U.S. Department of Labor",
+        "title": "Plant Closings and Layoffs",
+        "url": "https://www.dol.gov/general/topic/termination/plantclosings",
+        "retrievedAt": "2026-12-21T05:00:36+00:00",
+        "quote": "at least 60 calendar days advance written notice of a plant closing and mass layoff",
+        "coversFields": [
+          "requirements.warnAct",
+          "requirements.employeeNotification"
+        ],
+        "snapshot": "state_warnlaw.html",
+        "sha256": "c1050c888282c2ea269860d8e8702b69b5811ed93dc3be500e9c0f89de9a9d79",
+        "httpStatus": 200
+      },
+      {
+        "id": "mytax",
+        "agency": "D.C. Office of Tax and Revenue",
+        "title": "MyTax.DC.gov FAQ · Close a specific account",
+        "url": "https://mytax.dc.gov/WebFiles/faq/faq.html",
+        "retrievedAt": "2026-12-21T04:51:25+00:00",
+        "quote": "submit a web request with the closure date and explanation.",
+        "coversFields": [
+          "tax.taxAgency",
+          "tax.taxAgencyUrl",
+          "tax.notes",
+          "taxAccounts.incomeFranchise",
+          "taxAccounts.salesTax",
+          "taxAccounts.payrollWithholding"
+        ],
+        "snapshot": "state_taxfaq.html",
+        "sha256": "497d581f6be7ae702f6ad16b4acccac240a5208c8eef075d8621eaa9dad8adbd",
+        "httpStatus": 200
+      },
+      {
+        "id": "contact_tax",
+        "agency": "District of Columbia Government",
+        "title": "Dissolve a Business · Office of Tax and Revenue",
+        "url": "https://beta.dc.gov/dissolve-business",
+        "retrievedAt": "2026-12-21T04:52:09+00:00",
+        "quote": "to dissolve a business, call (202) 727-4TAX (727-4829)",
+        "coversFields": [
+          "tax.taxAgencyPhone"
+        ],
+        "snapshot": "state_dissolve.html",
+        "sha256": "f38f50e10f01c1ba906de625b79c3d35376332b043d58fd11e3a3db63d21b919",
+        "httpStatus": 200
+      },
+      {
+        "id": "final",
+        "agency": "D.C. Office of Tax and Revenue",
+        "title": "Clean Hands FAQs · Final return after permanent closure",
+        "url": "https://otr.cfo.dc.gov/page/clean-hands-faqs",
+        "retrievedAt": "2026-12-21T04:56:45+00:00",
+        "quote": "If your business has closed permanently, then please file a final return for the last period of activity and mark the return as final.",
+        "coversFields": [
+          "tax.finalReturnRequired",
+          "tax.notes"
+        ],
+        "snapshot": "state_cleandc.html",
+        "sha256": "e42143b8fe9ecee79178bc675d9a403492dfee3b6ae9ee1bc6059a1477b4610e",
+        "httpStatus": 200
+      },
+      {
+        "id": "d20",
+        "agency": "D.C. Office of Tax and Revenue",
+        "title": "D-20 · Corporation franchise tax · 2025 instructions",
+        "url": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2025_D-20_Book_Final_wLinks_02272026.pdf",
+        "retrievedAt": "2026-12-21T04:53:13+00:00",
+        "quote": "due to the ending of\nbusiness operations, shade the ‘fill in if final return’ oval on the return.",
+        "coversFields": [
+          "taxAccounts.incomeFranchise",
+          "tax.finalReturnRequired"
+        ],
+        "snapshot": "state_d20.pdf",
+        "sha256": "b25b70e8ba15870bd26b26cc30cb3c2ae478b3341d0463b9782e01da22e84996",
+        "httpStatus": 200
+      },
+      {
+        "id": "d30",
+        "agency": "D.C. Office of Tax and Revenue",
+        "title": "D-30 · Unincorporated business franchise tax · 2025 instructions",
+        "url": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2025_D30_Book_Final_wLinks_02232026.pdf",
+        "retrievedAt": "2026-12-21T04:53:13+00:00",
+        "quote": "due to the ending of\nbusiness operations, shade the ‘fill in if final return’ oval on the return.",
+        "coversFields": [
+          "taxAccounts.incomeFranchise",
+          "tax.finalReturnRequired"
+        ],
+        "snapshot": "state_d30.pdf",
+        "sha256": "e3b1689366b02b7c68245fb935012e7788a41e970fabab31d08d8ae27763b90b",
+        "httpStatus": 200
+      },
+      {
+        "id": "sales",
+        "agency": "D.C. Office of Tax and Revenue",
+        "title": "FR-800M/Q/A · Sales and use tax · October 2026 through September 2027",
+        "url": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/documents/2027%20FR800MQA%20instructions%20v1.0_1.pdf",
+        "retrievedAt": "2026-12-21T04:54:10+00:00",
+        "quote": "due to the ending of business operations, check the “final return” option.",
+        "coversFields": [
+          "taxAccounts.salesTax"
+        ],
+        "snapshot": "state_salesforms.pdf",
+        "sha256": "577d00b8fb210d06d39e4109d0c6c6b37d00443cd16ef0f3820390e33a5efcc3",
+        "httpStatus": 200
+      },
+      {
+        "id": "sales_online",
+        "agency": "D.C. Office of Tax and Revenue",
+        "title": "Sales and use tax final return",
+        "url": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/documents/2027%20FR800MQA%20instructions%20v1.0_1.pdf",
+        "retrievedAt": "2026-12-21T04:54:10+00:00",
+        "quote": "Amended and final returns must also be filed on MyTax.DC.gov",
+        "coversFields": [
+          "taxAccounts.salesTax"
+        ],
+        "snapshot": "state_salesforms.pdf",
+        "sha256": "577d00b8fb210d06d39e4109d0c6c6b37d00443cd16ef0f3820390e33a5efcc3",
+        "httpStatus": 200
+      },
+      {
+        "id": "payroll",
+        "agency": "D.C. Office of Tax and Revenue",
+        "title": "FR-900Q · Employer withholding · 2026 instructions",
+        "url": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2026_FR900Q_Instructions%20v1.0_Final.pdf",
+        "retrievedAt": "2026-12-21T04:55:00+00:00",
+        "quote": "you must file a final return at the time you cease\nbusiness operations.",
+        "coversFields": [
+          "taxAccounts.payrollWithholding"
+        ],
+        "snapshot": "state_fr900qpdf.pdf",
+        "sha256": "56b032964e2e805ae9147aac6cf8002a65c430bc1766aeceb383471d5fec97d3",
+        "httpStatus": 200
+      },
+      {
+        "id": "ui",
+        "agency": "D.C. Department of Employment Services",
+        "title": "Reporting Questions · Last Contribution and Wage Report",
+        "url": "https://does.dc.gov/service/reporting-questions",
+        "retrievedAt": "2026-12-21T04:52:08+00:00",
+        "quote": "If you are going out of business you should advise DOES of that change on the last Contribution and Wage Report",
+        "coversFields": [
+          "taxAccounts.unemploymentSUTA"
+        ],
+        "snapshot": "state_doesreport.html",
+        "sha256": "09fcb21eadb578d441394513fec985995e90a2afcc0e8f4f5092a54be10ff0f1",
+        "httpStatus": 200
+      },
+      {
+        "id": "zero_wages",
+        "agency": "D.C. Department of Employment Services",
+        "title": "Quarter without pay",
+        "url": "https://does.dc.gov/service/reporting-questions",
+        "retrievedAt": "2026-12-21T04:52:08+00:00",
+        "quote": "If no wages are paid during a quarter, you must file a timely report indicating no remuneration was paid",
+        "coversFields": [
+          "taxAccounts.unemploymentSUTA"
+        ],
+        "snapshot": "state_doesreport.html",
+        "sha256": "09fcb21eadb578d441394513fec985995e90a2afcc0e8f4f5092a54be10ff0f1",
+        "httpStatus": 200
+      },
+      {
+        "id": "portal",
+        "agency": "D.C. Department of Employment Services",
+        "title": "Employer Self-Service Portal",
+        "url": "https://unemployment.dc.gov/page/employer-service-portal",
+        "retrievedAt": "2026-12-21T04:51:25+00:00",
+        "quote": "file unemployment insurance wage reports and pay unemployment insurance taxes",
+        "coversFields": [
+          "taxAccounts.unemploymentSUTA"
+        ],
+        "snapshot": "state_does.html",
+        "sha256": "2c289a8054559125b515e76e6034e1486fd9fb21b4350f43bff4bc4597cff7ee",
+        "httpStatus": 200
+      },
+      {
+        "id": "board_recommendation",
+        "agency": "Council of the District of Columbia",
+        "title": "Board recommendation to shareholders",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-312.02",
+        "retrievedAt": "2026-12-21T04:52:09+00:00",
+        "quote": "The board of directors shall recommend dissolution to the shareholders unless",
+        "coversFields": [
+          "entities.corporation.steps.0"
+        ],
+        "snapshot": "state_corpvote.html",
+        "sha256": "4e726d28dc5dfefb2db642ee1efd51cc8a0b56f60a43c9a2afdb6e2c4cffdf27",
+        "httpStatus": 200
+      },
+      {
+        "id": "minimum_quorum",
+        "agency": "Council of the District of Columbia",
+        "title": "Shareholder quorum",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-312.02",
+        "retrievedAt": "2026-12-21T04:52:09+00:00",
+        "quote": "a quorum consisting of at least a majority of the votes entitled to be cast exists",
+        "coversFields": [
+          "entities.corporation.steps.1"
+        ],
+        "snapshot": "state_corpvote.html",
+        "sha256": "4e726d28dc5dfefb2db642ee1efd51cc8a0b56f60a43c9a2afdb6e2c4cffdf27",
+        "httpStatus": 200
+      },
+      {
+        "id": "nonprofit_recommendation",
+        "agency": "Council of the District of Columbia",
+        "title": "Board recommendation to members",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-412.02",
+        "retrievedAt": "2026-12-21T04:52:10+00:00",
+        "quote": "The board of directors shall recommend dissolution to the members unless",
+        "coversFields": [
+          "entities.nonprofit.steps.0"
+        ],
+        "snapshot": "state_npvote.html",
+        "sha256": "9609cbed79f560fe980373df81b0889c9a45ee34d46e12ec1ffe33af67270c39",
+        "httpStatus": 200
+      },
+      {
+        "id": "nonprofit_quorum",
+        "agency": "Council of the District of Columbia",
+        "title": "Separate voting groups",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-412.02",
+        "retrievedAt": "2026-12-21T04:52:10+00:00",
+        "quote": "the approval of each such separate voting group at a meeting at which a quorum of the voting group exists.",
+        "coversFields": [
+          "entities.nonprofit.steps.0"
+        ],
+        "snapshot": "state_npvote.html",
+        "sha256": "9609cbed79f560fe980373df81b0889c9a45ee34d46e12ec1ffe33af67270c39",
+        "httpStatus": 200
+      },
+      {
+        "id": "nonprofit_notice",
+        "agency": "Council of the District of Columbia",
+        "title": "Meeting notice",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-412.02",
+        "retrievedAt": "2026-12-21T04:52:10+00:00",
+        "quote": "That the purpose, or one of the purposes, of the meeting is to consider dissolving the corporation",
+        "coversFields": [
+          "entities.nonprofit.steps.0"
+        ],
+        "snapshot": "state_npvote.html",
+        "sha256": "9609cbed79f560fe980373df81b0889c9a45ee34d46e12ec1ffe33af67270c39",
+        "httpStatus": 200
+      },
+      {
+        "id": "known_claims",
+        "agency": "Council of the District of Columbia",
+        "title": "Claim notice requirements",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-807.03",
+        "retrievedAt": "2026-12-21T04:54:10+00:00",
+        "quote": "State that the claim will be barred if not received by the deadline.",
+        "coversFields": [
+          "requirements.creditorNotification"
+        ],
+        "snapshot": "state_llcnotice.html",
+        "sha256": "2a0837ba8787f386c0e3bfc8180b0134736cbb6115016e0475976f7a56aa97b9",
+        "httpStatus": 200
+      },
+      {
+        "id": "notice_after",
+        "agency": "Council of the District of Columbia",
+        "title": "Timing of the notice",
+        "url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-312.06",
+        "retrievedAt": "2026-12-21T04:54:10+00:00",
+        "quote": "notifying its known claimants in writing of the dissolution at any time after its effective date",
+        "coversFields": [
+          "requirements.creditorNotification"
+        ],
+        "snapshot": "state_corpnotice.html",
+        "sha256": "1c278b1056881240f6088df600787b1d78a4c1af40719c2f975c62aed122d246",
+        "httpStatus": 200
+      },
+      {
+        "id": "last_wages",
+        "agency": "D.C. Office of Tax and Revenue",
+        "title": "Withholding on final wages",
+        "url": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2026_FR900Q_Instructions%20v1.0_Final.pdf",
+        "retrievedAt": "2026-12-21T04:55:00+00:00",
+        "quote": "If you go out of business or stop paying wages to your employees\nduring the year",
+        "coversFields": [
+          "taxAccounts.payrollWithholding"
+        ],
+        "snapshot": "state_fr900qpdf.pdf",
+        "sha256": "56b032964e2e805ae9147aac6cf8002a65c430bc1766aeceb383471d5fec97d3",
+        "httpStatus": 200
+      },
+      {
+        "id": "sales_period",
+        "agency": "D.C. Office of Tax and Revenue",
+        "title": "Sales filing period",
+        "url": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/documents/2027%20FR800MQA%20instructions%20v1.0_1.pdf",
+        "retrievedAt": "2026-12-21T04:54:10+00:00",
+        "quote": "October 1, 2026 - September 30, 2027",
+        "coversFields": [
+          "taxAccounts.salesTax"
+        ],
+        "snapshot": "state_salesforms.pdf",
+        "sha256": "577d00b8fb210d06d39e4109d0c6c6b37d00443cd16ef0f3820390e33a5efcc3",
+        "httpStatus": 200
+      }
+    ],
+    "agency": "D.C. Department of Licensing and Consumer Protection · Corporations Division",
+    "agencyAbbr": "DLCP",
+    "address": null,
+    "email": null,
+    "website": "https://dlcp.dc.gov/page/corporations-0",
+    "phone": "(202) 671-4500",
+    "onlinePortal": "https://boss.dc.gov/",
+    "officialHosts": [
+      "beta.dc.gov",
+      "boss.dc.gov",
+      "code.dccouncil.gov",
+      "dlcp.dc.gov",
+      "does.dc.gov",
+      "mytax.dc.gov",
+      "oag.dc.gov",
+      "otr.cfo.dc.gov",
+      "unemployment.dc.gov",
+      "www.dol.gov"
+    ],
+    "filingChannel": "online_or_mail",
+    "entities": {
+      "llc": {
+        "formName": "Statement of Dissolution for Domestic Limited Liability Company",
+        "formNumber": "DLC-8",
+        "formUrl": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DLC-8%20Statement%20of%20Dissolution%20for%20Domestic%20Limited%20Liability%20Company_0.pdf",
+        "fee": {
+          "amount": 5,
+          "basis": "D.C. domestic LLC statement of dissolution",
+          "sourceId": "llc_fee"
+        },
+        "onlineFiling": true,
+        "onlineFilingUrl": "https://boss.dc.gov/",
+        "taxGate": {
+          "type": "none",
+          "agency": null,
+          "form": null,
+          "typicalWait": null
+        },
+        "steps": [
+          "Find the event that triggers dissolution in your operating agreement or record the consent of all members.",
+          "Check that the LLC is active and in good standing. Copy its legal name and original certificate date onto DLC-8.",
+          "Enter the effective date and have an authorized person sign. File in BOSS or mail the form with payment.",
+          "Collect the LLC’s assets, settle its debts and distribute what remains. Save the approved filing."
+        ],
+        "notes": "The statement of dissolution is required during winding up. A separate statement of termination is optional.",
+        "fieldTraps": [
+          "Field 2 asks for the date on the initial certificate of organization. Put the effective date in field 5."
+        ],
+        "sourceIds": [
+          "boss",
+          "online",
+          "active",
+          "approved",
+          "llc_fee",
+          "llc_form",
+          "llc_mail",
+          "llc_accounts",
+          "llc_field",
+          "llcvote",
+          "agreement",
+          "llclaw",
+          "termination",
+          "debts"
+        ]
+      },
+      "corporation": {
+        "formName": "Articles of Dissolution of Domestic For-Profit Corporation",
+        "formNumber": "DBU-7",
+        "formUrl": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DBU-7%20Articles%20of%20Dissolution%20of%20Domestic%20For-Profit%20Corporation%20Form_0.pdf",
+        "fee": {
+          "amount": 5,
+          "basis": "D.C. business corporation with shareholder approval",
+          "sourceId": "corp_fee"
+        },
+        "onlineFiling": true,
+        "onlineFilingUrl": "https://boss.dc.gov/",
+        "taxGate": {
+          "type": "none",
+          "agency": null,
+          "form": null,
+          "typicalWait": null
+        },
+        "steps": [
+          "Notify every shareholder, even those without a vote, that the meeting will consider dissolution. The board recommends dissolution or explains to shareholders why a conflict or special circumstances prevent a recommendation.",
+          "Check the articles and board conditions for stricter rules or separate voting groups. A quorum requires at least a majority of eligible votes. Record shareholder approval and its date.",
+          "Check active status and good standing. On DBU-7 enter the corporation’s name, authorization date and effective date, then sign and file in BOSS or by mail."
+        ],
+        "notes": "Dissolution takes effect on the effective date of the articles. DLCP lists DBU-8 separately for incorporators or initial directors.",
+        "fieldTraps": [
+          "Use field 2 for the vote date and field 3 for the effective date."
+        ],
+        "sourceIds": [
+          "boss",
+          "online",
+          "active",
+          "corp_fee",
+          "corp_form",
+          "corp_mail",
+          "corp_accounts",
+          "corp_field",
+          "corpvote",
+          "quorum",
+          "corplaw",
+          "incorporators",
+          "board_recommendation",
+          "minimum_quorum"
+        ]
+      },
+      "nonprofit": {
+        "formName": "Articles of Dissolution of Domestic Nonprofit Corporation",
+        "formNumber": "DNP-6",
+        "formUrl": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/DNP-6%20Articles%20of%20Dissolution%20of%20Domestic%20Nonprofit%20Corporation_0.pdf",
+        "fee": {
+          "amount": 5,
+          "basis": "D.C. nonprofit articles of dissolution",
+          "sourceId": "np_fee"
+        },
+        "onlineFiling": true,
+        "onlineFilingUrl": "https://boss.dc.gov/",
+        "taxGate": {
+          "type": "none",
+          "agency": null,
+          "form": null,
+          "typicalWait": null
+        },
+        "steps": [
+          "If members can vote, notify all members of the dissolution meeting and plans for assets left after paying creditors. The board recommends dissolution or explains any conflict or special circumstances preventing a recommendation. Record approval and quorum for each voting group. If no member can vote, the board decides.",
+          "Charities must notify the D.C. Attorney General in writing before filing. The office asks for at least two weeks’ notice. Send its form, articles, bylaws and amendments as directed.",
+          "Check active status and good standing. Enter the name, approval date and effective date on DNP-6. Have an authorized person sign. File in BOSS or by mail."
+        ],
+        "notes": "For charities, give the name, purpose, approval process, reason, assets, values and planned transfers.",
+        "fieldTraps": [
+          "Check the approval against both the articles and bylaws before signing."
+        ],
+        "sourceIds": [
+          "boss",
+          "online",
+          "active",
+          "np_fee",
+          "np_form",
+          "np_mail",
+          "np_accounts",
+          "np_field",
+          "npvote",
+          "prior",
+          "members",
+          "board",
+          "nplaw",
+          "oag_notice",
+          "oag_docs",
+          "oag_assets",
+          "nonprofit_recommendation",
+          "nonprofit_quorum",
+          "nonprofit_notice"
+        ]
+      },
+      "foreignEntity": {
+        "formName": "Withdrawal of Foreign Registration Statement",
+        "formNumber": "FN-3",
+        "formUrl": "https://dlcp.dc.gov/sites/default/files/dc/sites/DLCP/publication/attachments/FN-3%20Withdrawal%20of%20Foreign%20Registration%20Statement_0.pdf",
+        "fee": {
+          "amount": 220,
+          "basis": "Foreign for-profit LLC leaving D.C. and staying open at home",
+          "sourceId": "foreign_fee"
+        },
+        "onlineFiling": true,
+        "onlineFilingUrl": "https://boss.dc.gov/",
+        "taxGate": {
+          "type": "none",
+          "agency": null,
+          "form": null,
+          "typicalWait": null
+        },
+        "steps": [
+          "Use FN-3 once D.C. operations stop. The LLC’s registration must be active and in good standing.",
+          "Give the LLC name, type, home jurisdiction and D.C. registration certificate date. Revoke the local agent’s authority and give a forwarding address for legal papers.",
+          "Sign and file in BOSS under Filings → Dissolve or Withdraw Entity, or mail the form and payment."
+        ],
+        "notes": "Only D.C. registration ends. For dissolution at home or conversion to a non-filing entity, see FN-4.",
+        "fieldTraps": [
+          "Use a monitored address in field 4B. Claims from the registration period can still reach you."
+        ],
+        "sourceIds": [
+          "boss",
+          "online",
+          "menu",
+          "active",
+          "foreign_fee",
+          "foreign_form",
+          "foreign_mail",
+          "foreign_accounts",
+          "foreign_field",
+          "foreigndc",
+          "service",
+          "old_claims",
+          "home_exit"
+        ]
+      }
+    },
+    "tax": {
+      "taxAgency": "D.C. Office of Tax and Revenue",
+      "taxAgencyUrl": "https://mytax.dc.gov/WebFiles/faq/faq.html",
+      "taxAgencyPhone": "(202) 727-4829",
+      "clearanceRequired": false,
+      "finalReturnRequired": true,
+      "notes": "DLCP requires good standing. No tax certificate is listed. File final returns as due. To close a MyTax.DC.gov account, send the closing date and reason from “Account's Summary”."
+    },
+    "timeline": {
+      "standardProcessingDays": "Online review within 5 business days of submission",
+      "expeditedAvailable": true,
+      "expeditedProcessingDays": null,
+      "expeditedFee": null
+    },
+    "requirements": {
+      "publicationRequired": false,
+      "publicationDetails": "The District’s newspaper procedure for other claims is optional for dissolved domestic LLCs, business corporations and nonprofits.",
+      "creditorNotification": "After dissolution takes effect, you can send written notices for known claims. Specify what to send, the mailing address, the deadline for receiving claims and that late claims are barred. Allow at least 120 days from the date the claimant receives an LLC’s notice. For business and nonprofit corporations, count from the notice’s effective date.",
+      "creditorNoticePeriod": "Optional notice for known claims gives at least 120 days. Check which event starts the period before setting the date.",
+      "employeeNotification": "Check federal WARN coverage before setting layoff dates. For a covered closing or mass layoff, plan at least 60 calendar days for written WARN notice unless an exception applies. Send the District notices through DOES and notify affected workers or their representatives. Plan final pay before dismissing staff. Unless a union agreement specifies otherwise, pay earned wages by the next working day after discharge. For an employee responsible for employer funds, the law allows 4 days from discharge to check the accounts and requires payment by then.",
+      "warnAct": "For a covered closing or mass layoff, plan at least 60 calendar days for written WARN notice unless an exception applies. Send the District notices through DOES and notify affected workers or their representatives.",
+      "windingUpPeriod": "After dissolution, the LLC continues for winding up. Collect assets and resolve obligations before distributing the balance.",
+      "boardOrMemberApproval": "Keep the LLC operating agreement or member consents, the corporate vote or the nonprofit’s approval record with the filing.",
+      "registeredAgentNotes": "Maintain the registered agent while keeping the registration in good standing. A withdrawing foreign LLC gives an address for service.",
+      "registeredAgentCutoff": "FN-3 withdraws the agent’s authority to accept service. Keep the forwarding address current.",
+      "localPermitsAndDBA": "Cancel a Basic Business License separately in BOSS. For an active entity cancelling a registered trade name, use TN-3. An inactive entity’s trade name is cancelled automatically."
+    },
+    "taxAccounts": {
+      "sourceIds": [
+        "mytax",
+        "d20",
+        "d30",
+        "sales",
+        "sales_online",
+        "payroll",
+        "ui",
+        "zero_wages",
+        "portal",
+        "last_wages",
+        "sales_period"
+      ],
+      "incomeFranchise": "For franchise tax, mark the last D-20 corporate or D-30 unincorporated business return as final only when operations end and that filing obligation stops. Use the return for your tax year.",
+      "salesTax": "Sales and use tax filers on FR-800M/Q/A should select “final return” in MyTax.DC.gov when closing ends the filing obligation. Finishing a month, quarter or year alone does not qualify.",
+      "payrollWithholding": "If you file FR-900Q and close or stop paying wages during the year, file a final withholding return when operations cease. Answer “yes” to “Is this your final return?”",
+      "unemploymentSUTA": "For unemployment insurance, tell DOES you are closing on your last Contribution and Wage Report. While the business is open, report quarters with no wages too. File wage reports in the Employer Self-Service Portal."
+    },
+    "stateTraps": [
+      {
+        "id": "report",
+        "title": "Check the report deadline before filing",
+        "description": "DLCP requires active status and good standing. The first BRA-25 is due April 1 of the year after formation or D.C. registration, then every other year. A late report adds $100 for a for-profit or $50 for a nonprofit.",
+        "amount": null,
+        "deadline": null,
+        "formula": null,
+        "inputs": [],
+        "sourceIds": [
+          "active",
+          "agent",
+          "report_late",
+          "report_cycle",
+          "first_report",
+          "good_standing"
+        ]
+      },
+      {
+        "id": "license",
+        "title": "Cancel the license separately",
+        "description": "A dissolution or withdrawal leaves licensing obligations in place. For a Basic Business License, open Quick Access → Licenses in BOSS. Under Actions choose Amend → Cancellation. Verify the tax number, give the reason, complete the attestation and submit.",
+        "amount": null,
+        "deadline": null,
+        "formula": null,
+        "inputs": [],
+        "sourceIds": [
+          "bbl",
+          "llc_accounts",
+          "corp_accounts",
+          "np_accounts",
+          "foreign_accounts"
+        ]
+      },
+      {
+        "id": "receipt",
+        "title": "Save the approved filing",
+        "description": "In BOSS, open Record of Filings and Resubmission to track or correct a filing. Download the approved documents under Certificates & Filing Images. Save proof of payment from Receipts.",
+        "amount": null,
+        "deadline": null,
+        "formula": null,
+        "inputs": [],
+        "sourceIds": [
+          "progress",
+          "approved",
+          "payment"
+        ]
+      }
+    ],
+    "expedite": [
+      {
+        "tier": "Online, if offered",
+        "fee": 50,
+        "turnaround": "3-day service",
+        "sourceId": "online_speed"
+      },
+      {
+        "tier": "Online, if offered",
+        "fee": 100,
+        "turnaround": "By the end of the next business day",
+        "sourceId": "online_speed"
+      }
+    ],
+    "es": {
+      "name": "Distrito de Columbia",
+      "llc_steps": [
+        "Identifica en el acuerdo operativo el hecho que da lugar a la disolución o registra el consentimiento de todos los miembros.",
+        "Comprueba que la LLC esté activa y al día con el registro. Copia el nombre legal y la fecha del certificado original en el DLC-8.",
+        "Indica la fecha de entrada en vigor. Pide la firma de una persona autorizada y presenta el trámite en BOSS o envía el formulario con el pago por correo.",
+        "Reúne los activos de la LLC, paga las deudas y reparte el saldo. Guarda el documento aprobado."
+      ],
+      "llc_notes": "La declaración de disolución es obligatoria durante la liquidación. La declaración de terminación por separado es opcional.",
+      "llc_fieldTraps": [
+        "La casilla 2 pide la fecha del certificado de constitución original. La fecha de entrada en vigor va en la casilla 5."
+      ],
+      "llc_feeBasis": "Declaración de disolución de una LLC constituida en el Distrito",
+      "corp_steps": [
+        "Avisa a todos los accionistas, aun sin derecho a voto, que la reunión tratará la disolución. La junta debe recomendarla o explicarles qué conflicto o circunstancia especial le impide hacerlo.",
+        "Revisa si el acta constitutiva o la junta exigen más votos o votaciones por grupos. El cuórum exige al menos la mayoría de los votos con derecho a emitirse. Registra la aprobación y su fecha.",
+        "Confirma que la corporación esté activa y al día con el registro. En el DBU-7 anota el nombre y las fechas de autorización y de entrada en vigor. Firma y presenta el trámite en BOSS o por correo."
+      ],
+      "corp_notes": "La disolución surte efecto en la fecha de entrada en vigor indicada en el documento. DLCP publica el DBU-8 por separado para fundadores o directores iniciales.",
+      "corp_fieldTraps": [
+        "Usa la casilla 2 para la fecha de la votación y la casilla 3 para la fecha de entrada en vigor."
+      ],
+      "corp_feeBasis": "Corporación lucrativa del Distrito con aprobación de los accionistas",
+      "nonprofit_steps": [
+        "Si hay miembros con voto, avisa a todos de la reunión sobre la disolución y el destino de los bienes tras pagar las deudas. La junta recomienda disolver o explica el conflicto o motivo especial por el que se abstiene. Registra cuórum y aprobación de cada grupo con voto. Sin miembros con voto, decide la junta.",
+        "Las entidades benéficas deben avisar por escrito a la Fiscalía General del Distrito antes de presentar el trámite. La Fiscalía pide al menos dos semanas de antelación. Envía el aviso, el acta constitutiva, los estatutos y las enmiendas.",
+        "Verifica que siga activa y al día. Anota el nombre y las fechas de aprobación y de entrada en vigor en el DNP-6. Con la firma autorizada, preséntalo en BOSS o por correo."
+      ],
+      "nonprofit_notes": "El aviso de la entidad benéfica indica nombre, finalidad, proceso de aprobación, motivo, bienes, valor y destino.",
+      "nonprofit_fieldTraps": [
+        "Antes de firmar, comprueba que la aprobación cumpla el acta constitutiva y los estatutos."
+      ],
+      "nonprofit_feeBasis": "Disolución de una corporación sin fines de lucro del Distrito",
+      "foreignEntity_steps": [
+        "Usa el FN-3 al dejar de operar en el Distrito. La inscripción de la LLC debe seguir activa y al día.",
+        "Indica nombre, tipo, jurisdicción de origen y fecha del certificado de registro de la LLC en el Distrito. Revoca la autoridad del agente local y da una dirección para notificaciones judiciales.",
+        "Firma y presenta en BOSS, en Filings → Dissolve or Withdraw Entity, o envía el formulario y el pago por correo."
+      ],
+      "foreignEntity_notes": "Para disolución en origen o conversión a una entidad sin obligación de registro, consulta el FN-4.",
+      "foreignEntity_fieldTraps": [
+        "En la casilla 4B indica una dirección que revises. Todavía puedes recibir reclamaciones del período de inscripción."
+      ],
+      "foreignEntity_feeBasis": "LLC con fines de lucro constituida fuera del Distrito que sigue activa en su lugar de origen",
+      "tax_notes": "DLCP exige estar al día con el registro. El trámite no pide certificado fiscal. Presenta las declaraciones finales aplicables. Para cerrar una cuenta en MyTax.DC.gov, indica fecha y motivo en “Account's Summary”.",
+      "taxAccounts": {
+        "sourceIds": [
+          "mytax",
+          "d20",
+          "d30",
+          "sales",
+          "sales_online",
+          "payroll",
+          "ui",
+          "zero_wages",
+          "portal",
+          "last_wages",
+          "sales_period"
+        ],
+        "incomeFranchise": "Para el impuesto de franquicia, marca como final la última declaración D-20 de la corporación o D-30 del negocio no incorporado solo si cesan las operaciones y termina la obligación de declarar. Usa el formulario de tu año fiscal.",
+        "salesTax": "Si declaras el impuesto sobre ventas y uso en el FR-800M/Q/A, selecciona “final return” en MyTax.DC.gov cuando el cierre ponga fin a esa obligación. Terminar un mes, trimestre o año no basta.",
+        "payrollWithholding": "Si usas el FR-900Q y cierras o dejas de pagar salarios durante el año, presenta la declaración final de retenciones al cesar las operaciones. Responde “yes” a “Is this your final return?”",
+        "unemploymentSUTA": "Para el seguro de desempleo, comunica el cierre a DOES en el último Contribution and Wage Report. Mientras el negocio siga abierto, declara también los trimestres sin salarios. Presenta los informes en el Employer Self-Service Portal."
+      },
+      "standardProcessingDays": "Revisión en línea en un plazo de 5 días hábiles desde el envío",
+      "expedite": [
+        {
+          "tier": "En línea, si está disponible",
+          "fee": 50,
+          "turnaround": "Trámite de 3 días",
+          "sourceId": "online_speed"
+        },
+        {
+          "tier": "En línea, si está disponible",
+          "fee": 100,
+          "turnaround": "Hasta el final del siguiente día hábil",
+          "sourceId": "online_speed"
+        }
+      ],
+      "publicationDetails": "La publicación de un aviso en un periódico para otras reclamaciones es opcional para las LLC y corporaciones lucrativas y sin fines de lucro constituidas y disueltas en el Distrito.",
+      "creditorNotification": "Cuando surta efecto la disolución, puedes enviar avisos escritos sobre las reclamaciones conocidas. Indica qué enviar, la dirección postal, el plazo de recepción y que las reclamaciones tardías quedan excluidas. Deja al menos 120 días desde que el acreedor recibe el aviso si la entidad disuelta es una LLC. Para una corporación con o sin fines de lucro, cuenta desde la fecha de entrada en vigor del aviso.",
+      "creditorNoticePeriod": "El aviso opcional para reclamaciones conocidas concede al menos 120 días. Comprueba cuándo empieza el plazo antes de fijar la fecha.",
+      "employeeNotification": "Verifica si se aplica la ley federal WARN antes de fijar fechas de despido. Si el cierre o despido colectivo está sujeto a la ley WARN, prevé un aviso escrito con al menos 60 días naturales de antelación, salvo excepciones. Envía los avisos del Distrito por medio de DOES y notifica al personal afectado o a sus representantes. Prepara el pago final antes de despedir al personal. Salvo que un convenio sindical disponga otra cosa, paga los salarios devengados a más tardar el día hábil siguiente al despido. Para quien maneja fondos del empleador, la ley concede 4 días desde el despido para revisar las cuentas y pagar.",
+      "windingUpPeriod": "Tras disolverse, la LLC sigue existiendo para liquidarse. Reúne los activos y salda las obligaciones antes de repartir el saldo.",
+      "boardOrMemberApproval": "Guarda con el trámite el acuerdo operativo o los consentimientos de la LLC, la votación de la corporación o el acta de aprobación de la entidad sin fines de lucro.",
+      "registeredAgentNotes": "Conserva el agente registrado para mantener al día la inscripción. Una LLC foránea indica una dirección para notificaciones al retirarse.",
+      "registeredAgentCutoff": "El FN-3 revoca la autoridad del agente para recibir notificaciones. Mantén actualizada la dirección de reenvío.",
+      "localPermitsAndDBA": "Cancela por separado la licencia comercial básica en BOSS. Para cancelar un nombre comercial registrado de una entidad activa, usa el TN-3. Si la entidad queda inactiva, el nombre se cancela automáticamente.",
+      "stateTraps": [
+        {
+          "id": "report",
+          "title": "Revisa el vencimiento del informe antes de presentar el trámite",
+          "description": "DLCP exige que la entidad esté activa y al día. El primer BRA-25 vence el 1 de abril del año siguiente a la constitución o inscripción en el Distrito y luego cada dos años. Presentarlo tarde añade $100 para una entidad con fines de lucro o $50 para una sin fines de lucro.",
+          "amount": null,
+          "deadline": null,
+          "formula": null,
+          "inputs": [],
+          "sourceIds": [
+            "active",
+            "agent",
+            "report_late",
+            "report_cycle",
+            "first_report",
+            "good_standing"
+          ]
+        },
+        {
+          "id": "license",
+          "title": "Cancela la licencia por separado",
+          "description": "La disolución o el retiro deja vigentes las obligaciones de licencia. Para una licencia comercial básica, abre Quick Access → Licenses en BOSS. En Actions elige Amend → Cancellation. Verifica el número fiscal, indica el motivo, completa la declaración y envíala.",
+          "amount": null,
+          "deadline": null,
+          "formula": null,
+          "inputs": [],
+          "sourceIds": [
+            "bbl",
+            "llc_accounts",
+            "corp_accounts",
+            "np_accounts",
+            "foreign_accounts"
+          ]
+        },
+        {
+          "id": "receipt",
+          "title": "Guarda el documento aprobado",
+          "description": "En BOSS, revisa el estado o corrige el trámite en Record of Filings and Resubmission. Descarga los documentos aprobados en Certificates & Filing Images. El comprobante de pago está en Receipts.",
+          "amount": null,
+          "deadline": null,
+          "formula": null,
+          "inputs": [],
+          "sourceIds": [
+            "progress",
+            "approved",
+            "payment"
+          ]
+        }
+      ],
+      "warnAct": "Si el cierre o despido colectivo está sujeto a la ley WARN, prevé un aviso escrito con al menos 60 días naturales de antelación, salvo excepciones. Envía los avisos del Distrito por medio de DOES y notifica al personal afectado o a sus representantes."
+    },
+    "provenance": {
+      "waveId": "wave2",
+      "oldestFactDate": "2026-12-21",
+      "lastVerified": "2026-12-21T05:20:47+00:00",
+      "verificationMethod": "Matched each filing to the current DLCP form and fee row. Checked the District Code and the receiving agencies’ instructions for notices, taxes, licensing and payroll."
+    }
+  },
   "DE": {
     "schemaVersion": 2,
     "code": "DE",

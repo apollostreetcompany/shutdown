@@ -24,6 +24,15 @@ try {
     const page = await browser.newPage({ javaScriptEnabled: false });
     await page.route('**/*', route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
     await page.goto(origin + prefix);
+    const district = prefix + 'states/district-of-columbia/';
+    const mapped = await page.locator('main svg a[href*="/states/"]').evaluateAll(
+      links => links.map(link => link.getAttribute('href')));
+    assert.deepEqual(new Set(mapped), new Set(Object.values(rows).map(row => prefix + 'states/' + row.slug + '/')));
+    const name = prefix === '/' ? rows.DC.name : rows.DC.es.name;
+    const shape = page.locator(`main svg a[href="${district}"]`);
+    assert.ok((await shape.getAttribute('aria-label')).startsWith(name + ':'));
+    const dc = page.locator(`main a[href="${district}"]`).filter({ hasText: /^DC\s*\$5$/ });
+    assert.ok(await dc.isVisible(), 'DC callout should link to a filing guide and show the domestic LLC fee');
     await page.locator(`a[href="${prefix}states/california/"]`).first().click();
     await page.locator(`a[href="${prefix}guides/california/"]`).first().click();
     const expected = 'https://buy.stripe.com/14A00jdmt51r6xFfh2co007?client_reference_id=CA-' + (prefix === '/' ? 'en' : 'es');
