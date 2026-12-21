@@ -59,9 +59,9 @@ Homepage and state directory render a real Albers USA geographic vector map (`sr
 
 - **Voice:** Calm, sharp, factual founder friend. No AI-slop filler (`seamless`, `navigate the complexities`, `comprehensive solution`). No fearmongering or legal-caution padding. At most one `"not legal advice"` notice per page (in the site footer).
 - **Offer Ladder (4 clean rungs, 3 Stripe Payment Links):**
-  - `$0` **Free State Manual & Printable Closeout Sheet** (`/states/[slug]/` + `/print/[slug]/`): official agency links, fees, traps, city/county directory, IRS federal closeout steps, and a 1-page B&W US Letter printable checklist.
-  - `$49` **State Action Kit** (`/guides/[slug]/`, Stripe `14A00jdmt51r6xFfh2co007`): one Audubon hero visual, plain-English walkthrough, creditor/employee notice templates, post-dissolution checklist, and honest "who should skip this" guidance.
-  - `$99` **Multi-State & Advisor Pass** (`/pricing/`, Stripe `9B67sLdmtbpPg8fgl6co008`): for founders closing multi-state entities or CPAs, bookkeepers, and attorneys handling client wind-downs across every US state.
+  - `$0` **Free State Manual & Printable Closeout Sheet** (`/states/[slug]/` + `/print/[slug]/`): official agency links, fees, traps, city/county directory, IRS federal closeout steps, and a B&W US Letter printable checklist.
+  - `$49` **State Action Kit** (`/guides/[slug]/`, Stripe `14A00jdmt51r6xFfh2co007`): one Audubon hero visual, structured state filing sequence, fee/tax breakdown, and honest "who should skip this" guidance.
+  - `$99` **Multi-State & Advisor Pass** (`/pricing/`, Stripe `9B67sLdmtbpPg8fgl6co008`): for founders and advisors managing closures in multiple jurisdictions.
   - `$1,000` **Shutdown Agent** (`/shutdown-agent/`, Stripe `9B6cN53LT1PfbRZc4Qco009`): flat-fee filing execution and compliance coordination where you sign and our team files.
 - **Safe Browsing & Honesty:** Real `<a href>` Stripe links only; zero fake urgency, countdowns, struck-through anchor prices, fake testimonials, `AggregateRating` schema, or unsupported `"instant PDF download"` claims.
 - **Bilingual EN/ES Parity:** Every verified state page, guide page, federal closeout block, and annotated PDF callout renders matching facts, amounts, form numbers, and official HTTPS links in both English and Spanish.

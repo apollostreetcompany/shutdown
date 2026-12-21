@@ -5,7 +5,7 @@ import PricingCard from '../components/PricingCard.astro';
 
 <BaseLayout
   title="Pricing"
-  description="Transparent pricing for business shutdown manuals, Action Kits, Multi-State Advisor Pass, and full-service Shutdown Agent."
+  description="Transparent pricing for free dissolution manuals, single-jurisdiction Action Kits, Multi-State Advisor Pass, and full-service Shutdown Agent."
   locale="en"
 >
   <section class="px-4 py-16 sm:px-6 lg:py-20">
@@ -13,7 +13,7 @@ import PricingCard from '../components/PricingCard.astro';
       <div class="mb-14 max-w-2xl">
         <h1 class="text-4xl font-bold tracking-tight text-ink sm:text-5xl">Simple, transparent pricing</h1>
         <p class="mt-4 text-lg text-muted">
-          Every state manual and printable checklist is free. Pay only if you want ready-to-send notice templates, multi-state advisor access, or hands-off filing execution.
+          Every jurisdiction manual and printable checklist is free. Upgrade only if you want a packaged dissolution guide, multi-jurisdiction access, or hands-off filing execution.
         </p>
       </div>
 
@@ -22,13 +22,13 @@ import PricingCard from '../components/PricingCard.astro';
           title="Free State Manual"
           price="$0"
           priceSuffix="always free"
-          description="Everything required to look up official forms, fees, tax traps, and local steps for any state."
+          description="Official forms and filing portals, fees, tax rules, IRS closeout steps, and local license links."
           features={[
-            'Official agency forms and filing portal links',
+            'Official forms and filing portal links',
             'LLC, corporation, nonprofit, and foreign withdrawal rules',
             'State tax clearance and final return notes',
             'City and county license cancellation directory',
-            'Federal IRS Form 966 and EIN closure rules',
+            'Federal IRS Form 966 and business account closure rules',
             'Printable B&W US Letter closeout checklist',
           ]}
           cta="Browse Free Manuals"
@@ -39,19 +39,18 @@ import PricingCard from '../components/PricingCard.astro';
           price="$49"
           priceSuffix="one-time"
           badge="Self-File Upgrade"
-          description="Built for founders filing themselves who want line-by-line walkthroughs and word-for-word templates."
+          description="Structured single-state dissolution guide organized in filing order for founders handling their own closeout."
           features={[
             'Everything in the Free State Manual',
-            'Form-by-form completion instructions',
-            'Creditor notification letter templates',
-            'Employee separation and notice templates',
-            'Tax clearance step-by-step sequence',
-            'Post-dissolution bank, payroll, and agent checklist',
-            'Common filing rejection traps to avoid',
-            'Expedited filing options and turnaround notes',
-            'IRS EIN closure letter template',
+            'Filing sequence organized by entity type',
+            'State fee schedule and optional expedite options',
+            'Tax clearance and final return coordination notes',
+            'Statutory creditor and employee notice obligations',
+            'Common state filing traps to review before submission',
+            'Federal IRS final return and business account closure steps',
+            'For a state-specific order, select your state first in the directory',
           ]}
-          cta="Get Your State Action Kit"
+          cta="Checkout State Guide ($49)"
           ctaUrl="https://buy.stripe.com/14A00jdmt51r6xFfh2co007"
           highlighted={true}
         />
@@ -64,8 +63,8 @@ import PricingCard from '../components/PricingCard.astro';
             'Everything in the State Action Kit',
             'Dissolution filing prepared and submitted for you',
             'State tax clearance coordination',
-            'Creditor notifications drafted and sent',
-            'IRS EIN closure letter prepared and submitted',
+            'Creditor notifications prepared and sent',
+            'IRS business account deactivation letter submitted',
             'State tax account closure workflow',
             'Business license cancellation support',
             'Certificate of Dissolution tracked to completion',
@@ -76,8 +75,12 @@ import PricingCard from '../components/PricingCard.astro';
         />
       </div>
 
+      <p class="mt-6 text-sm text-muted">
+        Ordering a single-state $49 guide? <a href="/states/" class="font-semibold text-slatebrand underline hover:text-crimson">Choose your state in the directory first</a> so checkout passes your state and language automatically. Questions about scope before purchase? Email <a href="mailto:apollostreetcompany@gmail.com" class="font-semibold text-slatebrand underline hover:text-crimson">apollostreetcompany@gmail.com</a>.
+      </p>
+
       <!-- Repositioned $99 Multi-State & Advisor Pass -->
-      <div id="advisor-pass" class="mt-14 scroll-mt-24 border-2 border-ink bg-sheet p-8 shadow-arch sm:p-10">
+      <div id="advisor-pass" class="mt-12 scroll-mt-24 border-2 border-ink bg-sheet p-8 shadow-arch sm:p-10">
         <div class="grid gap-8 lg:grid-cols-[1.45fr_1fr] lg:items-center">
           <div>
             <div class="mb-3 inline-block border border-ink bg-paper px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-ink">
@@ -85,23 +88,23 @@ import PricingCard from '../components/PricingCard.astro';
             </div>
             <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-3xl">Multi-State &amp; Advisor Pass</h2>
             <p class="mt-3 text-base text-muted">
-              Built for founders registered as a foreign entity in two or more states, and for CPAs, bookkeepers, and attorneys managing wind-downs for multiple clients. Covers all 50 US states in one purchase.
+              For founders and advisors managing closures in multiple jurisdictions. One-time purchase covering multi-state dissolution and foreign-withdrawal planning for founders, CPAs, bookkeepers, and attorneys.
             </p>
             <ul class="mt-5 grid gap-2.5 text-sm text-ink sm:grid-cols-2">
-              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Dissolution playbooks for all 50 states</span></li>
-              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Domestic + foreign withdrawal coordination</span></li>
-              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Reusable creditor, employee &amp; EIN templates</span></li>
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Multi-jurisdiction dissolution reference access</span></li>
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Domestic + foreign withdrawal sequencing</span></li>
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Federal IRS Form 966 &amp; account closure checklist</span></li>
               <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>One-time fee, no recurring subscription</span></li>
             </ul>
           </div>
           <div class="border-t-2 border-ink pt-6 lg:border-l-2 lg:border-t-0 lg:pl-8 lg:pt-0">
             <div class="font-mono text-4xl font-bold text-ink">$99</div>
-            <p class="mt-1 text-sm text-muted">One-time purchase · 50 US states</p>
+            <p class="mt-1 text-sm text-muted">One-time purchase · Multi-state &amp; advisor use</p>
             <a href="https://buy.stripe.com/9B67sLdmtbpPg8fgl6co008" class="arch-btn-ink mt-6 w-full">
               Get the Multi-State &amp; Advisor Pass
             </a>
             <p class="mt-3 text-xs text-muted">
-              Secure checkout via Stripe. Questions before buying? Email <a href="mailto:apollostreetcompany@gmail.com" class="underline hover:text-crimson">apollostreetcompany@gmail.com</a>.
+              Secure checkout via Stripe. Confirm jurisdiction coverage or fulfillment details before buying at <a href="mailto:apollostreetcompany@gmail.com" class="underline hover:text-crimson">apollostreetcompany@gmail.com</a>.
             </p>
           </div>
         </div>
@@ -113,11 +116,11 @@ import PricingCard from '../components/PricingCard.astro';
         <div class="mt-6 grid gap-6 md:grid-cols-3">
           <div>
             <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-ink">Stay on $0 if</h3>
-            <p class="mt-2 text-sm text-muted">You ran a simple single-member LLC with no employees or creditors and just need the official form URL, fee, and checklist.</p>
+            <p class="mt-2 text-sm text-muted">You ran a simple single-member LLC with no employees or creditors and just need the official forms, filing portals, fees, and printable checklist.</p>
           </div>
           <div>
             <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-crimson">Pick $49 or $99 if</h3>
-            <p class="mt-2 text-sm text-muted">You want word-for-word creditor/employee notices, form walkthroughs, and IRS closeout steps without drafting documents from scratch.</p>
+            <p class="mt-2 text-sm text-muted">You are filing yourself across one or more jurisdictions and want a structured sequence covering tax clearance gates, statutory notices, and federal closeout.</p>
           </div>
           <div>
             <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-slatebrand">Pick $1,000 if</h3>

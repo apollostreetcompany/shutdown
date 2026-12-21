@@ -12,7 +12,7 @@ import PricingCard from '../../components/PricingCard.astro';
       <div class="mb-14 max-w-2xl">
         <h1 class="text-4xl font-bold tracking-tight text-ink sm:text-5xl">Precios claros y sin suscripciones</h1>
         <p class="mt-4 text-lg text-muted">
-          Todos los manuales estatales y listas imprimibles son gratuitos. Paga solo si necesitas plantillas listas para enviar, acceso multiestado o gestión completa de trámites.
+          Todos los manuales gratuitos y listas imprimibles están disponibles sin costo. Paga solo si quieres una guía estructurada, acceso multiestado o gestión completa de trámites.
         </p>
       </div>
 
@@ -21,13 +21,13 @@ import PricingCard from '../../components/PricingCard.astro';
           title="Manual Estatal Gratuito"
           price="$0"
           priceSuffix="siempre gratis"
-          description="Todo lo esencial para consultar formularios oficiales, tarifas, avisos fiscales y pasos locales en cualquier estado."
+          description="Formularios oficiales y portales de presentación, tarifas, reglas fiscales, pasos ante el IRS y enlaces locales."
           features={[
-            'Formularios y portales oficiales verificados',
+            'Formularios oficiales y portales de presentación verificados',
             'Reglas para LLC, corporación, sin fines de lucro y foránea',
             'Notas de liquidación fiscal y declaración final',
             'Directorio de cancelación de licencias locales',
-            'Reglas federales del IRS (Formulario 966 y EIN)',
+            'Reglas federales del IRS (Formulario 966 y cierre de cuenta comercial)',
             'Lista de verificación imprimible en formato Carta',
           ]}
           cta="Ver Manuales Gratuitos"
@@ -38,19 +38,18 @@ import PricingCard from '../../components/PricingCard.astro';
           price="$49"
           priceSuffix="pago único"
           badge="Guía Autoguiada"
-          description="Para fundadores que presentan por su cuenta y quieren instrucciones paso a paso y cartas modelo listas para usar."
+          description="Guía estructurada de disolución para un estado en orden de presentación para fundadores que presentan por su cuenta."
           features={[
             'Todo lo del Manual Estatal Gratuito',
-            'Instrucciones detalladas formulario por formulario',
-            'Plantillas de notificación a acreedores',
-            'Plantillas de notificación a empleados',
-            'Secuencia paso a paso de liquidación fiscal',
-            'Lista post-disolución de bancos, nómina y agente registrado',
-            'Errores comunes que provocan rechazos',
-            'Opciones y plazos de presentación acelerada',
-            'Modelo de carta de cierre de EIN ante el IRS',
+            'Secuencia de presentación organizada por tipo de entidad',
+            'Tabla de tarifas y opciones de presentación acelerada',
+            'Notas de coordinación de liquidación fiscal y declaración final',
+            'Obligaciones legales de notificación a acreedores y empleados',
+            'Errores comunes del estado que conviene revisar antes de enviar',
+            'Pasos federales del IRS para declaración final y cierre de cuenta comercial',
+            'Para un pedido estatal específico, elige primero tu estado en el directorio',
           ]}
-          cta="Obtener Kit Estatal"
+          cta="Comprar Guía Estatal ($49)"
           ctaUrl="https://buy.stripe.com/14A00jdmt51r6xFfh2co007"
           highlighted={true}
         />
@@ -63,8 +62,8 @@ import PricingCard from '../../components/PricingCard.astro';
             'Todo lo del Kit de Cierre Estatal',
             'Preparación y envío de la disolución estatal',
             'Coordinación de liquidación fiscal con el estado',
-            'Redacción y envío de avisos a acreedores',
-            'Carta de cierre de EIN ante el IRS',
+            'Preparación y envío de avisos a acreedores',
+            'Carta de desactivación de cuenta comercial ante el IRS',
             'Cierre de cuentas fiscales estatales',
             'Cancelación de licencias comerciales',
             'Obtención del certificado oficial de disolución',
@@ -75,8 +74,12 @@ import PricingCard from '../../components/PricingCard.astro';
         />
       </div>
 
+      <p class="mt-6 text-sm text-muted">
+        ¿Buscas una guía de $49 para un estado específico? <a href="/es/states/" class="font-semibold text-slatebrand underline hover:text-crimson">Elige primero tu jurisdicción en el directorio</a> para que el pago registre tu estado e idioma. ¿Dudas sobre el alcance antes de comprar? Escribe a <a href="mailto:apollostreetcompany@gmail.com" class="font-semibold text-slatebrand underline hover:text-crimson">apollostreetcompany@gmail.com</a>.
+      </p>
+
       <!-- Repositioned $99 Multi-State & Advisor Pass -->
-      <div id="advisor-pass" class="mt-14 scroll-mt-24 border-2 border-ink bg-sheet p-8 shadow-arch sm:p-10">
+      <div id="advisor-pass" class="mt-12 scroll-mt-24 border-2 border-ink bg-sheet p-8 shadow-arch sm:p-10">
         <div class="grid gap-8 lg:grid-cols-[1.45fr_1fr] lg:items-center">
           <div>
             <div class="mb-3 inline-block border border-ink bg-paper px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-ink">
@@ -84,23 +87,23 @@ import PricingCard from '../../components/PricingCard.astro';
             </div>
             <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-3xl">Pase Multiestado y para Asesores</h2>
             <p class="mt-3 text-base text-muted">
-              Diseñado para negocios registrados en dos o más estados, y para contadores, asesores y abogados que gestionan cierres de clientes. Cubre los 50 estados de EE. UU. en una sola compra.
+              Para quienes gestionan cierres en varias jurisdicciones. Pago único pensado para fundadores con registros foráneos, contadores, asesores y abogados.
             </p>
             <ul class="mt-5 grid gap-2.5 text-sm text-ink sm:grid-cols-2">
-              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Guías de disolución para los 50 estados</span></li>
-              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Disolución doméstica y retiro foráneo</span></li>
-              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Plantillas reutilizables de acreedores, empleados y EIN</span></li>
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Acceso de referencia para cierres en varias jurisdicciones</span></li>
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Secuencia de disolución doméstica y retiro foráneo</span></li>
+              <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Lista federal del IRS (Formulario 966 y cierre de cuenta comercial)</span></li>
               <li class="flex items-start gap-2"><span class="font-mono text-xs font-bold text-crimson">■</span><span>Pago único, sin suscripciones</span></li>
             </ul>
           </div>
           <div class="border-t-2 border-ink pt-6 lg:border-l-2 lg:border-t-0 lg:pl-8 lg:pt-0">
             <div class="font-mono text-4xl font-bold text-ink">$99</div>
-            <p class="mt-1 text-sm text-muted">Pago único · Los 50 estados de EE. UU.</p>
+            <p class="mt-1 text-sm text-muted">Pago único · Uso multiestado y para asesores</p>
             <a href="https://buy.stripe.com/9B67sLdmtbpPg8fgl6co008" class="arch-btn-ink mt-6 w-full">
               Obtener Pase Multiestado y para Asesores
             </a>
             <p class="mt-3 text-xs text-muted">
-              Pago seguro con Stripe. ¿Dudas antes de comprar? Escribe a <a href="mailto:apollostreetcompany@gmail.com" class="underline hover:text-crimson">apollostreetcompany@gmail.com</a>.
+              Pago seguro con Stripe. Confirma cobertura o entrega antes de comprar en <a href="mailto:apollostreetcompany@gmail.com" class="underline hover:text-crimson">apollostreetcompany@gmail.com</a>.
             </p>
           </div>
         </div>
@@ -112,11 +115,11 @@ import PricingCard from '../../components/PricingCard.astro';
         <div class="mt-6 grid gap-6 md:grid-cols-3">
           <div>
             <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-ink">Quédate en $0 si</h3>
-            <p class="mt-2 text-sm text-muted">Tuviste una LLC sencilla sin empleados ni acreedores y solo necesitas el formulario oficial, la tarifa y la lista imprimible.</p>
+            <p class="mt-2 text-sm text-muted">Tuviste una LLC sencilla sin empleados ni acreedores y solo necesitas los formularios oficiales, portales de presentación, tarifas y la lista imprimible.</p>
           </div>
           <div>
             <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-crimson">Elige $49 o $99 si</h3>
-            <p class="mt-2 text-sm text-muted">Quieres avisos listos para enviar a acreedores y empleados, guía paso a paso y cierre ante el IRS sin redactar documentos desde cero.</p>
+            <p class="mt-2 text-sm text-muted">Vas a presentar por tu cuenta en una o varias jurisdicciones y quieres una secuencia ordenada de liquidación fiscal, avisos legales y cierre federal.</p>
           </div>
           <div>
             <h3 class="font-mono text-xs font-bold uppercase tracking-wider text-slatebrand">Elige $1,000 si</h3>

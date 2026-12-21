@@ -275,8 +275,8 @@ export function buildGuideContents(s: any, locale: 'en' | 'es' = 'en'): Array<{ 
   });
   items.push({
     text: isEs
-      ? `Requisitos de Notificaci\u00F3n a Acreedores en ${s.name}: Plantillas y Plazos Legales`
-      : `Creditor Notification Requirements in ${s.name}: Templates & Legal Deadlines`,
+      ? `Requisitos de Notificaci\u00F3n a Acreedores en ${s.name}: Aviso Legal y Plazos`
+      : `Creditor Notification Requirements in ${s.name}: Statutory Notice & Legal Deadlines`,
     hot: true,
   });
   items.push({
@@ -293,8 +293,8 @@ export function buildGuideContents(s: any, locale: 'en' | 'es' = 'en'): Array<{ 
   });
   items.push({
     text: isEs
-      ? `Cumplimiento Post-Disoluci\u00F3n: Agente Registrado, Cuentas Bancarias y Cierre de EIN del IRS`
-      : `Post-Dissolution Compliance: Registered Agent, Bank Accounts & IRS EIN Closure`,
+      ? `Pasos Post-Disoluci\u00F3n: Agente Registrado, Cuentas Bancarias y Cierre de Cuenta Comercial del IRS`
+      : `Post-Dissolution Steps: Registered Agent, Bank Accounts & Closing Your IRS Business Account`,
     hot: false,
   });
   items.push({
