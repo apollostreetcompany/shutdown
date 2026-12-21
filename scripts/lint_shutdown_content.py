@@ -541,6 +541,22 @@ def built_checks(rows):
                 for source in row["sources"]:
                     check(source["url"] in page.anchors and " ".join(source["agency"].split()) in page.text,
                           10, f"{label} missing official source {source['id']}")
+                expected_sources = len({(source["url"], source["agency"]) for source in row["sources"]})
+                attr_match = re.search(r'data-editorial-sources="(\d+)"', html)
+                byline_match = re.search(
+                    r"con (\d+) fuentes gubernamentales oficiales" if language == "es" else r"against (\d+) official government sources",
+                    page.text,
+                )
+                list_match = re.search(
+                    r"Fuentes oficiales verificadas \((\d+)\)" if language == "es" else r"Verified official sources \((\d+)\)",
+                    page.text,
+                )
+                check(
+                    bool(attr_match and byline_match and list_match)
+                    and int(attr_match.group(1)) == int(byline_match.group(1)) == int(list_match.group(1)) == expected_sources,
+                    10,
+                    f"{label} authorship source count mismatch (expected {expected_sources})",
+                )
         if row and 'print' not in path.parts:
             rendered[(row["code"], guide, language)] = page
             for entity in ("llc", "corporation"):

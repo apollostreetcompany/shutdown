@@ -14,8 +14,7 @@ const otherFilings = [
   { label: es ? 'Retiro de otra jurisdicción' : 'Withdrawal of a foreign entity', filing: foreignEntity },
 ];
 const accounts = state.taxAccounts!;
-const sources = state.sources.filter((source, index, all) =>
-  all.findIndex(item => item.url === source.url && item.agency === source.agency) === index);
+const sources = state.officialSources;
 ---
 
 <section class="mb-14 space-y-6 border-2 border-ink bg-sheet p-6 text-sm text-ink shadow-arch sm:p-8">
