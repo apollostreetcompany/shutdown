@@ -8,7 +8,7 @@ const origin = new URL(process.argv[2] || 'http://localhost:4198').origin;
 assert.equal(new URL(origin).hostname, 'localhost');
 const rows = JSON.parse(readFileSync('data/states/index.json'));
 const codes = Object.keys(rows);
-const routes = ['', 'states/', 'pricing/', 'shutdown-agent/',
+const routes = ['', 'states/', 'cities/', 'pricing/', 'shutdown-agent/',
   ...codes.flatMap(code => ['states/', 'guides/'].map(dir => dir + rows[code].slug + '/')),
   ...Object.values(rows).filter(row => row.schemaVersion === 2).map(row => 'print/' + row.slug + '/')];
 const browser = await chromium.launch({ channel: 'chrome', headless: true });

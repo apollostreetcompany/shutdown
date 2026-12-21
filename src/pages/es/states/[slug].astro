@@ -1,4 +1,5 @@
 ---
+import LocalFilingLinks from '../../../components/LocalFilingLinks.astro';
 import FilingLinks from '../../../components/FilingLinks.astro';
 import FilingFacts from '../../../components/FilingFacts.astro';
 import FilingDetails from '../../../components/FilingDetails.astro';
@@ -262,6 +263,8 @@ const publicationDetails: string = es.publicationDetails || s.requirements?.publ
           </div>
         </section>
       )}
+
+      <LocalFilingLinks state={s} />
 
       <!-- Contact -->
       <section class="mb-10" id="contacto">

@@ -1,0 +1,32 @@
+---
+import { locations } from '../lib/data/local-closeout';
+import type { StateView } from '../lib/data/state-view';
+
+interface Props { state: StateView }
+const { state } = Astro.props;
+const es = state.locale === 'es';
+const cities = locations.filter(place => place.state === state.code);
+const directory = es ? '/es/cities/' : '/cities/';
+---
+{cities.length > 0 && (
+  <section class="mb-10" id="local">
+    <h2 class="mb-2 text-2xl font-bold text-slate-900">
+      {es ? 'Trámites de la ciudad y el condado' : 'City and county steps'}
+    </h2>
+    <p class="mb-3 text-sm text-slate-600">
+      {es ? 'Busca tu localidad y comprueba si el trámite corresponde a tu licencia, permiso o cuenta.'
+        : 'Choose your location and check whether the listed step applies to your license, permit or account.'}
+    </p>
+    <details class="border-y border-slate-200" open={cities.length <= 8}>
+      <summary class="cursor-pointer py-4 font-semibold">
+        {es ? `Localidades de ${state.name}` : `Locations in ${state.name}`} ({cities.length})
+      </summary>
+      <ul class="grid grid-cols-2 gap-x-5 pb-4 text-sm sm:grid-cols-3 md:grid-cols-4">
+        {cities.map(({ city, anchor }) => (
+          <li><a class="inline-flex min-h-11 items-center font-semibold text-red-700 underline underline-offset-4"
+            href={directory + '#' + anchor}>{city}</a></li>
+        ))}
+      </ul>
+    </details>
+  </section>
+)}

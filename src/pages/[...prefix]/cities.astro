@@ -1,0 +1,237 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
+import { localDirectory } from '../../lib/data/local-closeout';
+
+export function getStaticPaths() {
+  return [undefined, 'es'].map(prefix => ({ params: { prefix } }));
+}
+const es = Astro.params.prefix === 'es';
+const Layout = es ? BaseLayoutES : BaseLayout;
+const places = localDirectory(es ? 'es' : 'en');
+const regions = Array.from(new Map(places.map(p => [p.state, p.name])))
+  .sort((a, b) => a[1].localeCompare(b[1]));
+const title = es ? 'Cierra cuentas y licencias locales' : 'Close local accounts and licenses';
+const description = es
+  ? 'Busca tu ciudad o condado y consulta cómo cancelar una licencia, cerrar una cuenta fiscal o dar de baja un nombre comercial.'
+  : 'Look up your city or county to see how to cancel a license, close a tax account or retire a business name.';
+const statesPath = es ? '/es/states/' : '/states/';
+---
+
+<Layout title={title} description={description}>
+  <article id="city-directory">
+    <header>
+      <a class="back" href={statesPath}>← {es ? 'Guías por estado' : 'State guides'}</a>
+      <img class="swallow" src="/city-swallow.webp" alt="" width="816" height="544" />
+      <div class="introduction">
+        <h1>{title}</h1>
+        <p>{es
+          ? 'Busca tu ciudad o condado. Comprueba qué trámites te corresponden y consulta las instrucciones de la oficina local.'
+          : 'Find your city or county. See which steps apply to your business and open the instructions from the local office.'}</p>
+      </div>
+    </header>
+
+    <div class="controls" hidden>
+      <label>
+        {es ? 'Ciudad o condado' : 'City or county'}
+        <span class="search">
+          <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="10" cy="10" r="6.5" /><path d="m15 15 6 6" stroke-linecap="round" />
+          </svg>
+          <input type="search" id="local-query" autocomplete="off" placeholder={es ? 'Por ejemplo, San Diego' : 'Try San Diego'} />
+        </span>
+      </label>
+      <label>
+        {es ? 'Estado o distrito' : 'State or district'}
+        <select id="local-region">
+          <option value="">{es ? 'Todos' : 'All locations'}</option>
+          {regions.map(([code, name]) => <option value={code}>{name}</option>)}
+        </select>
+      </label>
+    </div>
+
+    <div class="results">
+      <span role="status" aria-live="polite" aria-atomic="true">
+        <strong id="local-count">{places.length}</strong> <span id="local-unit">{es ? 'localidades' : 'locations'}</span>
+      </span>
+      <button id="local-reset" type="button" hidden>{es ? 'Quitar filtros' : 'Clear filters'}</button>
+    </div>
+    <p id="local-empty" hidden>
+      {es ? 'No hay resultados. Prueba con otra localidad o consulta la ' : 'No matches. Try another location or check the '}
+      <a href={statesPath}>{es ? 'guía de tu estado' : 'guide for your state'}</a>.
+    </p>
+    <div class="directory">
+      {places.map(({ city, state, name, anchor, topics, entries, guide }) => (
+        <details id={anchor} data-state={state} data-name={name} data-city={city}>
+          <summary>
+            <span class="place">{city}<span>, {state}</span></span>
+            <span class="subject">{topics}</span>
+            <span class="plus" aria-hidden="true"></span>
+          </summary>
+          <div class="body">
+            {entries.map(entry => (
+              <section>
+                <h2>{entry.applies}</h2>
+                <p>{entry.action}</p>
+                <div class="agency">{entry.agency.includes(entry.jurisdiction) ? entry.agency
+                  : `${entry.jurisdiction} · ${entry.agency}`}</div>
+                <div class="references">
+                  <a href={entry.url} aria-label={`${es ? 'Fuente oficial' : 'Official source'} · ${entry.title}`}>{es ? 'Fuente oficial' : 'Official source'} ↗</a>
+                  {entry.support && <a href={entry.support} aria-label={`${es ? 'Otra fuente' : 'Additional source'} · ${entry.agency}`}>{es ? 'Otra fuente' : 'Additional source'} ↗</a>}
+                  <span>{es ? 'Consultada el' : 'Checked'} <time datetime={entry.date}>{entry.dateLabel}</time></span>
+                </div>
+              </section>
+            ))}
+            {guide && <a class="state" href={guide}>{es ? 'Guía estatal de' : 'State guide for'} {name} →</a>}
+          </div>
+        </details>
+      ))}
+    </div>
+    <aside>
+      <h2>{es ? 'Comprueba qué oficina te corresponde' : 'Check the issuing office'}</h2>
+      <p>{es
+        ? 'Cada trámite corresponde a la cuenta y a la autoridad indicadas. Si tu negocio está fuera de la ciudad o el condado, consulta la oficina que emitió tu licencia o abrió tu cuenta.'
+        : 'Each step covers the named account and jurisdiction. If your business is outside that city or county, check with the office that issued your license or opened your account.'}</p>
+    </aside>
+  </article>
+</Layout>
+
+<script>
+  const directory = document.getElementById('city-directory')!;
+  const query = directory.querySelector<HTMLInputElement>('#local-query')!;
+  const region = directory.querySelector<HTMLSelectElement>('#local-region')!;
+  const count = directory.querySelector<HTMLElement>('#local-count')!;
+  const unit = directory.querySelector<HTMLElement>('#local-unit')!;
+  const spanish = document.documentElement.lang.startsWith('es');
+  const reset = directory.querySelector<HTMLButtonElement>('#local-reset')!;
+  const empty = directory.querySelector<HTMLElement>('#local-empty')!;
+  const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f’']/g, '')
+    .toLowerCase().replace(/\bsaint\b/g, 'st').replace(/\bft\b/g, 'fort')
+    .replace(/[^a-z0-9]+/g, ' ').trim();
+  const codes = new Set(Array.from(region.options, option => option.value).filter(Boolean));
+  const rows = Array.from(directory.querySelectorAll('details'), row => ({
+    row,
+    text: fold([
+      row.querySelector('.place')?.textContent, row.dataset.name,
+      ...Array.from(row.querySelectorAll('.agency'), el => el.textContent),
+    ].join(' ')),
+  }));
+
+  // A shared URL identifies a place. Search text and filters stay on this page.
+  const alternates = document.querySelectorAll<HTMLAnchorElement>('nav a[href="/cities/"], nav a[href="/es/cities/"]');
+  function selectPlace(id: string) {
+    const hash = id ? '#' + id : '';
+    if (location.hash !== hash) history.replaceState(null, '', location.pathname + hash);
+    for (const link of alternates) link.hash = hash;
+  }
+  function filter() {
+    // Official agency names stay in English in both editions.
+    const terms = fold(query.value)
+      .replace(/^(?:ciudad de|city of) /, '')
+      .replace(/^condado(?: de)? /, 'county ')
+      .replace(/^parroquia(?: de)? /, 'parish ')
+      .replace(/\bd c$/, 'dc')
+      .split(' ').filter(Boolean);
+    // In "Albany, NY", the NY belongs to the state field. Every Albany ends in "ny".
+    const suffix = terms.at(-1)?.toUpperCase();
+    const code = suffix && codes.has(suffix) ? terms.pop()!.toUpperCase() : '';
+    let visible = 0;
+    for (const { row, text } of rows) {
+      const show = (!region.value || row.dataset.state === region.value)
+        && (!code || row.dataset.state === code) && terms.every(t => text.includes(t));
+      row.hidden = !show;
+      if (show) visible++;
+      else if (row.open) row.open = false;
+    }
+    count.textContent = String(visible);
+    unit.textContent = spanish ? (visible === 1 ? 'localidad' : 'localidades') : (visible === 1 ? 'location' : 'locations');
+    empty.hidden = visible > 0;
+    reset.hidden = !(query.value || region.value);
+  }
+  function revealLink() {
+    const id = location.hash.slice(1);
+    const match = rows.find(({ row }) => row.id === id);
+    if (!match) return;
+    // Keep the controls within reach on links from state pages and the language switcher.
+    query.value = match.row.dataset.city!;
+    region.value = match.row.dataset.state!;
+    filter();
+    match.row.open = true;
+    selectPlace(id);
+    match.row.scrollIntoView({ block: 'start', behavior: 'instant' });
+  }
+  for (const { row } of rows) {
+    row.addEventListener('toggle', () => {
+      if (row.open) {
+        for (const other of rows) if (other.row !== row && other.row.open) other.row.open = false;
+        selectPlace(row.id);
+      } else if (location.hash === '#' + row.id) selectPlace('');
+    });
+  }
+  directory.querySelector<HTMLElement>('.controls')!.hidden = false;
+  query.addEventListener('input', filter);
+  region.addEventListener('change', filter);
+  reset.addEventListener('click', () => {
+    query.value = '';
+    region.value = '';
+    for (const { row } of rows) if (row.open) row.open = false;
+    selectPlace('');
+    filter();
+    query.focus();
+  });
+  window.addEventListener('hashchange', revealLink);
+  filter();
+  revealLink();
+</script>
+
+<style>
+  article { max-width: 64rem; margin: 0 auto; padding: clamp(1rem, 4vw, 3.5rem) clamp(1rem, 4vw, 2.25rem) 3rem; }
+  a, button { color: #b91c1c; text-underline-offset: .2em; font-weight: 600; }
+  a:hover, button:hover { text-decoration: underline; }
+  header { display: grid; grid-template-columns: 1.65fr 1fr; gap: 1.5rem 4%; align-items: center; }
+  .back { font-size: .94rem; justify-self: start; padding-block: .5rem; }
+  .swallow { grid-column: 2; grid-row: 1 / 3; align-self: center; width: 100%; height: auto; }
+  h1 { margin: 0 0 1.1rem; font-size: clamp(2.25rem, 5vw, 3.5rem); font-weight: 750; line-height: 1.06; text-wrap: balance; letter-spacing: -.045em; }
+  header p { max-width: 32rem; font-size: 1.1rem; color: #475569; line-height: 1.6; }
+  [hidden] { display: none !important; }
+  .controls { display: grid; grid-template-columns: 1.7fr 1fr; gap: 1.25rem; margin-top: clamp(1.7rem, 4.6vw, 3.4rem); align-items: end; }
+  label { display: grid; gap: .45rem; font-size: .875rem; font-weight: 650; }
+  .search { display: flex; align-items: center; position: relative; }
+  .search svg { left: 1rem; position: absolute; color: #475569; }
+  input, select { font-size: 1rem; font-weight: 450; background: white; width: 100%; min-width: 0; border: 1px solid #64748b; border-radius: .125rem; padding: 0 .9rem; height: 3.5rem; }
+  input { padding-left: 3rem; }
+  :is(input, select, summary, a, button):focus-visible { outline: 3px solid #be123c; outline-offset: 3px; }
+  .results { display: flex; align-items: center; justify-content: space-between; min-height: 3.8rem; color: #475569; font-size: .91rem; }
+  .results button { min-height: 44px; }
+  .directory { border-bottom: 1px solid #cbd5e1; }
+  /* Leave space for the sticky site navigation and the reset button on deep links. */
+  details { border-top: 1px solid #cbd5e1; scroll-margin-top: 8.125rem; }
+  summary { display: grid; grid-template-columns: 1fr 1fr 1.5rem; column-gap: 1rem; align-items: center; min-height: 4.5rem; padding: 1rem .25rem; list-style: none; cursor: pointer; }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover .place, details[open] .place { color: #b91c1c; }
+  .place { font-size: 1.12rem; font-weight: 700; }
+  .place span, .subject, .agency, .references span { color: #475569; font-weight: 450; }
+  .subject { font-size: .95rem; }
+  .plus { display: grid; width: 1.3rem; height: 1.3rem; place-items: center; justify-self: end; }
+  .plus::before, .plus::after { content: ''; grid-area: 1/1; width: 1rem; height: 2px; background: currentColor; }
+  .plus::after { transform: rotate(90deg); }
+  details[open] .plus::after { display: none; }
+  .body { max-width: 44rem; padding: .4rem .25rem 1.7rem; overflow-wrap: anywhere; }
+  section { margin-bottom: 1.75rem; }
+  h2 { line-height: 1.4; font-size: 1.15rem; font-weight: 680; }
+  section p, aside p { color: #334155; margin-top: .6rem; line-height: 1.65; }
+  .agency { margin-top: .85rem; font-size: .915rem; }
+  .references { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1.2rem; font-size: .875rem; }
+  .references a, .state { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; font-size: .96rem; }
+  aside { margin-top: 2.5rem; }
+  @media (max-width: 40rem) {
+    header { grid-template-columns: 1fr min(35vw, 10rem); gap: .85rem .5rem; }
+    .swallow { grid-row: 1; }
+    .introduction { grid-column: 1 / -1; }
+    .controls { grid-template-columns: 1fr; gap: .9rem; }
+    summary { grid-template-columns: 1fr 1.5rem; row-gap: .18rem; }
+    .plus { grid-column: 2; grid-row: 1 / 3; }
+    .subject { grid-column: 1; font-size: .9rem; }
+    header p { font-size: 1rem; }
+  }
+</style>
