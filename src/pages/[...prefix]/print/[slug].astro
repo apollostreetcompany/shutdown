@@ -62,7 +62,7 @@ const form966Url = federal.form966.formUrl;
       {forms.map(({ key, label, filing }) => (
         <section class="entity-section" data-entity-section={key}>
           <div class="sec-head">
-            <h2>{label} · {filing.formName} {filing.formNumber}</h2>
+            <h2>{label} · {filing.formName}{filing.formNumber && <> <span class="form-num">{filing.formNumber}</span></>}</h2>
             <span class="fee">{money(filing.fee.amount, s.locale)}</span>
           </div>
           <p class="basis">{filing.fee.basis}</p>
@@ -176,6 +176,7 @@ const form966Url = federal.form966.formUrl;
   section { border-top: 1.5px solid #151515; padding-top: 0.75rem; margin-block: 1rem; }
   .sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
   h2 { margin: 0; font-size: 1.05rem; font-weight: 700; }
+  .form-num { white-space: nowrap; }
   .fee { font-family: 'IBM Plex Mono', monospace; font-weight: 700; font-size: 0.95rem; white-space: nowrap; }
   .basis, .note { margin: 0.45rem 0; font-size: 0.88rem; color: #333333; }
   ul { list-style: none; padding: 0; margin: 0.65rem 0; }
