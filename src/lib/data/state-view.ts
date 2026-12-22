@@ -139,6 +139,9 @@ function normalize(row: Input) {
 const rows = registry as Record<string, Input>;
 export const stateData = Object.fromEntries(Object.entries(rows).map(([code, row]) => [code, normalize(row)]));
 export const states = Object.values(stateData).sort((a, b) => a.name.localeCompare(b.name));
+/** The District of Columbia is a jurisdiction, not a state. */
+export const stateCount = states.filter(s => s.code !== 'DC').length;
+export const secretaryOfStateCount = states.filter(s => /Secretary of (?:the )?State/.test(s.agency)).length;
 export function jurisdictionName(state: Pick<typeof states[number], 'name' | 'es'>, locale: Locale) {
   return locale === 'es' ? state.es.name ?? state.name : state.name;
 }

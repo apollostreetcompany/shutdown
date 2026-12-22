@@ -1,23 +1,61 @@
 ---
 import { money } from '../../../lib/data/money';
 import BaseLayoutES from '../../../layouts/BaseLayoutES.astro';
+import FaqSection from '../../../components/FaqSection.astro';
 import UsShutdownMap from '../../../components/UsShutdownMap';
 import { mapStatesData } from '../../../lib/map-data';
-import { states, stateView, feeRange, clearanceCount, formLinkCount } from '../../../lib/data/state-view';
-import { SITE_VERIFIED_DATE, breadcrumbJsonLd, jsonLdGraph, webpageJsonLd } from '../../../lib/editorial-trust';
+import { states, stateData, stateView, stateCount, secretaryOfStateCount, feeRange, clearanceCount, formLinkCount } from '../../../lib/data/state-view';
+import { formLabel } from '../../../lib/state-seo';
+import { SITE_VERIFIED_DATE, breadcrumbJsonLd, faqJsonLd, jsonLdGraph, webpageJsonLd, type FaqItem } from '../../../lib/editorial-trust';
 
 const mapStates = mapStatesData('es');
+const onlineCount = states.filter(s => s.entities.llc.onlineFiling).length;
 const localizedStates = states
   .map((s) => stateView(s.code, 'es'))
   .sort((a, b) => a.name.localeCompare(b.name, 'es'));
-const title = 'Guías de Cierre de Negocios por Estado';
-const description = `Guías oficiales de disolución de negocios para ${states.length} jurisdicciones de Estados Unidos. Formularios, tarifas, liquidación fiscal y pasos locales verificados.`;
+const title = `Certificado de disolución por estado: formularios y tarifas (${stateCount} estados + DC)`;
+const description = `Busca el certificado o los artículos de disolución, la tarifa y la oficina de registro de cada uno de los ${stateCount} estados y DC. Enlaces gratuitos a los formularios oficiales.`;
+const steps = [
+  {
+    title: 'Busca la oficina correcta',
+    text: `La oficina se llama Secretaría de Estado (Secretary of State) en ${secretaryOfStateCount} de ${states.length} jurisdicciones. Las demás usan otro nombre o agencia, como ${stateData.AZ.agency} o ${stateData.WI.agency}. Cada ficha de arriba indica la oficina.`,
+  },
+  {
+    title: 'Presenta el certificado o los artículos de disolución',
+    text: `Usa el formulario de tu tipo de entidad y paga la tarifa base. ${clearanceCount} jurisdicciones también exigen un certificado, consentimiento o autorización fiscal para una LLC o corporación.`,
+  },
+  {
+    title: 'Cancela las licencias comerciales',
+    text: 'El trámite estatal no cierra las cuentas de la ciudad o el condado. Cancela cada licencia comercial, cuenta fiscal local y nombre comercial con la oficina que lo emitió.',
+    link: { href: '/es/cities/', text: 'Cancelar una licencia de la ciudad o el condado' },
+  },
+];
+const faq: FaqItem[] = [
+  {
+    q: '¿Qué es un certificado de disolución?',
+    a: 'Es un formulario que presentas ante el estado para cerrar una LLC o corporación. Cada estado usa un nombre distinto, como artículos de disolución, declaración de disolución, certificado de terminación o certificado de cancelación. Algunos estados exigen más de un trámite, así que revisa los pasos de tu entidad.',
+  },
+  {
+    q: '¿Dónde se presenta el certificado de disolución?',
+    a: 'Preséntalo en el estado donde formaste la LLC o corporación. Si registraste la empresa para operar en otros estados, retira también cada uno de esos registros. El manual de cada estado cubre ambos trámites.',
+  },
+  {
+    q: '¿Puedo cerrar mi empresa en línea ante la Secretaría de Estado?',
+    a: `${onlineCount} de ${states.length} jurisdicciones ofrecen una ruta en línea para LLC. Busca la etiqueta EN LÍNEA en la ficha del estado y revisa en el manual quién puede usarla.`,
+  },
+  {
+    q: '¿Pueden presentar el certificado de disolución por mí?',
+    a: 'Sí. Nuestro Agente de Cierre prepara y presenta la disolución de una entidad en su estado de origen por una tarifa fija de $1,000. Las tarifas estatales se pagan aparte.',
+    link: { href: '/es/shutdown-agent/', text: 'Ver el servicio de disolución de empresas' },
+  },
+];
 const statesJsonLd = jsonLdGraph([
   webpageJsonLd({ path: '/es/states/', title: `${title} | Shutdown Assistant`, description, locale: 'es', type: 'CollectionPage', dateModified: SITE_VERIFIED_DATE }),
   breadcrumbJsonLd([
     { name: 'Inicio', path: '/es/' },
     { name: 'Estados', path: '/es/states/' },
   ]),
+  faqJsonLd('/es/states/', faq, 'es'),
 ], 'es');
 ---
 
@@ -29,9 +67,9 @@ const statesJsonLd = jsonLdGraph([
   <section class="px-4 py-14 sm:px-6">
     <div class="mx-auto max-w-6xl">
       <div class="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
-        <div class="max-w-2xl">
-          <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Manuales de Cierre de Negocios por Estado</h1>
-          <p class="mt-3 text-base text-muted">Selecciona tu estado para ver formularios oficiales, tarifas de presentación, requisitos fiscales y trámites locales.</p>
+        <div class="max-w-3xl">
+          <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Directorio de certificados de disolución por estado</h1>
+          <p class="mt-3 text-base leading-relaxed text-muted">El certificado de disolución es el formulario que cierra una LLC o corporación ante el estado. Algunos estados lo llaman artículos de disolución o certificado de terminación. Elige tu estado para ver el formulario correcto, la tarifa, la regla fiscal y la oficina que lo recibe.</p>
         </div>
         <a class="arch-btn-secondary shrink-0" href="/es/cities/">Buscar trámites de ciudad o condado →</a>
       </div>
@@ -62,7 +100,7 @@ const statesJsonLd = jsonLdGraph([
       </div>
 
       <!-- Full State Spec Cards -->
-      <h2 class="mb-6 text-2xl font-bold tracking-tight text-ink">Directorio estatal completo</h2>
+      <h2 class="mb-6 text-2xl font-bold tracking-tight text-ink">Formularios y tarifas de disolución por estado</h2>
       <div class="grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
         {localizedStates.map((s: any) => (
           <a
@@ -87,13 +125,39 @@ const statesJsonLd = jsonLdGraph([
               <h3 class="mb-1 text-base font-bold text-ink">{s.name}</h3>
               <p class="mb-4 text-xs text-muted">{s.agency}</p>
             </div>
-            <div class="flex gap-4 border-t border-rule pt-3 font-mono text-xs text-muted">
-              <div>LLC: <span class="font-bold text-ink">{money(s.entities?.llc?.fee, 'es')}</span></div>
-              <div>Corp: <span class="font-bold text-ink">{money(s.entities?.corporation?.fee, 'es')}</span></div>
-            </div>
+            <dl class="space-y-2 border-t border-rule pt-3 text-xs leading-snug text-muted">
+              {(['llc', 'corporation'] as const).map((key) => (
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <dt class="font-mono font-bold text-ink">{key === 'llc' ? 'LLC' : 'Corp'}</dt>
+                    <dd><span lang="en">{s.entities[key].formName}</span>{s.entities[key].formNumber && <span class="block whitespace-nowrap font-mono">{formLabel(s.entities[key].formNumber, 'es')}</span>}</dd>
+                  </div>
+                  <dd class="shrink-0 font-mono font-bold text-ink">{money(s.entities[key].fee, 'es')}</dd>
+                </div>
+              ))}
+            </dl>
           </a>
         ))}
       </div>
     </div>
   </section>
+
+  <!-- Explains the filing behind the directory -->
+  <section class="border-t-2 border-ink bg-sheet px-4 py-16 sm:px-6">
+    <div class="mx-auto max-w-6xl">
+      <h2 class="max-w-2xl text-3xl font-bold tracking-tight text-ink">Cómo cerrar una empresa ante la Secretaría de Estado</h2>
+      <ol class="mt-8 grid gap-6 md:grid-cols-3">
+        {steps.map((step, i) => (
+          <li class="flex flex-col border-2 border-ink bg-paper p-6">
+            <span class="step-stamp">{i + 1}</span>
+            <h3 class="mt-4 text-lg font-bold tracking-tight text-ink">{step.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">{step.text}</p>
+            {step.link && <a href={step.link.href} class="mt-3 inline-flex min-h-[44px] items-center text-sm font-semibold text-slatebrand underline underline-offset-4 hover:text-crimson">{step.link.text} →</a>}
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <FaqSection title="Preguntas sobre el certificado de disolución" items={faq} class="border-t-2 border-ink bg-paper" />
 </BaseLayoutES>

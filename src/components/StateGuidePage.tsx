@@ -45,6 +45,9 @@ export function StateGuidePage({
           <div className="flex shrink-0 items-center gap-2 sm:gap-3">
             <a
               href={alternateLangUrl}
+              rel="alternate"
+              hrefLang={es ? 'en' : 'es'}
+              lang={es ? 'en' : 'es'}
               className="inline-flex min-h-[42px] items-center border-2 border-ink bg-sheet px-3 font-mono text-xs font-bold text-ink hover:bg-ink hover:text-white"
             >
               {es ? 'EN' : 'ES'}
@@ -91,7 +94,15 @@ export function StateGuidePage({
                   {t(translations, 'heroSubheadTemplate', placeVars)}
                 </p>
 
-                <div className="mt-8 border-2 border-ink bg-sheet p-6 shadow-arch">
+                {/* The free manual owns the "how to dissolve" question. Send those readers there before the price. */}
+                <div className="mt-6 border-l-4 border-slatebrand bg-tintslate px-5 py-4 text-sm leading-relaxed text-ink">
+                  <p>{t(translations, 'freeManualPrompt', placeVars)}</p>
+                  <a href={`${statesBasePath}/${state.slug}/`} className="mt-1 inline-flex min-h-[44px] items-center font-bold text-slatebrand underline underline-offset-4 hover:text-crimson">
+                    {t(translations, 'freeManualLink', placeVars)}
+                  </a>
+                </div>
+
+                <div className="mt-6 border-2 border-ink bg-sheet p-6 shadow-arch">
                   <div className="flex flex-wrap items-baseline justify-between gap-3">
                     <div>
                       <span className="font-mono text-4xl font-bold text-ink">$49</span>
@@ -102,9 +113,6 @@ export function StateGuidePage({
                     {t(translations, 'heroCheckoutLabel', placeVars)}
                   </a>
                   <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm">
-                    <a href={`${statesBasePath}/${state.slug}/`} className="font-semibold text-slatebrand underline underline-offset-4 hover:text-crimson">
-                      {t(translations, 'heroFreeLink', placeVars)}
-                    </a>
                     <a href={`${rootPath}/print/${state.slug}/`} className="font-semibold text-muted underline underline-offset-4 hover:text-ink">
                       {translations.heroPrintLink}
                     </a>
@@ -136,6 +144,10 @@ export function StateGuidePage({
                 )}
                 {translations.authorshipGuidance}{' '}
                 <span className="inline">
+                  <a href={`${rootPath}/editorial/`} className="font-semibold text-slatebrand underline hover:text-crimson">
+                    {translations.footerEditorialPolicy}
+                  </a>
+                  {' · '}
                   <a href={`${rootPath}/editorial-standards/`} className="font-semibold text-slatebrand underline hover:text-crimson">
                     {translations.footerEditorial}
                   </a>
@@ -432,7 +444,7 @@ export function StateGuidePage({
           <div className="flex flex-wrap items-center justify-between gap-4 border-b border-rule pb-6 text-sm">
             <div className="flex flex-wrap gap-x-6 gap-y-2 font-semibold">
               <a href={`${statesBasePath}/${state.slug}/`} className="text-slatebrand hover:text-crimson hover:underline">
-                {translations.viewFreeGuide}
+                {t(translations, 'viewFreeGuide', placeVars)}
               </a>
               <a href={state.website} target="_blank" rel="noopener" className="text-slatebrand hover:text-crimson hover:underline">
                 {translations.officialWebsite}
@@ -442,6 +454,7 @@ export function StateGuidePage({
               </a>
             </div>
             <div className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-muted">
+              <a href={`${rootPath}/editorial/`} className="hover:text-ink hover:underline">{translations.footerEditorialPolicy}</a>
               <a href={`${rootPath}/editorial-standards/`} className="hover:text-ink hover:underline">{translations.footerEditorial}</a>
               <a href={`${rootPath}/terms/`} className="hover:text-ink hover:underline">{translations.footerTerms}</a>
               <a href={`${rootPath}/privacy/`} className="hover:text-ink hover:underline">{translations.footerPrivacy}</a>

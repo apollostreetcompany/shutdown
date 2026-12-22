@@ -6,11 +6,14 @@ import FilingDetails from '../../components/FilingDetails.astro';
 import AnnotatedFormCard from '../../components/AnnotatedFormCard.astro';
 import FederalCloseoutSection from '../../components/FederalCloseoutSection.astro';
 import EditorialAuthorshipNote from '../../components/EditorialAuthorshipNote.astro';
+import NationalHubLinks from '../../components/NationalHubLinks.astro';
+import StateQuickFacts from '../../components/StateQuickFacts.astro';
 import StateManualTools from '../../components/StateManualTools';
 import { money } from '../../lib/data/money';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { stateView, stateData } from '../../lib/data/state-view';
-import { forPlace, inPlace } from '../../lib/place-grammar';
+import { aPlace, forPlace, inPlace } from '../../lib/place-grammar';
+import { formAndFee, stateSeo } from '../../lib/state-seo';
 import { articleJsonLd, breadcrumbJsonLd, jsonLdGraph, webpageJsonLd } from '../../lib/editorial-trust';
 
 export function getStaticPaths() {
@@ -22,12 +25,7 @@ export function getStaticPaths() {
 
 const { code } = Astro.props;
 const s = stateView(code, 'en');
-const inState = inPlace(s.code, s.name, 'en');
-const llcFeeText = money(s.entities?.llc?.fee);
-const corpFeeText = money(s.entities?.corporation?.fee);
-const llcFormBit = s.entities?.llc?.formNumber ? `, ${s.entities.llc.formNumber}` : '';
-const seoTitle = `How to Close an LLC or Corp ${inState}`;
-const seoDesc = `Dissolve an LLC (${llcFeeText}${llcFormBit}) or corporation (${corpFeeText}) ${inState}. Official forms, tax clearance rules, and local closeout steps from the ${s.agency}.`;
+const { title: seoTitle, description: seoDesc, heading, keywords } = stateSeo(s);
 const pagePath = `/states/${s.slug}/`;
 const manualJsonLd = jsonLdGraph([
   webpageJsonLd({ path: pagePath, title: `${seoTitle} | Shutdown Assistant`, description: seoDesc, locale: 'en', dateModified: s.verifiedAt || undefined }),
@@ -38,13 +36,7 @@ const manualJsonLd = jsonLdGraph([
     locale: 'en',
     dateModified: s.verifiedAt || undefined,
     articleSection: 'State Business Dissolution Manuals',
-    keywords: [
-      `dissolve LLC ${s.name}`,
-      `close business ${s.name}`,
-      `articles of dissolution ${s.name}`,
-      s.agency,
-      s.entities?.llc?.formName || '',
-    ].filter(Boolean),
+    keywords,
   }),
   breadcrumbJsonLd([
     { name: 'Home', path: '/' },
@@ -65,7 +57,7 @@ const stages = [
   description={seoDesc}
   ogType="article"
   geoRegion={`US-${s.code}`}
-  keywords={`dissolve business ${s.name}, close LLC ${s.name}, dissolve corporation ${s.name}, ${s.agency}, ${s.entities?.llc?.formName || ''}`}
+  keywords={keywords.join(', ')}
   jsonLd={manualJsonLd}
   locale="en"
 >
@@ -97,10 +89,12 @@ const stages = [
           )}
         </div>
         <h1 class="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
-          How to Shut Down a Business {inPlace(s.code, s.name, 'en')}
+          {heading}
         </h1>
         <p class="mt-4 max-w-2xl text-lg text-muted">
-          Official dissolution forms, filing fees, tax clearance rules, and local closeout steps with the {s.agency}.
+          {`To close ${aPlace(s.name)} LLC, file `}<strong class="font-semibold text-ink">{s.entities.llc.formName}</strong>{` (${formAndFee(s, 'llc')}).
+          For a corporation, file `}<strong class="font-semibold text-ink">{s.entities.corporation.formName}</strong>{` (${formAndFee(s, 'corporation')}).
+          Tax clearance required: ${s.clearanceLabel}. File with the ${s.agency}, then close your IRS, state tax and local accounts.`}
         </p>
 
         <!-- Primary Jump & Print Controls -->
@@ -122,26 +116,9 @@ const stages = [
         agency={s.agency}
       />
 
-      <!-- Facts-First 2x2 Verdict Grid (above traps) -->
+      <!-- Facts-first table (above traps) -->
       <section class="mb-10" aria-label="Filing summary">
-        <div class="grid grid-cols-2 border-2 border-ink bg-sheet shadow-arch md:grid-cols-4">
-          <div class="border-b-2 border-r-2 border-ink p-5 md:border-b-0">
-            <div class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted">LLC base fee</div>
-            <div class="mt-1.5 font-mono text-2xl font-bold text-ink">{money(s.entities?.llc?.fee)}</div>
-          </div>
-          <div class="border-b-2 border-ink p-5 md:border-b-0 md:border-r-2">
-            <div class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted">Corp base fee</div>
-            <div class="mt-1.5 font-mono text-2xl font-bold text-ink">{money(s.entities?.corporation?.fee)}</div>
-          </div>
-          <div class="border-r-2 border-ink p-5">
-            <div class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted">Tax clearance</div>
-            <div class="mt-1.5 text-sm font-bold text-ink">{s.clearanceLabel}</div>
-          </div>
-          <div class="p-5">
-            <div class="font-mono text-[11px] font-bold uppercase tracking-wider text-muted">Processing</div>
-            <div class="mt-1.5 text-sm font-bold text-ink">{s.timeline?.standardProcessingDays || '—'}</div>
-          </div>
-        </div>
+        <StateQuickFacts state={s} />
 
         <!-- Quick Answer Strip -->
         <div class="mt-4 border-2 border-ink bg-tintslate p-5 text-sm leading-relaxed text-ink">
@@ -153,6 +130,9 @@ const stages = [
           </p>
         </div>
       </section>
+
+      <!-- Routes readers with a national or service question to the page that answers it -->
+      <NationalHubLinks locale="en" />
 
       <!-- 4-Stage Audubon Visual Process Sequence -->
       <section class="mb-14" aria-label="Closeout stages">
@@ -243,7 +223,7 @@ const stages = [
       <!-- State Tax Requirements -->
       {s.tax && (
         <section class="mb-14 scroll-mt-24" id="tax">
-          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">State Tax Requirements</h2>
+          <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">{s.name} Tax Clearance and Final Returns</h2>
           <div class="arch-box p-6 sm:p-8">
             <div class="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
               <div class="border-2 border-ink bg-paper p-4">
@@ -319,7 +299,7 @@ const stages = [
 
       <!-- Agency Contact Reference -->
       <section class="mb-14 scroll-mt-24" id="contact">
-        <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">Filing Agency Reference</h2>
+        <h2 class="mb-4 text-2xl font-bold tracking-tight text-ink">Where to File: {s.agency}</h2>
         <div class="arch-box p-6 sm:p-8">
           <dl class="grid gap-4 text-sm sm:grid-cols-2">
             <div>

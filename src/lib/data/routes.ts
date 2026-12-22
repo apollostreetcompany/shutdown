@@ -1,7 +1,7 @@
 import registry from '../../../data/states/index.json';
 
 const bilingual = [
-  '/', '/about/', '/editorial-standards/', '/pricing/', '/states/', '/cities/', '/shutdown-agent/', '/terms/', '/privacy/', '/disclaimer/',
+  '/', '/about/', '/editorial/', '/editorial-standards/', '/pricing/', '/states/', '/cities/', '/shutdown-agent/', '/terms/', '/privacy/', '/disclaimer/',
   ...Object.values(registry).flatMap(({ slug }) => [`/states/${slug}/`, `/guides/${slug}/`]),
 ];
 
