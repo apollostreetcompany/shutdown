@@ -1,18 +1,21 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import DirectoryIntro from '../components/DirectoryIntro.astro';
+import FaqSection from '../components/FaqSection.astro';
 import PricingCard from '../components/PricingCard.astro';
 import UsShutdownMap from '../components/UsShutdownMap';
 import { mapStatesData } from '../lib/map-data';
-import { states } from '../lib/data/state-view';
+import { clearanceCount, feeRange, stateCount, states } from '../lib/data/state-view';
+import { money } from '../lib/data/money';
+import { faqJsonLd, jsonLdGraph, webpageJsonLd, type FaqItem } from '../lib/editorial-trust';
 
 const mapStates = mapStatesData();
 const phases = [
   {
     num: '01',
     img: '/images/birds/01-contract.webp',
-    title: 'Authorize & record the vote',
-    desc: 'Follow your operating agreement or corporate bylaws to approve dissolution and keep signed minutes for the IRS and state record.',
+    title: 'Approve the dissolution',
+    desc: 'Follow your operating agreement or corporate bylaws to approve dissolution. Keep signed minutes for the IRS and state record.',
   },
   {
     num: '02',
@@ -23,8 +26,8 @@ const phases = [
   {
     num: '03',
     img: '/images/birds/03-envelope.webp',
-    title: 'File state & local notices',
-    desc: 'Submit Articles of Dissolution or Cancellation to the state, then cancel city or county business licenses and DBA registrations.',
+    title: 'File the certificate of dissolution',
+    desc: 'Send the certificate or articles of dissolution to the Secretary of State or your state’s filing office. Then cancel city or county business licenses and DBA registrations.',
   },
   {
     num: '04',
@@ -41,11 +44,54 @@ const annotatedShowcase = [
   { code: 'FL', slug: 'florida', form: 'CR2E048', note: '$25 LLC dissolution & 90-day delayed effective date cap' },
   { code: 'NY', slug: 'new-york', form: 'DOS-1337-f', note: 'NYS DTF + NYC Finance written tax consents & $60 fee' },
 ];
+
+const title = `How to Dissolve a Business or LLC (${stateCount} States + DC)`;
+const description = 'Dissolve a business or LLC in four steps: approve the closure, clear taxes, file the certificate of dissolution, and close IRS and local accounts. Free state manuals.';
+const faq: FaqItem[] = [
+  {
+    q: 'How do I dissolve an LLC or corporation?',
+    a: 'Approve the dissolution under your operating agreement or bylaws, settle state taxes, and file the dissolution form with your state. Then file final federal returns and close your state tax accounts and local licenses.',
+    link: { href: '/states/', text: 'Find your state form and fee' },
+  },
+  {
+    q: 'How much does it cost to dissolve a business?',
+    a: `Base filing fees for LLCs and corporations run from ${feeRange.map(n => money(n)).join(' to ')} across ${states.length} jurisdictions. That covers the form only. Check for unpaid franchise taxes, local bills and any expedite fee separately.`,
+    link: { href: '/states/', text: 'Compare filing fees by state' },
+  },
+  {
+    q: 'How long does a business shutdown take?',
+    a: 'State processing covers the dissolution form alone. Allow extra time for any tax clearance certificate, creditor notices, and local city or county license cancellations.',
+  },
+  {
+    q: 'Do I need tax clearance before dissolving?',
+    a: `It depends on your state and entity type. ${clearanceCount} of the ${states.length} jurisdictions we track require a tax certificate, consent or release for an LLC or corporation. Your state manual shows the rule for each one.`,
+    link: { href: 'https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business', text: 'Read the IRS steps for closing a business' },
+  },
+  {
+    q: 'What happens if I just stop operating without dissolving?',
+    a: 'Your state registration, annual report obligations, minimum franchise taxes, and local business licenses remain active until formally closed.',
+    link: { href: '/cities/', text: 'Find city and county closing steps' },
+  },
+  {
+    q: 'Can I dissolve a business that still owes money?',
+    a: 'List every creditor, unpaid tax, and remaining asset first. Ask an attorney about statutory notice periods, personal guarantees, and payout priority before distributing funds to owners.',
+  },
+  {
+    q: 'Can someone dissolve my business for me?',
+    a: 'Yes. Our Shutdown Agent service prepares and files the paperwork for one entity in its home state for a flat $1,000. State filing fees are separate. You review and sign.',
+    link: { href: '/shutdown-agent/', text: 'See the business dissolution service' },
+  },
+];
+const homeJsonLd = jsonLdGraph([
+  webpageJsonLd({ path: '/', title: `${title} | Shutdown Assistant`, description, locale: 'en' }),
+  faqJsonLd('/', faq),
+], 'en');
 ---
 
 <BaseLayout
-  title="How to close your business in the US"
-  description="Find free state filing guides and check local tax accounts, business names and licenses when you close a US business."
+  title={title}
+  description={description}
+  jsonLd={homeJsonLd}
   locale="en"
 >
   <DirectoryIntro locale="en" />
@@ -67,9 +113,9 @@ const annotatedShowcase = [
   <section class="border-y-2 border-ink bg-sheet px-4 py-16 sm:px-6 lg:py-20">
     <div class="mx-auto max-w-6xl">
       <div class="mb-12 max-w-2xl">
-        <h2 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">How a clean shutdown works</h2>
+        <h2 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">How to dissolve a business in four steps</h2>
         <p class="mt-3 text-base text-muted">
-          State rules vary, but every clean closeout follows four plain stages in order.
+          State rules vary, but the order stays the same. States use different names for the form in step 3, including certificate of dissolution, articles of dissolution and certificate of termination. Find yours in the <a href="/states/" class="font-semibold text-slatebrand underline hover:text-crimson">certificate of dissolution directory</a>.
         </p>
       </div>
       <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
@@ -193,31 +239,5 @@ const annotatedShowcase = [
   </section>
 
   <!-- Plainspoken FAQ -->
-  <section class="border-t-2 border-ink bg-paper px-4 py-16 sm:px-6 lg:py-20">
-    <div class="mx-auto max-w-3xl">
-      <h2 class="mb-8 text-3xl font-bold tracking-tight text-ink">Common questions</h2>
-      <div class="divide-y-2 divide-ink border-y-2 border-ink bg-sheet">
-        <div class="p-6">
-          <h3 class="font-bold text-ink">How much does it cost to dissolve a business?</h3>
-          <p class="mt-2 text-sm leading-relaxed text-muted">Check the filing fee for your entity in the <a class="font-semibold text-slatebrand underline hover:text-crimson" href="/states/">state directory</a>. A $0 filing fee covers that form only — check for unpaid franchise taxes, local bills, and any expedite fee separately.</p>
-        </div>
-        <div class="p-6">
-          <h3 class="font-bold text-ink">How long does a business shutdown take?</h3>
-          <p class="mt-2 text-sm leading-relaxed text-muted">State processing covers the dissolution form alone. Allow extra time for any tax clearance certificate, creditor notices, and local city or county license cancellations.</p>
-        </div>
-        <div class="p-6">
-          <h3 class="font-bold text-ink">Do I need tax clearance before dissolving?</h3>
-          <p class="mt-2 text-sm leading-relaxed text-muted">It depends on your state and entity type. Check your state manual to see whether a clearance certificate or consent letter is required before filing, and review the <a class="font-semibold text-slatebrand underline hover:text-crimson" href="https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business">IRS closing a business instructions</a> for federal returns.</p>
-        </div>
-        <div class="p-6">
-          <h3 class="font-bold text-ink">What happens if I just stop operating without dissolving?</h3>
-          <p class="mt-2 text-sm leading-relaxed text-muted">Your state registration, annual report obligations, minimum franchise taxes, and local business licenses remain active until formally closed. Check your state manual and the <a class="font-semibold text-slatebrand underline hover:text-crimson" href="/cities/">city or county directory</a>.</p>
-        </div>
-        <div class="p-6">
-          <h3 class="font-bold text-ink">Can I dissolve a business that still owes money?</h3>
-          <p class="mt-2 text-sm leading-relaxed text-muted">List every creditor, unpaid tax, and remaining asset first. Ask an attorney about statutory notice periods, personal guarantees, and payout priority before distributing funds to owners.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+  <FaqSection title="Questions about dissolving a business" items={faq} class="border-t-2 border-ink bg-paper" />
 </BaseLayout>

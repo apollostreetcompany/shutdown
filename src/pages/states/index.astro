@@ -1,20 +1,58 @@
 ---
 import { money } from '../../lib/data/money';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import FaqSection from '../../components/FaqSection.astro';
 import UsShutdownMap from '../../components/UsShutdownMap';
 import { mapStatesData } from '../../lib/map-data';
-import { states, feeRange, clearanceCount, formLinkCount } from '../../lib/data/state-view';
-import { SITE_VERIFIED_DATE, breadcrumbJsonLd, jsonLdGraph, webpageJsonLd } from '../../lib/editorial-trust';
+import { states, stateData, stateCount, secretaryOfStateCount, feeRange, clearanceCount, formLinkCount } from '../../lib/data/state-view';
+import { formLabel } from '../../lib/state-seo';
+import { SITE_VERIFIED_DATE, breadcrumbJsonLd, faqJsonLd, jsonLdGraph, webpageJsonLd, type FaqItem } from '../../lib/editorial-trust';
 
 const mapStates = mapStatesData();
-const title = 'State Business Shutdown Guides';
-const description = `Official business dissolution guides for ${states.length} US jurisdictions. Forms, filing fees, tax clearance rules, and local closeout steps from Secretary of State sources.`;
+const onlineCount = states.filter(s => s.entities.llc.onlineFiling).length;
+const title = `Certificate of Dissolution & Secretary of State Filing Directory (${stateCount} States + DC)`;
+const description = `Find the certificate or articles of dissolution, filing fee and Secretary of State or filing office for each of ${stateCount} states and DC. Free official form links.`;
+const steps = [
+  {
+    title: 'Find the right filing office',
+    text: `The filing office is called the Secretary of State in ${secretaryOfStateCount} of ${states.length} jurisdictions. Others use a different name or agency, such as the ${stateData.AZ.agency} or the ${stateData.WI.agency}. Each card above names the office.`,
+  },
+  {
+    title: 'File the certificate or articles of dissolution',
+    text: `Use the form for your entity type and pay the base fee. ${clearanceCount} jurisdictions also require a tax certificate, consent or release for an LLC or corporation.`,
+  },
+  {
+    title: 'Cancel business licenses',
+    text: 'The state filing does not close city or county accounts. Cancel each business license, local tax account and trade name with the office that issued it.',
+    link: { href: '/cities/', text: 'Cancel a city or county business license' },
+  },
+];
+const faq: FaqItem[] = [
+  {
+    q: 'What is a certificate of dissolution?',
+    a: 'It is a form you file with the state to close an LLC or corporation. States use different names for it, including articles of dissolution, statement of dissolution, certificate of termination and certificate of cancellation. Some states require more than one filing, so check the steps for your entity.',
+  },
+  {
+    q: 'Where do I file a certificate of dissolution?',
+    a: 'File it with the state where you formed the LLC or corporation. If you registered to do business in other states, withdraw each of those registrations too. Each state manual covers both filings.',
+  },
+  {
+    q: 'Can I close a business with the Secretary of State online?',
+    a: `${onlineCount} of ${states.length} jurisdictions list an online filing route for LLCs. Look for the ONLINE label on the state card, then check the manual for who can use it.`,
+  },
+  {
+    q: 'Can you file the certificate of dissolution for me?',
+    a: 'Yes. Our Shutdown Agent service prepares and files the dissolution for one entity in its home state for a flat $1,000. State filing fees are separate.',
+    link: { href: '/shutdown-agent/', text: 'See the business dissolution service' },
+  },
+];
 const statesJsonLd = jsonLdGraph([
   webpageJsonLd({ path: '/states/', title: `${title} | Shutdown Assistant`, description, locale: 'en', type: 'CollectionPage', dateModified: SITE_VERIFIED_DATE }),
   breadcrumbJsonLd([
     { name: 'Home', path: '/' },
     { name: 'States', path: '/states/' },
   ]),
+  faqJsonLd('/states/', faq),
 ], 'en');
 ---
 
@@ -27,9 +65,9 @@ const statesJsonLd = jsonLdGraph([
   <section class="px-4 py-14 sm:px-6">
     <div class="mx-auto max-w-6xl">
       <div class="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
-        <div class="max-w-2xl">
-          <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Business Shutdown Manuals by State</h1>
-          <p class="mt-3 text-base text-muted">Select your state to inspect official dissolution forms, filing fees, tax clearance rules, and local agency steps.</p>
+        <div class="max-w-3xl">
+          <h1 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Certificate of Dissolution and Secretary of State Filing Directory</h1>
+          <p class="mt-3 text-base leading-relaxed text-muted">A certificate of dissolution is the form that closes an LLC or corporation with the state. Some states call it articles of dissolution or a certificate of termination. Choose your state to get the right form, its fee, the tax rule and the office that takes it.</p>
         </div>
         <a class="arch-btn-secondary shrink-0" href="/cities/">Find city &amp; county steps →</a>
       </div>
@@ -60,7 +98,7 @@ const statesJsonLd = jsonLdGraph([
       </div>
 
       <!-- Full State Spec Cards -->
-      <h2 class="mb-6 text-2xl font-bold tracking-tight text-ink">Full state directory</h2>
+      <h2 class="mb-6 text-2xl font-bold tracking-tight text-ink">Dissolution forms and fees by state</h2>
       <div class="grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
         {states.map((s: any) => (
           <a
@@ -85,13 +123,39 @@ const statesJsonLd = jsonLdGraph([
               <h3 class="mb-1 text-base font-bold text-ink">{s.name}</h3>
               <p class="mb-4 text-xs text-muted">{s.agency}</p>
             </div>
-            <div class="flex gap-4 border-t border-rule pt-3 font-mono text-xs text-muted">
-              <div>LLC: <span class="font-bold text-ink">{money(s.entities?.llc?.fee)}</span></div>
-              <div>Corp: <span class="font-bold text-ink">{money(s.entities?.corporation?.fee)}</span></div>
-            </div>
+            <dl class="space-y-2 border-t border-rule pt-3 text-xs leading-snug text-muted">
+              {(['llc', 'corporation'] as const).map((key) => (
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <dt class="font-mono font-bold text-ink">{key === 'llc' ? 'LLC' : 'Corp'}</dt>
+                    <dd>{s.entities[key].formName}{s.entities[key].formNumber && <span class="block whitespace-nowrap font-mono">{formLabel(s.entities[key].formNumber, 'en')}</span>}</dd>
+                  </div>
+                  <dd class="shrink-0 font-mono font-bold text-ink">{money(s.entities[key].fee)}</dd>
+                </div>
+              ))}
+            </dl>
           </a>
         ))}
       </div>
     </div>
   </section>
+
+  <!-- Explains the filing behind the directory -->
+  <section class="border-t-2 border-ink bg-sheet px-4 py-16 sm:px-6">
+    <div class="mx-auto max-w-6xl">
+      <h2 class="max-w-2xl text-3xl font-bold tracking-tight text-ink">How to close a business with the Secretary of State</h2>
+      <ol class="mt-8 grid gap-6 md:grid-cols-3">
+        {steps.map((step, i) => (
+          <li class="flex flex-col border-2 border-ink bg-paper p-6">
+            <span class="step-stamp">{i + 1}</span>
+            <h3 class="mt-4 text-lg font-bold tracking-tight text-ink">{step.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">{step.text}</p>
+            {step.link && <a href={step.link.href} class="mt-3 inline-flex min-h-[44px] items-center text-sm font-semibold text-slatebrand underline underline-offset-4 hover:text-crimson">{step.link.text} →</a>}
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <FaqSection title="Certificate of dissolution questions" items={faq} class="border-t-2 border-ink bg-paper" />
 </BaseLayout>

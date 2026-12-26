@@ -1,18 +1,21 @@
 ---
 import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
 import DirectoryIntro from '../../components/DirectoryIntro.astro';
+import FaqSection from '../../components/FaqSection.astro';
 import PricingCard from '../../components/PricingCard.astro';
 import UsShutdownMap from '../../components/UsShutdownMap';
 import { mapStatesData } from '../../lib/map-data';
-import { states } from '../../lib/data/state-view';
+import { clearanceCount, feeRange, stateCount, states } from '../../lib/data/state-view';
+import { money } from '../../lib/data/money';
+import { faqJsonLd, jsonLdGraph, webpageJsonLd, type FaqItem } from '../../lib/editorial-trust';
 
 const mapStates = mapStatesData('es');
 const phases = [
   {
     num: '01',
     img: '/images/birds/01-contract.webp',
-    title: 'Autoriza y documenta el voto',
-    desc: 'Sigue el acuerdo operativo o los estatutos para aprobar la disolución y guarda las actas firmadas para el estado y el IRS.',
+    title: 'Aprueba la disolución',
+    desc: 'Sigue el acuerdo operativo o los estatutos para aprobar la disolución. Guarda las actas firmadas para el estado y el IRS.',
   },
   {
     num: '02',
@@ -23,8 +26,8 @@ const phases = [
   {
     num: '03',
     img: '/images/birds/03-envelope.webp',
-    title: 'Presenta la disolución estatal y local',
-    desc: 'Envía los Artículos de Disolución o Cancelación al estado y cancela licencias comerciales y nombres registrados ante la ciudad o condado.',
+    title: 'Presenta el certificado de disolución',
+    desc: 'Envía el certificado o los artículos de disolución a la oficina de registro de tu estado. Después cancela las licencias comerciales y los nombres registrados ante la ciudad o el condado.',
   },
   {
     num: '04',
@@ -41,11 +44,54 @@ const annotatedShowcase = [
   { code: 'FL', slug: 'florida', form: 'CR2E048', note: 'Tarifa $25 para LLC y límite de 90 días para fecha diferida' },
   { code: 'NY', slug: 'new-york', form: 'DOS-1337-f', note: 'Consentimientos escritos de NYS DTF + NYC Finance y tarifa de $60' },
 ];
+
+const title = `Cómo cerrar una empresa o LLC en Estados Unidos (${stateCount} estados + DC)`;
+const description = 'Cierra una empresa o LLC en cuatro pasos: aprueba el cierre, resuelve los impuestos, presenta el certificado de disolución y cierra tus cuentas del IRS y locales.';
+const faq: FaqItem[] = [
+  {
+    q: '¿Cómo disuelvo una LLC o corporación?',
+    a: 'Aprueba la disolución según tu acuerdo operativo o tus estatutos, resuelve los impuestos estatales y presenta el formulario de disolución ante tu estado. Después presenta las declaraciones federales finales y cierra tus cuentas fiscales estatales y licencias locales.',
+    link: { href: '/es/states/', text: 'Busca el formulario y la tarifa de tu estado' },
+  },
+  {
+    q: '¿Cuánto cuesta disolver una empresa?',
+    a: `Las tarifas base para LLC y corporaciones van de ${feeRange.map(n => money(n, 'es')).join(' a ')} en ${states.length} jurisdicciones. Eso cubre solo el formulario. Revisa por separado los impuestos de franquicia pendientes, las cuentas locales y cualquier cargo por trámite acelerado.`,
+    link: { href: '/es/states/', text: 'Compara las tarifas por estado' },
+  },
+  {
+    q: '¿Cuánto tarda el cierre de una empresa?',
+    a: 'El plazo del estado cubre solo el formulario de disolución. Reserva más tiempo para el certificado fiscal, los avisos a acreedores y la cancelación de licencias de la ciudad o el condado.',
+  },
+  {
+    q: '¿Necesito una liquidación fiscal antes de disolver?',
+    a: `Depende de tu estado y del tipo de entidad. ${clearanceCount} de las ${states.length} jurisdicciones que seguimos exigen un certificado, consentimiento o autorización fiscal para una LLC o corporación. El manual de tu estado muestra la regla de cada una.`,
+    link: { href: 'https://www.irs.gov/businesses/small-businesses-self-employed/closing-a-business', text: 'Lee los pasos del IRS para cerrar un negocio' },
+  },
+  {
+    q: '¿Qué pasa si dejo de operar sin disolver la empresa?',
+    a: 'Tu registro estatal, los informes anuales, los impuestos mínimos de franquicia y las licencias locales siguen activos hasta que los cierres formalmente.',
+    link: { href: '/es/cities/', text: 'Busca los trámites de tu ciudad o condado' },
+  },
+  {
+    q: '¿Puedo disolver una empresa que todavía tiene deudas?',
+    a: 'Primero haz una lista de todos los acreedores, impuestos pendientes y bienes restantes. Pregunta a un abogado por los plazos de aviso, las garantías personales y el orden de pago antes de repartir fondos entre los dueños.',
+  },
+  {
+    q: '¿Alguien puede disolver mi empresa por mí?',
+    a: 'Sí. Nuestro Agente de Cierre prepara y presenta los trámites de una entidad en su estado de origen por una tarifa fija de $1,000. Las tarifas estatales se pagan aparte. Tú revisas y firmas.',
+    link: { href: '/es/shutdown-agent/', text: 'Ver el servicio de disolución de empresas' },
+  },
+];
+const homeJsonLd = jsonLdGraph([
+  webpageJsonLd({ path: '/es/', title: `${title} | Shutdown Assistant`, description, locale: 'es' }),
+  faqJsonLd('/es/', faq, 'es'),
+], 'es');
 ---
 
 <BaseLayoutES
-  title="Cómo cerrar tu negocio en Estados Unidos"
-  description="Consulta las guías estatales gratuitas y busca los trámites de tu ciudad o condado para cerrar un negocio en Estados Unidos."
+  title={title}
+  description={description}
+  jsonLd={homeJsonLd}
 >
   <DirectoryIntro locale="es" />
 
@@ -66,9 +112,9 @@ const annotatedShowcase = [
   <section class="border-y-2 border-ink bg-sheet px-4 py-16 sm:px-6 lg:py-20">
     <div class="mx-auto max-w-6xl">
       <div class="mb-12 max-w-2xl">
-        <h2 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Cómo funciona un cierre ordenado</h2>
+        <h2 class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">Cómo disolver una empresa en cuatro pasos</h2>
         <p class="mt-3 text-base text-muted">
-          Las reglas cambian según el estado, pero cada cierre limpio sigue cuatro etapas claras en orden.
+          Las reglas cambian según el estado, pero el orden es el mismo. Cada estado da un nombre distinto al formulario del paso 3, como certificado de disolución, artículos de disolución o certificado de terminación. Busca el tuyo en el <a href="/es/states/" class="font-semibold text-slatebrand underline hover:text-crimson">directorio de certificados de disolución</a>.
         </p>
       </div>
       <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
@@ -190,4 +236,6 @@ const annotatedShowcase = [
       </div>
     </div>
   </section>
+
+  <FaqSection title="Preguntas sobre el cierre de una empresa" items={faq} class="border-t-2 border-ink bg-paper" />
 </BaseLayoutES>

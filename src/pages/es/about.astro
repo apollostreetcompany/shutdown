@@ -5,7 +5,9 @@ import {
   CONTACT_EMAIL,
   EDITOR_IN_CHIEF_NAME,
   EDITORIAL_AUTHOR,
+  FOUNDER_X_URL,
   JURISDICTION_COUNT,
+  PUBLISHER_GITHUB_URL,
   SITE_VERIFIED_DATE,
   breadcrumbJsonLd,
   jsonLdGraph,
@@ -79,13 +81,17 @@ const jsonLd = jsonLdGraph([
             <p class="mt-4 text-sm leading-relaxed text-muted">
               Ryan es graduado del MIT y del Programa Huntsman de la Universidad de Pensilvania, Quora Top Writer y autor publicado en Forbes. Esas credenciales no sustituyen la verificación con fuentes primarias; muestran quién responde por el sistema editorial, las correcciones y el estándar de utilidad de Shutdown Assistant.
             </p>
+            <p class="mt-3 flex flex-wrap gap-x-6 text-sm">
+              <a href={FOUNDER_X_URL} rel="me noopener" target="_blank" class="inline-flex min-h-[44px] items-center font-semibold text-slatebrand underline underline-offset-4 hover:text-crimson">Ryan Borker en X (@borker) ↗</a>
+              <a href={PUBLISHER_GITHUB_URL} rel="noopener" target="_blank" class="inline-flex min-h-[44px] items-center font-semibold text-slatebrand underline underline-offset-4 hover:text-crimson">Cuenta del sitio en GitHub (apollostreetcompany) ↗</a>
+            </p>
           </section>
         </div>
 
         <section class="border-2 border-ink bg-ink p-6 text-white sm:p-8">
           <h2 class="mb-3 text-2xl font-bold tracking-tight">Acceso bilingüe y responsabilidad documental</h2>
           <p class="text-sm leading-relaxed text-rule">
-            Cerrar una LLC o corporación en orden importa tanto para emprendedores hispanohablantes como para fundadores en inglés. Mantenemos manuales paralelos en inglés y español en las {JURISDICTION_COUNT} jurisdicciones con controles automáticos de fuentes y paridad para que tarifas, formularios y enlaces oficiales coincidan siempre.
+            Cerrar una LLC o corporación en orden importa tanto para emprendedores hispanohablantes como para fundadores en inglés. Mantenemos manuales paralelos en inglés y español en las {JURISDICTION_COUNT} jurisdicciones con controles automáticos de fuentes y paridad para que tarifas, formularios y enlaces oficiales coincidan siempre. <a href="/es/editorial/" class="font-semibold text-white underline hover:text-rule">Mira cómo verificamos formularios y tarifas</a>.
           </p>
           <p class="mt-4 text-sm leading-relaxed text-rule">
             Envía correcciones editoriales, dudas sobre fuentes o consultas de soporte a{' '}

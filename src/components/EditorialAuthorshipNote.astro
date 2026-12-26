@@ -5,6 +5,7 @@ import {
   EDITORIAL_AUTHOR,
   SITE_VERIFIED_DATE,
   aboutPath,
+  editorialPath,
   standardsPath,
 } from '../lib/editorial-trust';
 
@@ -29,6 +30,7 @@ const dateText = verifiedDate || SITE_VERIFIED_DATE;
 const hasSources = typeof sourceCount === 'number' && sourceCount > 0;
 const standardsHref = standardsPath(locale);
 const aboutHref = aboutPath(locale);
+const editorialHref = editorialPath(locale);
 ---
 
 <aside
@@ -57,6 +59,8 @@ const aboutHref = aboutPath(locale);
       )}
       Usa esta página como punto de partida informativo y confirma las reglas vigentes directamente con la agencia estatal.{' '}
       <span class="inline">
+        <a href={editorialHref} class="font-semibold text-slatebrand underline hover:text-crimson">Cómo verificamos</a>
+        {' · '}
         <a href={standardsHref} class="font-semibold text-slatebrand underline hover:text-crimson">Estándares editoriales</a>
         {' · '}
         <a href={aboutHref} class="font-semibold text-slatebrand underline hover:text-crimson">Quiénes somos</a>
@@ -82,6 +86,8 @@ const aboutHref = aboutPath(locale);
       )}
       Treat this page as an informational starting point and confirm current rules directly with the filing agency.{' '}
       <span class="inline">
+        <a href={editorialHref} class="font-semibold text-slatebrand underline hover:text-crimson">How we verify</a>
+        {' · '}
         <a href={standardsHref} class="font-semibold text-slatebrand underline hover:text-crimson">Editorial standards</a>
         {' · '}
         <a href={aboutHref} class="font-semibold text-slatebrand underline hover:text-crimson">About</a>

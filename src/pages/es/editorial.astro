@@ -1,0 +1,130 @@
+---
+import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
+import { states, stateView } from '../../lib/data/state-view';
+import {
+  CONTACT_EMAIL,
+  EDITOR_IN_CHIEF_NAME,
+  JURISDICTION_COUNT,
+  SITE_VERIFIED_DATE,
+  breadcrumbJsonLd,
+  jsonLdGraph,
+  webpageJsonLd,
+} from '../../lib/editorial-trust';
+
+// These statements describe checks in scripts/lint_shutdown_content.py. Update both together.
+const title = 'Política Editorial: Cómo Verificamos Formularios y Tarifas Estatales';
+const description =
+  'Cómo Shutdown Assistant compara formularios de disolución, tarifas y reglas fiscales con los documentos oficiales de cada agencia, y cómo reportar una corrección.';
+const steps = [
+  { title: 'Guardamos el original.', text: 'Conservamos una copia de la página o del PDF de la agencia y registramos su hash SHA-256. El hash es una huella que cambia si cambia el archivo.' },
+  { title: 'Citamos palabra por palabra.', text: 'Cada fuente incluye un fragmento copiado del documento. Al importar un registro, un control vuelve a calcular el hash y confirma que el fragmento aparece en la copia guardada.' },
+  { title: 'Rastreamos los números.', text: 'Los montos, los plazos y los números de ley deben aparecer en un fragmento vinculado a ese mismo campo. Un número sin fragmento que lo respalde bloquea la publicación.' },
+  { title: 'Registramos el formulario con el nombre que usa la agencia.', text: 'Conservamos el nombre y el número oficiales tal como los escribe la agencia. Una revisión aparte compara el documento con el tipo de trámite, y el manual enlaza el formulario o la página de la agencia para que puedas comprobarlo.' },
+];
+const records = states.map(({ code }) => stateView(code, 'es')).sort((a, b) => a.name.localeCompare(b.name, 'es'));
+const officialSources = records.reduce((total, s) => total + s.officialSources.length, 0);
+
+const jsonLd = jsonLdGraph([
+  webpageJsonLd({ path: '/es/editorial/', title: `${title} | Shutdown Assistant`, description, locale: 'es', dateModified: SITE_VERIFIED_DATE }),
+  breadcrumbJsonLd([
+    { name: 'Inicio', path: '/es/' },
+    { name: 'Política Editorial', path: '/es/editorial/' },
+  ]),
+], 'es');
+---
+
+<BaseLayoutES title={title} description={description} jsonLd={jsonLd}>
+  <article class="px-4 py-14 sm:px-6 lg:py-16">
+    <div class="mx-auto max-w-4xl">
+      <header class="mb-8 border-b-2 border-ink pb-8">
+        <div class="mb-3 font-mono text-xs font-bold uppercase tracking-wider text-crimson">Política editorial</div>
+        <h1 class="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">Cómo verificamos formularios, tarifas y reglas fiscales de cada estado</h1>
+        <p class="mt-4 max-w-3xl text-lg leading-relaxed text-muted">Cada manual estatal parte de los documentos de la propia agencia que recibe el trámite. Esta página explica qué guardamos, qué comprueban nuestros controles, qué hace la IA y cómo reportar un error.</p>
+        <p class="mt-4 font-mono text-xs font-bold leading-relaxed text-muted">{officialSources} enlaces a fuentes oficiales en {JURISDICTION_COUNT} jurisdicciones. Última revisión: {SITE_VERIFIED_DATE}.</p>
+      </header>
+
+      <div class="space-y-6">
+        <section class="border-2 border-ink bg-sheet p-6 shadow-arch-sm sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">Solo usamos fuentes oficiales</h2>
+          <p class="leading-relaxed text-muted">Trabajamos con la oficina que recibe el trámite, la agencia fiscal y la agencia laboral del estado, las leyes estatales y el IRS. La mayoría de los enlaces están en dominios .gov. El resto está en otros dominios que usa el propio estado, como Sunbiz de Florida.</p>
+          <p class="mt-4 leading-relaxed text-muted">Cada registro estatal indica qué dominios oficiales acepta. Una fuente en cualquier otro dominio no pasa nuestros controles. Tampoco pasa una página que no cargó bien cuando la guardamos.</p>
+        </section>
+
+        <section class="border-2 border-ink bg-paper p-6 sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">Cómo se publica un formulario, una tarifa o un plazo</h2>
+          <ol class="mt-5 space-y-5">
+            {steps.map((step, i) => (
+              <li class="flex gap-4">
+                <span class="step-stamp shrink-0">{i + 1}</span>
+                <div>
+                  <h3 class="font-bold text-ink">{step.title}</h3>
+                  <p class="mt-1 leading-relaxed text-muted">{step.text}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section class="border-2 border-ink bg-sheet p-6 shadow-arch-sm sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">La liquidación fiscal se revisa por tipo de entidad</h2>
+          <p class="leading-relaxed text-muted">En un mismo estado, las LLC y las corporaciones pueden seguir reglas fiscales distintas, así que las registramos por separado. El registro indica si el certificado o consentimiento fiscal va antes de presentar, junto con el trámite, antes de la aprobación o después de presentar, o si no hace falta.</p>
+          <p class="mt-4 leading-relaxed text-muted">Si las instrucciones oficiales no resuelven la duda, el manual dice “Sin verificar”. Si no podemos confirmar una tarifa, dice “No publicada”. No llenamos los vacíos con estimaciones.</p>
+        </section>
+
+        <div class="grid gap-6 md:grid-cols-2">
+          <section class="border-2 border-ink bg-paper p-6 sm:p-8">
+            <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">Las fechas indican cuándo revisamos la fuente</h2>
+            <p class="leading-relaxed text-muted">Cada manual muestra la fecha de su revisión de fuentes más antigua, no la fecha en que se generó la página. Una fuente con más de 120 días no pasa nuestros controles hasta que la guardamos de nuevo.</p>
+          </section>
+          <section class="border-2 border-ink bg-paper p-6 sm:p-8">
+            <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">El inglés y el español deben coincidir</h2>
+            <p class="leading-relaxed text-muted">Antes de publicar, un control compara los manuales terminados en inglés y español. Cada número, monto, código de formulario y enlace oficial debe coincidir en ambas páginas.</p>
+          </section>
+        </div>
+
+        <section class="border-2 border-ink bg-sheet p-6 shadow-arch-sm sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">Qué hace la IA y qué no hace</h2>
+          <p class="leading-relaxed text-muted">Las herramientas de IA nos ayudan a extraer texto, redactar, traducir y comparar registros. Nunca aceptamos el resultado de la IA como fuente. Cada dato necesita un documento oficial que lo respalde.</p>
+          <p class="mt-4 leading-relaxed text-muted"><a href="/es/about/#ryan-borker" class="font-semibold text-ink underline hover:text-crimson">{EDITOR_IN_CHIEF_NAME}</a>, fundador y editor en jefe, supervisa los estándares editoriales y responde por lo que publicamos. Para conocer la autoría, las reglas de publicación y cómo separamos los productos de pago, lee nuestros <a href="/es/editorial-standards/" class="font-semibold text-slatebrand underline hover:text-crimson">Estándares Editoriales</a>.</p>
+        </section>
+
+        <section id="corrections" class="scroll-mt-24 border-2 border-ink bg-ink p-6 text-white sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight">Reporta una corrección</h2>
+          <p class="leading-relaxed text-rule">Envía la dirección de la página, el dato que parece incorrecto y un enlace a la fuente oficial si lo tienes. Comparamos tu reporte con el documento vigente de la agencia. Cuando cambia un dato, los manuales en inglés y español deben cambiar juntos o el control de publicación falla.</p>
+          <p class="mt-4 leading-relaxed text-rule">Las tarifas, los formularios y los trámites fiscales de los estados cambian sin previo aviso. Confirma el formulario y la tarifa vigentes con la agencia antes de presentar o pagar.</p>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a href={`mailto:${CONTACT_EMAIL}?subject=Correccion`} class="inline-flex min-h-[44px] items-center border-2 border-white bg-white px-5 py-2.5 text-sm font-bold text-ink transition hover:bg-paper">Enviar una corrección</a>
+            <a href="/es/states/" class="inline-flex min-h-[44px] items-center border-2 border-white px-5 py-2.5 text-sm font-bold text-white transition hover:bg-white hover:text-ink">Ver el directorio de estados →</a>
+          </div>
+          <p class="mt-4 break-all font-mono text-xs text-rule">{CONTACT_EMAIL}</p>
+        </section>
+
+        <section>
+          <h2 class="mb-2 text-2xl font-bold tracking-tight text-ink">Fechas de revisión por jurisdicción</h2>
+          <p class="mb-4 text-sm leading-relaxed text-muted">La fecha es la revisión de fuentes más antigua de cada manual. La última columna cuenta sus enlaces a fuentes oficiales.</p>
+          <table class="w-full border-2 border-ink bg-sheet text-sm">
+            <thead>
+              <tr class="border-b-2 border-ink bg-paper text-left font-mono text-[11px] uppercase tracking-wider text-muted">
+                <th scope="col" class="p-3 sm:px-4">Jurisdicción y agencia</th>
+                <th scope="col" class="p-3 sm:px-4">Revisado</th>
+                <th scope="col" class="p-3 text-right sm:px-4">Fuentes</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-rule">
+              {records.map((s) => (
+                <tr>
+                  <th scope="row" class="px-3 py-2 text-left font-normal sm:px-4">
+                    <a href={`/es/states/${s.slug}/`} class="inline-flex min-h-[44px] items-center font-bold text-slatebrand underline underline-offset-4 hover:text-crimson">{s.name}</a>
+                    <span class="block text-xs leading-relaxed text-muted" lang="en">{s.agency}</span>
+                  </th>
+                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-ink sm:px-4">{s.verifiedAt}</td>
+                  <td class="px-3 py-2 text-right font-mono text-xs text-ink sm:px-4">{s.officialSources.length}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </div>
+  </article>
+</BaseLayoutES>

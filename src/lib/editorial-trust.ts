@@ -3,6 +3,8 @@ import registry from '../../data/states/index.json';
 export const SITE_ORIGIN = 'https://shutdownassistant.com';
 export const CONTACT_EMAIL = 'apollostreetcompany@gmail.com';
 export const EDITOR_IN_CHIEF_NAME = 'Ryan Borker';
+export const FOUNDER_X_URL = 'https://x.com/borker';
+export const PUBLISHER_GITHUB_URL = 'https://github.com/apollostreetcompany';
 
 export const EDITORIAL_AUTHOR = {
   en: 'Shutdown Assistant Editorial Team',
@@ -31,6 +33,11 @@ export function standardsPath(locale: 'en' | 'es' = 'en') {
   return locale === 'es' ? '/es/editorial-standards/' : '/editorial-standards/';
 }
 
+/** Verification method for forms, fees and tax rules. Authorship and publishing rules live at standardsPath. */
+export function editorialPath(locale: 'en' | 'es' = 'en') {
+  return locale === 'es' ? '/es/editorial/' : '/editorial/';
+}
+
 export function aboutPath(locale: 'en' | 'es' = 'en') {
   return locale === 'es' ? '/es/about/' : '/about/';
 }
@@ -53,7 +60,10 @@ export function organizationJsonLd(locale: 'en' | 'es' = 'en', site = SITE_ORIGI
       name: EDITOR_IN_CHIEF_NAME,
       jobTitle: EDITOR_TITLE[locale],
       url: absoluteUrl(aboutPath(locale) + '#ryan-borker', site),
+      sameAs: [FOUNDER_X_URL],
     },
+    sameAs: [PUBLISHER_GITHUB_URL],
+    publishingPrinciples: absoluteUrl(editorialPath(locale), site),
     contactPoint: [
       {
         '@type': 'ContactPoint',
@@ -168,6 +178,26 @@ export function articleJsonLd({
       name: EDITOR_IN_CHIEF_NAME,
       jobTitle: EDITOR_TITLE[locale],
     },
+  };
+}
+
+export interface FaqItem {
+  q: string;
+  /** Plain text only. The structured data repeats this answer exactly as the page shows it. */
+  a: string;
+  link?: { href: string; text: string };
+}
+
+export function faqJsonLd(path: string, items: FaqItem[], locale: 'en' | 'es' = 'en', site = SITE_ORIGIN) {
+  return {
+    '@type': 'FAQPage',
+    '@id': `${absoluteUrl(path, site)}#faq`,
+    inLanguage: locale === 'es' ? 'es-US' : 'en-US',
+    mainEntity: items.map(({ q, a }) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
   };
 }
 

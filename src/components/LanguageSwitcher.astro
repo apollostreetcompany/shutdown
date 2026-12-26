@@ -28,6 +28,9 @@ const isEn = currentLocale === 'en';
       isEn ? 'bg-ink text-white' : 'text-ink hover:bg-paper',
     ]}
     aria-current={isEn ? 'page' : undefined}
+    rel={isEn ? undefined : 'alternate'}
+    hreflang="en"
+    lang="en"
   >EN</a>
   <a
     href={isEn ? switchUrl : Astro.url.pathname}
@@ -36,5 +39,8 @@ const isEn = currentLocale === 'en';
       !isEn ? 'bg-ink text-white' : 'text-ink hover:bg-paper',
     ]}
     aria-current={!isEn ? 'page' : undefined}
+    rel={isEn ? 'alternate' : undefined}
+    hreflang="es"
+    lang="es"
   >ES</a>
 </div>

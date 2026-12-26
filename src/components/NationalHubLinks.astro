@@ -1,0 +1,33 @@
+---
+import type { Locale } from '../lib/data/state-view';
+
+interface Props { locale: Locale }
+const es = Astro.props.locale === 'es';
+const links = es
+  ? [
+      { href: '/es/', text: 'Cómo cerrar una empresa en Estados Unidos', note: 'Los cuatro pasos, en orden' },
+      { href: '/es/states/', text: 'Directorio de certificados de disolución por estado', note: 'Formularios, tarifas y oficinas de cada estado y D.C.' },
+      { href: '/es/shutdown-agent/', text: 'Servicio de disolución de empresas (tarifa fija de $1,000)', note: 'Preparamos y presentamos los trámites por ti' },
+      { href: '/es/pricing/', text: 'Precios del kit de cierre y del servicio', note: 'Compara el manual gratuito con las opciones de pago' },
+    ]
+  : [
+      { href: '/', text: 'How to dissolve a business nationwide', note: 'The four steps, in order' },
+      { href: '/states/', text: 'Secretary of State certificate of dissolution directory', note: 'Forms, fees and offices for every state and D.C.' },
+      { href: '/shutdown-agent/', text: 'Full-service business dissolution service ($1,000 flat fee)', note: 'We prepare and file the paperwork for you' },
+      { href: '/pricing/', text: 'Action Kit and dissolution service pricing', note: 'Compare the free manual with the paid options' },
+    ];
+---
+
+<nav class="mb-14 border-2 border-ink bg-sheet p-5 sm:p-6" aria-labelledby="national-directory">
+  <h2 id="national-directory" class="text-base font-bold tracking-tight text-ink">
+    {es ? 'Parte de nuestro directorio nacional de cierre' : 'Part of our national closeout directory'}
+  </h2>
+  <ul class="mt-3 grid gap-x-8 gap-y-1 sm:grid-cols-2">
+    {links.map(({ href, text, note }) => (
+      <li class="border-t border-rule py-3">
+        <a href={href} class="inline-flex min-h-[44px] items-center text-sm font-semibold leading-snug text-slatebrand underline underline-offset-4 hover:text-crimson">{text}</a>
+        <p class="text-xs leading-relaxed text-muted">{note}</p>
+      </li>
+    ))}
+  </ul>
+</nav>

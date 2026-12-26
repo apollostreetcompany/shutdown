@@ -5,7 +5,9 @@ import {
   CONTACT_EMAIL,
   EDITOR_IN_CHIEF_NAME,
   EDITORIAL_AUTHOR,
+  FOUNDER_X_URL,
   JURISDICTION_COUNT,
+  PUBLISHER_GITHUB_URL,
   SITE_VERIFIED_DATE,
   breadcrumbJsonLd,
   jsonLdGraph,
@@ -79,13 +81,17 @@ const jsonLd = jsonLdGraph([
             <p class="mt-4 text-sm leading-relaxed text-muted">
               Ryan is an MIT and University of Pennsylvania Huntsman Program graduate, a Quora Top Writer, and has been published in Forbes. Those credentials do not replace primary source checking; they clarify who is accountable for the editorial system, correction process, and standard of usefulness Shutdown Assistant aims to meet.
             </p>
+            <p class="mt-3 flex flex-wrap gap-x-6 text-sm">
+              <a href={FOUNDER_X_URL} rel="me noopener" target="_blank" class="inline-flex min-h-[44px] items-center font-semibold text-slatebrand underline underline-offset-4 hover:text-crimson">Ryan Borker on X (@borker) ↗</a>
+              <a href={PUBLISHER_GITHUB_URL} rel="noopener" target="_blank" class="inline-flex min-h-[44px] items-center font-semibold text-slatebrand underline underline-offset-4 hover:text-crimson">Site publisher on GitHub (apollostreetcompany) ↗</a>
+            </p>
           </section>
         </div>
 
         <section class="border-2 border-ink bg-ink p-6 text-white sm:p-8">
           <h2 class="mb-3 text-2xl font-bold tracking-tight">Bilingual access and source accountability</h2>
           <p class="text-sm leading-relaxed text-rule">
-            Closing an LLC or corporation cleanly matters just as much for Spanish-speaking business owners as English-speaking founders. We maintain parallel English and Spanish manuals across all {JURISDICTION_COUNT} jurisdictions with automated source-trace and parity checks so fees, form numbers, and government URLs stay aligned.
+            Closing an LLC or corporation cleanly matters just as much for Spanish-speaking business owners as English-speaking founders. We maintain parallel English and Spanish manuals across all {JURISDICTION_COUNT} jurisdictions with automated source-trace and parity checks so fees, form numbers, and government URLs stay aligned. <a href="/editorial/" class="font-semibold text-white underline hover:text-rule">See how we verify forms and fees</a>.
           </p>
           <p class="mt-4 text-sm leading-relaxed text-rule">
             Send editorial corrections, source disputes, or customer support questions to{' '}

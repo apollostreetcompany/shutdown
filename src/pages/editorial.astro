@@ -1,0 +1,130 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { states, stateView } from '../lib/data/state-view';
+import {
+  CONTACT_EMAIL,
+  EDITOR_IN_CHIEF_NAME,
+  JURISDICTION_COUNT,
+  SITE_VERIFIED_DATE,
+  breadcrumbJsonLd,
+  jsonLdGraph,
+  webpageJsonLd,
+} from '../lib/editorial-trust';
+
+// These statements describe checks in scripts/lint_shutdown_content.py. Update both together.
+const title = 'Editorial Policy: How We Verify State Filing Forms and Fees';
+const description =
+  'How Shutdown Assistant checks state dissolution forms, filing fees and tax clearance rules against official agency documents, and how to report a correction.';
+const steps = [
+  { title: 'Save the original.', text: 'We keep a copy of the agency page or PDF and record its SHA-256 hash. The hash is a fingerprint that changes if the file changes.' },
+  { title: 'Quote it word for word.', text: 'Each source carries an excerpt copied from the document. When we import a record, a check recomputes the hash and confirms that the excerpt appears in the saved copy.' },
+  { title: 'Trace the numbers.', text: 'Dollar amounts, time limits and statute numbers must appear in an excerpt tied to that exact field. A number with no matching excerpt blocks the release.' },
+  { title: 'Record the form as the agency names it.', text: 'We keep the official form name and number in the agency’s wording. A separate review compares the document with the filing type, and the manual links the form or the agency’s filing page so you can check it yourself.' },
+];
+const records = states.map(({ code }) => stateView(code, 'en'));
+const officialSources = records.reduce((total, s) => total + s.officialSources.length, 0);
+
+const jsonLd = jsonLdGraph([
+  webpageJsonLd({ path: '/editorial/', title: `${title} | Shutdown Assistant`, description, locale: 'en', dateModified: SITE_VERIFIED_DATE }),
+  breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Editorial Policy', path: '/editorial/' },
+  ]),
+], 'en');
+---
+
+<BaseLayout title={title} description={description} locale="en" jsonLd={jsonLd}>
+  <article class="px-4 py-14 sm:px-6 lg:py-16">
+    <div class="mx-auto max-w-4xl">
+      <header class="mb-8 border-b-2 border-ink pb-8">
+        <div class="mb-3 font-mono text-xs font-bold uppercase tracking-wider text-crimson">Editorial policy</div>
+        <h1 class="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">How we verify state filing forms, fees and tax rules</h1>
+        <p class="mt-4 max-w-3xl text-lg leading-relaxed text-muted">Every state manual starts with the filing agency’s own documents. This page explains what we save, what our checks test, what AI does, and how to report a mistake.</p>
+        <p class="mt-4 font-mono text-xs font-bold leading-relaxed text-muted">{officialSources} official source links across {JURISDICTION_COUNT} jurisdictions. Latest check: {SITE_VERIFIED_DATE}.</p>
+      </header>
+
+      <div class="space-y-6">
+        <section class="border-2 border-ink bg-sheet p-6 shadow-arch-sm sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">We use official sources only</h2>
+          <p class="leading-relaxed text-muted">We work from the office that accepts the filing, the state tax agency, the labor agency, state statutes and the IRS. Most source links are on .gov domains. The rest are on other domains the state itself uses, such as Florida’s Sunbiz.</p>
+          <p class="mt-4 leading-relaxed text-muted">Each state record lists the agency domains it accepts. A source on any other domain fails our checks. So does a page that did not load correctly when we captured it.</p>
+        </section>
+
+        <section class="border-2 border-ink bg-paper p-6 sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">How a form, fee or deadline gets published</h2>
+          <ol class="mt-5 space-y-5">
+            {steps.map((step, i) => (
+              <li class="flex gap-4">
+                <span class="step-stamp shrink-0">{i + 1}</span>
+                <div>
+                  <h3 class="font-bold text-ink">{step.title}</h3>
+                  <p class="mt-1 leading-relaxed text-muted">{step.text}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section class="border-2 border-ink bg-sheet p-6 shadow-arch-sm sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">Tax clearance is checked for each entity type</h2>
+          <p class="leading-relaxed text-muted">LLCs and corporations in the same state can follow different tax rules, so we record them separately. The record says whether a tax certificate or consent comes before filing, with the filing, before approval or after filing, or whether none is needed.</p>
+          <p class="mt-4 leading-relaxed text-muted">If the official instructions do not settle the question, the manual says “Not verified”. If we cannot confirm a fee, it says “Not published”. We do not fill gaps with estimates.</p>
+        </section>
+
+        <div class="grid gap-6 md:grid-cols-2">
+          <section class="border-2 border-ink bg-paper p-6 sm:p-8">
+            <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">Dates show when we checked the source</h2>
+            <p class="leading-relaxed text-muted">Each manual shows the date of its oldest source check, not the date the page was built. A source older than 120 days fails our release checks until we capture it again.</p>
+          </section>
+          <section class="border-2 border-ink bg-paper p-6 sm:p-8">
+            <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">English and Spanish must match</h2>
+            <p class="leading-relaxed text-muted">Before release, a check compares the finished English and Spanish manuals. Every number, dollar amount, form ID and official link must match on both pages.</p>
+          </section>
+        </div>
+
+        <section class="border-2 border-ink bg-sheet p-6 shadow-arch-sm sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight text-ink">What AI does, and what it does not do</h2>
+          <p class="leading-relaxed text-muted">AI tools help us extract text, draft copy, translate and compare records. AI output is never accepted as a source. A fact still needs an official document behind it.</p>
+          <p class="mt-4 leading-relaxed text-muted"><a href="/about/#ryan-borker" class="font-semibold text-ink underline hover:text-crimson">{EDITOR_IN_CHIEF_NAME}</a>, founder and editor-in-chief, oversees the editorial standards and answers for what we publish. For authorship, publishing rules and how paid products are kept separate, read our <a href="/editorial-standards/" class="font-semibold text-slatebrand underline hover:text-crimson">Editorial Standards</a>.</p>
+        </section>
+
+        <section id="corrections" class="scroll-mt-24 border-2 border-ink bg-ink p-6 text-white sm:p-8">
+          <h2 class="mb-3 text-2xl font-bold tracking-tight">Report a correction</h2>
+          <p class="leading-relaxed text-rule">Send the page address, the detail that looks wrong, and a link to the official source if you have one. We compare your report with the agency’s current document. When a fact changes, the English and Spanish manuals must change together or the release check fails.</p>
+          <p class="mt-4 leading-relaxed text-rule">State fees, forms and tax procedures change without notice. Confirm the current form and fee with the agency before you file or pay.</p>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a href={`mailto:${CONTACT_EMAIL}?subject=Correction`} class="inline-flex min-h-[44px] items-center border-2 border-white bg-white px-5 py-2.5 text-sm font-bold text-ink transition hover:bg-paper">Email a correction</a>
+            <a href="/states/" class="inline-flex min-h-[44px] items-center border-2 border-white px-5 py-2.5 text-sm font-bold text-white transition hover:bg-white hover:text-ink">Browse the state directory →</a>
+          </div>
+          <p class="mt-4 break-all font-mono text-xs text-rule">{CONTACT_EMAIL}</p>
+        </section>
+
+        <section>
+          <h2 class="mb-2 text-2xl font-bold tracking-tight text-ink">Check dates by jurisdiction</h2>
+          <p class="mb-4 text-sm leading-relaxed text-muted">The date is the oldest source check behind each manual. The last column counts its official source links.</p>
+          <table class="w-full border-2 border-ink bg-sheet text-sm">
+            <thead>
+              <tr class="border-b-2 border-ink bg-paper text-left font-mono text-[11px] uppercase tracking-wider text-muted">
+                <th scope="col" class="p-3 sm:px-4">Jurisdiction and filing agency</th>
+                <th scope="col" class="p-3 sm:px-4">Checked</th>
+                <th scope="col" class="p-3 text-right sm:px-4">Sources</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-rule">
+              {records.map((s) => (
+                <tr>
+                  <th scope="row" class="px-3 py-2 text-left font-normal sm:px-4">
+                    <a href={`/states/${s.slug}/`} class="inline-flex min-h-[44px] items-center font-bold text-slatebrand underline underline-offset-4 hover:text-crimson">{s.name}</a>
+                    <span class="block text-xs leading-relaxed text-muted">{s.agency}</span>
+                  </th>
+                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-ink sm:px-4">{s.verifiedAt}</td>
+                  <td class="px-3 py-2 text-right font-mono text-xs text-ink sm:px-4">{s.officialSources.length}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

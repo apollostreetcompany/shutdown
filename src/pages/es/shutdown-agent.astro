@@ -1,23 +1,69 @@
 ---
 import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
+import FaqSection from '../../components/FaqSection.astro';
+import { absoluteUrl, breadcrumbJsonLd, faqJsonLd, jsonLdGraph, webpageJsonLd, type FaqItem } from '../../lib/editorial-trust';
+
+const title = 'Servicio de disolución de empresas ($1,000 tarifa fija) — Cierre completo de LLC y corporaciones';
+const description = 'Servicio completo de disolución de empresas por una tarifa fija de $1,000. Preparamos y presentamos la disolución, coordinamos los impuestos y avisamos a acreedores.';
+const faq: FaqItem[] = [
+  {
+    q: '¿Qué hace un servicio de disolución de empresas?',
+    a: 'Prepara y presenta los trámites que cierran una LLC o corporación. Nuestro servicio cubre la disolución estatal, la coordinación de la liquidación fiscal, los avisos a acreedores, la carta para cerrar la cuenta comercial del IRS, las cuentas fiscales estatales y las licencias comerciales.',
+    link: { href: '/es/states/', text: '¿Prefieres presentarlo tú? Usa el directorio estatal gratuito' },
+  },
+  {
+    q: '¿Esto es asesoramiento legal o contable?',
+    a: 'No. Somos un servicio de preparación y ejecución de trámites de cierre. Preparamos y enviamos formularios según las reglas oficiales de cada estado. Para disputas legales, deudas controvertidas o declaraciones fiscales, trabaja con un abogado o contador.',
+  },
+  {
+    q: '¿Qué pasa si mi negocio tiene deudas pendientes?',
+    a: 'Igual nos encargamos de las presentaciones estatales y avisos legales a acreedores, mientras tú acuerdas con tus acreedores o un abogado la liquidación de los saldos.',
+  },
+  {
+    q: '¿Cuánto tiempo toma el proceso completo?',
+    a: 'La mayoría de los cierres toma entre 30 y 90 días, según el estado y si se exige certificado de liquidación fiscal. Comenzamos la preparación dentro de las 48 horas posteriores a recibir tu autorización firmada.',
+  },
+  {
+    q: '¿Qué pasa si estoy registrado en varios estados?',
+    a: 'La tarifa fija de $1,000 cubre tu estado de origen. Cada estado adicional donde estés registrado como entidad foránea tiene un cargo de $250 por la presentación de retiro. Las tarifas gubernamentales se pagan por separado al costo.',
+  },
+];
+const agentJsonLd = jsonLdGraph([
+  webpageJsonLd({ path: '/es/shutdown-agent/', title: `${title} | Shutdown Assistant`, description, locale: 'es' }),
+  {
+    '@type': 'Service',
+    '@id': absoluteUrl('/es/shutdown-agent/#service'),
+    name: 'Agente de Cierre',
+    serviceType: 'Servicio de disolución de empresas',
+    description,
+    url: absoluteUrl('/es/shutdown-agent/'),
+    provider: { '@id': absoluteUrl('/#organization') },
+  },
+  breadcrumbJsonLd([
+    { name: 'Inicio', path: '/es/' },
+    { name: 'Servicio de disolución de empresas', path: '/es/shutdown-agent/' },
+  ]),
+  faqJsonLd('/es/shutdown-agent/', faq, 'es'),
+], 'es');
 ---
 
 <BaseLayoutES
-  title="Servicio de Agente de Cierre"
-  description="Nos encargamos del cierre completo de tu negocio por $1,000. Cada formulario, cada presentación, cada plazo. Tú firmas, nosotros ejecutamos."
+  title={title}
+  description={description}
+  jsonLd={agentJsonLd}
 >
   <!-- Architectural Hero -->
   <section class="border-b-2 border-ink bg-paper px-4 py-16 sm:px-6 lg:py-20">
     <div class="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[1.25fr_1fr] lg:items-center">
       <div>
         <div class="mb-4 inline-block border-2 border-ink bg-sheet px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-crimson">
-          Disolución de Servicio Completo
+          Agente de Cierre
         </div>
         <h1 class="text-4xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
-          Preparamos y presentamos tu cierre. Tú revisas y firmas.
+          Servicio de disolución de empresas. Preparamos y presentamos. Tú revisas y firmas.
         </h1>
         <p class="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-          Presentar los documentos de disolución es solo el primer paso. La liquidación fiscal, las notificaciones a acreedores, el cierre de tu cuenta comercial ante el IRS y la cancelación de licencias locales son donde los negocios se atoran. Nuestro equipo coordina todo por una tarifa fija.
+          Cerramos tu LLC o corporación por una tarifa fija. Nuestro equipo presenta la disolución estatal, coordina la liquidación fiscal, envía los avisos a acreedores y cierra tus cuentas fiscales estatales y licencias comerciales. También enviamos la carta que cierra tu cuenta comercial ante el IRS.
         </p>
         <div class="mt-8 flex flex-wrap items-center gap-6 border-y-2 border-ink bg-sheet px-6 py-5">
           <div>
@@ -97,29 +143,7 @@ import BaseLayoutES from '../../layouts/BaseLayoutES.astro';
   </section>
 
   <!-- FAQ -->
-  <section class="px-4 py-16 sm:px-6 lg:py-20">
-    <div class="mx-auto max-w-3xl">
-      <h2 class="mb-8 text-3xl font-bold tracking-tight text-ink">Preguntas frecuentes del servicio</h2>
-      <div class="divide-y-2 divide-ink border-y-2 border-ink bg-sheet">
-        <div class="p-6">
-          <h3 class="font-bold text-ink">¿Esto es asesoramiento legal o contable?</h3>
-          <p class="mt-2 text-sm leading-relaxed text-muted">No. Somos un servicio de preparación y ejecución de trámites de cierre. Preparamos y enviamos formularios según las reglas oficiales de cada estado. Para disputas legales, deudas controvertidas o declaraciones fiscales, trabaja con un abogado o contador.</p>
-        </div>
-        <div class="p-6">
-          <h3 class="font-bold text-ink">¿Qué pasa si mi negocio tiene deudas pendientes?</h3>
-          <p class="mt-2 text-sm leading-relaxed text-muted">Igual nos encargamos de las presentaciones estatales y avisos legales a acreedores, mientras tú acuerdas con tus acreedores o un abogado la liquidación de los saldos.</p>
-        </div>
-        <div class="p-6">
-          <h3 class="font-bold text-ink">¿Cuánto tiempo toma el proceso completo?</h3>
-          <p class="mt-2 text-sm leading-relaxed text-muted">La mayoría de los cierres toma entre 30 y 90 días, según el estado y si se exige certificado de liquidación fiscal. Comenzamos la preparación dentro de las 48 horas posteriores a recibir tu autorización firmada.</p>
-        </div>
-        <div class="p-6">
-          <h3 class="font-bold text-ink">¿Qué pasa si estoy registrado en varios estados?</h3>
-          <p class="mt-2 text-sm leading-relaxed text-muted">La tarifa fija de $1,000 cubre tu estado de origen. Cada estado adicional donde estés registrado como entidad foránea tiene un cargo de $250 por la presentación de retiro. Las tarifas gubernamentales se pagan por separado al costo.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+  <FaqSection title="Preguntas sobre el servicio de disolución" items={faq} />
 
   <!-- Bottom CTA -->
   <section id="comenzar" class="border-t-2 border-ink bg-ink px-4 py-16 text-white sm:px-6">

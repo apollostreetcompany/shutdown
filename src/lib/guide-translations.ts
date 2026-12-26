@@ -13,7 +13,8 @@ export interface GuideTranslations {
   heroSubheadTemplate: string;
   heroPriceNote: string;
   heroCheckoutLabel: string;
-  heroFreeLink: string;
+  freeManualPrompt: string;
+  freeManualLink: string;
   heroPrintLink: string;
   quickFactsTitle: string;
   filingAgency: string;
@@ -55,6 +56,7 @@ export interface GuideTranslations {
   allStates: string;
   footerRights: string;
   footerEditorial: string;
+  footerEditorialPolicy: string;
   footerTerms: string;
   footerPrivacy: string;
   footerPosthog: string;
@@ -76,11 +78,12 @@ export const EN: GuideTranslations = {
   brandTagline: 'State Action Kit',
   buyNow: 'Get Kit — $49',
   heroBadge: 'State Action Kit',
-  heroTitleTemplate: '{state} Business Shutdown Action Kit',
-  heroSubheadTemplate: 'Structured dissolution sequence, official forms and filing portals, fee schedule, tax clearance rules, and statutory notice requirements for closing an LLC or corporation with the {agency}.',
+  heroTitleTemplate: '{state} Business Shutdown Action Kit ($49)',
+  heroSubheadTemplate: 'A paid kit for owners who file their own paperwork. It includes a printable filing checklist and fill-in closeout templates, with the fees, tax clearance rules and notice requirements for an LLC or corporation {inState}.',
   heroPriceNote: 'One-time purchase · No subscription',
   heroCheckoutLabel: 'Get the {state} Action Kit — $49',
-  heroFreeLink: 'Read the free {state} manual first →',
+  freeManualPrompt: 'Need the free {state} dissolution instructions, official forms, and fee schedule first?',
+  freeManualLink: 'Read the free {state} business dissolution manual →',
   heroPrintLink: 'Printable US Letter checklist →',
   quickFactsTitle: 'Verified State Filing Snapshot',
   filingAgency: 'Filing agency',
@@ -121,11 +124,12 @@ export const EN: GuideTranslations = {
   ctaFinePrint: 'One-time payment. No recurring billing. Questions before buying? Email apollostreetcompany@gmail.com.',
   relatedTitle: 'Closing in another state too?',
   relatedViewGuide: 'View Action Kit →',
-  viewFreeGuide: 'Free State Manual',
+  viewFreeGuide: 'Free {state} dissolution manual',
   officialWebsite: 'Official Agency Site ↗',
   allStates: 'All States',
   footerRights: '© 2026 Shutdown Assistant. All rights reserved.',
   footerEditorial: 'Editorial Standards',
+  footerEditorialPolicy: 'How We Verify',
   footerTerms: 'Terms',
   footerPrivacy: 'Privacy',
   footerPosthog: 'PostHog analytics choice',
@@ -137,8 +141,8 @@ export const EN: GuideTranslations = {
   authorshipVerified: 'Facts verified as of {date} against official records including {agency}.',
   authorshipGuidance: 'Confirm current filing rules directly with the agency before submitting.',
   authorshipAbout: 'About',
-  seoTitleTemplate: 'How to Shut Down a Business {inState} — Complete Dissolution Guide',
-  seoDescriptionTemplate: 'Review filing routes, fees and tax steps for dissolving an LLC or corporation {inState}. Includes links to {agency}.',
+  seoTitleTemplate: '{state} Business Shutdown Action Kit ($49) — Filing Checklist & Templates',
+  seoDescriptionTemplate: 'Buy the {state} Action Kit for $49 one time. Printable filing checklist, closeout templates, fees and tax steps for owners who file themselves.',
 };
 
 export const ES: GuideTranslations = {
@@ -147,11 +151,12 @@ export const ES: GuideTranslations = {
   brandTagline: 'Kit de Cierre Estatal',
   buyNow: 'Obtener Kit — $49',
   heroBadge: 'Kit de Cierre Estatal',
-  heroTitleTemplate: 'Kit de Cierre de Negocios {inState}',
-  heroSubheadTemplate: 'Secuencia estructurada de disolución, formularios oficiales y portales de presentación, tarifas, reglas de liquidación fiscal y avisos legales para cerrar una LLC o corporación ante la {agency}.',
+  heroTitleTemplate: 'Kit de Cierre de Negocios {inState} ($49)',
+  heroSubheadTemplate: 'Un kit de pago para dueños que presentan sus propios trámites. Incluye una lista de presentación imprimible y plantillas de cierre para completar, con las tarifas, las reglas de liquidación fiscal y los avisos obligatorios para una LLC o corporación {inState}.',
   heroPriceNote: 'Pago único · Sin suscripción',
   heroCheckoutLabel: 'Obtener el Kit {ofState} — $49',
-  heroFreeLink: 'Leer primero el manual gratuito {ofState} →',
+  freeManualPrompt: '¿Primero necesitas las instrucciones gratuitas de disolución {ofState}, los formularios oficiales y las tarifas?',
+  freeManualLink: 'Lee el manual gratuito de disolución de empresas {ofState} →',
   heroPrintLink: 'Lista imprimible (Carta EE. UU.) →',
   quickFactsTitle: 'Resumen verificado del estado',
   filingAgency: 'Agencia de presentación',
@@ -192,11 +197,12 @@ export const ES: GuideTranslations = {
   ctaFinePrint: 'Pago único. Sin cobros recurrentes. ¿Dudas antes de comprar? Escribe a apollostreetcompany@gmail.com.',
   relatedTitle: '¿También cierras en otro estado?',
   relatedViewGuide: 'Ver Kit de Cierre →',
-  viewFreeGuide: 'Manual Estatal Gratuito',
+  viewFreeGuide: 'Manual gratuito de disolución {ofState}',
   officialWebsite: 'Sitio Oficial de la Agencia ↗',
   allStates: 'Todos los Estados',
   footerRights: '© 2026 Shutdown Assistant. Todos los derechos reservados.',
   footerEditorial: 'Estándares Editoriales',
+  footerEditorialPolicy: 'Cómo Verificamos',
   footerTerms: 'Términos',
   footerPrivacy: 'Privacidad',
   footerPosthog: 'Preferencia de analítica de PostHog',
@@ -208,8 +214,8 @@ export const ES: GuideTranslations = {
   authorshipVerified: 'Datos verificados al {date} con registros oficiales, incluyendo {agency}.',
   authorshipGuidance: 'Confirma las reglas vigentes directamente con la agencia antes de presentar.',
   authorshipAbout: 'Quiénes somos',
-  seoTitleTemplate: 'Cómo Cerrar un Negocio {inState} — Guía Completa de Disolución',
-  seoDescriptionTemplate: 'Consulta trámites, tarifas y pasos fiscales para disolver una LLC o corporación {inState}. Incluye enlaces a {agency}.',
+  seoTitleTemplate: 'Kit de Cierre de Negocios {inState} ($49) — Lista y Plantillas',
+  seoDescriptionTemplate: 'Compra el Kit de Cierre {inState} por $49 en un solo pago. Lista imprimible, plantillas de cierre, tarifas y pasos fiscales para hacer tus propios trámites.',
 };
 
 export function t(translations: GuideTranslations, key: keyof GuideTranslations, replacements?: Record<string, string>): string {
